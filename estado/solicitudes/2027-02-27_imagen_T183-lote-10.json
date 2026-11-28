@@ -14,8 +14,8 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "¿Una empresa de autofinanciamiento necesita autorización para operar?",
-  "estado": "DESCARTADA",
+  "angulo": "Solo LFPC art. 63. Respuesta corta (empieza con «Sí»): sí; estos sistemas «sólo podrán ponerse en práctica previa autorización de la Secretaría» (de Economía). Cita literal: «y sólo podrán ponerse en práctica previa autorización de la Secretaría». «OJO» obligatorio, literal: con la autorización y antes de operar, «deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor». Puede mencionar que solo operan para «bienes determinados o determinables». No enumerar los requisitos de las fracciones I a VI. Máximo 60 palabras visibles.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "I20270227-T183",
@@ -23,5 +23,14 @@
   "intentos": 1,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar.\"]}, \"conclusiones\": [{\"conclusion\": \"Los sistemas de comercialización que integran grup",
   "ultima_categoria": "juridico",
-  "huella_entrada": "5eaee60b53e16dbf"
+  "huella_entrada": "5eaee60b53e16dbf",
+  "historial": [
+    {
+      "fecha": "2026-11-28",
+      "por": "Claude (operación diaria 28-11, 2.ª ronda)",
+      "motivo": "1.er descarte (cobertura: faltaba el registro de los contratos de adhesión ante Profeco): se reabre con ese requisito literal en el «OJO»",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar.\"]}, \"conclusiones\": [{\"conclusion\": \"Los sistemas de comercialización que integran grup"
+    }
+  ]
 }

@@ -14,8 +14,8 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "¿Qué debe decir tu contrato de trabajo por escrito?",
-  "estado": "DESCARTADA",
+  "angulo": "Solo LFT art. 25. Respuesta corta: el escrito debe contener, entre otros datos, la duración de la jornada, la forma y el monto del salario y el día y lugar de pago. Cita literal ÚNICA (tal cual, sin parafrasear): «V. La duración de la jornada; VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario». Cada conclusión del análisis debe citar un fragmento LITERAL del art. 25; no usar la fracción VIII (capacitación) ni resumirla. «OJO» distinto de la respuesta, literal de la fracción X: también debe incluir «La designación de beneficiarios». No mencionar el periodo de prueba (la imagen del 16-02 trata ese tema). Máximo 60 palabras visibles.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "I20270226-T182",
@@ -23,5 +23,14 @@
   "intentos": 1,
   "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «Debe mencionarse el compromiso de formación técnica y los be» no está en Ley Federal del Trabajo, art. 25.\"]}",
   "ultima_categoria": "juridico",
-  "huella_entrada": "ca4ba1218ec13371"
+  "huella_entrada": "ca4ba1218ec13371",
+  "historial": [
+    {
+      "fecha": "2026-11-28",
+      "por": "Claude (operación diaria 28-11, 2.ª ronda)",
+      "motivo": "1.er descarte (análisis: la conclusión de la fracción VIII no era literal): se reabre con fracciones literales V a VII y X",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «Debe mencionarse el compromiso de formación técnica y los be» no está en Ley Federal del Trabajo, art. 25.\"]}"
+    }
+  ]
 }
