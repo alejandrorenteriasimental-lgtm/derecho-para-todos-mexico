@@ -1,0 +1,66 @@
+{
+ "solicitud": "2027-02-26_imagen_T182-lote-10.json",
+ "fecha": "2026-11-28T17:48:42+00:00",
+ "motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «Debe mencionarse el compromiso de formación técnica y los be» no está en Ley Federal del Trabajo, art. 25.\"]}",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "El documento debe identificar plenamente a las partes e incluir la Clave Única de Registro de Población y el Registro Federal de Contribuyentes.",
+      "sostenida": "si",
+      "motivo": "La cita de la fracción I del artículo 25 contiene exactamente los elementos mencionados."
+     },
+     {
+      "conclusion": "Debe detallar el tipo de relación laboral, los servicios precisos a realizar, el lugar de trabajo, la duración de la jornada, el monto, forma, día y lugar de pago del salario.",
+      "sostenida": "parcial",
+      "motivo": "La cita proporcionada solo corresponde a la fracción II (tipo de relación laboral), por lo que no fundamenta legalmente la mención de servicios, lugar, jornada o salario."
+     },
+     {
+      "conclusion": "Es obligatorio incluir la indicación sobre la capacitación o adiestramiento y la designación de beneficiarios para el pago de salarios y prestaciones pendientes.",
+      "sostenida": "parcial",
+      "motivo": "La cita proporcionada solo corresponde a la fracción X (designación de beneficiarios), omitiendo el sustento para la capacitación o adiestramiento (fracción VIII)."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "razonamiento -> elementos -> contenido",
+      "problema": "Se utiliza una única cita (fracción II) para sustentar una conclusión que abarca cinco conceptos distintos (relación, servicios, lugar, jornada y salario).",
+      "correccion": "Se deben desglosar los elementos o añadir las citas correspondientes a las fracciones III, IV, V y VI para que la conclusión sea jurídicamente válida."
+     },
+     {
+      "donde": "razonamiento -> elementos -> condiciones",
+      "problema": "La conclusión afirma la obligatoriedad de la capacitación, pero la cita solo respalda la designación de beneficiarios.",
+      "correccion": "Incluir la cita de la fracción VIII para dar sustento a la parte de la conclusión que refiere a la capacitación o adiestramiento."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": [
+    "[sustento] La cita de la conclusión «Debe incluirse la formación profesional del trabajador y qui» no está en Ley Federal del Trabajo, art. 25."
+   ]
+  },
+  {
+   "etapa": "analisis",
+   "intento": 1,
+   "errores": [
+    "[sustento] La cita de la conclusión «Debe mencionarse el compromiso de formación técnica y los be» no está en Ley Federal del Trabajo, art. 25."
+   ]
+  }
+ ]
+}

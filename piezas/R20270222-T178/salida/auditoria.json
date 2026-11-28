@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "42.8 s"
+      "detalle": "42.0 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "42.8 s"
+      "detalle": "42.0 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "31 bloques"
+      "detalle": "33 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "41af4e5e5853f132"
+      "detalle": "01c27d2bf8068f16"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270222-T178",
     "titulo": "¿Te tienen que pagar durante el periodo de prueba?",
-    "fecha": "2026-11-28T12:02:53+00:00",
-    "sha256": "41af4e5e5853f13236ecdfe464dd690ef181bcc98de9b4bf7b29dafe055986b7",
-    "duracion_s": 42.8,
+    "fecha": "2026-11-28T17:58:21+00:00",
+    "sha256": "01c27d2bf8068f16670f6847a2be6794cc5a41e2702e63adafc132331f16831b",
+    "duracion_s": 42.0,
     "estado": "APTO",
-    "huella_guion": "cb8452af060bbbe108a0f3a6780e0b110eb08132d48c7cac6ab8e12644d7c911",
+    "huella_guion": "55f6410a334b59183bd0b06c746849c8d098c9067006df7ba6d80e9d1cc5d541",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 12.2,
-      "musica": 1.8,
-      "render_video": 27.1,
-      "mezcla_audio": 1.5,
-      "auditoria_tecnica": 5.1
+      "narracion": 6.0,
+      "musica": 1.0,
+      "render_video": 18.8,
+      "mezcla_audio": 1.0,
+      "auditoria_tecnica": 4.2
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.8,
-      "computo_equivalente_runner_usd": 0.0048,
+      "computo_minutos": 0.52,
+      "computo_equivalente_runner_usd": 0.0031,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1281,
-    "caracteres_narrados": 619
+    "frames": 1259,
+    "caracteres_narrados": 598
   }
 }

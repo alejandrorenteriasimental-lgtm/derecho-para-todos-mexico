@@ -1,0 +1,80 @@
+{
+ "solicitud": "2027-02-27_imagen_T183-lote-10.json",
+ "fecha": "2026-11-28T17:51:37+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar.\"]}, \"conclusiones\": [{\"conclusion\": \"Los sistemas de comercialización que integran grup",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": [
+    "[sustento] La cita de la conclusión «La operación de sistemas de comercialización por grupos de c» no está en Ley Federal de Protección al Consumidor, art. 63."
+   ]
+  },
+  {
+   "etapa": "analisis",
+   "intento": 1,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "[ojo] El «OJO» parece cortado (no termina en punto): redáctalo como frase completa y breve, o quítalo",
+    "[vaguedad] Referencia vaga: «La norma establece que dichos esquemas, destinados a la adquisición de bienes muebles nuev». Nombra la vía, la autoridad o el derecho concreto (con su fuente) o elimina la frase."
+   ],
+   "visible": "  \n   \n Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorización de la Secretaría para poder operar. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n Autorización obligatoria previa"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "[ojo] El «OJO» parece cortado (no termina en punto): redáctalo como frase completa y breve, o quítalo",
+    "[vaguedad] Referencia vaga: «La norma establece que dichos esquemas, destinados a la adquisición de bienes muebles nuev». Nombra la vía, la autoridad o el derecho concreto (con su fuente) o elimina la frase."
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "errores_esquema": [
+    "[ojo] El «OJO» es demasiado largo (114 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
+   ],
+   "visible": "  \n   \n Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorización de la Secretaría para poder operar. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n OJO: La medida aplica exclusivamente para bienes muebles nuevos o inmuebles para habitación o locales comerciales."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "[ojo] El «OJO» es demasiado largo (114 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Los sistemas de comercialización que integran grupos de consumidores requieren contar con autorización previa para operar.",
+      "sostenida": "si",
+      "motivo": "El artículo 63 de la Ley Federal de Protección al Consumidor establece textualmente que estos sistemas 'sólo podrán ponerse en práctica previa autorización de la Secretaría'."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "OJO: Aplica exclusivamente para bienes muebles nuevos o inmuebles para habitación o locales comerciales.",
+      "problema": "Uso de lenguaje absoluto ('exclusivamente') que restringe el alcance de la norma. El segundo párrafo del artículo 63 permite que la Secretaría autorice sistemas para servicios de construcción, remodelación y ampliación de inmuebles.",
+      "correccion": "Modificar la frase para evitar la exclusión de los servicios, por ejemplo: 'Aplica para la adquisición de bienes muebles nuevos o inmuebles, y también puede autorizarse para servicios de construcción o remodelación'."
+     }
+    ]
+   }
+  }
+ ]
+}
