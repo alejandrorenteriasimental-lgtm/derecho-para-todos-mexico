@@ -1,80 +1,72 @@
 {
  "solicitud": "2027-02-27_imagen_T183-lote-10.json",
- "fecha": "2026-11-28T17:51:37+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar.\"]}, \"conclusiones\": [{\"conclusion\": \"Los sistemas de comercialización que integran grup",
+ "fecha": "2026-11-28T20:08:54+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» es demasiado largo (141 caracteres; máximo 110): redáctalo completo y más corto, o quítalo\", \"imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"[respuesta] La respuesta corta no aparece en el contenido vis",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
-   "errores": [
-    "[sustento] La cita de la conclusión «La operación de sistemas de comercialización por grupos de c» no está en Ley Federal de Protección al Consumidor, art. 63."
-   ]
-  },
-  {
-   "etapa": "analisis",
-   "intento": 1,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
-    "[ojo] El «OJO» parece cortado (no termina en punto): redáctalo como frase completa y breve, o quítalo",
-    "[vaguedad] Referencia vaga: «La norma establece que dichos esquemas, destinados a la adquisición de bienes muebles nuev». Nombra la vía, la autoridad o el derecho concreto (con su fuente) o elimina la frase."
+    "[ojo] El «OJO» es demasiado largo (122 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
    ],
-   "visible": "  \n   \n Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorización de la Secretaría para poder operar. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n Autorización obligatoria previa"
+   "visible": "  \n   \n Sí, los sistemas de comercialización requieren previa autorización para bienes determinados o determinables. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n Deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor."
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 1,
    "errores": [
-    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
-    "[ojo] El «OJO» parece cortado (no termina en punto): redáctalo como frase completa y breve, o quítalo",
-    "[vaguedad] Referencia vaga: «La norma establece que dichos esquemas, destinados a la adquisición de bienes muebles nuev». Nombra la vía, la autoridad o el derecho concreto (con su fuente) o elimina la frase."
+    "[ojo] El «OJO» es demasiado largo (122 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "errores_esquema": [
-    "[ojo] El «OJO» es demasiado largo (114 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
-   ],
-   "visible": "  \n   \n Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorización de la Secretaría para poder operar. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n OJO: La medida aplica exclusivamente para bienes muebles nuevos o inmuebles para habitación o locales comerciales."
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 2,
-   "errores": [
-    "[ojo] El «OJO» es demasiado largo (114 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
-   ]
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 2,
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
-     "faltantes": [
-      "El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar."
-     ]
+     "faltantes": []
     },
     "conclusiones": [
      {
-      "conclusion": "Los sistemas de comercialización que integran grupos de consumidores requieren contar con autorización previa para operar.",
+      "conclusion": "Los sistemas de comercialización por grupos requieren autorización previa para operar.",
       "sostenida": "si",
-      "motivo": "El artículo 63 de la Ley Federal de Protección al Consumidor establece textualmente que estos sistemas 'sólo podrán ponerse en práctica previa autorización de la Secretaría'."
+      "motivo": "El artículo 63 establece explícitamente que estos sistemas solo pueden ponerse en práctica previa autorización de la Secretaría."
+     },
+     {
+      "conclusion": "Las empresas deben registrar sus contratos de adhesión ante la Procuraduría Federal del Consumidor.",
+      "sostenida": "si",
+      "motivo": "El artículo 63 señala que, una vez obtenida la autorización y antes de operar, se debe solicitar el registro de los contratos de adhesión ante la Procuraduría."
      }
     ],
     "objeciones": [
      {
-      "donde": "OJO: Aplica exclusivamente para bienes muebles nuevos o inmuebles para habitación o locales comerciales.",
-      "problema": "Uso de lenguaje absoluto ('exclusivamente') que restringe el alcance de la norma. El segundo párrafo del artículo 63 permite que la Secretaría autorice sistemas para servicios de construcción, remodelación y ampliación de inmuebles.",
-      "correccion": "Modificar la frase para evitar la exclusión de los servicios, por ejemplo: 'Aplica para la adquisición de bienes muebles nuevos o inmuebles, y también puede autorizarse para servicios de construcción o remodelación'."
+      "donde": "Copy: 'Estas empresas requieren autorización previa. Guarda y comparte.'",
+      "problema": "La pieza utiliza un tono imperativo y de redes sociales ('Guarda y comparte') que roza la promoción de contenido, pero más importante, omite mencionar que la autorización es intransmisible y que existen requisitos específicos para obtenerla (como ser sociedad anónima mexicana), lo cual es relevante para el contexto de 'autofinanciamiento'.",
+      "correccion": "Ajustar el tono para mantener la neutralidad editorial y, si se menciona la autorización, aclarar brevemente que es un proceso regulado para empresas que cumplen requisitos específicos, no una autorización genérica para cualquier entidad."
+     },
+     {
+      "donde": "Copy: 'Conforme a la Ley Federal de Protección al Consumidor, los sistemas de comercialización por grupos aportan sumas de dinero para adquirir bienes determinados o determinables.'",
+      "problema": "La redacción es imprecisa. Los sistemas no 'aportan' dinero; los consumidores son quienes aportan las sumas de dinero. La redacción actual sugiere que el sistema es el sujeto que aporta.",
+      "correccion": "Corregir a: 'Conforme a la Ley Federal de Protección al Consumidor, los sistemas de comercialización consisten en la integración de grupos de consumidores que aportan periódicamente sumas de dinero para adquirir bienes determinados o determinables.'"
      }
     ]
    }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[ojo] El «OJO» es demasiado largo (141 caracteres; máximo 110): redáctalo completo y más corto, o quítalo",
+    "imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
+   ],
+   "visible": "  \n   \n Sí, estos sistemas «sólo podrán ponerse en práctica previa autorización de la Secretaría», operando para bienes determinados o determinables. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n Antes de operar, «deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor»."
   }
  ]
 }

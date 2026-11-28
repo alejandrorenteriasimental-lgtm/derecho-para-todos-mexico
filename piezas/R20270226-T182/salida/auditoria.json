@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "41.8 s"
+      "detalle": "41.0 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "41.8 s"
+      "detalle": "41.0 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "f42ed99a5c5ccbfa"
+      "detalle": "40561e8e0c13bf84"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270226-T182",
     "titulo": "¿Te pueden dar peores condiciones de trabajo por estar embarazada?",
-    "fecha": "2026-11-28T17:56:27+00:00",
-    "sha256": "f42ed99a5c5ccbfa049a35f5885bf7f38511041a7ef6dfe4e8213421da9120a8",
-    "duracion_s": 41.8,
+    "fecha": "2026-11-28T20:13:22+00:00",
+    "sha256": "40561e8e0c13bf8456620dac22f9a4b3b1faac078637685237069fbcb011f632",
+    "duracion_s": 41.0,
     "estado": "APTO",
-    "huella_guion": "f97c35a196a1415aaabba36cac34124b3bd314f26f00da8574765ee2d82a5e91",
+    "huella_guion": "f5f5d66562f3772c28b10a697c34deda47bbc236939fd5233f4bef6543d286ce",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 6.5,
-      "musica": 1.0,
-      "render_video": 19.6,
-      "mezcla_audio": 1.0,
-      "auditoria_tecnica": 4.1
+      "narracion": 15.5,
+      "musica": 2.0,
+      "render_video": 34.1,
+      "mezcla_audio": 1.8,
+      "auditoria_tecnica": 6.0
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.54,
-      "computo_equivalente_runner_usd": 0.0032,
+      "computo_minutos": 0.99,
+      "computo_equivalente_runner_usd": 0.0059,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1252,
-    "caracteres_narrados": 587
+    "frames": 1229,
+    "caracteres_narrados": 572
   }
 }

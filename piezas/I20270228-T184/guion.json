@@ -1,0 +1,132 @@
+{
+  "id": "I20270228-T184",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Quién es ejidatario según la ley?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T184",
+  "pieza": {
+    "titular": "¿Quién es ejidatario según la ley?",
+    "bajada": "Son ejidatarios los hombres y las mujeres titulares de derechos ejidales.",
+    "cita": "Son ejidatarios los hombres y las mujeres titulares de derechos ejidales.",
+    "etiqueta_cita": "Ley Agraria, artículo 12",
+    "fuente_visible": "Ley Agraria, art. 12"
+  },
+  "copy": "Conocer los conceptos básicos del ámbito agrario es fundamental para entender el marco legal en México.\n\nDe acuerdo con la Ley Agraria, en su artículo 12, se establece de manera directa que «Son ejidatarios los hombres y las mujeres titulares de derechos ejidales.»\n\nGuarda esta publicación o compártela con alguien a quien le pueda ser útil esta información jurídica.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Gráfica informativa que explica que los ejidatarios son los hombres y mujeres titulares de derechos ejidales según la Ley Agraria.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Agraria",
+      "articulo": "12",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf",
+      "texto_literal": "Son ejidatarios los hombres y las mujeres titulares de derechos ejidales.",
+      "cita": "Ley Agraria, artículo 12",
+      "jurisdiccion": "federal",
+      "consultado": "2026-11-28"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "La calidad de ejidatario se reconoce a los hombres y mujeres que cuentan con la titularidad de derechos ejidales.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Quién es ejidatario según la ley?",
+    "concepto_central": "ejidatario",
+    "respuesta_corta": "Son ejidatarios los hombres y las mujeres titulares de derechos ejidales.",
+    "reglas": [
+      {
+        "conclusion": "La calidad de ejidatario corresponde a los hombres y mujeres que son titulares de derechos ejidales.",
+        "fuente": "F1",
+        "cita_literal": "Son ejidatarios los hombres y las mujeres titulares de derechos ejidales.",
+        "condiciones": [],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Agraria",
+          "articulo": "12"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "definicion",
+        "estado": "cubierto",
+        "respuesta": "La ley define a los ejidatarios como los hombres y las mujeres titulares de derechos ejidales.",
+        "fuente": "F1",
+        "cita_literal": "Son ejidatarios los hombres y las mujeres titulares de derechos ejidales."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no especifica los requisitos ni los procedimientos para obtener la titularidad de los derechos ejidales."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-11-28T20:09:43+00:00",
+    "solicitud": "2027-02-28_imagen_T184-lote-10.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 1,
+        "redactor": 1,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": "gemini-3.5-flash-lite",
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Quién es ejidatario según la ley?",
+  "tipo_pregunta": "definicion",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "reutilizado": true,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La calidad de ejidatario corresponde a los hombres y mujeres que son titulares de derechos ejidales.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una paráfrasis exacta de la norma; identifica correctamente a los sujetos (hombres y mujeres) y la condición necesaria (titularidad de derechos ejidales) sin añadir elementos ajenos al texto."
+            },
+            {
+              "conclusion": "La ley define a los ejidatarios como los hombres y las mujeres titulares de derechos ejidales.",
+              "sostenida": "si",
+              "motivo": "La afirmación es jurídicamente válida, pues el artículo 12 de la Ley Agraria cumple la función de establecer la definición de este sujeto."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  }
+}
