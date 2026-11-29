@@ -1,0 +1,222 @@
+{
+  "id": "I20270226-T182",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Te pueden mandar publicidad si dijiste que no?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T182",
+  "pieza": {
+    "titular": "¿Te pueden mandar publicidad si dijiste que no?",
+    "bajada": "No. Si les dijiste expresamente que no la quieres, no pueden enviártela.",
+    "cita": "enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla",
+    "etiqueta_cita": "Ley Federal de Protección al Consumidor, artículo 18 Bis",
+    "fuente_visible": "Ley Federal de Protección al Consumidor, art. 18 Bis"
+  },
+  "copy": "La Ley Federal de Protección al Consumidor establece reglas claras sobre el manejo de información con fines mercadotécnicos o publicitarios.\n\nDe acuerdo con el artículo 18 Bis de dicha ley, queda prohibido «enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla».\n\nAsimismo, la normativa señala que los proveedores son corresponsables del manejo de la información cuando esta publicidad se envía a través de terceros.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Gráfica informativa que explica la prohibición de enviar publicidad no deseada según la Ley Federal de Protección al Consumidor.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "18 Bis",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 18 Bis",
+      "jurisdiccion": "federal",
+      "consultado": "2026-11-29"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "18 Bis",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Los proveedores que sean objeto de publicidad son corresponsables del manejo de la información de consumidores cuando dicha publicidad la envíen a través de terceros.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 18 Bis",
+      "jurisdiccion": "federal",
+      "consultado": "2026-11-29"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "Queda prohibido enviar publicidad a los consumidores que expresamente manifiesten su voluntad de no recibirla.",
+      "fuente": "F1"
+    },
+    {
+      "id": "A2",
+      "tipo": "hecho_normativo",
+      "texto": "Los proveedores son corresponsables del manejo de información cuando la publicidad se envía a través de terceros.",
+      "fuente": "F2"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te pueden mandar publicidad si dijiste que no la quieres?",
+    "concepto_central": "enviar publicidad",
+    "respuesta_corta": "No, queda prohibido enviar publicidad a los consumidores que expresamente hayan manifestado su voluntad de no recibirla.",
+    "reglas": [
+      {
+        "conclusion": "Se prohíbe enviar publicidad a los consumidores que expresamente manifiesten su voluntad de no recibirla o que estén inscritos en el registro correspondiente.",
+        "fuente": "F1",
+        "cita_literal": "así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro",
+        "condiciones": [
+          "haber manifestado expresamente la voluntad de no recibir publicidad o estar inscrito en el registro"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "18 Bis"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La norma prohíbe el envío de publicidad a los consumidores que expresamente manifestaron que no la quieren.",
+        "fuente": "F1",
+        "cita_literal": "así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto prohíbe la conducta y establece la corresponsabilidad de los proveedores cuando la publicidad se envía a través de terceros, pero no menciona multas, montos ni el procedimiento específico para presentar una queja."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-11-29T12:49:57+00:00",
+    "solicitud": "2027-02-26_imagen_T182-lote-10.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 4,
+        "auditor": 4
+      },
+      "llamadas_ia_total": 8,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 3,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Te pueden mandar publicidad si dijiste que no la quieres?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "la mención al registro de consumidores mencionado en el artículo",
+              "la responsabilidad de los proveedores cuando utilizan terceros para enviar publicidad"
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Se prohíbe enviar publicidad a los consumidores que expresamente manifiesten su voluntad de no recibirla o que estén inscritos en el registro correspondiente.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una transcripción fiel de la prohibición establecida en el artículo 18 Bis."
+            },
+            {
+              "conclusion": "los proveedores tienen prohibido realizar prácticas publicitarias sin consentimiento.",
+              "sostenida": "no",
+              "motivo": "La norma no establece una prohibición general de publicidad basada en el consentimiento previo, sino una prohibición específica de enviar publicidad a quienes manifestaron su voluntad de no recibirla o están inscritos en el registro."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "copy",
+              "problema": "Generalización de la norma. El texto afirma que los proveedores tienen prohibido realizar prácticas publicitarias 'sin consentimiento', lo cual es una interpretación errónea. El artículo 18 Bis no exige consentimiento para toda publicidad, sino que prohíbe el envío a quienes ya manifestaron su voluntad de no recibirla o están en el registro.",
+              "correccion": "Cambiar 'los proveedores tienen prohibido realizar prácticas publicitarias sin consentimiento' por 'los proveedores tienen prohibido enviar publicidad a quienes hayan manifestado expresamente su voluntad de no recibirla o estén inscritos en el registro'."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "La pieza no menciona la existencia del registro mencionado en el artículo 18 Bis como una vía alternativa para evitar la publicidad, limitándose solo a la manifestación expresa de voluntad.",
+              "No se explica la corresponsabilidad de los proveedores cuando la publicidad es enviada por terceros, lo cual es un elemento relevante del artículo citado."
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los proveedores tienen prohibido enviar publicidad a quienes hayan manifestado expresamente su voluntad de no recibirla.",
+              "sostenida": "si",
+              "motivo": "El artículo 18 Bis establece explícitamente esta prohibición."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "Copy, segundo párrafo",
+              "problema": "La pieza omite mencionar que la prohibición también aplica a los consumidores que estén inscritos en el registro previsto en el artículo anterior, lo cual es una parte integral de la norma citada.",
+              "correccion": "Incluir que la prohibición aplica tanto a quienes manifiestan su voluntad de no recibir publicidad como a quienes están inscritos en el registro correspondiente."
+            },
+            {
+              "donde": "Interpretaciones / Copy",
+              "problema": "Se omite la mención a la corresponsabilidad de los proveedores cuando la publicidad es enviada por terceros, un punto clave del artículo 18 Bis.",
+              "correccion": "Añadir que los proveedores son corresponsables del manejo de la información cuando la publicidad es enviada a través de terceros."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 2,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Queda prohibido enviar publicidad a los consumidores que expresamente manifiesten su voluntad de no recibirla.",
+              "sostenida": "si",
+              "motivo": "El artículo 18 Bis de la Ley Federal de Protección al Consumidor establece explícitamente esta prohibición."
+            },
+            {
+              "conclusion": "Los proveedores son corresponsables del manejo de la información cuando esta publicidad se envía a través de terceros.",
+              "sostenida": "si",
+              "motivo": "El artículo 18 Bis señala que los proveedores son corresponsables del manejo de la información cuando la publicidad se envía a través de terceros."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

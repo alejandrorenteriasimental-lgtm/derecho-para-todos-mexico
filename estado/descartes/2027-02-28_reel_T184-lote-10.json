@@ -1,7 +1,7 @@
 {
  "solicitud": "2027-02-28_reel_T184-lote-10.json",
- "fecha": "2026-11-29T12:35:43+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 671 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 51: recorta al menos 111 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Te pueden mandar publicidad si dijiste que no la quieres? \\n ¿PUBLICIDAD ",
+ "fecha": "2026-11-29T12:48:01+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"La mayor edad comienza al cumplir los dieciocho años.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 646 del Código Civil Federal establece textualmente que la mayor edad comienza a los dieciocho años cumplidos.\"}, {\"conclusion\"",
  "historial": [
   {
    "etapa": "analisis",
@@ -11,50 +11,60 @@
   {
    "etapa": "redaccion",
    "intento": 0,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": [
-      "El procedimiento específico para inscribirse en el registro (solicitud por escrito o correo electrónico) no está contenido en el texto oficial proporcionado, por lo que no debe incluirse."
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Queda prohibido enviar publicidad al consumidor que manifestó su voluntad de no recibirla.",
-      "sostenida": "si",
-      "motivo": "El artículo 18 Bis establece explícitamente la prohibición de enviar publicidad a quienes hayan manifestado su voluntad de no recibirla."
-     },
-     {
-      "conclusion": "La ley prohíbe a proveedores enviar publicidad a quien haya manifestado su negativa o esté en el registro.",
-      "sostenida": "si",
-      "motivo": "El artículo 18 Bis contempla ambos supuestos: la negativa expresa y la inscripción en el registro."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Escena 'lista' (items: 'Solicitud por escrito', 'Correo electrónico')",
-      "problema": "La pieza incluye detalles sobre el procedimiento para inscribirse en el registro (solicitud por escrito, correo electrónico) que no están presentes en el texto oficial proporcionado.",
-      "correccion": "Eliminar los detalles sobre el procedimiento de inscripción, ya que el texto oficial no los menciona. Se debe limitar a mencionar la existencia del registro sin inventar los pasos para acceder a él."
-     }
-    ]
-   }
+   "errores_esquema": [
+    "[coherencia] Escena 4: el encabezado visible «Límites legales» no corresponde a lo que se narra («La mayor edad comienza a los dieciocho años cumplidos.»)."
+   ],
+   "visible": "  \n ¿Qué cambia legalmente al cumplir 18 años? \n ¿QUÉ CAMBIA \n AL CUMPLIR \n 18 AÑOS? \n La mayoría de edad comienza a los dieciocho años cumplidos, otorgando facultad de disponer de persona y bienes. \n MAYORÍA \n DE EDAD \n Según el Código Civil Federal: El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n La mayor edad comienza a los dieciocho años cumplidos. \n Límites legales \n Salvo las limitaciones de la ley \n Inicia la mayor edad y puedes disponer de tu persona y bienes, con"
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «No, los proveedores tienen prohibido enviar publicidad a quienes hayan expresado su volunt»."
+    "narración de 819 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 199: recorta al menos 259 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Una empresa te sigue enviando publicidad aunque manifestaste que no deseas recibirla? \n ¿PUBLICIDAD \n SIN TU \n CONSENTIMIENTO? \n No. Si les dijiste expresamente que no la quieres, no pueden enviártela. \n RESPUESTA \n DIRECTA \n La ley dice: «así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior.». \n así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior. \n La prohibición de envío aplica en los siguientes casos: \n Negativ"
+   "visible": "  \n ¿Qué cambia legalmente cuando cumples 18 años según el Código Civil Federal? \n CUMPLES 18 AÑOS \n ¿QUÉ CAMBIA? \n La mayoría de edad comienza a los dieciocho años cumplidos, otorgando la facultad de disponer libremente de la persona y bienes, salvo limitaciones legales. \n MAYORÍA DE EDAD \n Y LIBERTAD \n El Código Civil Federal señala textualmente: «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.» \n El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n Facultades principales al alcanzar la mayoría de edad: \n Disponer de tu per"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "narración de 819 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 199: recorta al menos 259 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
-   "errores_esquema": [
-    "narración de 671 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 51: recorta al menos 111 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ],
-   "visible": "  \n ¿Te pueden mandar publicidad si dijiste que no la quieres? \n ¿PUBLICIDAD SIN \n TU CONSENTIMIENTO? \n No, los proveedores tienen prohibido enviar publicidad a quienes hayan expresado su voluntad de no recibirla o estén en el registro público. \n ESTÁ \n PROHIBIDO \n La ley prohíbe así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior. \n así como enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior. \n Debes cumplir alguna de estas c"
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La mayor edad comienza al cumplir los dieciocho años.",
+      "sostenida": "si",
+      "motivo": "El artículo 646 del Código Civil Federal establece textualmente que la mayor edad comienza a los dieciocho años cumplidos."
+     },
+     {
+      "conclusion": "El mayor de edad puede disponer libremente de su persona y bienes, con las limitaciones de la ley.",
+      "sostenida": "si",
+      "motivo": "El artículo 24 del Código Civil Federal otorga la facultad de disponer libremente de la persona y bienes, mencionando explícitamente las limitaciones legales."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "escenas -> tipo: titular -> texto: 'A los 18 años inicia la mayoría de edad y la libre disposición.'",
+      "problema": "La conclusión es una generalización que omite la salvedad de las limitaciones legales contenidas en el artículo 24.",
+      "correccion": "Debe redactarse de forma que se incluya la salvedad, por ejemplo: 'A los 18 años inicia la mayoría de edad y la facultad de disponer de la persona y bienes, sujeto a las limitaciones de la ley.'"
+     },
+     {
+      "donde": "escenas -> tipo: titular -> texto: 'En resumen: eres libre de decidir.'",
+      "problema": "Uso de lenguaje absoluto y subjetivo ('eres libre de decidir') que no se desprende literalmente del texto oficial y omite las limitaciones legales.",
+      "correccion": "Sustituir por una afirmación basada en la norma: 'En resumen: se adquiere la facultad de disponer de la persona y bienes, salvo limitaciones legales.'"
+     }
+    ]
+   }
   }
  ]
 }
