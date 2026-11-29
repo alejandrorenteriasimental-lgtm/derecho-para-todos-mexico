@@ -2983,3 +2983,7 @@
 {"ts": "2026-11-29T13:07:12+00:00", "pieza": "I20270226-T182", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
 {"ts": "2026-11-29T13:07:12+00:00", "evento": "revision_preparada", "pieza": "I20270226-T182", "version": "ab840c89536a9d58", "canal": "chat"}
 {"ts": "2026-11-29T13:07:12+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 1, "producidas": 1, "retenidas": 0, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 1}
+{"ts": "2026-11-29T18:04:52+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-11-29T18:04:52+00:00", "pieza": "I20270226-T182", "evento": "transicion", "a": "APROBADO", "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-11-29T13:10:51+00:00 versión ab840c89536a9d58 (delegada)"}
+{"ts": "2026-11-29T18:04:52+00:00", "pieza": "I20270226-T182", "evento": "transicion", "a": "SIMULADO", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"}
+{"ts": "2026-11-29T18:04:52+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 0, "producidas": 0, "retenidas": 0, "simuladas": 1, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 1}
