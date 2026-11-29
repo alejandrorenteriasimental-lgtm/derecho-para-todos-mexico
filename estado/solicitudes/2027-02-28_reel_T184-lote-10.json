@@ -2,22 +2,22 @@
   "fecha": "2027-02-28",
   "formato": "reel",
   "tema_id": "T184",
-  "titulo": "¿Qué cambia legalmente al cumplir 18 años?",
-  "gancho": "¿Qué cambia legalmente cuando cumples 18 años?",
-  "pregunta": "¿Qué cambia legalmente cuando cumples 18 años?",
-  "tipo_pregunta": "derecho",
+  "titulo": "¿Quién recibe el dinero de tu cuenta si mueres?",
+  "gancho": "Si mueres, ¿quién se queda con el dinero de tu cuenta bancaria?",
+  "pregunta": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+  "tipo_pregunta": "obligacion",
   "carril": "A",
-  "fuentes_sugeridas": "Código Civil Federal arts. 646 y 24",
+  "fuentes_sugeridas": "LIC art. 56",
   "riesgo_exactitud": "",
   "lote": "lote-10",
-  "motivo_seleccion": "Código Civil Federal arts. 646 y 24 (textos oficiales en registro/textos/CCF_646.json y CCF_24.json; última reforma del código DOF 2025-11-14; fragmentos cotejados por programa con verificador.contiene el 29-11-2026): «La mayor edad comienza a los dieciocho años cumplidos.» y «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.» Ámbito: Código Civil Federal. Ninguno está en el calendario. Sustituye a LFPC 18 Bis y 18 (dos descartes por narración larga).",
+  "motivo_seleccion": "Ley de Instituciones de Crédito art. 56 (texto oficial en registro/textos/LIC_56.json, descargado con textos.yml el 29-11-2026; última reforma de la ley DOF 2025-11-14; fragmentos cotejados por programa con verificador.contiene el 29-11-2026): «deberá designar beneficiarios y podrá en cualquier tiempo sustituirlos», «En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.» y «Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.» Ámbito: ley federal (instituciones de crédito). La LIC no está en ninguna pieza del calendario; materia nueva (servicios bancarios) distinta del Reel del 19-02 (laboral). Sustituye a Código Civil Federal arts. 646 y 24 (dos descartes).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "R20270228-T184",
   "archivo": "2027-02-28_reel_T184-lote-10.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 702 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 82: recorta al menos 142 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[coherencia] Escena 5: el encabezado visible «Límites de la ley» no corresponde a lo que se",
   "ultima_categoria": "tecnico",
   "huella_entrada": "f5cd55457d102eb0",
@@ -70,7 +70,14 @@
       "motivo": "1.er descarte del tema nuevo (CCF 646 y 24): el auditor objetó titulares sin la salvedad del art. 24 («eres libre de decidir») → ángulo: la salvedad va en cada mención de la libre disposición",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"La mayor edad comienza al cumplir los dieciocho años.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 646 del Código Civil Federal establece textualmente"
+    },
+    {
+      "fecha": "2026-11-29",
+      "por": "Claude (operación diaria 29-11, 6.ª ronda)",
+      "motivo": "2.º descarte del tema (CCF 646 y 24: salvedad del art. 24 y narración de 702 caracteres) → sustituido por Ley de Instituciones de Crédito art. 56 (beneficiarios de una cuenta bancaria)",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 702 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 82: recorta al menos 142 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[coherencia] Escena 5: el encabezado visible «Límites de la ley» no corresponde a lo que se"
     }
   ],
-  "angulo": "Solo Código Civil Federal arts. 646 y 24. Respuesta corta: «Eres mayor de edad y puedes disponer libremente de tu persona y de tus bienes, con los límites que fija la ley.» Escena de cita (art. 24, literal): «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.» Dato literal (art. 646): «La mayor edad comienza a los dieciocho años cumplidos.» Decir «según el Código Civil Federal»; no afirmar lo que dicen los códigos de los estados; no hablar de ciudadanía, voto, alcohol ni licencias. Sin lista. Narración total ≤ 480 caracteres (máximo absoluto 620). Cada vez que se mencione la facultad de disponer de tu persona y tus bienes (titulares incluidos) debe ir con su salvedad: «salvo las limitaciones que establece la ley». Prohibido: «eres libre de decidir», «puedes hacer lo que quieras» o cualquier frase absoluta."
+  "angulo": "Solo Ley de Instituciones de Crédito art. 56, para cuentas de depósito en un banco. Respuesta corta: «El banco entrega el dinero a los beneficiarios que el titular designó expresamente y por escrito, en la proporción que fijó.» Escena de cita (literal): «En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.» Una escena con la condición literal: el titular «deberá designar beneficiarios y podrá en cualquier tiempo sustituirlos». Una escena con la excepción literal: «Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.» (decir solo eso; no explicar herencias, juicios sucesorios ni testamentos). No hablar de personas desaparecidas, seguros, Afores ni del IMSS. Sin lista. Máximo 5 escenas. Narración total ≤ 540 caracteres (máximo absoluto 620): frases cortas, sin repetir la pregunta ni la respuesta. Cada encabezado visible debe nombrar lo que se narra en su escena. Prohibido: «automáticamente», «siempre», «tu familia» como sinónimo de beneficiarios."
 }

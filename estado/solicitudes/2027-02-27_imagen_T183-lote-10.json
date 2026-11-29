@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Solo Código Civil Federal art. 2. Respuesta corta, idéntica en la bajada visible: «No. La capacidad jurídica es igual para el hombre y la mujer.» Cita destacada literal (solo esta, no el artículo completo): «la mujer no queda sometida, por razón de su sexo, a restricción alguna en la adquisición y ejercicio de sus derechos civiles». Fuente visible: «Código Civil Federal, art. 2». Sin «OJO». ≤ 40 palabras visibles. En la publicación: nada sobre leyes penales, laborales o políticas ni sobre los códigos de los estados; sin invitaciones a guardar o compartir.",
-  "estado": "DESCARTADA",
+  "angulo": "Solo Código Civil Federal art. 2. Bajada visible IDÉNTICA a la respuesta corta del análisis: «No. La capacidad jurídica es igual para el hombre y la mujer, por lo que no puede haber restricciones a sus derechos civiles por razón de su sexo.» Campo «cita» obligatorio, literal (solo este fragmento): «la mujer no queda sometida, por razón de su sexo, a restricción alguna en la adquisición y ejercicio de sus derechos civiles». Titular de 2 a 4 palabras (p. ej., «IGUALDAD CIVIL»). Fuente visible: «Código Civil Federal, art. 2». Sin «OJO». Contenido ≤ 55 palabras. En la publicación: precisar que es el Código Civil Federal; nada sobre leyes penales, laborales o políticas ni sobre los códigos de los estados; sin invitaciones a guardar o compartir.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "I20270227-T183",
   "archivo": "2027-02-27_imagen_T183-lote-10.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «No. La capacidad jurídica es igual para el hombre y la mujer, por lo que no puede haber re».\"], \"visible\": \"  \\n   \\n No. La consecuencia directa es que la mujer no queda sometida a restricción alguna en la adquisición ni en el ejercicio de sus derechos civiles por razón de",
   "ultima_categoria": "juridico",
   "huella_entrada": "3f2b44fd97fc173d",
@@ -59,6 +59,13 @@
       "motivo": "2.º descarte por longitud (61 palabras; máximo 60) causado por el ángulo anterior, que pedía el artículo completo como cita: se reabre con cita corta y ≤ 40 palabras",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. La capacidad jurídica es igual para el hombre y la mujer. La mujer no"
+    },
+    {
+      "fecha": "2026-11-29",
+      "por": "Claude (operación diaria 29-11, 6.ª ronda)",
+      "motivo": "descarte causado por el ángulo, no por el tema: pedía una bajada más corta que la respuesta corta del análisis validado (reutilizado) y sin la consecuencia que exige la cobertura; se reabre con la bajada idéntica a la respuesta corta del análisis y la cita literal obligatoria en el campo «cita»",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «No. La capacidad jurídica es igual para el hombre y la mujer, por lo que no puede haber re».\"], \"visible\": \"  \\n   \\n No. La consecuencia directa es que la mujer no queda sometida a restricción alguna en la adquisición ni en el ejercicio de sus derechos civiles por razón de"
     }
   ]
 }
