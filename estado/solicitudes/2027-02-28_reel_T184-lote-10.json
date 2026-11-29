@@ -2,22 +2,22 @@
   "fecha": "2027-02-28",
   "formato": "reel",
   "tema_id": "T184",
-  "titulo": "¿Te pueden seguir mandando publicidad si dijiste que no?",
-  "gancho": "¿Te pueden seguir mandando publicidad si dijiste que no la quieres?",
-  "pregunta": "¿Te pueden mandar publicidad si dijiste que no la quieres?",
-  "tipo_pregunta": "legalidad",
+  "titulo": "¿Qué cambia legalmente al cumplir 18 años?",
+  "gancho": "¿Qué cambia legalmente cuando cumples 18 años?",
+  "pregunta": "¿Qué cambia legalmente cuando cumples 18 años?",
+  "tipo_pregunta": "derecho",
   "carril": "A",
-  "fuentes_sugeridas": "LFPC arts. 18 Bis y 18",
+  "fuentes_sugeridas": "Código Civil Federal arts. 646 y 24",
   "riesgo_exactitud": "",
   "lote": "lote-10",
-  "motivo_seleccion": "LFPC art. 18 Bis (texto oficial en registro/textos/LFPC_18_Bis.json) y art. 18 (registro/textos/LFPC_18.json, descargado el 29-11-2026); última reforma de la ley DOF 2025-12-12; fragmentos cotejados por programa con verificador.contiene el 29-11-2026. 18 Bis: queda prohibido «enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior». 18: la Procuraduría «podrá llevar, en su caso, un registro público de consumidores que no deseen que su información sea utilizada para fines mercadotécnicos o publicitarios» y «Los consumidores podrán comunicar por escrito o por correo electrónico a la Procuraduría su solicitud de inscripción en dicho registro, el cual será gratuito». Alcance federal. LFPC 18 y 18 Bis no están en ninguna pieza del calendario. Sustituye a LFPC 56 y 51 (dos descartes por narración larga).",
+  "motivo_seleccion": "Código Civil Federal arts. 646 y 24 (textos oficiales en registro/textos/CCF_646.json y CCF_24.json; última reforma del código DOF 2025-11-14; fragmentos cotejados por programa con verificador.contiene el 29-11-2026): «La mayor edad comienza a los dieciocho años cumplidos.» y «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.» Ámbito: Código Civil Federal. Ninguno está en el calendario. Sustituye a LFPC 18 Bis y 18 (dos descartes por narración larga).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "R20270228-T184",
   "archivo": "2027-02-28_reel_T184-lote-10.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 671 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 51: recorta al menos 111 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Te pueden mandar publicidad si dijiste que no la quieres? \\n ¿PUBLICIDAD ",
   "ultima_categoria": "redaccion",
   "huella_entrada": "40a43450f2e3523f",
@@ -56,7 +56,14 @@
       "motivo": "1.er descarte del tema nuevo (LFPC 18 Bis): el análisis dejó el elemento «efecto» sin cita literal → ángulo con las frases literales permitidas para cada conclusión",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[cobertura] El elemento «efecto» («El envío de publicidad es una conducta prohibida por la ley ») no trae una cita literal que esté en el texto oficial de su fuente.\"]}"
+    },
+    {
+      "fecha": "2026-11-29",
+      "por": "Claude (operación diaria 29-11, 3.ª ronda)",
+      "motivo": "2.º descarte del tema (LFPC 18 Bis y 18: narración de 671 caracteres) → sustituido por Código Civil Federal arts. 646 y 24 (mayoría de edad)",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 671 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 51: recorta al menos 111 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\"
     }
   ],
-  "angulo": "LFPC art. 18 Bis (y art. 18 solo para el registro). Toda conclusión del análisis (incluido el elemento «efecto») debe llevar como cita una de estas frases literales del texto oficial: (a) «Queda prohibido a los proveedores y a las empresas que utilicen información sobre consumidores con fines mercadotécnicos o publicitarios y a sus clientes» (18 Bis); (b) «enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior» (18 Bis); (c) «un registro público de consumidores que no deseen que su información sea utilizada para fines mercadotécnicos o publicitarios» (18); (d) «Los consumidores podrán comunicar por escrito o por correo electrónico a la Procuraduría su solicitud de inscripción en dicho registro, el cual será gratuito» (18). Respuesta corta (empieza con «No»): «No. Si les dijiste expresamente que no la quieres, no pueden enviártela.» Escena de cita: la frase (b). Segundo dato: el registro gratuito de la Procuraduría (frases c y d). No usar «REPEP», no hablar de llamadas ni de multas, no decir «consulta la ley». Sin lista o, si la hay, 2 elementos de ≤ 28 caracteres. Narración total ≤ 520 caracteres (máximo absoluto 620)."
+  "angulo": "Solo Código Civil Federal arts. 646 y 24. Respuesta corta: «Eres mayor de edad y puedes disponer libremente de tu persona y de tus bienes, con los límites que fija la ley.» Escena de cita (art. 24, literal): «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.» Dato literal (art. 646): «La mayor edad comienza a los dieciocho años cumplidos.» Decir «según el Código Civil Federal»; no afirmar lo que dicen los códigos de los estados; no hablar de ciudadanía, voto, alcohol ni licencias. Sin lista. Narración total ≤ 480 caracteres (máximo absoluto 620)."
 }
