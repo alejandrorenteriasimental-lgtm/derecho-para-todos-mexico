@@ -28,12 +28,12 @@
     {
       "control": "Contenido sin invadir el pie",
       "resultado": "APROBADO",
-      "detalle": "fin del contenido en y=1035"
+      "detalle": "fin del contenido en y=1065"
     },
     {
       "control": "Contenido ≤ 60 palabras (una idea central; el resto va en el copy)",
       "resultado": "APROBADO",
-      "detalle": "57 palabras sin cabecera ni pie"
+      "detalle": "52 palabras sin cabecera ni pie"
     },
     {
       "control": "OCR: el texto renderizado es legible y completo (≥ 90 %)",
@@ -57,9 +57,11 @@
     }
   ],
   "juridica": {
-    "decision": "APTO",
-    "tipo_retencion": null,
-    "motivos": [],
+    "decision": "RETENIDO",
+    "tipo_retencion": "sustantivo",
+    "motivos": [
+      "Regla: Leyenda de jurisdicción en temas penales o locales"
+    ],
     "verificacion": "APTA",
     "carril": "A",
     "reglas": [
@@ -70,7 +72,7 @@
       },
       {
         "control": "Leyenda de jurisdicción en temas penales o locales",
-        "resultado": "APROBADO",
+        "resultado": "FALLA",
         "detalle": "Requerida si se cita derecho penal"
       },
       {
@@ -93,14 +95,14 @@
   "metadatos": {
     "id": "I20270227-T183",
     "formato": "imagen",
-    "titulo": "IGUALDAD CIVIL",
+    "titulo": "¿Ser mujer limita tus derechos civiles?",
     "plantilla": "concepto",
     "archivo": "I20270227-T183.png",
-    "sha256": "5542e9bf1d600778830586ccb3d6942b92552c9bf9cf2865b4ed7cec8de979f1",
-    "ahash": "1000011111111111111111111111111111111111111111111111111111111111100000000001111111111111111111111111111111111111111111111111111110000000000000011000000000000001100000000000000110000000000000011111111111111111111111111111111111111111111111111111111111111101",
-    "huella_guion": "9197b156612109d2b898710d23ab3dd606ed315b0ae36d5e3feaec22c64dd5d4",
+    "sha256": "6a958ca0f2507ded41a4d4187d5ec129273b2181789ad18e39205c8c39be9a08",
+    "ahash": "1000011111111111111111111111111111111111111111111111111111111111100000000000001110000000000011111111111111111111111111111111111111111111111111111000000000000001100000000000000110000000000000011100000000000011111111111111111111111111111111111111111111111101",
+    "huella_guion": "ef50c54f9530892203f4276b39ac96248d0605aa3a0cb95f40f2c1b6d6a16abc",
     "texto_alternativo": "Gráfica editorial que explica la igualdad en la capacidad jurídica según el Código Civil Federal.",
-    "copy": "El Código Civil Federal establece disposiciones claras sobre la capacidad jurídica de las personas, garantizando un marco normativo igualitario.\n\nDe acuerdo con el artículo 2 del Código Civil Federal, se determina de forma expresa que «la mujer no queda sometida, por razón de su sexo, a restricción alguna en la adquisición y ejercicio de sus derechos civiles».\n\nEsto significa que la legislación reconoce que la capacidad jurídica es idéntica para hombres y mujeres, asegurando el ejercicio de los derechos civiles sin distinción de género.\n\nEsto es información general, no es asesoría legal. Las leyes penales y civiles pueden variar según tu estado.",
+    "copy": "¿Ser mujer limita tus derechos civiles? Según el Código Civil Federal, no. Su artículo 2 dice que «La capacidad jurídica es igual para el hombre y la mujer; en consecuencia, la mujer no queda sometida, por razón de su sexo, a restricción alguna en la adquisición y ejercicio de sus derechos civiles».\n\nEsta regla es del Código Civil Federal; cada estado tiene su propio código civil.\n\nEsto es información general, no es asesoría legal.",
     "fuentes": [
       {
         "id": "F1",
@@ -110,8 +112,8 @@
       }
     ],
     "relacion_reel": "independiente",
-    "estado": "APTO",
-    "fecha": "2026-11-29T20:03:02+00:00",
+    "estado": "RETENIDO",
+    "fecha": "2026-11-29T20:18:24+00:00",
     "costo": {
       "apis_de_pago_usd": 0.0,
       "nota": "Pillow + tesseract, locales y gratuitos"

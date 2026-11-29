@@ -1,0 +1,209 @@
+{
+  "id": "R20270228-T184",
+  "formato": "reel",
+  "titulo": "¿Quién recibe el dinero de una cuenta bancaria al morir?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T184",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Instituciones de Crédito",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf",
+      "texto_literal": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios",
+      "cita": "Ley de Instituciones de Crédito, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-11-29"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Instituciones de Crédito",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf",
+      "texto_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+      "cita": "Ley de Instituciones de Crédito, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-11-29"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+      "titulo": [
+        "¿QUIÉN RECIBE",
+        "TU DINERO",
+        "AL MORIR?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.",
+      "titulo": [
+        "RESPUESTA",
+        "OFICIAL"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley señala que la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios.",
+      "etiqueta": "Ley de Instituciones de Crédito, art. 56",
+      "cita": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+      "encabezado": "SIN BENEFICIARIOS",
+      "detalle": "Legislación común",
+      "fuente_corta": "Ley de Instituciones de Crédito, art. 56",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "La institución entrega el dinero a los beneficiarios designados por escrito.",
+          "fuente": "F1"
+        },
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Si no existen beneficiarios se aplica la legislación común.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+    "concepto_central": "beneficiarios",
+    "respuesta_corta": "Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.",
+    "reglas": [
+      {
+        "conclusion": "La institución de crédito entrega el dinero a las personas que el titular haya designado expresamente por escrito como beneficiarios.",
+        "fuente": "F1",
+        "cita_literal": "En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.",
+        "condiciones": [
+          "Que el titular los hubiese designado expresamente y por escrito"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley de Instituciones de Crédito",
+          "articulo": "56"
+        }
+      },
+      {
+        "conclusion": "Si no existen beneficiarios designados, el dinero se entrega según lo previsto en la legislación común.",
+        "fuente": "F1",
+        "cita_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+        "condiciones": [
+          "Que no existieren beneficiarios"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley de Instituciones de Crédito",
+          "articulo": "56"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "La institución entrega el dinero a los beneficiarios designados por escrito o según la legislación común si no los hay.",
+        "fuente": "F1",
+        "cita_literal": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Aplica si el titular dejó beneficiarios por escrito; si falta este requisito, se aplican los términos de la legislación común.",
+        "fuente": "F1",
+        "cita_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "La ley no detalla cuáles son los términos específicos ni los procedimientos de la legislación común cuando no existen beneficiarios."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-11-29T20:16:55+00:00",
+    "solicitud": "2027-02-28_reel_T184-lote-10.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 1,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 2,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?\n\nDepende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.\n\nFuente: Ley de Instituciones de Crédito, artículo 56.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "reutilizado": true,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La institución de crédito entrega el dinero a las personas que el titular haya designado expresamente por escrito como beneficiarios.",
+              "sostenida": "si",
+              "motivo": "La conclusión se deriva directamente del fragmento que establece la obligación de la institución de entregar el importe a quienes el titular designó expresamente y por escrito."
+            },
+            {
+              "conclusion": "Si no existen beneficiarios designados, el dinero se entrega según lo previsto en la legislación común.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una transcripción fiel de la regla supletoria establecida en el último párrafo del artículo 56 para el supuesto de ausencia de beneficiarios."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  }
+}

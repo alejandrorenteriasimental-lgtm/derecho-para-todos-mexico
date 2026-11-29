@@ -2996,3 +2996,13 @@
 {"ts": "2026-11-29T20:03:06+00:00", "evento": "revision_preparada", "pieza": "I20270227-T183", "version": "58c3c9166179df9e", "canal": "chat"}
 {"ts": "2026-11-29T20:03:06+00:00", "evento": "fin_ciclo", "redactadas": 1, "descartadas": 1, "producidas": 1, "retenidas": 0, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 1}
 {"ts": "2026-11-29T20:08:37+00:00", "pieza": "I20270227-T183", "evento": "transicion", "a": "PENDIENTE", "motivo": "edición editorial (Claude, revisión delegada 29-11): la imagen no mostraba la pregunta y la publicación tenía relleno y cambiaba «sexo» por «género» → título/titular con la pregunta, publicación sin relleno con el art. 2 literal, cita acortada (≤ 60 palabras); a re-producción"}
+{"ts": "2026-11-29T20:15:58+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-11-29T20:16:55+00:00", "evento": "redactada", "pieza": "R20270228-T184", "solicitud": "2027-02-28_reel_T184-lote-10.json"}
+{"ts": "2026-11-29T20:16:55+00:00", "pieza": "R20270228-T184", "evento": "encolado"}
+{"ts": "2026-11-29T20:18:00+00:00", "pieza": "R20270228-T184", "evento": "transicion", "a": "PRODUCIDO", "motivo": "39.9"}
+{"ts": "2026-11-29T20:18:04+00:00", "pieza": "R20270228-T184", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-11-29T20:18:04+00:00", "evento": "revision_preparada", "pieza": "R20270228-T184", "version": "d62a6b6a18fdffc7", "canal": "chat"}
+{"ts": "2026-11-29T20:18:24+00:00", "pieza": "I20270227-T183", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-11-29T20:18:28+00:00", "pieza": "I20270227-T183", "evento": "transicion", "a": "RETENIDO", "motivo": "RETENIDO: Regla: Leyenda de jurisdicción en temas penales o locales"}
+{"ts": "2026-11-29T20:18:28+00:00", "evento": "alerta", "mensaje": "I20270227-T183 retenido: RETENIDO"}
+{"ts": "2026-11-29T20:18:28+00:00", "evento": "fin_ciclo", "redactadas": 1, "descartadas": 0, "producidas": 2, "retenidas": 1, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 1}
