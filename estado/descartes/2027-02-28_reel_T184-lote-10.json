@@ -1,39 +1,67 @@
 {
  "solicitud": "2027-02-28_reel_T184-lote-10.json",
- "fecha": "2026-11-29T13:06:49+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 702 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 82: recorta al menos 142 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[coherencia] Escena 5: el encabezado visible «Límites de la ley» no corresponde a lo que se",
+ "fecha": "2026-11-29T19:59:22+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 752 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 132: recorta al menos 192 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular? \\",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "narración de 714 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 94: recorta al menos 154 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 4: el encabezado visible «Límites legales» no corresponde a lo que se narra («La disposición de la persona y bienes está sujeta a las limitaciones q»)."
+    "narración de 793 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 173: recorta al menos 233 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Qué cambia al cumplir 18 años según el Código Civil Federal? \n ¿CUMPLISTE \n 18 AÑOS? \n La mayor edad comienza a los dieciocho años cumplidos, otorgando la facultad de disponer libremente de la persona y bienes, salvo limitaciones legales. \n MAYOR \n DE EDAD \n El Código Civil Federal señala que el mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n La disposición de la persona y bienes está sujeta a las limitaciones que establece la ley. \n Límites legales \n Salvo limitaciones"
+   "visible": "  \n ¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular? \n ¿QUIÉN \n RECIBE \n TU DINERO? \n Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios. \n REGLA \n GENERAL \n En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos. \n En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 793 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 173: recorta al menos 233 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "errores_esquema": [
-    "narración de 821 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 201: recorta al menos 261 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 5: el encabezado visible «Límite» no corresponde a lo que se narra («La disposición de la persona y bienes está sujeta a las limitaciones q»)."
-   ],
-   "visible": "  \n ¿Qué cambia al cumplir 18 años según el Código Civil Federal? \n 18 AÑOS \n ¿QUÉ CAMBIA \n LEGALMENTE? \n La mayor edad comienza a los dieciocho años cumplidos, otorgando la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n MAYORÍA \n DE EDAD \n Dice el Código Civil Federal: «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.». \n El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n Base legal: \n 18 años cumplidos \n La disposición de la persona y bienes está sujeta a las l"
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza omite mencionar el supuesto específico de la Declaración Especial de Ausencia, el cual está explícitamente regulado en el artículo 56 para casos donde el titular no ha fallecido pero se encuentra desaparecido."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La institución de crédito entrega el dinero a las personas que el titular haya designado expresamente por escrito como beneficiarios.",
+      "sostenida": "si",
+      "motivo": "El texto del artículo 56 respalda directamente esta afirmación."
+     },
+     {
+      "conclusion": "Si no existen beneficiarios designados, el dinero se entrega según lo previsto en la legislación común.",
+      "sostenida": "si",
+      "motivo": "El texto del artículo 56 respalda directamente esta afirmación."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escenas y razonamiento",
+      "problema": "La pieza ignora el supuesto de la Declaración Especial de Ausencia, que es una parte integral del artículo 56. Al preguntar '¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?', la pieza responde correctamente al núcleo, pero al omitir la regla sobre personas desaparecidas, deja incompleta la explicación sobre quién recibe el dinero en otros supuestos legales previstos en el mismo artículo.",
+      "correccion": "Incluir una breve mención sobre que, en caso de que el titular tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, la institución entregará el importe a los beneficiarios conforme a dicha resolución."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "narración de 702 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 82: recorta al menos 142 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 5: el encabezado visible «Límites de la ley» no corresponde a lo que se narra («La disposición de la persona y bienes está sujeta a las limitaciones q»)."
+    "narración de 752 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 132: recorta al menos 192 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Qué cambia legalmente al cumplir 18 años? \n CUMPLES \n 18 AÑOS \n ¿QUÉ CAMBIA? \n Según el Código Civil Federal, la mayor edad comienza a los dieciocho años cumplidos. \n CÓDIGO CIVIL \n FEDERAL \n El Código Civil Federal establece textualmente: «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.» \n El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n Aspectos clave de la mayoría de edad: \n Mayor edad a los 18 \n Disposición de bienes \n Límites legales \n La disposición de la persona y bienes está sujeta a las limitaciones que esta"
+   "visible": "  \n ¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular? \n DINERO EN BANCO \n ¿QUIÉN LO RECIBE? \n Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios. \n LOS BENEFICIARIOS \n DESIGNADOS \n La ley dice: «En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios». \n En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios "
   }
  ]
 }

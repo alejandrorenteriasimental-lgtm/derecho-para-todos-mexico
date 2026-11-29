@@ -2987,3 +2987,11 @@
 {"ts": "2026-11-29T18:04:52+00:00", "pieza": "I20270226-T182", "evento": "transicion", "a": "APROBADO", "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-11-29T13:10:51+00:00 versión ab840c89536a9d58 (delegada)"}
 {"ts": "2026-11-29T18:04:52+00:00", "pieza": "I20270226-T182", "evento": "transicion", "a": "SIMULADO", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"}
 {"ts": "2026-11-29T18:04:52+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 0, "producidas": 0, "retenidas": 0, "simuladas": 1, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 1}
+{"ts": "2026-11-29T19:56:48+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-11-29T19:59:22+00:00", "evento": "redaccion_descartada", "solicitud": "2027-02-28_reel_T184-lote-10.json", "categoria": "redaccion", "transitoria": false, "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 752 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 132: recorta al menos 192 caracteres (meta ≤ 560) quitando "}
+{"ts": "2026-11-29T20:02:29+00:00", "evento": "redactada", "pieza": "I20270227-T183", "solicitud": "2027-02-27_imagen_T183-lote-10.json"}
+{"ts": "2026-11-29T20:02:29+00:00", "pieza": "I20270227-T183", "evento": "encolado"}
+{"ts": "2026-11-29T20:03:02+00:00", "pieza": "I20270227-T183", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-11-29T20:03:06+00:00", "pieza": "I20270227-T183", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-11-29T20:03:06+00:00", "evento": "revision_preparada", "pieza": "I20270227-T183", "version": "58c3c9166179df9e", "canal": "chat"}
+{"ts": "2026-11-29T20:03:06+00:00", "evento": "fin_ciclo", "redactadas": 1, "descartadas": 1, "producidas": 1, "retenidas": 0, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 1}

@@ -1,0 +1,52 @@
+{
+ "tema_id": "T184",
+ "pregunta": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+ "fecha": "2026-11-29T19:57:09+00:00",
+ "objetado": false,
+ "mapa": {
+  "suficiente": true,
+  "pregunta": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+  "concepto_central": "beneficiarios",
+  "respuesta_corta": "Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.",
+  "reglas": [
+   {
+    "conclusion": "La institución de crédito entrega el dinero a las personas que el titular haya designado expresamente por escrito como beneficiarios.",
+    "fuente": "F1",
+    "cita_literal": "En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.",
+    "condiciones": [
+     "Que el titular los hubiese designado expresamente y por escrito"
+    ],
+    "excepciones": []
+   },
+   {
+    "conclusion": "Si no existen beneficiarios designados, el dinero se entrega según lo previsto en la legislación común.",
+    "fuente": "F1",
+    "cita_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+    "condiciones": [
+     "Que no existieren beneficiarios"
+    ],
+    "excepciones": []
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "contenido",
+    "estado": "cubierto",
+    "respuesta": "La institución entrega el dinero a los beneficiarios designados por escrito o según la legislación común si no los hay.",
+    "fuente": "F1",
+    "cita_literal": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios"
+   },
+   {
+    "elemento": "condiciones",
+    "estado": "cubierto",
+    "respuesta": "Aplica si el titular dejó beneficiarios por escrito; si falta este requisito, se aplican los términos de la legislación común.",
+    "fuente": "F1",
+    "cita_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común."
+   }
+  ],
+  "interpretaciones": [],
+  "distinciones": [],
+  "limites": "La ley no detalla cuáles son los términos específicos ni los procedimientos de la legislación común cuando no existen beneficiarios.",
+  "fuentes_irrelevantes": []
+ }
+}
