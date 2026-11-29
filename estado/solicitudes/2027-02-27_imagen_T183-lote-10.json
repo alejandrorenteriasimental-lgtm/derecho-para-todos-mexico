@@ -14,8 +14,8 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Solo LFPC art. 63. Respuesta corta (empieza con «Sí»): sí; estos sistemas «sólo podrán ponerse en práctica previa autorización de la Secretaría» (de Economía). Cita literal: «y sólo podrán ponerse en práctica previa autorización de la Secretaría». «OJO» obligatorio, literal: con la autorización y antes de operar, «deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor». Puede mencionar que solo operan para «bienes determinados o determinables». No enumerar los requisitos de las fracciones I a VI. Máximo 60 palabras visibles.",
-  "estado": "DESCARTADA",
+  "angulo": "Solo LFPC art. 63. Respuesta corta y bajada (empieza con «Sí»): sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. Cita destacada literal ÚNICA: «y sólo podrán ponerse en práctica previa autorización de la Secretaría». «OJO» corto (máximo 70 caracteres, termina en punto), anclado en la cita literal «deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor»: «Además, debe registrar sus contratos de adhesión ante Profeco.» No enumerar los requisitos de las fracciones I a VI ni mencionar bienes determinados. Máximo 45 palabras visibles.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "I20270227-T183",
@@ -31,6 +31,13 @@
       "motivo": "1.er descarte (cobertura: faltaba el registro de los contratos de adhesión ante Profeco): se reabre con ese requisito literal en el «OJO»",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"El requisito de solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización y antes de comenzar a operar.\"]}, \"conclusiones\": [{\"conclusion\": \"Los sistemas de comercialización que integran grup"
+    },
+    {
+      "fecha": "2026-11-28",
+      "por": "Claude (operación diaria 28-11, 3.ª ronda)",
+      "motivo": "2.º descarte por longitud («OJO» de 141 caracteres y 65 palabras) causada por el ángulo que pedía el «OJO» literal completo, no por el tema: se reabre una última vez con «OJO» corto (≤ 70 caracteres) y máximo 45 palabras; si vuelve a descartarse se sustituye el tema",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» es demasiado largo (141 caracteres; máximo 110): redáctalo completo y más corto, o quítalo\", \"imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar l"
     }
   ]
 }
