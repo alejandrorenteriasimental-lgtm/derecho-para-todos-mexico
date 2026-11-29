@@ -1,39 +1,113 @@
 {
  "solicitud": "2027-02-26_imagen_T182-lote-10.json",
- "fecha": "2026-11-29T12:01:18+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «El contrato debe incluir datos de las partes, tipo de relación, servicios, lugar, jornada,».\"], \"visible\": \"  \\n   \\n El escrito debe contener la duración de la jornada, la forma y el monto del salario, y el día y lugar de pago. \\n V. La duración de la jornada; VI. La forma",
+ "fecha": "2026-11-29T12:38:00+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[sustento] «Si hay existencia, no puede negarse, salvo mandato judicial, requisito legal, al» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece.\", \"[sustento] «No obstante, la norma prevé excepciones como mandatos judiciales, requisitos leg» habla de demanda, pero ninguno de los artículos que cita la pieza lo es",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «El contrato debe incluir datos de las partes, tipo de relación, servicios, lugar, jornada,».",
-    "[cobertura] El análisis responde qué establece la norma como respuesta directa: qué se debe dar o hacer (cuánto y cuándo), qué se garantiza o qué se prohíbe («El contrato debe incluir la identificación de las partes, el tipo de relación, los servicios, el lugar de trabajo, la duración de la jornada, el salario, el día»), pero la pieza no lo dice: agrégalo al texto visible.",
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («La ley establece de forma obligatoria los puntos que deben constar por escrito en las condiciones de trabajo sin exigir requisitos previos adicionales.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
    ],
-   "visible": "  \n   \n Debe incluir la duración de la jornada, la forma y monto del salario, y el día y lugar de pago. \n V. La duración de la jornada; VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario;"
+   "visible": "  \n   \n No. Si lo tiene en existencia, no puede negarse a venderlo, salvo mandato judicial o requisito legal. \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios \n Se presume existencia si se anuncian como disponibles."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "El proveedor y sus dependientes tienen prohibido negar la venta de bienes en existencia, salvo excepciones.",
+      "sostenida": "si",
+      "motivo": "La conclusión es correcta y está respaldada por el artículo 43 de la LFPC."
+     },
+     {
+      "conclusion": "La bajada del texto afirma 'No. Si hay existencia no pueden negar la venta, salvo orden judicial.'",
+      "sostenida": "parcial",
+      "motivo": "La bajada es incompleta y engañosa al omitir las otras dos excepciones legales explícitas en el artículo 43: 'disposición jurídica que exija el cumplimiento de algún requisito' y 'cuando haya un mayor número de solicitantes que el de bienes o servicios disponibles'."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Bajada del texto: 'No. Si hay existencia no pueden negar la venta, salvo orden judicial.'",
+      "problema": "La bajada reduce las excepciones legales únicamente a la 'orden judicial', omitiendo dos supuestos legales importantes previstos en el mismo artículo 43: el cumplimiento de requisitos legales y la insuficiencia de bienes ante múltiples solicitantes.",
+      "correccion": "La bajada debe ser precisa y no omitir excepciones. Debe decir algo como: 'No, salvo que exista un mandato judicial, un requisito legal o que la demanda supere la existencia de los bienes'."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «El contrato debe incluir datos de las partes, tipo de relación, servicios, lugar, jornada,».",
-    "[cobertura] El análisis responde qué establece la norma como respuesta directa: qué se debe dar o hacer (cuánto y cuándo), qué se garantiza o qué se prohíbe («El contrato debe incluir la identificación de las partes, el tipo de relación, los servicios, el lugar de trabajo, la duración de la jornada, el salario, el día»), pero la pieza no lo dice: agrégalo al texto visible."
+    "imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "[sustento] «Si lo tiene en existencia, no puede negarse, salvo mandato judicial, requisito l» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece.",
+    "[sustento] «De acuerdo con su artículo 43, ni el proveedor ni sus dependientes pueden negar » habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
    ],
-   "visible": "  \n   \n Debe incluir jornada, salario, día y lugar de pago. La ley fija estos puntos sin exigir requisitos previos. \n V. La duración de la jornada; VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario;"
+   "visible": "  \n   \n No. Si lo tiene en existencia, no puede negarse, salvo mandato judicial, requisito legal o mayor demanda de consumidores. \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia \n Se presume disponible si se anuncia."
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza omite mencionar la excepción relativa a la investigación de crédito en contratos de tracto sucesivo, la cual es una facultad legal del proveedor prevista en el mismo artículo 43."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "El proveedor o sus dependientes no pueden negar la venta de bienes que tengan en existencia al consumidor, salvo excepciones legales.",
+      "sostenida": "parcial",
+      "motivo": "La conclusión es correcta, pero omite mencionar la excepción específica sobre la investigación de crédito en contratos de tracto sucesivo, la cual está explícitamente contemplada en el artículo 43."
+     },
+     {
+      "conclusion": "No se considera infracción a la prohibición de negar la venta cuando exista una demanda superior a los bienes disponibles.",
+      "sostenida": "si",
+      "motivo": "La conclusión refleja fielmente el último párrafo del artículo 43."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Razonamiento y Copy",
+      "problema": "Se omitió la excepción legal referente a la investigación de crédito en contratos de tracto sucesivo.",
+      "correccion": "Incluir que, tratándose de contratos de tracto sucesivo, el proveedor puede realizar una investigación de crédito para verificar la capacidad de cumplimiento del consumidor, lo cual no constituye una negativa de venta ilegal."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «El contrato debe incluir datos de las partes, tipo de relación, servicios, lugar, jornada,»."
+    "[sustento] «Si hay existencia, no puede negarse, salvo mandato judicial, requisito legal, al» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece.",
+    "[sustento] «No obstante, la norma prevé excepciones como mandatos judiciales, requisitos leg» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
    ],
-   "visible": "  \n   \n El escrito debe contener la duración de la jornada, la forma y el monto del salario, y el día y lugar de pago. \n V. La duración de la jornada; VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario;"
+   "visible": "  \n   \n No. Si hay existencia, no puede negarse, salvo mandato judicial, requisito legal, alta demanda o investigación de crédito. \n podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia \n Existen excepciones legales y de crédito."
   }
  ]
 }

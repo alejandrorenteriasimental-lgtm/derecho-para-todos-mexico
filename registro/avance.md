@@ -17,4 +17,4 @@ Próximos huecos: 2027-02-19 imagen, 2027-02-20 imagen, 2027-02-20 reel
 
 Cola: RETENIDO 7, SIMULADO 192
 
-_Generado 2026-11-29T12:26:21+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
+_Generado 2026-11-29T12:40:06+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
