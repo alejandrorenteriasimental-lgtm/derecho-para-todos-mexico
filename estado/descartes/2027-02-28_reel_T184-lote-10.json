@@ -1,85 +1,70 @@
 {
  "solicitud": "2027-02-28_reel_T184-lote-10.json",
- "fecha": "2026-11-28T20:05:59+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 628 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 8: recorta al menos 68 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Compraste algo a un vendedor que fue a tu casa y te arrepentiste? \\n ¿CANCE",
+ "fecha": "2026-11-29T11:59:14+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 845 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 225: recorta al menos 285 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Te vendieron algo en tu casa y quieres cancelar la compra? \\n ¿COMPRA EN",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
-   "errores": []
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 0,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": [
-      "la responsabilidad del consumidor sobre los costos de flete y seguro"
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El consumidor puede revocar su consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega del bien o firma del contrato.",
-      "sostenida": "si",
-      "motivo": "La conclusión es exacta respecto al plazo y la naturaleza de la revocación según el artículo 56."
-     },
-     {
-      "conclusion": "La revocación deja sin efecto la operación y obliga al proveedor a reintegrar el precio pagado.",
-      "sostenida": "parcial",
-      "motivo": "La conclusión omite una condición económica importante: que los costos de flete y seguro corren a cargo del consumidor."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "excepcion / items",
-      "problema": "La pieza incluye una excepción sobre 'bienes perecederos' que no existe en el texto oficial proporcionado.",
-      "correccion": "Eliminar la mención a bienes perecederos, ya que el texto del artículo 56 entregado no contempla dicha excepción."
-     },
-     {
-      "donde": "titular / elementos (efecto)",
-      "problema": "Se afirma el efecto de la revocación de forma incompleta al no mencionar el límite de los costos de flete y seguro.",
-      "correccion": "Aclarar que, si bien el proveedor debe reintegrar el precio, los costos de flete y seguro deben ser cubiertos por el consumidor."
-     }
-    ]
-   }
-  },
-  {
-   "etapa": "analisis",
-   "intento": 0,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "narración de 641 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 21: recorta al menos 81 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 687 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 67: recorta al menos 127 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Compraste algo que te ofrecieron directamente en tu casa? \n ¿CANCELASTE \n UNA COMPRA \n EN TU CASA? \n Sí, puedes revocar tu consentimiento dentro de los cinco días hábiles posteriores a la entrega del bien o la firma del contrato. \n VENTA A \n DOMICILIO \n El texto oficial señala: «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Considera los siguientes puntos clave: \n 5 días hábiles \n Aviso o devolución del bien \n No aplica si son bienes perecederos recibidos por el consumidor y pagados de contado. \n Bienes perecederos"
+   "visible": "  \n ¿Quieres cancelar algo que te vendieron en tu casa? \n ¿COMPRASTE EN \n TU PROPIO HOGAR? \n Sí, puedes revocar tu consentimiento en cinco días hábiles tras la entrega o la firma del contrato. \n RESPUESTA \n OFICIAL \n \"El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna.\" \n El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revocar su … \n Debe reinteg"
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 1,
    "errores": [
-    "narración de 641 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 21: recorta al menos 81 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 687 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 67: recorta al menos 127 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "errores_esquema": [
-    "[coherencia] Escena 5: el encabezado visible «Bienes perecederos de contado» no corresponde a lo que se narra («Puntos clave:»)."
-   ],
-   "visible": "  \n ¿Compraste algo que te ofrecieron directamente en tu casa? \n ¿CANCELASTE \n UNA COMPRA \n EN TU CASA? \n ¿Compraste algo ofrecido en tu casa? \n VENTA A \n DOMICILIO \n El texto oficial señala: «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Considera los siguientes puntos clave: \n 5 días hábiles \n Aviso o devolución del bien \n Puntos clave: \n Bienes perecederos de contado \n No aplica si se pagan de contado \n La revocación hecha deja sin efecto la operación, debiendo el proveedor reintegrar el consumidor el precio pagado. "
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "El consumidor tiene derecho a revocar su consentimiento sin responsabilidad dentro de los cinco días hábiles contados desde la entrega del bien o la firma del contrato.",
+      "sostenida": "si",
+      "motivo": "El artículo 56 establece explícitamente este derecho y plazo."
+     },
+     {
+      "conclusion": "La venta a domicilio es la que se propone o lleva a cabo fuera del establecimiento del proveedor.",
+      "sostenida": "si",
+      "motivo": "El artículo 51 define la venta a domicilio bajo esos términos."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena 'excepcion' (Bienes perecederos de contado)",
+      "problema": "La pieza confunde la excepción de los bienes perecederos (art. 51) con la consecuencia jurídica de la revocación (art. 56). En la escena, se etiqueta como 'excepción' a los perecederos, pero en el detalle se explica la consecuencia de la revocación (devolver el precio), lo cual es confuso y no explica la excepción correctamente.",
+      "correccion": "En la escena de excepción, debe aclararse que el derecho de revocación NO aplica a la compraventa de bienes perecederos recibidos y pagados de contado, en lugar de mezclarlo con la consecuencia de la revocación general."
+     },
+     {
+      "donde": "Razonamiento (Excepciones)",
+      "problema": "La pieza omite una excepción importante mencionada en el artículo 56: la relativa a los servicios cuya fecha de prestación se encuentra a diez días hábiles o menos de la fecha de la orden de compra.",
+      "correccion": "Incluir en el razonamiento y, de ser posible, en la pieza, que tratándose de servicios, la revocación no aplica si la fecha de prestación está a diez días hábiles o menos de la orden de compra."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "narración de 628 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 8: recorta al menos 68 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 845 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 225: recorta al menos 285 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Compraste algo a un vendedor que fue a tu casa y te arrepentiste? \n ¿CANCELASTE \n EN CASA? \n Sí, puedes revocar tu consentimiento dentro de los cinco días hábiles posteriores a la entrega del bien o la firma del contrato. \n VENTA A \n DOMICILIO \n La ley protege tu decisión. Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Para ejercer este derecho considera: \n 5 días hábiles \n Aviso o devolución del bien \n No aplica a bienes perecederos recibidos por el consumidor y pagados de contado. \n Bienes perecederos de contado \n "
+   "visible": "  \n ¿Te vendieron algo en tu casa y quieres cancelar la compra? \n ¿COMPRA EN \n TU CASA? \n Sí, es posible. Tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna. \n SÍ PUEDES \n CANCELAR \n La ley establece que: \"El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna\". \n El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revoca"
   }
  ]
 }

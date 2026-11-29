@@ -1,7 +1,7 @@
 {
  "solicitud": "2027-02-27_imagen_T183-lote-10.json",
- "fecha": "2026-11-28T20:08:54+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» es demasiado largo (141 caracteres; máximo 110): redáctalo completo y más corto, o quítalo\", \"imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"[respuesta] La respuesta corta no aparece en el contenido vis",
+ "fecha": "2026-11-29T12:02:12+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac».\"], \"visible\": \"  \\n   \\n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \\n y sólo podrán ponerse en práctica previa autorización de la Secretaría \\n",
  "historial": [
   {
    "etapa": "analisis",
@@ -12,61 +12,25 @@
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[ojo] El «OJO» es demasiado largo (122 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
    ],
-   "visible": "  \n   \n Sí, los sistemas de comercialización requieren previa autorización para bienes determinados o determinables. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n Deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor."
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "[ojo] El «OJO» es demasiado largo (122 caracteres; máximo 110): redáctalo completo y más corto, o quítalo"
-   ]
+   "visible": "  \n   \n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría \n Además, debe registrar sus contratos de adhesión ante Profeco."
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Los sistemas de comercialización por grupos requieren autorización previa para operar.",
-      "sostenida": "si",
-      "motivo": "El artículo 63 establece explícitamente que estos sistemas solo pueden ponerse en práctica previa autorización de la Secretaría."
-     },
-     {
-      "conclusion": "Las empresas deben registrar sus contratos de adhesión ante la Procuraduría Federal del Consumidor.",
-      "sostenida": "si",
-      "motivo": "El artículo 63 señala que, una vez obtenida la autorización y antes de operar, se debe solicitar el registro de los contratos de adhesión ante la Procuraduría."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Copy: 'Estas empresas requieren autorización previa. Guarda y comparte.'",
-      "problema": "La pieza utiliza un tono imperativo y de redes sociales ('Guarda y comparte') que roza la promoción de contenido, pero más importante, omite mencionar que la autorización es intransmisible y que existen requisitos específicos para obtenerla (como ser sociedad anónima mexicana), lo cual es relevante para el contexto de 'autofinanciamiento'.",
-      "correccion": "Ajustar el tono para mantener la neutralidad editorial y, si se menciona la autorización, aclarar brevemente que es un proceso regulado para empresas que cumplen requisitos específicos, no una autorización genérica para cualquier entidad."
-     },
-     {
-      "donde": "Copy: 'Conforme a la Ley Federal de Protección al Consumidor, los sistemas de comercialización por grupos aportan sumas de dinero para adquirir bienes determinados o determinables.'",
-      "problema": "La redacción es imprecisa. Los sistemas no 'aportan' dinero; los consumidores son quienes aportan las sumas de dinero. La redacción actual sugiere que el sistema es el sujeto que aporta.",
-      "correccion": "Corregir a: 'Conforme a la Ley Federal de Protección al Consumidor, los sistemas de comercialización consisten en la integración de grupos de consumidores que aportan periódicamente sumas de dinero para adquirir bienes determinados o determinables.'"
-     }
-    ]
-   }
+   "errores_esquema": [
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
+   ],
+   "visible": "  \n   \n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría \n Además, debe registrar sus contratos de adhesión ante Profeco."
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[ojo] El «OJO» es demasiado largo (141 caracteres; máximo 110): redáctalo completo y más corto, o quítalo",
-    "imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
     "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
    ],
-   "visible": "  \n   \n Sí, estos sistemas «sólo podrán ponerse en práctica previa autorización de la Secretaría», operando para bienes determinados o determinables. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría. \n Antes de operar, «deberá solicitar el registro del o los contratos de adhesión correspondientes ante la Procuraduría Federal del Consumidor»."
+   "visible": "  \n   \n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría \n Además, debe registrar sus contratos de adhesión ante Profeco."
   }
  ]
 }
