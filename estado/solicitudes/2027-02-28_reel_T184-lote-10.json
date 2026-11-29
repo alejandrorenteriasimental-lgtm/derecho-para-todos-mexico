@@ -2,22 +2,22 @@
   "fecha": "2027-02-28",
   "formato": "reel",
   "tema_id": "T184",
-  "titulo": "¿Puedes cancelar una compra que te vendieron en tu casa?",
-  "gancho": "¿Puedes cancelar una compra que te vendieron en tu casa?",
-  "pregunta": "¿Puedes cancelar una compra que te vendieron en tu casa?",
+  "titulo": "¿Te pueden seguir mandando publicidad si dijiste que no?",
+  "gancho": "¿Te pueden seguir mandando publicidad si dijiste que no la quieres?",
+  "pregunta": "¿Te pueden mandar publicidad si dijiste que no la quieres?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
-  "fuentes_sugeridas": "LFPC arts. 56 y 51",
+  "fuentes_sugeridas": "LFPC arts. 18 Bis y 18",
   "riesgo_exactitud": "",
   "lote": "lote-10",
-  "motivo_seleccion": "LFPC art. 56 (texto oficial en registro/textos/LFPC_56.json; última reforma de la ley DOF 2025-12-12; fragmentos cotejados por programa con verificador.contiene el 28-11-2026): «El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna.» Alcance del capítulo (art. 51): «Por venta a domicilio o fuera del establecimiento mercantil» y excepción literal: «no es aplicable a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado». Alcance federal. LFPC 51 y 56 no están en ninguna pieza del calendario. Sustituye a Ley Agraria art. 80 (tres intentos, dos descartes de redacción y cobertura: narración de 670 caracteres).",
+  "motivo_seleccion": "LFPC art. 18 Bis (texto oficial en registro/textos/LFPC_18_Bis.json) y art. 18 (registro/textos/LFPC_18.json, descargado el 29-11-2026); última reforma de la ley DOF 2025-12-12; fragmentos cotejados por programa con verificador.contiene el 29-11-2026. 18 Bis: queda prohibido «enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla o que estén inscritos en el registro a que se refiere el artículo anterior». 18: la Procuraduría «podrá llevar, en su caso, un registro público de consumidores que no deseen que su información sea utilizada para fines mercadotécnicos o publicitarios» y «Los consumidores podrán comunicar por escrito o por correo electrónico a la Procuraduría su solicitud de inscripción en dicho registro, el cual será gratuito». Alcance federal. LFPC 18 y 18 Bis no están en ninguna pieza del calendario. Sustituye a LFPC 56 y 51 (dos descartes por narración larga).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "R20270228-T184",
   "archivo": "2027-02-28_reel_T184-lote-10.json",
-  "intentos": 2,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 845 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 225: recorta al menos 285 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Te vendieron algo en tu casa y quieres cancelar la compra? \\n ¿COMPRA EN",
   "ultima_categoria": "redaccion",
   "huella_entrada": "2d8f7fbcecc994ef",
@@ -42,7 +42,14 @@
       "motivo": "1.er descarte del tema nuevo (LFPC 56): narración de 628 caracteres (máximo 620): se reabre con meta ≤ 540 caracteres; sin costos de flete ni seguro",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 628 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 8: recorta al menos 68 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n "
+    },
+    {
+      "fecha": "2026-11-29",
+      "por": "Claude (operación diaria 29-11)",
+      "motivo": "pregunta sustituida tras el 2.º descarte del tema (LFPC arts. 56 y 51: narración de 687 y 845 caracteres): ahora LFPC arts. 18 Bis y 18, respuesta literal, alcance federal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 845 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 225: recorta al menos 285 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  "
     }
   ],
-  "angulo": "Respuesta: sí, dentro de los cinco días hábiles desde la entrega del bien o la firma del contrato (lo último que suceda) puedes revocar tu consentimiento sin responsabilidad alguna (LFPC 56, cita literal). Excepción literal (LFPC 51): no aplica a bienes perecederos recibidos y pagados de contado. Meta: narración ≤ 540 caracteres (máximo absoluto 620); no narrar costos de flete ni seguro, ni la forma de aviso. Sin frases de relleno."
+  "angulo": "LFPC art. 18 Bis (y art. 18 solo para el registro). Respuesta corta (empieza con «No»): «No. Si les dijiste expresamente que no la quieres, no pueden enviártela.» Cita literal ÚNICA de la escena de cita: «enviar publicidad a los consumidores que expresamente les hubieren manifestado su voluntad de no recibirla». Segundo dato (art. 18, literal): también está prohibido si estás inscrito en el registro público de la Procuraduría (Profeco); la inscripción se pide «por escrito o por correo electrónico» y es gratuita. No usar siglas no escritas en la ley (no decir «REPEP»), no hablar de llamadas ni de datos personales en general, no decir «consulta la ley». Sin lista o, si la hay, 2 elementos de ≤ 28 caracteres. Narración total ≤ 520 caracteres (máximo absoluto 620): pregunta, respuesta, cita, registro gratuito, cierre de una frase."
 }
