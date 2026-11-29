@@ -4,7 +4,7 @@
   "tema_id": "T182",
   "titulo": "¿Una tienda puede negarse a venderte algo que tiene?",
   "gancho": "¿Una tienda puede negarse a venderte algo que tiene?",
-  "pregunta": "¿Una tienda puede negarse a venderte algo que tiene en existencia?",
+  "pregunta": "¿Una tienda puede negarse a venderte un producto que tiene en existencia?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
   "fuentes_sugeridas": "LFPC art. 43",
@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Solo LFPC art. 43. Respuesta corta (empieza con «No»): «No. Si lo tiene en existencia, no puede negarse a venderlo.» y esa misma frase, idéntica, como bajada visible. Cita destacada literal: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia». «OJO» (≤ 70 caracteres) con la salvedad literal: salvo mandato judicial o disposición jurídica que exija algún requisito. No mencionar contratos de tracto sucesivo ni planes de servicios. ≤ 45 palabras visibles en total, sin relleno.",
-  "estado": "DESCARTADA",
+  "angulo": "Solo LFPC art. 43. La pregunta es únicamente si el proveedor puede negar la venta; NO se pregunta por multas, sanciones ni denuncias ante Profeco: no hacen falta para responder y no se mencionan. Respuesta corta (empieza con «No»): «No. Si lo tiene en existencia, no puede negarse a venderlo, salvo mandato judicial o requisito legal.» Bajada visible con esa misma respuesta. Cita destacada literal: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia». Condición literal: «Salvo cuando medie mandato judicial o disposición jurídica que exija el cumplimiento de algún requisito». Dato adicional opcional, literal: «Se presume la existencia de productos o servicios cuando éstos se anuncien como disponibles». No mencionar contratos de tracto sucesivo ni planes de servicios. ≤ 50 palabras visibles, sin relleno.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-11-27T11:51:00Z",
   "pieza_id": "I20270226-T182",
   "archivo": "2027-02-26_imagen_T182-lote-10.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos no mencionan sanciones económicas, multas, ni el proceso de denuncia ante la Procuraduría Federal del Consumidor.",
   "ultima_categoria": "juridico",
   "huella_entrada": "db852961b52bbeb6",
@@ -45,6 +45,13 @@
       "motivo": "tercer descarte (LFT art. 25): la respuesta corta reutilizada no coincidía con el texto visible; tema sustituido por LFPC art. 43, respuesta literal, alcance federal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «El contrato debe incluir datos de las partes, tipo de relación, servicios, lugar, jornada,».\"], \"visible\": \"  \\n   \\n El escrito debe contener la duración de la jornada, la forma y el monto del sala"
+    },
+    {
+      "fecha": "2026-11-29",
+      "por": "Claude (operación diaria 29-11, 2.ª ronda)",
+      "motivo": "1.er descarte del tema nuevo (LFPC 43): el análisis buscó multas y denuncias que la pregunta no pide → pregunta y ángulo acotados a la negativa de venta y su salvedad literal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos no mencionan sanciones económicas, multas, ni el proceso de denuncia ante la Procuraduría Federal del Consumidor."
     }
   ]
 }
