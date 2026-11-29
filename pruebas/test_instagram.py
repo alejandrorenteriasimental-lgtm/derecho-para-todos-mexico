@@ -106,3 +106,28 @@ def test_reel_respaldo_video_no_publicado_si_falla_la_carga(entorno):
 def test_error_de_carga_muestra_el_mensaje():
     with pytest.raises(publicar.ErrorGraph, match="Request processing failed"):
         publicar._json(400, json.dumps({"debug_info": {"message": "Request processing failed"}}).encode())
+
+
+class IGContenedorError(IGFalso):
+    """El contenedor del Reel termina en ERROR con el detalle indicado (29-11: 2207076 intermitente)."""
+    def __init__(self, detalle):
+        super().__init__(); self.detalle = detalle
+    def __call__(self, metodo, url, cab=None, datos=None, timeout=60):
+        p = urlparse(url).path
+        if p.split("/")[-1] in self.contenedores and metodo == "GET":
+            return 200, json.dumps({"status_code": "ERROR", "status": self.detalle}).encode()
+        return super().__call__(metodo, url, cab, datos, timeout)
+
+
+def test_reel_2207076_es_transitorio_y_no_pausa(entorno):
+    f = IGContenedorError("Error: Media upload has failed with error code 2207076")
+    with pytest.raises(publicar.ErrorGraph) as e:
+        instagram.publicar_ig("R1", "reel", entorno["mp4"], "Reel aprobado", "h" * 16, env=ENV, http=f, libro=entorno["libro"], dormir=lambda s: None)
+    assert e.value.transitorio and not f.publicados
+
+
+def test_reel_otro_error_de_contenedor_sigue_pausando(entorno):
+    f = IGContenedorError("Error: Media upload has failed with error code 2207026")
+    with pytest.raises(publicar.ErrorGraph) as e:
+        instagram.publicar_ig("R1", "reel", entorno["mp4"], "Reel aprobado", "h" * 16, env=ENV, http=f, libro=entorno["libro"], dormir=lambda s: None)
+    assert not e.value.transitorio

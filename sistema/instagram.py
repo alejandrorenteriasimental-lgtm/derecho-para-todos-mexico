@@ -25,6 +25,9 @@ def _ig_id(g, page):
     return ig
 
 
+CODIGO_IG_INTERMITENTE = "2207076"
+
+
 def detalle_contenedor(g, cid):
     """Texto de estado de Meta para un contenedor fallido (p. ej. «Error: … 2207026»)."""
     try: return g.get(cid, fields="status").get("status") or ""
@@ -159,7 +162,11 @@ def publicar_ig(pieza_id, formato, archivo, texto, huella, modo=None, env=os.env
     est = esperar_contenedor(g, cid, dormir=dormir)
     if est != "FINISHED":
         registrar({**base, "fase": "FALLIDA" if est in ("ERROR", "EXPIRED") else "PROCESANDO", "contenedor": cid, "estado_contenedor": est}, libro)
-        raise ErrorGraph(200, None, f"contenedor {cid} en estado {est}: {detalle_contenedor(g, cid)}", transitorio=(est == "IN_PROGRESS"))
+        det = detalle_contenedor(g, cid)
+        # 29-11: el 2207076 de Instagram en Reels de ≤ 45 s es intermitente (22-11, 25-11 y 28-11; el reintento publicó).
+        # Solo afecta a Instagram: se reintenta en la siguiente ejecución dentro de la ventana, sin pausar Facebook/YouTube.
+        raise ErrorGraph(200, None, f"contenedor {cid} en estado {est}: {det}",
+                         transitorio=(est == "IN_PROGRESS" or (formato == "reel" and est == "ERROR" and CODIGO_IG_INTERMITENTE in det)))
     registrar({**base, "fase": "PUBLICANDO", "contenedor": cid}, libro)
     try:
         r = g.post(f"{ig}/media_publish", timeout=120, creation_id=cid)
