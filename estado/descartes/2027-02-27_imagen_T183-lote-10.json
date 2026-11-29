@@ -1,36 +1,72 @@
 {
  "solicitud": "2027-02-27_imagen_T183-lote-10.json",
- "fecha": "2026-11-29T12:02:12+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac».\"], \"visible\": \"  \\n   \\n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \\n y sólo podrán ponerse en práctica previa autorización de la Secretaría \\n",
+ "fecha": "2026-11-29T12:24:40+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"La capacidad jurídica es igual para el hombre y la mujer, por lo que no puede haber restricciones a sus derechos civiles por razón de su sexo.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 2 del Código Civil Federal establece e",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia directa es que la mujer no queda sometida a restricción alguna en la adquisición ni en el ejercicio de sus derechos civiles por razón de su sexo»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría \n Además, debe registrar sus contratos de adhesión ante Profeco."
+   "visible": "  \n   \n No. La capacidad jurídica es igual para el hombre y la mujer."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia directa es que la mujer no queda sometida a restricción alguna en la adquisición ni en el ejercicio de sus derechos civiles por razón de su sexo»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia directa es que la mujer no queda sometida a restricción alguna en la adquisición ni en el ejercicio de sus derechos civiles por razón de su sexo»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría \n Además, debe registrar sus contratos de adhesión ante Profeco."
+   "visible": "  \n   \n No. La capacidad jurídica es igual para el hombre y la mujer."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia directa es que la mujer no queda sometida a restricción alguna en la adquisición ni en el ejercicio de sus derechos civiles por razón de su sexo»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
-   "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, los sistemas de comercialización por grupos de consumidores requieren previa autorizac»."
-   ],
-   "visible": "  \n   \n Sí; estos sistemas solo pueden operar con autorización previa de la Secretaría. \n y sólo podrán ponerse en práctica previa autorización de la Secretaría \n Además, debe registrar sus contratos de adhesión ante Profeco."
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La capacidad jurídica es igual para el hombre y la mujer, por lo que no puede haber restricciones a sus derechos civiles por razón de su sexo.",
+      "sostenida": "si",
+      "motivo": "El artículo 2 del Código Civil Federal establece explícitamente la igualdad de capacidad jurídica y la prohibición de restricciones por razón de sexo."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Copy: 'Las leyes penales y civiles pueden variar según tu estado.'",
+      "problema": "El texto introduce información sobre leyes penales y variaciones estatales que no están presentes en el texto oficial proporcionado (Código Civil Federal, artículo 2).",
+      "correccion": "Eliminar la mención a leyes penales y a la variación estatal, ya que el texto oficial entregado no hace referencia a ello."
+     },
+     {
+      "donde": "Copy: 'Guarda esta información o compártela con quien le pueda ser de utilidad.'",
+      "problema": "Aunque es una frase de cierre común, el manual de estilo no solicita ni autoriza llamadas a la acción de este tipo, y se debe mantener un tono estrictamente informativo.",
+      "correccion": "Eliminar la frase de invitación a compartir o guardar."
+     }
+    ]
+   }
   }
  ]
 }
