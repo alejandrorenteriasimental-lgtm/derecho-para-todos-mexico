@@ -39,6 +39,17 @@
       "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 20",
       "jurisdiccion": "federal",
       "consultado": "2026-12-01"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "20",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "al cual elegirá libremente incluso desde el momento de su detención",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 20",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-01"
     }
   },
   "escenas": [
@@ -83,15 +94,6 @@
         "Guardar silencio",
         "Tu silencio no te perjudica"
       ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "excepcion",
-      "numero": 1,
-      "encabezado": "Asignación de defensor público",
-      "detalle": "El juez debe designar uno si no hay",
-      "fuente_corta": "Constitución Art. 20",
-      "texto": "Esta protección es tan importante que la ley establece tu derecho a elegir a un abogado libremente desde que ocurre la detención. Si tú no quieres o no puedes nombrar uno después de que te lo pidan, el juez tiene la obligación de asignarte un defensor público para asegurar que tus derechos se respeten en todo momento.",
       "afirmaciones": [
         {
           "id": "A2",
@@ -102,20 +104,35 @@
       ]
     },
     {
-      "tipo": "titular",
-      "texto": "En resumen: sin la presencia de tu defensor, cualquier confesión que realices no tiene valor legal como prueba en el proceso.",
-      "titulo": [
-        "SIN DEFENSOR,",
-        "NO VALE"
-      ],
+      "tipo": "excepcion",
+      "numero": 1,
+      "encabezado": "Si no nombras abogado",
+      "detalle": "El juez te designa defensor público",
+      "fuente_corta": "Constitución Art. 20",
+      "texto": "Y hay más: la Constitución te da derecho a elegir libremente a tu abogado, incluso desde el momento de tu detención. Si no quieres o no puedes nombrar uno después de que te lo pidan, el juez te designará un defensor público: un defensor que no eliges tú, sino que te nombra el juez.",
       "afirmaciones": [
         {
           "id": "A3",
           "tipo": "hecho_normativo",
           "texto": "Si el imputado no nombra abogado, el juez debe designar un defensor público.",
           "fuente": "F3"
+        },
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "La persona imputada elige libremente a su abogado, incluso desde el momento de su detención.",
+          "fuente": "F4"
         }
       ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "En resumen: sin la presencia de tu defensor, cualquier confesión que realices no tiene valor legal como prueba en el proceso.",
+      "titulo": [
+        "SIN DEFENSOR,",
+        "NO VALE"
+      ],
+      "afirmaciones": []
     },
     {
       "tipo": "cierre",
@@ -230,5 +247,12 @@
     },
     "version_base": "c1d43101a438d525",
     "fecha_calendario": "2026-12-06"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-01",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "escena de excepción: se quita el relleno («Esta protección es tan importante…», «para asegurar que tus derechos se respeten en todo momento») y «la ley» → «la Constitución»; se narra la elección libre del abogado desde la detención con su cita literal (F4) y la designación de defensor público (F3); en pantalla «Asignación de defensor público / El juez debe designar uno si no hay» → «Si no nombras abogado / El juez te designa defensor público»; afirmaciones alineadas con la escena que las narra"
+    }
+  ]
 }

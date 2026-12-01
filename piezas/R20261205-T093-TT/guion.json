@@ -61,6 +61,17 @@
       "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 17",
       "jurisdiccion": "federal",
       "consultado": "2026-12-01"
+    },
+    "F6": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "17",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Toda persona tiene derecho a que se le administre justicia por tribunales que estarán expeditos para impartirla en los plazos y términos que fijen las leyes",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 17",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-01"
     }
   },
   "escenas": [
@@ -109,22 +120,6 @@
         {
           "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "La Constitución prohíbe explícitamente el cobro de costas judiciales.",
-          "fuente": "F2"
-        }
-      ]
-    },
-    {
-      "tipo": "titular",
-      "texto": "Por ejemplo, esto significa que el acceso a la justicia no es una mercancía. No importa si tu caso es sencillo o complejo, el tribunal no puede exigirte un pago por estudiar tu expediente o dictar una sentencia. Esta prohibición de las costas judiciales protege tu derecho a ser escuchado sin que el dinero sea una barrera. El Estado tiene la obligación de mantener estos tribunales abiertos y funcionando con recursos públicos para que cualquier persona pueda reclamar sus derechos sin tener que pagar una factura al juzgado por el servicio recibido.",
-      "titulo": [
-        "LA JUSTICIA NO",
-        "ES MERCANCÍA"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A3",
-          "tipo": "hecho_normativo",
           "texto": "Los tribunales tienen la obligación de resolver los asuntos de forma pronta, completa e imparcial.",
           "fuente": "F3"
         }
@@ -132,20 +127,42 @@
     },
     {
       "tipo": "titular",
-      "texto": "En resumen: el tribunal no te puede cobrar por resolver tu caso.",
+      "texto": "Por ejemplo: si acudes a un tribunal para reclamar tu derecho, no importa si tu caso es sencillo o complejo: el tribunal no puede cobrarte por estudiar tu expediente ni por dictar la sentencia, porque la Constitución prohíbe expresamente las costas judiciales. Además, el mismo artículo dice que toda persona tiene derecho a que se le administre justicia por tribunales que estarán expeditos para impartirla en los plazos y términos que fijen las leyes.",
+      "titulo": [
+        "NO TE COBRAN",
+        "LA SENTENCIA"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "interpretacion",
+          "texto": "El tribunal no puede cobrar por estudiar el expediente o dictar una sentencia porque el servicio debe ser gratuito.",
+          "fuente": "F4"
+        },
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "La Constitución prohíbe explícitamente el cobro de costas judiciales.",
+          "fuente": "F2"
+        },
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "Toda persona tiene derecho a que se le administre justicia por tribunales expeditos en los plazos y términos que fijen las leyes.",
+          "fuente": "F6"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "En resumen: el tribunal no te puede cobrar por resolver tu caso, porque su servicio es gratuito.",
       "titulo": [
         "LA JUSTICIA",
         "ES GRATUITA"
       ],
       "afirmaciones": [
         {
-          "id": "A4",
-          "tipo": "interpretacion",
-          "texto": "El tribunal no puede cobrar por estudiar el expediente o dictar una sentencia porque el servicio debe ser gratuito.",
-          "fuente": "F4"
-        },
-        {
-          "id": "A5",
+          "id": "A6",
           "tipo": "hecho_normativo",
           "texto": "No existe obligación de pago al tribunal para obtener una resolución.",
           "fuente": "F5"
@@ -259,5 +276,12 @@
     },
     "version_base": "d820b0534a57346b",
     "fecha_calendario": "2026-12-05"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-01",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "escena de ejemplo: se quita lo que no está en el texto oficial («el acceso a la justicia no es una mercancía», «el Estado tiene la obligación de mantener estos tribunales abiertos y funcionando con recursos públicos», «factura al juzgado») y se sustituye por la regla literal del mismo artículo 17 (tribunales expeditos en los plazos y términos que fijen las leyes, F6); titular visible «LA JUSTICIA NO ES MERCANCÍA» → «NO TE COBRAN LA SENTENCIA»; afirmaciones alineadas con la escena que las narra; resumen: se agrega «porque su servicio es gratuito» (F1)"
+    }
+  ]
 }

@@ -20,12 +20,12 @@ Uso:  python sistema/tiktok_largo.py producir      (lo llama ciclo.yml)
       python sistema/tiktok_largo.py calendario    (sincroniza dia["reel"]["tiktok"] con las variantes aprobadas)
       python sistema/tiktok_largo.py listar
 """
-import hashlib, json, os, sys, time
+import copy, hashlib, json, os, sys, time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import redactor
+import esquema, redactor
 
 RAIZ = Path(__file__).resolve().parent.parent
 REG = RAIZ / "estado" / "tiktok_largo.json"
@@ -127,6 +127,31 @@ def _log(ev):
         pass
 
 
+def guion_editado(ruta, base, transporte):
+    """1-12-2026: re-producción de una versión larga corregida en la revisión editorial (como los Reels: «editar el guion,
+    registrarlo en ediciones … y volver a producir»). Sin IA: el guion editado pasa los MISMOS controles de la ampliación
+    (esquema, misma cita y mismos artículos del Reel aprobado, razonamiento.revisar contra el texto oficial completo) y después
+    la verificación y la auditoría de siempre. Si no los pasa, es un descarte más."""
+    import razonamiento
+    if not ruta.exists():
+        raise redactor.Descartada("no hay guion editado que volver a producir", categoria="tecnico")
+    g = json.loads(ruta.read_text())
+    if not g.get("ediciones"):
+        raise redactor.Descartada("el guion no registra ediciones: se redacta de nuevo", categoria="tecnico")
+    if (g.get("version_tiktok") or {}).get("de") != base["id"] or g.get("variante") != esquema.VARIANTE_TIKTOK:
+        raise redactor.Descartada("el guion editado no es la versión larga de este Reel", categoria="tecnico")
+    fuentes = redactor.fuentes_del_reel(base, redactor.Biblioteca(transporte))
+    textos = {(f["documento"], f["articulo"]): f["texto_oficial"] for f in fuentes.values()}
+    g["razonamiento"] = copy.deepcopy(base.get("razonamiento") or {})
+    hall = razonamiento.revisar(g, textos, ia=True)
+    g["revision_razonamiento"] = hall
+    errores = esquema.validar(g) + redactor.controles_ampliacion(g, base) + \
+        [f'[{x["regla"]}] {x["detalle"]}' for x in razonamiento.bloqueantes(hall)]
+    if errores:
+        raise redactor.Descartada("el guion editado no pasó los controles: " + "; ".join(errores)[:500], categoria="redaccion")
+    return g
+
+
 def producir_una(fecha, e, reg, env, transporte, simulador=None):
     """Redacta, verifica, produce y respalda la versión larga de un Reel. Actualiza y devuelve su registro."""
     import producir, respaldo, revision, verificador
@@ -140,7 +165,8 @@ def producir_una(fecha, e, reg, env, transporte, simulador=None):
     for k in ("motivo", "revision", "sha256", "asset_id", "release", "duracion_s", "dictamen", "fallas_tecnicas"): r.pop(k, None)
     reg[pid] = r
     try:
-        g = redactor.ampliar_tiktok(base, transporte, simulador, env)
+        editado = r.pop("reproducir_editado", None) and carpeta.joinpath("guion.json")
+        g = guion_editado(editado, base, transporte) if editado else redactor.ampliar_tiktok(base, transporte, simulador, env)
     except redactor.Descartada as x:
         if x.categoria != "cuota": r["intentos"] += 1
         r.update(estado="PENDIENTE" if (x.transitoria or r["intentos"] < MAX_DESCARTES) else "DESCARTADA", motivo=str(x)[:600], categoria=x.categoria)

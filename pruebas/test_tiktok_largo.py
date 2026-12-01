@@ -320,3 +320,30 @@ def test_restituir_cita_no_acepta_una_cita_que_no_esta_en_el_texto_oficial():
     fuentes = redactor.fuentes_del_reel(_base(), redactor.Biblioteca(transporte))
     b = redactor.restituir_cita(_sin_escena_de_cita(_largo()), base, fuentes)
     assert not any(e["tipo"] == "cita" for e in b["escenas"])
+
+
+def test_reproduce_el_guion_editado_sin_ia_y_con_los_mismos_controles(entorno, monkeypatch):
+    """1-12-2026: la revisión editorial corrige el guion de la versión larga y lo manda a re-producción (como los Reels)."""
+    import producir, respaldo
+    base = _base(); base["id"] = "R2"
+    (entorno / "piezas" / "R2").mkdir(); (entorno / "piezas" / "R2" / "guion.json").write_text(json.dumps(base, ensure_ascii=False))
+    g = redactor.ampliar_tiktok(base, transporte, simulador_con(redactar=_largo()), env={})
+    g["id"] = "R2-TT"; g["ediciones"] = [{"fecha": "2026-12-01", "por": "Claude", "que": "relleno fuera"}]
+    (entorno / "piezas" / "R2-TT").mkdir(); (entorno / "piezas" / "R2-TT" / "guion.json").write_text(json.dumps(g, ensure_ascii=False))
+    tiktok_largo.guardar({"R2-TT": {"de": "R2", "version_base": "v2", "estado": "PENDIENTE", "intentos": 1, "reproducir_editado": True}})
+    monkeypatch.setattr(producir, "producir", lambda carpeta, ver: ({"duracion_s": 66.2, "sha256": "e" * 64},
+                                                                      [{"control": "x", "resultado": "APROBADO", "detalle": ""}], {"decision": "APTO", "motivos": []}))
+    monkeypatch.setattr(respaldo, "respaldar", lambda pid, carpeta, env: {f"{pid}_final.mp4": {"sha256": "e" * 64, "asset_id": 9, "release": "piezas-2026-12"}})
+    monkeypatch.setattr(revision, "version", lambda pid, fmt: ("ver-ed", "hg", "e" * 64))
+    sin_ia = simulador_con(redactar=lambda n: (_ for _ in ()).throw(AssertionError("no debe redactar de nuevo")))
+    tiktok_largo.ejecutar(hoy=date(2026, 12, 1), env={}, transporte=transporte, simulador=sin_ia)
+    v = tiktok_largo.cargar()["R2-TT"]
+    assert v["estado"] == "REVISION_HUMANA" and "reproducir_editado" not in v
+    assert json.loads((entorno / "piezas" / "R2-TT" / "guion.json").read_text())["ediciones"][0]["que"] == "relleno fuera"
+    # un guion editado que pierde la cita del Reel aprobado no pasa
+    g["escenas"] = [e for e in g["escenas"] if e["tipo"] != "cita"]
+    (entorno / "piezas" / "R2-TT" / "guion.json").write_text(json.dumps(g, ensure_ascii=False))
+    tiktok_largo.guardar({"R2-TT": {"de": "R2", "version_base": "v2", "estado": "PENDIENTE", "intentos": 0, "reproducir_editado": True}})
+    tiktok_largo.ejecutar(hoy=date(2026, 12, 1), env={}, transporte=transporte, simulador=sin_ia)
+    v = tiktok_largo.cargar()["R2-TT"]
+    assert v["estado"] == "PENDIENTE" and v["intentos"] == 1 and "misma cita literal" in v["motivo"]
