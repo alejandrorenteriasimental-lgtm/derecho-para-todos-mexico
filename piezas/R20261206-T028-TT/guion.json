@@ -1,0 +1,234 @@
+{
+  "id": "R20261206-T028-TT",
+  "formato": "reel",
+  "titulo": "¿Vale una confesión hecha sin abogado en México?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T028",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "20",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio;",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 20",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-01"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "20",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Desde el momento de su detención se le harán saber los motivos de la misma y su derecho a guardar silencio",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 20",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-01"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "20",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 20",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-01"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Vale una confesión que hiciste sin tu abogado?",
+      "titulo": [
+        "¿CONFESIÓN",
+        "SIN ABOGADO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "No. Según la Constitución, una confesión rendida sin la asistencia del defensor no vale como prueba.",
+      "titulo": [
+        "NO TIENE",
+        "VALOR"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La Constitución lo dice de forma clara: «La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio».",
+      "etiqueta": "Constitución, artículo 20, apartado B",
+      "cita": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio;",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Además, desde el momento de tu detención, la Constitución ordena que se te hagan saber los motivos y tu derecho a guardar silencio, que no podrá ser utilizado en tu perjuicio.",
+      "items": [
+        "Saber los motivos",
+        "Guardar silencio",
+        "Tu silencio no te perjudica"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "encabezado": "Asignación de defensor público",
+      "detalle": "El juez debe designar uno si no hay",
+      "fuente_corta": "Constitución Art. 20",
+      "texto": "Esta protección es tan importante que la ley establece tu derecho a elegir a un abogado libremente desde que ocurre la detención. Si tú no quieres o no puedes nombrar uno después de que te lo pidan, el juez tiene la obligación de asignarte un defensor público para asegurar que tus derechos se respeten en todo momento.",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Desde la detención se deben informar los motivos y el derecho a guardar silencio.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "En resumen: sin la presencia de tu defensor, cualquier confesión que realices no tiene valor legal como prueba en el proceso.",
+      "titulo": [
+        "SIN DEFENSOR,",
+        "NO VALE"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Si el imputado no nombra abogado, el juez debe designar un defensor público.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Vale una confesión hecha sin abogado?",
+    "concepto_central": "confesión sin asistencia del defensor",
+    "respuesta_corta": "No, la confesión rendida sin la asistencia del defensor carece de todo valor probatorio.",
+    "reglas": [
+      {
+        "conclusion": "La confesión hecha sin la asistencia de un defensor no tiene ningún valor probatorio.",
+        "fuente": "F1",
+        "cita_literal": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio;",
+        "condiciones": [],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "20"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La confesión carece de todo valor probatorio si se realiza sin la asistencia del defensor.",
+        "fuente": "F1",
+        "cita_literal": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio;",
+        "motivo": ""
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no detalla mayores requisitos sobre la asistencia del defensor en este supuesto más allá de establecer la falta de valor probatorio."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-01T12:16:21+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Vale una confesión hecha sin abogado?",
+  "variante": "tiktok",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Vale una confesión hecha sin abogado?\n\nNo. La Constitución establece que la confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio. Además, desde tu detención deben informarte los motivos y tu derecho a guardar silencio, que no podrá usarse en tu perjuicio.\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 20, apartado B, fracción II.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "escena 3: sin texto de narración",
+          "narración de 864 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 66: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial",
+          "[coherencia] Escena 4: el encabezado visible «Derecho a defensa desde la detención» no corresponde a lo que se narra («»)."
+        ],
+        "visible": "  \n ¿Vale una confesión que hiciste sin tu abogado? \n ¿CONFESIÓN \n SIN ABOGADO? \n No. Según la Constitución, una confesión rendida sin la asistencia del defensor no vale como prueba en un proceso penal. \n NO TIENE \n VALOR \n La Constitución lo dice así: «La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio». \n La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio; \n Derecho a defensa desde la detención \n Elegir abogado libremente al detener \n Además, desde el momento de tu detención, la Constitución ordena que se te hagan saber los motivos y tu derecho a guardar silencio, que no podrá ser utilizado en tu perjuicio. \n Saber los motivos \n Guardar silencio \n Tu silencio no te perjudica \n Es fundamental saber que si no quieres o no puedes nombrar un abogado tras ser requerido, el juez tiene la obligación de designarte un defenso"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La confesión rendida sin la asistencia de un defensor carece de valor probatorio.",
+              "sostenida": "si",
+              "motivo": "El artículo 20, apartado B, fracción II de la Constitución establece expresamente que la confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio."
+            },
+            {
+              "conclusion": "El juez tiene la obligación de asignar un defensor público si el imputado no nombra uno.",
+              "sostenida": "si",
+              "motivo": "El artículo 20, apartado B, fracción VIII, señala que si el imputado no quiere o no puede nombrar un abogado, el juez le designará un defensor público."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20261206-T028",
+    "huella_guion_base": "c74b268483932ef9001675bbc3d633db7818061c3eff4a8db9264ea9a6b64b2f",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se añade la condición de la designación de un defensor público cuando la persona no nombra uno, basada en el artículo 20, apartado B, fracción VIII de la Constitución.",
+      "cita_literal": "Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público."
+    },
+    "version_base": "c1d43101a438d525",
+    "fecha_calendario": "2026-12-06"
+  }
+}
