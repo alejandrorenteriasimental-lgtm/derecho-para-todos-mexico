@@ -6,6 +6,15 @@ on:
   schedule:
     - cron: "3 15 * * *"     # 09:03 CDMX (imagen)
     - cron: "3 1 * * *"      # 19:03 CDMX (Reel)
+    # 1-12-2026: respaldo. GitHub retrasa los cron de 7 a 14 h y el 30-11 omitió la de las 09:03: la imagen salió en Facebook
+    # (programada) pero no en Instagram (ventana de 12 h vencida). Ejecuciones extra dentro de esa ventana; todo es idempotente
+    # (libro de operaciones) y la concurrencia «publicacion» evita cargas simultáneas.
+    - cron: "37 16 * * *"    # 10:37 CDMX (respaldo imagen)
+    - cron: "37 18 * * *"    # 12:37 CDMX (respaldo imagen)
+    - cron: "37 20 * * *"    # 14:37 CDMX (respaldo imagen)
+    - cron: "37 2 * * *"     # 20:37 CDMX (respaldo Reel)
+    - cron: "37 4 * * *"     # 22:37 CDMX (respaldo Reel)
+    - cron: "37 6 * * *"     # 00:37 CDMX (respaldo Reel)
   workflow_dispatch: {}
 concurrency: { group: publicacion, cancel-in-progress: false }
 permissions: { contents: write }
