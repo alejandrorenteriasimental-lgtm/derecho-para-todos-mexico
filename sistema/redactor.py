@@ -1036,6 +1036,49 @@ def controles_ampliacion(g, base):
     return err
 
 
+def restituir_cita(borrador, base, fuentes):
+    """La escena de cita del Reel aprobado, tal cual, en el borrador de la versión larga (1-12-2026).
+    El modelo copiaba la escena con la clave «cita» del Reel (sin «cita_literal» ni «fuente») o la omitía, y construir_reel la
+    quitaba por no verificable: R20261205-T093-TT y R20261206-T028-TT se descartaron por «Falta la escena de cita del Reel
+    aprobado» y por narración corta. Aquí se completa o se reinserta la MISMA escena aprobada (mismo texto, misma cita, misma
+    fuente); construir_reel la vuelve a cotejar contra el texto oficial, así que no se relaja ningún control."""
+    if not isinstance(borrador, dict): return borrador
+    plano = razonamiento.plano
+    escenas = borrador.setdefault("escenas", [])
+    afs = borrador.setdefault("afirmaciones", [])
+    fb = base.get("fuentes") or {}
+    for i_base, bc in enumerate(base.get("escenas", [])):
+        if bc.get("tipo") != "cita" or not bc.get("cita"): continue
+        corta = bc["cita"].rstrip(" …")
+        ab = next((a for a in bc.get("afirmaciones") or [] if a.get("fuente") in fb), None)
+        fbase = fb.get(ab["fuente"]) if ab else None
+        literal = (fbase or {}).get("texto_literal") or ""
+        cita = literal if literal and plano(corta) in plano(literal) else corta
+        fid = None
+        if fbase:
+            clave = (_documento_sigla(fbase.get("documento")), str(fbase.get("articulo")).strip())
+            fid = next((k for k, f in fuentes.items() if (f["sigla"], f["articulo"]) == clave), None)
+        if not (fid and verificador.contiene(fuentes[fid]["texto_oficial"], cita)):
+            fid = next((k for k, f in fuentes.items() if verificador.contiene(f["texto_oficial"], cita)), None)
+        if not fid: continue                                   # sin fuente que la contenga: controles_ampliacion lo reporta
+        idx = next((i for i, e in enumerate(escenas) if isinstance(e, dict) and e.get("tipo") == "cita" and
+                    plano(corta) in plano(e.get("cita_literal") or e.get("cita") or "")), None)
+        if idx is None:
+            idx = min(i_base, len(escenas))
+            escenas.insert(idx, {"tipo": "cita", "texto": bc.get("texto", ""), "etiqueta": bc.get("etiqueta", ""), "cita_literal": cita, "fuente": fid})
+            for a in afs:
+                if isinstance(a, dict) and isinstance(a.get("escena"), int) and a["escena"] >= idx: a["escena"] += 1
+        else:
+            e = escenas[idx]
+            if not (e.get("cita_literal") and verificador.contiene(fuentes.get(e.get("fuente"), {}).get("texto_oficial", ""), e["cita_literal"])):
+                e.update(cita_literal=cita, fuente=fid)
+            e.pop("cita", None)
+        if not any(isinstance(a, dict) and a.get("escena") == idx for a in afs):
+            afs.append({"escena": idx, "fuente": fid, "tipo": (ab or {}).get("tipo", "hecho_normativo"),
+                        "texto": (ab or {}).get("texto") or bc.get("texto", ""), "cita_literal": cita, "duda": None})
+    return borrador
+
+
 def ampliar_tiktok(base, transporte=verificador.transporte_http, simulador=None, env=None, archivo_uso=None):
     """Guion de la versión larga de TikTok a partir del guion del Reel aprobado, o Descartada con el motivo."""
     import os, hashlib
@@ -1062,7 +1105,7 @@ def ampliar_tiktok(base, transporte=verificador.transporte_http, simulador=None,
         sol = {"pieza_id": base["id"] + SUFIJO_TIKTOK, "tema_id": base.get("tema_id"), "titulo": base["titulo"], "formato": "reel",
                "carril": base.get("carril_inicial", "A")}
         pedir = lambda extra="": red.completar(REGLAS_COMUNES, PEDIR_TIKTOK.format(
-            min_c=esquema.MIN_NARRACION_TIKTOK - cierre + 20, max_c=esquema.MAX_NARRACION_TIKTOK - cierre - 30,
+            min_c=esquema.MIN_NARRACION_TIKTOK - cierre + 40, max_c=esquema.MAX_NARRACION_TIKTOK - cierre - 20,   # 1-12: el modelo se queda corto
             pregunta=base.get("pregunta_original") or base["titulo"], reel=json.dumps(reel, ensure_ascii=False, indent=1),
             mapa=json.dumps({k: v for k, v in mapa_txt.items() if k != "fuentes_irrelevantes"}, ensure_ascii=False, indent=1),
             textos=_textos(fuentes)) + extra, simulador)
@@ -1076,7 +1119,7 @@ def ampliar_tiktok(base, transporte=verificador.transporte_http, simulador=None,
                 historial.append({"etapa": "reparacion_puntual", "intento": intento, "errores": errores_previos})
             else:
                 borrador = pedir(extra)
-            borrador = {**(borrador if isinstance(borrador, dict) else {}), "razonamiento": mapa}
+            borrador = restituir_cita({**(borrador if isinstance(borrador, dict) else {}), "razonamiento": mapa}, base, fuentes)
             previo = copy.deepcopy(borrador)
             g = construir_reel(sol, borrador, fuentes)
             # misma pregunta, mismo análisis, mismo gancho y mismo nivel de riesgo que el Reel aprobado

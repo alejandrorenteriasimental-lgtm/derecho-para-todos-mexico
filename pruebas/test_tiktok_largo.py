@@ -282,3 +282,41 @@ def test_tiktok_no_usa_una_variante_de_otra_version_ni_manda_dos_piezas(entorno,
     llamadas = []
     r = tiktok.ejecutar("2026-12-06", env=real, http=lambda *a, **k: llamadas.append(a), bajar=bajar, ahora=AHORA)
     assert r["estado"] == "EN_BANDEJA" and r["pieza"] == "R1" and r["variante"] == "reel" and not llamadas
+
+
+def _sin_claves_de_cita(b):
+    for e in b["escenas"]:
+        if e["tipo"] == "cita":
+            e["cita"] = e.pop("cita_literal"); e.pop("fuente", None)
+    return b
+
+
+def _sin_escena_de_cita(b):
+    i = next(i for i, e in enumerate(b["escenas"]) if e["tipo"] == "cita")
+    del b["escenas"][i]
+    b["afirmaciones"] = [a for a in b["afirmaciones"] if a["escena"] != i]
+    for a in b["afirmaciones"]:
+        if a["escena"] > i: a["escena"] -= 1
+    return b
+
+
+@pytest.mark.parametrize("dañar", [_sin_claves_de_cita, _sin_escena_de_cita])
+def test_regresion_cita_del_reel_copiada_con_la_clave_del_reel_u_omitida(tmp_path, dañar):
+    """1-12-2026: R20261205-T093-TT y R20261206-T028-TT se descartaron porque el modelo copió la escena de cita con la clave «cita»
+    del Reel (o la omitió) y construir_reel la quitaba. Se restituye la MISMA escena aprobada y se vuelve a cotejar."""
+    base = _base()
+    g = redactor.ampliar_tiktok(base, transporte, simulador_con(redactar=dañar(_largo())), env={}, archivo_uso=tmp_path / "u.jsonl")
+    citas = lambda x: [e["cita"] for e in x["escenas"] if e["tipo"] == "cita"]
+    assert citas(base)[0] in citas(g) and redactor.controles_ampliacion(g, base) == [] and esquema.validar(g) == []
+    esc = next(i for i, e in enumerate(g["escenas"]) if e["tipo"] == "cita")
+    assert any(a.get("comparar_literal") for a in g["escenas"][esc]["afirmaciones"])
+    assert verificador.verificar_guion(g, transporte)["decision"] in ("APTA", "APTA_CON_CRITERIO")
+
+
+def test_restituir_cita_no_acepta_una_cita_que_no_esta_en_el_texto_oficial():
+    base = _base(); base["escenas"] = [{**e, "cita": "Texto que no aparece en ninguna ley vigente del país"} if e["tipo"] == "cita" else e
+                                       for e in base["escenas"]]
+    for f in base["fuentes"].values(): f["texto_literal"] = ""
+    fuentes = redactor.fuentes_del_reel(_base(), redactor.Biblioteca(transporte))
+    b = redactor.restituir_cita(_sin_escena_de_cita(_largo()), base, fuentes)
+    assert not any(e["tipo"] == "cita" for e in b["escenas"])
