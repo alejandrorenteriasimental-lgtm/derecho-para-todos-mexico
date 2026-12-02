@@ -366,3 +366,19 @@ def test_el_modelo_ve_las_afirmaciones_aprobadas_del_reel(tmp_path):
     menos = copy.deepcopy(base)
     err = redactor.controles_ampliacion(menos, base)
     assert any("No agrega" in e and f"tiene {n_base} afirmaciones" in e for e in err)
+
+
+@pytest.mark.parametrize("dañar", [lambda b: b, _sin_escena_de_cita])
+def test_regresion_cita_del_reel_mas_corta_que_el_texto_literal_de_su_ficha(tmp_path, dañar):
+    """2-12-2026: R20261209-T103-TT se descartó 3 veces por «Falta la escena de cita del Reel aprobado»: el Reel cita
+    «El 1o. de octubre…» y su ficha guarda «VII. El 1o. de octubre…;»; restituir_cita ponía la de la ficha y el control
+    (misma cita exacta) fallaba. Ahora se restituye la cita EXACTA del Reel si está en el texto oficial."""
+    base = _base()
+    i = next(i for i, e in enumerate(base["escenas"]) if e["tipo"] == "cita")
+    fid = base["escenas"][i]["afirmaciones"][0]["fuente"]
+    literal = base["fuentes"][fid]["texto_literal"]
+    corta = literal.split(" ", 2)[2]                               # el Reel cita un fragmento del texto literal de la ficha
+    base["escenas"][i]["cita"] = corta
+    g = redactor.ampliar_tiktok(base, transporte, simulador_con(redactar=dañar(_largo())), env={}, archivo_uso=tmp_path / "u.jsonl")
+    assert corta in [e["cita"] for e in g["escenas"] if e["tipo"] == "cita"]
+    assert redactor.controles_ampliacion(g, base) == []

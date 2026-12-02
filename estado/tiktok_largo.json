@@ -91,14 +91,21 @@
   "fecha_calendario": "2026-12-09",
   "huella_guion_base": "b6bb91beeeaa03396f6ca99e5bb38f2b0faf24aa54cb8fc578756f74929ac0eb",
   "fecha": "2026-12-02T04:59:00+00:00",
-  "intentos": 2,
-  "estado": "DESCARTADA",
+  "intentos": 0,
+  "estado": "PENDIENTE",
   "categoria": "juridico",
   "reapertura": {
    "fecha": "2026-12-02",
    "motivo_previo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"La LFT enumera los días de desca",
    "nota": "causa del sistema: el modelo no veía las afirmaciones del Reel aprobado (controles_ampliacion exige más que el Reel); corregido en redactor.escenas_con_afirmaciones con prueba de regresión"
   },
-  "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ampliación] Falta la escena de cita del Reel aprobado con la misma cita literal: «El 1o. de octubre de cada seis años, cuando corresponda a la transmisión del Pod».\", \"[sustento] «Por ejemplo, en un año con elecciones ordinarias, el día determinado por las ley» menciona un plazo (1 ano) que no aparece en los artículos citados.\"], \"visible\""
+  "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ampliación] Falta la escena de cita del Reel aprobado con la misma cita literal: «El 1o. de octubre de cada seis años, cuando corresponda a la transmisión del Pod».\", \"[sustento] «Por ejemplo, en un año con elecciones ordinarias, el día determinado por las ley» menciona un plazo (1 ano) que no aparece en los artículos citados.\"], \"visible\"",
+  "reaperturas": [
+   {
+    "fecha": "2026-12-02",
+    "motivo_previo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ampliación] Falta la escena de cita del Reel aprobado con la misma cita literal: «El 1o. de octubre de cada seis años, cuando corresponda a la trans",
+    "nota": "causa del sistema: restituir_cita ponía el texto_literal de la ficha («VII. El 1o. de octubre…;») en lugar de la cita exacta del Reel y controles_ampliacion exige la misma; corregido con prueba de regresión"
+   }
+  ]
  }
 }

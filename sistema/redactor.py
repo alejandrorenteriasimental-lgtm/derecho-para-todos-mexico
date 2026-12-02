@@ -1085,13 +1085,16 @@ def restituir_cita(borrador, base, fuentes):
         ab = next((a for a in bc.get("afirmaciones") or [] if a.get("fuente") in fb), None)
         fbase = fb.get(ab["fuente"]) if ab else None
         literal = (fbase or {}).get("texto_literal") or ""
-        cita = literal if literal and plano(corta) in plano(literal) else corta
-        fid = None
-        if fbase:
-            clave = (_documento_sigla(fbase.get("documento")), str(fbase.get("articulo")).strip())
-            fid = next((k for k, f in fuentes.items() if (f["sigla"], f["articulo"]) == clave), None)
-        if not (fid and verificador.contiene(fuentes[fid]["texto_oficial"], cita)):
-            fid = next((k for k, f in fuentes.items() if verificador.contiene(f["texto_oficial"], cita)), None)
+        # 2-12-2026: primero la cita EXACTA del Reel (controles_ampliacion exige la misma); el texto_literal de la ficha puede
+        # traer más (R20261209-T103-TT: «VII. El 1o. de octubre…;» frente a «El 1o. de octubre…») y la escena no coincidía.
+        candidatas = [corta] + ([literal] if literal and plano(literal) != plano(corta) and plano(corta) in plano(literal) else [])
+        clave_base = (_documento_sigla(fbase.get("documento")), str(fbase.get("articulo")).strip()) if fbase else None
+        cita = fid = None
+        for c in candidatas:
+            fid = next((k for k, f in fuentes.items() if (f["sigla"], f["articulo"]) == clave_base), None)
+            if not (fid and verificador.contiene(fuentes[fid]["texto_oficial"], c)):
+                fid = next((k for k, f in fuentes.items() if verificador.contiene(f["texto_oficial"], c)), None)
+            if fid: cita = c; break
         if not fid: continue                                   # sin fuente que la contenga: controles_ampliacion lo reporta
         idx = next((i for i, e in enumerate(escenas) if isinstance(e, dict) and e.get("tipo") == "cita" and
                     plano(corta) in plano(e.get("cita_literal") or e.get("cita") or "")), None)
@@ -1102,8 +1105,9 @@ def restituir_cita(borrador, base, fuentes):
                 if isinstance(a, dict) and isinstance(a.get("escena"), int) and a["escena"] >= idx: a["escena"] += 1
         else:
             e = escenas[idx]
-            if not (e.get("cita_literal") and verificador.contiene(fuentes.get(e.get("fuente"), {}).get("texto_oficial", ""), e["cita_literal"])):
-                e.update(cita_literal=cita, fuente=fid)
+            if plano(e.get("cita_literal") or "") != plano(cita) or \
+                    not verificador.contiene(fuentes.get(e.get("fuente"), {}).get("texto_oficial", ""), e.get("cita_literal") or ""):
+                e.update(cita_literal=cita, fuente=fid)        # la MISMA cita aprobada, no una más larga o más corta
             e.pop("cita", None)
         if not any(isinstance(a, dict) and a.get("escena") == idx for a in afs):
             afs.append({"escena": idx, "fuente": fid, "tipo": (ab or {}).get("tipo", "hecho_normativo"),
