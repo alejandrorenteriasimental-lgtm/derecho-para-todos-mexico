@@ -96,22 +96,56 @@
   "version_base": "b0a30ec4b199a91f",
   "fecha_calendario": "2026-12-09",
   "huella_guion_base": "b6bb91beeeaa03396f6ca99e5bb38f2b0faf24aa54cb8fc578756f74929ac0eb",
-  "fecha": "2026-12-02T04:59:00+00:00",
+  "fecha": "2026-12-02T05:07:08+00:00",
   "intentos": 0,
-  "estado": "PENDIENTE",
+  "estado": "REVISION_HUMANA",
   "categoria": "juridico",
   "reapertura": {
    "fecha": "2026-12-02",
    "motivo_previo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"La LFT enumera los días de desca",
    "nota": "causa del sistema: el modelo no veía las afirmaciones del Reel aprobado (controles_ampliacion exige más que el Reel); corregido en redactor.escenas_con_afirmaciones con prueba de regresión"
   },
-  "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ampliación] Falta la escena de cita del Reel aprobado con la misma cita literal: «El 1o. de octubre de cada seis años, cuando corresponda a la transmisión del Pod».\", \"[sustento] «Por ejemplo, en un año con elecciones ordinarias, el día determinado por las ley» menciona un plazo (1 ano) que no aparece en los artículos citados.\"], \"visible\"",
   "reaperturas": [
    {
     "fecha": "2026-12-02",
     "motivo_previo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ampliación] Falta la escena de cita del Reel aprobado con la misma cita literal: «El 1o. de octubre de cada seis años, cuando corresponda a la trans",
     "nota": "causa del sistema: restituir_cita ponía el texto_literal de la ficha («VII. El 1o. de octubre…;») en lugar de la cita exacta del Reel y controles_ampliacion exige la misma; corregido con prueba de regresión"
    }
-  ]
+  ],
+  "duracion_s": 68.8,
+  "sha256": "ba625fe1b59e6995145f438bced0e87f5d5097652e915f9f51b5527c607cabdc",
+  "asset_id": 820729185,
+  "release": "piezas-2026-12",
+  "dictamen": "APTO_CON_CRITERIO",
+  "fallas_tecnicas": [],
+  "archivo": "R20261209-T103-TT_final.mp4",
+  "revision": {
+   "version": "e5d129209e0596da",
+   "huella_guion": "16a2a4bcef635ff9b86523bab653198bb7994b95029004b6cb0844fffc442193",
+   "huella_archivo": "ba625fe1b59e6995145f438bced0e87f5d5097652e915f9f51b5527c607cabdc",
+   "preparada": "2026-12-02T05:15:13+00:00"
+  }
+ },
+ "R20261210-T104-TT": {
+  "de": "R20261210-T104",
+  "version_base": "2a091c4b5a4f2045",
+  "fecha_calendario": "2026-12-10",
+  "huella_guion_base": "bdbe121433f870e59d09bb7267f27f0fe830312dabe34f711877c63870608ab9",
+  "fecha": "2026-12-02T05:15:13+00:00",
+  "intentos": 0,
+  "duracion_s": 68.7,
+  "sha256": "89cd7f47d4fcbc6aa079aed04136c5fe8e4df6d2dfe766bb0b92cb0e0384c45e",
+  "asset_id": 820757631,
+  "release": "piezas-2026-12",
+  "dictamen": "APTO_CON_CRITERIO",
+  "fallas_tecnicas": [],
+  "archivo": "R20261210-T104-TT_final.mp4",
+  "estado": "REVISION_HUMANA",
+  "revision": {
+   "version": "d24f10d0a2508f84",
+   "huella_guion": "a57adfa225e5ea17e40d740d8a3427ee3919bc1c0d469b9421cf9526db0b48a0",
+   "huella_archivo": "89cd7f47d4fcbc6aa079aed04136c5fe8e4df6d2dfe766bb0b92cb0e0384c45e",
+   "preparada": "2026-12-02T05:25:38+00:00"
+  }
  }
 }
