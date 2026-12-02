@@ -101,7 +101,7 @@
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "La única excepción a este límite ocurre cuando su prolongación se deba al ejercicio del derecho de defensa del imputado.",
+      "texto": "La excepción: que su prolongación se deba al ejercicio del derecho de defensa del imputado.",
       "encabezado": "Ejercicio del derecho de defensa",
       "detalle": "Puede alargar el plazo",
       "fuente_corta": "Constitución, art. 20 B",
@@ -109,8 +109,8 @@
         {
           "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "La prisión preventiva no puede exceder la pena máxima del delito ni ser superior a dos años.",
-          "fuente": "F2"
+          "texto": "El plazo puede prolongarse si se debe al ejercicio del derecho de defensa del imputado.",
+          "fuente": "F3"
         }
       ]
     },
@@ -125,29 +125,23 @@
         {
           "id": "A3",
           "tipo": "hecho_normativo",
-          "texto": "El plazo puede prolongarse si se debe al ejercicio del derecho de defensa del imputado.",
-          "fuente": "F3"
+          "texto": "Cumplido el plazo sin sentencia, el imputado es puesto en libertad de inmediato mientras sigue el proceso, sin perjuicio de otras medidas cautelares.",
+          "fuente": "F4"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "Por ejemplo, si una persona pasa dos años en prisión preventiva sin sentencia y sin que su defensa haya causado la demora, la autoridad debe liberarla de inmediato para continuar su proceso con otra medida cautelar.",
+      "texto": "Por ejemplo, si una persona lleva dos años en prisión preventiva sin sentencia y la demora no se debe a su defensa, debe quedar libre de inmediato y el proceso sigue; eso no impide que el juez le imponga otras medidas cautelares.",
       "titulo": [
-        "EJEMPLO DE",
-        "LIBERACIÓN"
+        "DOS AÑOS SIN",
+        "SENTENCIA: LIBRE"
       ],
       "afirmaciones": [
         {
           "id": "A4",
-          "tipo": "hecho_normativo",
-          "texto": "Cumplido el plazo sin sentencia, el imputado es puesto en libertad de inmediato mientras sigue el proceso, sin perjuicio de otras medidas cautelares.",
-          "fuente": "F4"
-        },
-        {
-          "id": "A5",
           "tipo": "interpretacion",
-          "texto": "Al cumplirse el plazo de dos años de prisión preventiva sin sentencia y sin que la prórroga obedezca a actos de la defensa, el imputado debe quedar libre de inmediato mientras sigue el juicio.",
+          "texto": "Si se cumplen dos años de prisión preventiva sin sentencia y la prolongación no se debe al ejercicio de la defensa, el imputado debe quedar libre de inmediato mientras sigue el proceso, sin perjuicio de que se le impongan otras medidas cautelares.",
           "fuente": "F5"
         }
       ]
@@ -296,5 +290,12 @@
     },
     "version_base": "0059c15d2e865cbc",
     "fecha_calendario": "2026-12-12"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-02",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "escena de excepción: «La única excepción…» → la redacción del Reel aprobado («La excepción: …»); afirmaciones realineadas con la escena que las narra (la excepción llevaba la del límite de dos años y la de libertad llevaba la de la excepción); ejemplo: decía que el proceso sigue «con otra medida cautelar» como si fuera obligatoria, cuando el art. 20 B IX solo dice que la libertad no impide imponerlas; titular visible «EJEMPLO DE / LIBERACIÓN» → «DOS AÑOS SIN / SENTENCIA: LIBRE»"
+    }
+  ]
 }
