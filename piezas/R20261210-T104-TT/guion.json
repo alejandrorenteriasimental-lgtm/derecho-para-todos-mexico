@@ -28,6 +28,28 @@
       "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 8",
       "jurisdiccion": "federal",
       "consultado": "2026-12-02"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "8",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "siempre que ésta se formule por escrito, de manera pacífica y respetuosa",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 8",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-02"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "8",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "en materia política sólo podrán hacer uso de ese derecho los ciudadanos de la República",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 8",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-02"
     }
   },
   "escenas": [
@@ -72,7 +94,14 @@
         "De manera pacífica",
         "Ser respetuosa"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "El derecho de petición se respeta siempre que la petición se formule por escrito, de manera pacífica y respetuosa.",
+          "fuente": "F3"
+        }
+      ]
     },
     {
       "tipo": "excepcion",
@@ -81,20 +110,27 @@
       "encabezado": "Limitación en materia política",
       "detalle": "Solo para ciudadanos de la República",
       "fuente_corta": "Constitución, art. 8",
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "En materia política, solo los ciudadanos de la República pueden hacer uso del derecho de petición.",
+          "fuente": "F4"
+        }
+      ]
     },
     {
       "tipo": "titular",
-      "texto": "Por ejemplo, si ingresas un escrito, la autoridad debe responderte por escrito y notificártelo, aunque la norma no la obliga a contestar de manera favorable.",
+      "texto": "Por ejemplo, si entregas en una oficina de gobierno una solicitud escrita, pacífica y respetuosa, deben responderte por escrito, aunque no siempre a tu favor.",
       "titulo": [
-        "EJEMPLO",
-        "PRÁCTICO"
+        "TE DEBEN",
+        "CONTESTAR"
       ],
       "afirmaciones": [
         {
           "id": "A2",
           "tipo": "interpretacion",
-          "texto": "La autoridad no está obligada a resolver en un sentido favorable, sino únicamente a emitir y notificar el acuerdo por escrito.",
+          "texto": "Ante una solicitud escrita, pacífica y respetuosa, la autoridad debe dictar un acuerdo escrito y darlo a conocer al peticionario; el texto no exige que el acuerdo sea favorable.",
           "fuente": "F2"
         }
       ]
@@ -286,5 +322,12 @@
     },
     "version_base": "2a091c4b5a4f2045",
     "fecha_calendario": "2026-12-10"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-02",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "escena de ejemplo: no era un ejemplo (repetía la regla); ahora un caso cotidiano (solicitud escrita, pacífica y respetuosa a una oficina de gobierno → acuerdo escrito que se le da a conocer) y la precisión de que el texto exige un acuerdo escrito, no que sea favorable; titular visible «EJEMPLO PRÁCTICO» → «TE DEBEN CONTESTAR»; se anclan la lista de requisitos (F3) y la excepción en materia política (F4) con su cita literal del art. 8, que no tenían afirmación"
+    }
+  ]
 }

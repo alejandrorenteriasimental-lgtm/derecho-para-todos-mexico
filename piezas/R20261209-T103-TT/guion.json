@@ -92,7 +92,14 @@
         "16 de septiembre",
         "25 de diciembre"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El 1 de enero, el 1 de mayo, el 16 de septiembre y el 25 de diciembre son días de descanso obligatorio.",
+          "fuente": "F1"
+        }
+      ]
     },
     {
       "tipo": "lista",
@@ -104,10 +111,10 @@
       ],
       "afirmaciones": [
         {
-          "id": "A1",
+          "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "El 1 de enero, el 1 de mayo, el 16 de septiembre y el 25 de diciembre son días de descanso obligatorio.",
-          "fuente": "F1"
+          "texto": "El primer lunes de febrero, el tercer lunes de marzo y el tercer lunes de noviembre son días de descanso obligatorio.",
+          "fuente": "F2"
         }
       ]
     },
@@ -118,27 +125,27 @@
       "cita": "El 1o. de octubre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Federal",
       "afirmaciones": [
         {
-          "id": "A2",
+          "id": "A3",
           "tipo": "hecho_normativo",
-          "texto": "El primer lunes de febrero, el tercer lunes de marzo y el tercer lunes de noviembre son días de descanso obligatorio.",
-          "fuente": "F2",
+          "texto": "El 1 de octubre de cada seis años es de descanso obligatorio cuando corresponde a la transmisión del Poder Ejecutivo Federal.",
+          "fuente": "F3",
           "comparar_literal": true
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "Por ejemplo, en el caso del 5 de febrero, el descanso obligatorio no ocurre en la fecha histórica exacta, sino el primer lunes de ese mes conforme lo fija la ley.",
+      "texto": "Por ejemplo, el 5 de febrero no necesariamente se descansa ese día: el descanso obligatorio es el primer lunes de febrero. Igual pasa con el 21 de marzo y el 20 de noviembre.",
       "titulo": [
-        "EJEMPLO EN",
-        "LUNES"
+        "SE DESCANSA",
+        "EN LUNES"
       ],
       "afirmaciones": [
         {
-          "id": "A3",
-          "tipo": "hecho_normativo",
-          "texto": "El 1 de octubre de cada seis años es de descanso obligatorio cuando corresponde a la transmisión del Poder Ejecutivo Federal.",
-          "fuente": "F3"
+          "id": "A4",
+          "tipo": "interpretacion",
+          "texto": "El descanso obligatorio en conmemoración del 5 de febrero es el primer lunes de febrero, que no necesariamente es el día 5; lo mismo ocurre con el 21 de marzo y el 20 de noviembre (tercer lunes de marzo y de noviembre).",
+          "fuente": "F4"
         }
       ]
     },
@@ -150,12 +157,6 @@
         "ELECCIONES"
       ],
       "afirmaciones": [
-        {
-          "id": "A4",
-          "tipo": "interpretacion",
-          "texto": "La conmemoración del 5 de febrero se ejerce como descanso obligatorio el primer lunes de febrero y no necesariamente el día 5.",
-          "fuente": "F4"
-        },
         {
           "id": "A5",
           "tipo": "hecho_normativo",
@@ -295,5 +296,12 @@
     },
     "version_base": "b0a30ec4b199a91f",
     "fecha_calendario": "2026-12-09"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-02",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "escena de ejemplo: «el descanso obligatorio no ocurre en la fecha histórica exacta» era una generalización falsa (el primer lunes de febrero puede caer en 5 de febrero, p. ej. en 2029); ahora «no se descansa necesariamente ese día» y se aplica la misma regla de las fracciones II, III y VI del art. 74; titular visible «EJEMPLO EN LUNES» → «SE DESCANSA EN LUNES»; afirmaciones realineadas con la escena que las narra (fechas fijas → lista de fechas fijas; lunes → lista de lunes; 1o. de octubre → escena de cita, con comparación literal; ejemplo → escena de ejemplo; jornada electoral → su escena)"
+    }
+  ]
 }
