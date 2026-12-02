@@ -1,0 +1,53 @@
+{
+ "pieza": "R20261209-T103-TT",
+ "fecha": "2026-12-02T03:54:17+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ampliación] No agrega ningún ejemplo ni condición nueva con su afirmación y su cita literal del texto oficial.\"], \"visible\": \"  \\n ¿Qué días de descanso obligatorio marca la ley en México? \\n DÍAS DE \\n DESCANSO \\n OBLIGATORIO \\n La Ley Federal del Trabajo lo responde así: son siete fechas cada año, más el 1 de octubre cada seis años y el ",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[sustento] «Por ejemplo, si un año coincide con la jornada electoral para elecciones ordinar» menciona un plazo (1 ano) que no aparece en los artículos citados."
+   ],
+   "visible": "  \n ¿Qué días de descanso obligatorio marca la ley en México? \n DÍAS DE \n DESCANSO \n OBLIGATORIO \n La Ley Federal del Trabajo lo responde así: son siete fechas cada año, más el 1 de octubre cada seis años y el día de la jornada electoral en elecciones ordinarias. \n 7 FECHAS \n CADA AÑO \n Cuatro son fechas fijas: el 1 de enero, el 1 de mayo, el 16 de septiembre y el 25 de diciembre. \n 1 de enero \n 1 de mayo \n 16 de septiembre \n 25 de diciembre \n Y tres caen en lunes: el primer lunes de febrero, el tercer lunes de marzo y el tercer lunes de noviembre, en conmemoración del 5 de febrero, el 21 de marzo y el 20 de noviembre. \n Primer lunes de febrero \n Tercer lunes de marzo \n Tercer lunes de noviembre \n Además, la ley incluye «el 1o. de octubre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Federal». \n El 1o. de octubre de cada seis años, cuando corresponda a la tra"
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La LFT enumera los días de descanso obligatorio: siete fechas anuales, el 1 de octubre cada seis años y el día de la jornada electoral.",
+      "sostenida": "parcial",
+      "motivo": "La cita literal seleccionada omite las fracciones VIII (25 de diciembre) y IX (jornada electoral), por lo que no sustenta la totalidad de la conclusión expuesta."
+     },
+     {
+      "conclusion": "El 1 de enero, el primer lunes de febrero, el tercer lunes de marzo, el 1 de mayo, el 16 de septiembre, el tercer lunes de noviembre y el 25 de diciembre.",
+      "sostenida": "parcial",
+      "motivo": "La cita literal utilizada para respaldar este contenido omite la fracción VIII (25 de diciembre), dejando esa parte de la afirmación sin sustento documental en la cita."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Sección 'reglas' y 'elementos' (contenido)",
+      "problema": "Las citas literales están incompletas respecto a las conclusiones que pretenden sustentar. Se mencionan fechas en la conclusión que no aparecen en el fragmento citado.",
+      "correccion": "Incluir en la cita literal el texto completo del artículo 74 o, al menos, las fracciones faltantes (VIII y IX) para que la cita respalde efectivamente la totalidad de la información presentada."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[ampliación] No agrega ningún ejemplo ni condición nueva con su afirmación y su cita literal del texto oficial."
+   ],
+   "visible": "  \n ¿Qué días de descanso obligatorio marca la ley en México? \n DÍAS DE \n DESCANSO \n OBLIGATORIO \n La Ley Federal del Trabajo lo responde así: son siete fechas cada año, más el 1 de octubre cada seis años y el día de la jornada electoral en elecciones ordinarias. \n 7 FECHAS \n CADA AÑO \n Cuatro son fechas fijas: el 1 de enero, el 1 de mayo, el 16 de septiembre y el 25 de diciembre. \n 1 de enero \n 1 de mayo \n 16 de septiembre \n 25 de diciembre \n Y tres caen en lunes: el primer lunes de febrero, el tercer lunes de marzo y el tercer lunes de noviembre, en conmemoración del 5 de febrero, el 21 de marzo y el 20 de noviembre. \n Primer lunes de febrero \n Tercer lunes de marzo \n Tercer lunes de noviembre \n Además, la ley incluye «el 1o. de octubre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Federal». \n El 1o. de octubre de cada seis años, cuando corresponda a la tra"
+  }
+ ]
+}
