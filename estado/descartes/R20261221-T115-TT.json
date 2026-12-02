@@ -1,22 +1,44 @@
 {
  "pieza": "R20261221-T115-TT",
- "fecha": "2026-12-02T12:12:21+00:00",
- "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 910 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 20: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial\"], \"visible\": \"  \\n ¿Te pueden pagar menos que a un compañero que hace el mismo trabajo? \\n ¿MISMO TRABAJO, \\n MENOS PAGO? \\n No, ",
+ "fecha": "2026-12-02T13:22:40+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"La pieza no menciona qué puede hacer el trabajador si detecta una desigualdad salarial (mecanismos de defensa o autoridades), aunque el texto legal no los detalle, es importante aclarar que la ley no establece el procedimiento para reclamar.\"]}, \"conclusiones\":",
  "historial": [
   {
    "etapa": "redaccion",
    "intento": 0,
-   "errores_esquema": [
-    "narración de 903 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 27: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
-   ],
-   "visible": "  \n ¿Te pueden pagar menos que a un compañero que hace el mismo trabajo? \n ¿MISMO TRABAJO, \n MENOS PAGO? \n No, la ley establece que no se puede si el trabajo es igual en puesto, jornada y condiciones de eficiencia. \n SALARIO \n IGUAL \n La Ley Federal del Trabajo dice textualmente: A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual. \n A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual \n Ojo: para que aplique esta protección obligatoria, deben coincidir estrictamente las tres cosas: puesto, jornada y eficiencia. \n PUESTO, JORNADA \n Y EFICIENCIA \n Asimismo, la disposición legal agrega que se promoverán acciones específicas para erradicar las prácticas retributivas desiguales y reducir la brecha salarial de género. \n BRECHA \n DE GÉNERO \n Por ejemp"
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "narración de 903 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 27: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
-   ]
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "No se explica que el cumplimiento de esta norma es una obligación patronal, ni se menciona que el incumplimiento constituye una contravención a la ley, aunque no se detallen sanciones."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual.",
+      "sostenida": "si",
+      "motivo": "Es una transcripción directa del artículo 86 de la LFT."
+     },
+     {
+      "conclusion": "La ley prohíbe que exista una diferencia salarial.",
+      "sostenida": "parcial",
+      "motivo": "El artículo 86 establece un mandato positivo ('debe corresponder salario igual'), no una prohibición explícita."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena 'Ejemplo práctico', afirmación A4",
+      "problema": "Se afirma que 'la ley prohíbe que exista una diferencia salarial', lo cual es una interpretación que excede el texto literal del artículo 86.",
+      "correccion": "Cambiar por: 'La ley establece que, ante igualdad de puesto, jornada y eficiencia, debe corresponder el mismo salario'."
+     },
+     {
+      "donde": "Escena 'Ejemplo práctico', afirmación A3",
+      "problema": "Se afirma que 'la ley te protege', lo cual es una generalización que no se desprende del texto oficial.",
+      "correccion": "Eliminar la frase 'la ley te protege' y centrarse en la obligación de igualdad salarial que establece el artículo."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
@@ -29,26 +51,26 @@
     },
     "conclusiones": [
      {
-      "conclusion": "A trabajo igual en puesto, jornada y condiciones de eficiencia corresponde salario igual.",
+      "conclusion": "A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia iguales, debe corresponder salario igual.",
       "sostenida": "si",
-      "motivo": "El artículo 86 de la Ley Federal del Trabajo establece explícitamente esta condición como una obligación."
+      "motivo": "El artículo 86 de la Ley Federal del Trabajo establece explícitamente estas condiciones para la igualdad salarial."
      },
      {
-      "conclusion": "Para reducir la brecha salarial de género se promoverán acciones para erradicar las prácticas retributivas desiguales.",
-      "sostenida": "si",
-      "motivo": "El texto oficial del artículo 86 incluye esta disposición como parte de las obligaciones del Estado."
+      "conclusion": "No importa el género o cualquier otro factor ajeno al desempeño laboral.",
+      "sostenida": "parcial",
+      "motivo": "El texto oficial menciona específicamente la brecha salarial de género, pero no enumera explícitamente 'otros factores ajenos al desempeño' como prohibidos, aunque se infiere de la naturaleza de la norma."
      },
      {
-      "conclusion": "Dos personas con labores idénticas, horario y rendimiento deben percibir la misma retribución económica.",
+      "conclusion": "Se deben promover acciones para erradicar prácticas retributivas desiguales para reducir la brecha salarial de género.",
       "sostenida": "si",
-      "motivo": "Es una interpretación válida y precisa de los conceptos de puesto, jornada y condiciones de eficiencia mencionados en la ley."
+      "motivo": "El artículo 86 vincula directamente la igualdad salarial con el cumplimiento de las obligaciones del Estado para reducir dicha brecha."
      }
     ],
     "objeciones": [
      {
-      "donde": "Estructura JSON (escenas)",
-      "problema": "Existe una inconsistencia técnica en el mapeo de los IDs de las afirmaciones dentro de las escenas. Por ejemplo, en la escena 'BRECHA DE GÉNERO', la afirmación A2 hace referencia a la igualdad de condiciones de trabajo en lugar de al tema de género. Asimismo, en la escena 'EJEMPLO PRÁCTICO', los IDs A3 y A4 no corresponden lógicamente con el contenido expuesto.",
-      "correccion": "Alinear correctamente los IDs de las afirmaciones con el contenido de cada escena para asegurar la coherencia lógica y la trazabilidad de la información."
+      "donde": "Escena 'titular' (segunda escena): 'No importa el género o cualquier otro factor ajeno al desempeño laboral.'",
+      "problema": "La pieza añade 'cualquier otro factor ajeno al desempeño laboral', lo cual no está contenido en el artículo 86 de la Ley Federal del Trabajo.",
+      "correccion": "Eliminar la mención a 'otros factores' y centrarse exclusivamente en lo que la ley señala: la igualdad de puesto, jornada, eficiencia y la erradicación de prácticas retributivas desiguales por brecha de género."
      }
     ]
    }
@@ -56,10 +78,44 @@
   {
    "etapa": "redaccion",
    "intento": 2,
-   "errores_esquema": [
-    "narración de 910 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 20: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
-   ],
-   "visible": "  \n ¿Te pueden pagar menos que a un compañero que hace el mismo trabajo? \n ¿MISMO TRABAJO, \n MENOS PAGO? \n No, no pueden pagarte menos si el trabajo es igual en puesto, jornada y eficiencia. La ley protege tu derecho a recibir una remuneración equitativa. \n SALARIO \n IGUAL \n La Ley Federal del Trabajo dice: a trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual. \n A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual \n Ojo: para que esta regla aplique, deben coincidir las tres cosas: el mismo puesto, la misma jornada y el mismo nivel de eficiencia en tus actividades. \n PUESTO, JORNADA \n Y EFICIENCIA \n Por ejemplo, si dos personas tienen el mismo cargo y horario, y entregan resultados con la misma calidad y rapidez, su sueldo debe ser idéntico por le"
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza no menciona qué puede hacer el trabajador si detecta una desigualdad salarial (mecanismos de defensa o autoridades), aunque el texto legal no los detalle, es importante aclarar que la ley no establece el procedimiento para reclamar."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual.",
+      "sostenida": "si",
+      "motivo": "Es una transcripción directa del artículo 86 de la LFT."
+     },
+     {
+      "conclusion": "Para exigir el mismo sueldo, deben coincidir tres elementos: puesto, jornada y eficiencia.",
+      "sostenida": "si",
+      "motivo": "El artículo 86 establece estas tres condiciones de forma acumulativa."
+     },
+     {
+      "conclusion": "El Estado debe promover acciones para erradicar las prácticas retributivas desiguales para reducir la brecha salarial de género.",
+      "sostenida": "si",
+      "motivo": "El artículo 86 incluye explícitamente esta obligación estatal."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena 'titular' (A4)",
+      "problema": "La afirmación 'no es válido recibir un sueldo menor' se presenta como una conclusión jurídica absoluta, pero el texto legal no establece explícitamente la invalidez o ilegalidad de la práctica, sino que impone una obligación de igualdad salarial.",
+      "correccion": "Ajustar la redacción para indicar que la ley establece el derecho a recibir el mismo salario bajo esas condiciones, en lugar de calificar la práctica como 'no válida' sin sustento procesal."
+     },
+     {
+      "donde": "Escena 'titular' (A3)",
+      "problema": "La afirmación 'no es válido que recibas un sueldo menor' es una interpretación que excede el texto legal, el cual se limita a establecer la regla de igualdad salarial.",
+      "correccion": "Cambiar a: 'La ley establece que debe corresponder salario igual si se cumplen esas condiciones'."
+     }
+    ]
+   }
   }
  ]
 }
