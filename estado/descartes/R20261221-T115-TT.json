@@ -1,0 +1,65 @@
+{
+ "pieza": "R20261221-T115-TT",
+ "fecha": "2026-12-02T12:12:21+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 910 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 20: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial\"], \"visible\": \"  \\n ¿Te pueden pagar menos que a un compañero que hace el mismo trabajo? \\n ¿MISMO TRABAJO, \\n MENOS PAGO? \\n No, ",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "narración de 903 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 27: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ],
+   "visible": "  \n ¿Te pueden pagar menos que a un compañero que hace el mismo trabajo? \n ¿MISMO TRABAJO, \n MENOS PAGO? \n No, la ley establece que no se puede si el trabajo es igual en puesto, jornada y condiciones de eficiencia. \n SALARIO \n IGUAL \n La Ley Federal del Trabajo dice textualmente: A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual. \n A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual \n Ojo: para que aplique esta protección obligatoria, deben coincidir estrictamente las tres cosas: puesto, jornada y eficiencia. \n PUESTO, JORNADA \n Y EFICIENCIA \n Asimismo, la disposición legal agrega que se promoverán acciones específicas para erradicar las prácticas retributivas desiguales y reducir la brecha salarial de género. \n BRECHA \n DE GÉNERO \n Por ejemp"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 903 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 27: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "A trabajo igual en puesto, jornada y condiciones de eficiencia corresponde salario igual.",
+      "sostenida": "si",
+      "motivo": "El artículo 86 de la Ley Federal del Trabajo establece explícitamente esta condición como una obligación."
+     },
+     {
+      "conclusion": "Para reducir la brecha salarial de género se promoverán acciones para erradicar las prácticas retributivas desiguales.",
+      "sostenida": "si",
+      "motivo": "El texto oficial del artículo 86 incluye esta disposición como parte de las obligaciones del Estado."
+     },
+     {
+      "conclusion": "Dos personas con labores idénticas, horario y rendimiento deben percibir la misma retribución económica.",
+      "sostenida": "si",
+      "motivo": "Es una interpretación válida y precisa de los conceptos de puesto, jornada y condiciones de eficiencia mencionados en la ley."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Estructura JSON (escenas)",
+      "problema": "Existe una inconsistencia técnica en el mapeo de los IDs de las afirmaciones dentro de las escenas. Por ejemplo, en la escena 'BRECHA DE GÉNERO', la afirmación A2 hace referencia a la igualdad de condiciones de trabajo en lugar de al tema de género. Asimismo, en la escena 'EJEMPLO PRÁCTICO', los IDs A3 y A4 no corresponden lógicamente con el contenido expuesto.",
+      "correccion": "Alinear correctamente los IDs de las afirmaciones con el contenido de cada escena para asegurar la coherencia lógica y la trazabilidad de la información."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "narración de 910 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 20: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ],
+   "visible": "  \n ¿Te pueden pagar menos que a un compañero que hace el mismo trabajo? \n ¿MISMO TRABAJO, \n MENOS PAGO? \n No, no pueden pagarte menos si el trabajo es igual en puesto, jornada y eficiencia. La ley protege tu derecho a recibir una remuneración equitativa. \n SALARIO \n IGUAL \n La Ley Federal del Trabajo dice: a trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual. \n A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual \n Ojo: para que esta regla aplique, deben coincidir las tres cosas: el mismo puesto, la misma jornada y el mismo nivel de eficiencia en tus actividades. \n PUESTO, JORNADA \n Y EFICIENCIA \n Por ejemplo, si dos personas tienen el mismo cargo y horario, y entregan resultados con la misma calidad y rapidez, su sueldo debe ser idéntico por le"
+  }
+ ]
+}
