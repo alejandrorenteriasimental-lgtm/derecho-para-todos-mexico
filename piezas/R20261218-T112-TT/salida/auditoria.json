@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "66.4 s"
+      "detalle": "62.8 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "66.4 s"
+      "detalle": "62.8 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "49 bloques"
+      "detalle": "50 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "a7688ea013be7be4"
+      "detalle": "884c95e13f9e63d7"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -82,10 +82,12 @@
     }
   ],
   "juridica": {
-    "decision": "APTO",
+    "decision": "APTO_CON_CRITERIO",
     "tipo_retencion": null,
-    "motivos": [],
-    "verificacion": "APTA",
+    "motivos": [
+      "A2: REQUIERE_CRITERIO"
+    ],
+    "verificacion": "APTA_CON_CRITERIO",
     "carril": "A",
     "reglas": [
       {
@@ -118,27 +120,27 @@
   "registro": {
     "id": "R20261218-T112-TT",
     "titulo": "¿Te deben pagar algo extra en tus vacaciones?",
-    "fecha": "2026-12-02T07:26:08+00:00",
-    "sha256": "a7688ea013be7be4bf39fd164cbe33637e317fc33cff4ad868257b363e186901",
-    "duracion_s": 66.4,
-    "estado": "APTO",
-    "huella_guion": "fc8a471e84fb226249236b049c9da71ef861ec6d1680255efa718bdb5fa4d7b6",
+    "fecha": "2026-12-02T11:59:42+00:00",
+    "sha256": "884c95e13f9e63d7900d3a92aa19341c08943eea0ac67d94676c702a7275dd68",
+    "duracion_s": 62.8,
+    "estado": "APTO_CON_CRITERIO",
+    "huella_guion": "a3e1efdca7c3e02fbac835a3822d81f81f1e112f966b719d873a32dce5ca80a0",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 25.6,
-      "musica": 3.2,
-      "render_video": 48.9,
-      "mezcla_audio": 2.9,
-      "auditoria_tecnica": 9.7
+      "narracion": 17.9,
+      "musica": 2.1,
+      "render_video": 39.2,
+      "mezcla_audio": 1.9,
+      "auditoria_tecnica": 5.9
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.5,
-      "computo_equivalente_runner_usd": 0.009,
+      "computo_minutos": 1.12,
+      "computo_equivalente_runner_usd": 0.0067,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1989,
-    "caracteres_narrados": 988
+    "frames": 1883,
+    "caracteres_narrados": 963
   }
 }
