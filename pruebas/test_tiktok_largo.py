@@ -347,3 +347,22 @@ def test_reproduce_el_guion_editado_sin_ia_y_con_los_mismos_controles(entorno, m
     tiktok_largo.ejecutar(hoy=date(2026, 12, 1), env={}, transporte=transporte, simulador=sin_ia)
     v = tiktok_largo.cargar()["R2-TT"]
     assert v["estado"] == "PENDIENTE" and v["intentos"] == 1 and "misma cita literal" in v["motivo"]
+
+
+# 2-12-2026: R20261207-T101-TT y R20261209-T103-TT (Reels con 4 afirmaciones) se descartaron por «No agrega ningún ejemplo»:
+# el modelo no veía las afirmaciones del Reel y solo escribía 2. Ahora se le muestran (con su cita literal) y se piden todas.
+def test_el_modelo_ve_las_afirmaciones_aprobadas_del_reel(tmp_path):
+    base = _base(); sim = simulador_con(redactar=_largo())
+    redactor.ampliar_tiktok(base, transporte, sim, env={}, archivo_uso=tmp_path / "u.jsonl")
+    pedido = sim.llamadas["redactor"][0]
+    assert "afirmaciones_aprobadas" in pedido and "TODAS las «afirmaciones_aprobadas»" in pedido
+    n_base = sum(len(e.get("afirmaciones") or []) for e in base["escenas"])
+    fuentes = {"F1": {"sigla": "CPEUM", "documento": "Constitución Política de los Estados Unidos Mexicanos", "articulo": "17",
+                      "texto_oficial": " ".join(f["texto_literal"] for f in base["fuentes"].values())}}
+    escenas = redactor.escenas_con_afirmaciones(base, fuentes)
+    assert sum(len(e.get("afirmaciones_aprobadas") or []) for e in escenas) == n_base
+    assert all(a["fuente"] == "F1" and a["cita_literal"] for e in escenas for a in e.get("afirmaciones_aprobadas") or [])
+    assert not any(e.get("tipo") == "cierre" or "afirmaciones" in e for e in escenas)
+    menos = copy.deepcopy(base)
+    err = redactor.controles_ampliacion(menos, base)
+    assert any("No agrega" in e and f"tiene {n_base} afirmaciones" in e for e in err)

@@ -979,6 +979,9 @@ Reglas de la ampliación:
      cita; su afirmación es "interpretacion" y lleva la cita literal de esa regla; o
   b) una EXCEPCIÓN o CONDICIÓN adicional que esté EXPRESAMENTE en los textos oficiales de arriba (escena «excepcion»), con su
      afirmación "hecho_normativo" y su cita literal copiada exacta (8 a 40 palabras).
+- Copia en «afirmaciones» TODAS las «afirmaciones_aprobadas» de las escenas del Reel (mismo texto, misma fuente y misma cita
+  literal; «escena» = el número que tenga esa escena en tu guion) y agrega la afirmación nueva: la versión larga debe tener más
+  afirmaciones ancladas que el Reel.
 - Usa solo los artículos de arriba (F1, F2…). No agregues sanciones, casos reales, jurisprudencia ni cambios en la ley.
 Devuelve JSON con la misma estructura del Reel:
 {{"titulo": "la pregunta", "ampliacion": {{"tipo": "ejemplo" | "excepcion", "resumen": "qué se agregó y con qué cita"}},
@@ -1032,8 +1035,37 @@ def controles_ampliacion(g, base):
             err.append(f'[ampliación] {fid} ({f.get("documento")}, artículo {f.get("articulo")}) no es un artículo del Reel aprobado; usa solo los ya cotejados.')
     n = lambda x: sum(len(e.get("afirmaciones") or []) for e in x.get("escenas", []))
     if n(g) <= n(base):        # lo agregado debe traer su propia afirmación anclada en el texto oficial (ejemplo o condición)
-        err.append("[ampliación] No agrega ningún ejemplo ni condición nueva con su afirmación y su cita literal del texto oficial.")
+        err.append(f"[ampliación] No agrega ningún ejemplo ni condición nueva con su afirmación y su cita literal del texto oficial "
+                   f"(el Reel aprobado tiene {n(base)} afirmaciones ancladas y esta versión {n(g)}: conserva TODAS las "
+                   f"«afirmaciones_aprobadas» de cada escena del Reel y agrega la del ejemplo o la condición).")
     return err
+
+
+def escenas_con_afirmaciones(base, fuentes):
+    """Escenas del Reel aprobado (sin el cierre) para el modelo, cada una con sus «afirmaciones_aprobadas» (2-12-2026).
+    Antes se le mostraban sin afirmaciones: el modelo solo escribía la de la cita y la nueva, y controles_ampliacion (más
+    afirmaciones que el Reel) la descartaba siempre que el Reel tenía 3 o más (R20261207-T101-TT y R20261209-T103-TT, 4 cada
+    uno: 5 de 6 intentos con «No agrega ningún ejemplo»). Cada afirmación lleva el F del texto de abajo y su cita literal del
+    Reel aprobado; construir_reel la vuelve a cotejar contra el texto oficial, así que el control no se relaja."""
+    fb = base.get("fuentes") or {}
+    def fid_de(f):
+        lit = (f or {}).get("texto_literal") or ""
+        clave = (_documento_sigla((f or {}).get("documento")), str((f or {}).get("articulo")).strip())
+        fid = next((k for k, x in fuentes.items() if (x["sigla"], x["articulo"]) == clave), None)
+        if lit and not (fid and verificador.contiene(fuentes[fid]["texto_oficial"], lit)):
+            fid = next((k for k, x in fuentes.items() if verificador.contiene(x["texto_oficial"], lit)), fid)
+        return fid, lit
+    out = []
+    for e in base.get("escenas", []):
+        if e.get("tipo") == "cierre": continue
+        e2 = {k: v for k, v in e.items() if k != "afirmaciones"}
+        afs = []
+        for a in e.get("afirmaciones") or []:
+            fid, lit = fid_de(fb.get(a.get("fuente")))
+            if fid and lit: afs.append({"fuente": fid, "tipo": a.get("tipo", "hecho_normativo"), "texto": a.get("texto", ""), "cita_literal": lit})
+        if afs: e2["afirmaciones_aprobadas"] = afs
+        out.append(e2)
+    return out
 
 
 def restituir_cita(borrador, base, fuentes):
@@ -1100,7 +1132,7 @@ def ampliar_tiktok(base, transporte=verificador.transporte_http, simulador=None,
         for x in [*(mapa_txt.get("reglas") or []), *(mapa_txt.get("elementos") or [])]:
             ref = x.get("ref") or {}
             if isinstance(x, dict) and (ref.get("documento"), str(ref.get("articulo"))) in etiq: x["fuente"] = etiq[(ref["documento"], str(ref["articulo"]))]
-        reel = [{k: v for k, v in e.items() if k != "afirmaciones"} for e in base.get("escenas", []) if e.get("tipo") != "cierre"]
+        reel = escenas_con_afirmaciones(base, fuentes)
         cierre = len(_cierre(fuentes)["texto"])
         sol = {"pieza_id": base["id"] + SUFIJO_TIKTOK, "tema_id": base.get("tema_id"), "titulo": base["titulo"], "formato": "reel",
                "carril": base.get("carril_inicial", "A")}
