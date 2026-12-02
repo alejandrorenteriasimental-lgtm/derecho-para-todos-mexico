@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "68.8 s"
+      "detalle": "70.8 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "68.8 s"
+      "detalle": "70.8 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -43,7 +43,7 @@
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.7 dBTP"
+      "detalle": "-1.5 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "50 bloques"
+      "detalle": "52 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "ba625fe1b59e6995"
+      "detalle": "2cf6b4dcce60a34a"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 10 oraciones"
+      "detalle": "desfase máximo 33 ms en 11 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -120,27 +120,27 @@
   "registro": {
     "id": "R20261209-T103-TT",
     "titulo": "¿Qué días son de descanso obligatorio en México?",
-    "fecha": "2026-12-02T05:15:09+00:00",
-    "sha256": "ba625fe1b59e6995145f438bced0e87f5d5097652e915f9f51b5527c607cabdc",
-    "duracion_s": 68.8,
+    "fecha": "2026-12-02T05:37:54+00:00",
+    "sha256": "2cf6b4dcce60a34a0a58e1c6fec95ce7b8b829cc0528250a01e5b342091a1c2f",
+    "duracion_s": 70.8,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "4be21cf711e11396f343d82f58b39f094f9bddc1409b99b97875e3f0a4c8c667",
+    "huella_guion": "34257522dbc47009b0e4426fc60eaca78c9bd55218643e3d2d6e8cebd44bda3d",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 21.2,
-      "musica": 3.0,
-      "render_video": 40.9,
-      "mezcla_audio": 2.4,
-      "auditoria_tecnica": 8.4
+      "narracion": 24.4,
+      "musica": 3.2,
+      "render_video": 53.6,
+      "mezcla_audio": 2.7,
+      "auditoria_tecnica": 9.5
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.26,
-      "computo_equivalente_runner_usd": 0.0076,
+      "computo_minutos": 1.56,
+      "computo_equivalente_runner_usd": 0.0093,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 2061,
-    "caracteres_narrados": 995
+    "frames": 2122,
+    "caracteres_narrados": 1007
   }
 }
