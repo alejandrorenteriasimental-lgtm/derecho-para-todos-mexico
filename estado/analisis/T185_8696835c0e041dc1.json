@@ -1,76 +1,67 @@
 {
  "tema_id": "T185",
  "pregunta": "¿Tu patrón puede negarse a reinstalarte?",
- "fecha": "2026-12-03T11:47:24+00:00",
- "objetado": false,
+ "fecha": "2026-12-03T12:26:37+00:00",
+ "objetado": true,
  "mapa": {
   "suficiente": true,
   "pregunta": "¿Tu patrón puede negarse a reinstalarte?",
-  "concepto_central": "exención de la obligación de reinstalar",
-  "respuesta_corta": "Depende: el patrón puede quedar eximido de reinstalarte si paga una indemnización y cumples supuestos como ser trabajador de confianza o tener menos de un año.",
+  "concepto_central": "reinstalación",
+  "respuesta_corta": "Depende: el patrón queda eximido de la obligación de reinstalar en casos específicos como antigüedad menor a un año, trabajadores de confianza, entre otros.",
   "reglas": [
    {
-    "conclusion": "El patrón no está obligado a reinstalar al trabajador si paga las indemnizaciones correspondientes en casos específicos de antigüedad, tipo de puesto o naturaleza de la labor.",
+    "conclusion": "El patrón queda eximido de la obligación de reinstalar cuando se trata de trabajadores con antigüedad menor a un año, contacto directo y permanente, de confianza, del hogar, eventuales o en plataformas digitales.",
     "fuente": "F1",
-    "cita_literal": "La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones que se determinan en el artículo 50",
+    "cita_literal": "La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones que se determinan en el artículo 50 en los casos siguientes: Párrafo reformado DOF 02-07-2019 I. Cuando se trate de trabajadores que tengan una antigüedad menor de un año; II. Si comprueba ante el Tribunal que el trabajador, por razón del trabajo que desempeña o por las características de sus labores, está en contacto directo y permanente con él y el Tribunal estima, tomando en consideración las circunstancias del caso, que no es posible el desarrollo normal de la relación de trabajo; Fracción reformada DOF 01-05-2019 III. En los casos de trabajadores de confianza; IV. En el trabajo del hogar; Fracción reformada DOF 01-05-2019, 02-07-2019, 24-12-2024 V. Cuando se trate de trabajadores",
     "condiciones": [
-     "Antigüedad menor de un año",
-     "Trabajadores de confianza",
-     "Trabajo del hogar",
-     "Trabajadores eventuales",
-     "Personas trabajadoras en plataformas digitales",
-     "Cuando por contacto directo y permanente el Tribunal estime que no es posible el desarrollo normal de la relación"
+     "antigüedad menor a un año",
+     "contacto directo y permanente cuando el Tribunal estime que no es posible el desarrollo normal",
+     "trabajadores de confianza",
+     "trabajo del hogar",
+     "trabajadores eventuales",
+     "personas trabajadoras en plataformas digitales"
     ],
     "excepciones": [
-     "Violación a derechos colectivos (libertad de asociación, autonomía sindical, huelga y contratación colectiva)"
-    ]
-   },
-   {
-    "conclusion": "Existen situaciones donde la reinstalación es forzosa para el patrón sin posibilidad de exención por pago.",
-    "fuente": "F1",
-    "cita_literal": "Únicamente procederá la reinstalación obligatoria en caso de violación a derechos colectivos, tales como la libertad de asociación, autonomía sindical, el derecho de huelga",
-    "condiciones": [
-     "Que se acredite la violación a derechos colectivos específicos"
+     "Únicamente procederá la reinstalación obligatoria en caso de violación a derechos colectivos, tales como la libertad de asociación, autonomía sindical, el derecho de huelga y de contratación colectiva."
     ],
-    "excepciones": []
+    "cita_literal_original": "La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones que se determinan en el artículo 50 en los casos siguientes: I. Cuando se trate de trabajadores que tengan una antigüedad menor de un año; II. Si comprueba ante el Tribunal que el trabajador, por razón del trabajo que desempeña o por las características de sus labores, está en contacto directo y permanente con él y el Tribunal estima, tomando en consideración las circunstancias del caso, que no es posible el desarrollo normal de la relación de trabajo; III. En los casos de trabajadores de confianza; IV. En el trabajo del hogar; V. Cuando se trate de trabajadores eventuales, y VI. Cuando se trate de personas trabajadoras en plataformas digitales."
    }
   ],
   "elementos": [
    {
     "elemento": "efecto",
     "estado": "cubierto",
-    "respuesta": "El patrón se libera de la obligación de reinstalar al trabajador mediante el pago de una indemnización.",
+    "respuesta": "El patrón queda eximido de la obligación de reinstalar mediante el pago de las indemnizaciones del artículo 50.",
     "fuente": "F1",
-    "cita_literal": "La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones"
-   },
-   {
-    "elemento": "vía",
-    "estado": "cubierto",
-    "respuesta": "El patrón puede realizar el depósito de la indemnización mediante un procedimiento paraprocesal.",
-    "fuente": "F1",
-    "cita_literal": "Para ejercer este derecho el patrón podrá acudir al Tribunal en la vía paraprocesal contemplada en el artículo 982 de esta Ley"
-   },
-   {
-    "elemento": "autoridad",
-    "estado": "cubierto",
-    "respuesta": "El Tribunal es el encargado de recibir el depósito, notificar al trabajador y resolver si el caso encuadra en las excepciones.",
-    "fuente": "F1",
-    "cita_literal": "el patrón aportará al Tribunal la información relacionada con el nombre y domicilio del trabajador, para que se le notifique dicho paraprocesal"
-   },
-   {
-    "elemento": "plazo",
-    "estado": "no_cubierto",
-    "motivo": "El texto oficial no establece un plazo de días específico para que el patrón inicie el procedimiento paraprocesal tras el despido."
+    "cita_literal": "La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones que se determinan en el artículo 50 en los casos siguientes",
+    "motivo": ""
    }
   ],
   "interpretaciones": [
    {
-    "afirmacion": "Si el patrón intenta evitar la reinstalación sin cumplir los requisitos legales, el pago realizado no impedirá que se le obligue a reinstalar.",
-    "condicion": "Si en el juicio se resuelve que el trabajador no se encuentra en ninguna de las hipótesis de excepción",
-    "base": "F1: «en caso de que en el juicio se resuelva que el trabajador no se encuentra en ninguna de las hipótesis de este artículo, el depósito de la indemnización no surtirá efecto alguno»"
+    "afirmacion": "El Tribunal debe estimar que no es posible el desarrollo normal de la relación de trabajo en los casos de contacto directo y permanente.",
+    "condicion": "Tomando en consideración las circunstancias del caso tras la comprobación del patrón.",
+    "base": "Artículo 49, fracción II, de la Ley Federal del Trabajo."
    }
   ],
-  "distinciones": [],
-  "limites": "Los textos no especifican los montos exactos de las indemnizaciones del artículo 50 ni los plazos de prescripción para que el trabajador demande."
+  "distinciones": [
+   {
+    "a": "renuncia",
+    "b": "despido",
+    "diferencia": "La renuncia es la separación decidida por la persona trabajadora, mientras que el despido es la separación decidida por el patrón."
+   },
+   {
+    "a": "mutuo consentimiento",
+    "b": "despido",
+    "diferencia": "El mutuo consentimiento es la terminación acordada por ambas partes, mientras que el despido es decidido por el patrón."
+   },
+   {
+    "a": "rescision trabajador",
+    "b": "renuncia",
+    "diferencia": "La rescisión por parte del trabajador es una terminación por causas imputables al patrón a iniciativa del trabajador, y la renuncia es una separación decidida por el trabajador."
+   }
+  ],
+  "limites": "Los textos no mencionan reglas aplicables a otras situaciones fuera de los supuestos específicos enumerados en el artículo 49.",
+  "fuentes_irrelevantes": []
  }
 }

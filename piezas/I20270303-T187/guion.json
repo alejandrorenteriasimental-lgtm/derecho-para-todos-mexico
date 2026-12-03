@@ -1,0 +1,137 @@
+{
+  "id": "I20270303-T187",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Acaparar productos básicos está permitido?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T187",
+  "pieza": {
+    "titular": "¿Acaparar productos básicos está permitido?",
+    "bajada": "No, el acaparamiento de artículos de consumo necesario para subir precios está prohibido y la ley lo castiga severamente.",
+    "cita": "la ley castigará severamente, y las autoridades perseguirán con eficacia, toda concentración o acaparamiento",
+    "etiqueta_cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 28",
+    "ojo": "Las autoridades persiguen esta práctica con eficacia.",
+    "fuente_visible": "Constitución Política de los Estados Unidos Mexicanos, art. 28"
+  },
+  "copy": "De acuerdo con la Constitución Política de los Estados Unidos Mexicanos, artículo 28, concentrar productos básicos en pocas manos no está permitido si se busca incrementar su costo.\n\nEl texto oficial establece que la ley castigará severamente, y las autoridades perseguirán con eficacia, toda concentración o acaparamiento en una o pocas manos de artículos de consumo necesario y que tenga por objeto obtener el alza de los precios.\n\nGuarda o comparte esta publicación para conocer más sobre las disposiciones legales vigentes.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Infografía que explica que el acaparamiento de productos básicos para subir precios está prohibido por la ley.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "28",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "la ley castigará severamente, y las autoridades perseguirán con eficacia, toda concentración o acaparamiento en una o pocas manos de artículos de consumo necesario y que tenga por objeto obtener el alza de los precios",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 28",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-03"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "El acaparamiento de artículos de consumo necesario para subir precios está prohibido y es castigado severamente.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Acaparar productos básicos para subir su precio está permitido?",
+    "concepto_central": "acaparamiento de artículos de consumo necesario",
+    "respuesta_corta": "No, el acaparamiento de artículos de consumo necesario para subir precios está prohibido y la ley lo castiga severamente.",
+    "reglas": [
+      {
+        "conclusion": "El acaparamiento de artículos de consumo necesario con el fin de subir los precios está prohibido y es castigado severamente por la ley.",
+        "fuente": "F1",
+        "cita_literal": "la ley castigará severamente, y las autoridades perseguirán con eficacia, toda concentración o acaparamiento en una o pocas manos de artículos de consumo necesario y que tenga por objeto obtener el alza de los precios",
+        "condiciones": [
+          "que se trate de artículos de consumo necesario",
+          "que la concentración o acaparamiento tenga por objeto obtener el alza de los precios"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "28"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "El acaparamiento de artículos de consumo necesario para subir precios es una conducta que la ley castiga severamente y que las autoridades persiguen con eficacia.",
+        "fuente": "F1",
+        "cita_literal": "la ley castigará severamente, y las autoridades perseguirán con eficacia, toda concentración o acaparamiento en una o pocas manos de artículos de consumo necesario y que tenga por objeto obtener el alza de los precios",
+        "motivo": ""
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "Los textos oficiales no especifican las sanciones concretas aplicables ni los procedimientos específicos para su persecución."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-03T12:32:03+00:00",
+    "solicitud": "2027-03-03_imagen_T187-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Acaparar productos básicos para subir su precio está permitido?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El acaparamiento de artículos de consumo necesario con el fin de subir los precios está prohibido y es castigado severamente por la ley.",
+              "sostenida": "si",
+              "motivo": "La conclusión es jurídicamente válida y se desprende directamente del artículo 28 constitucional, respetando tanto la materia (artículos de consumo necesario) como la condición de objeto (obtener el alza de los precios)."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  }
+}
