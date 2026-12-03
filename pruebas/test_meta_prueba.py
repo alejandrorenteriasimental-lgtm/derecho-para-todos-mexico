@@ -26,3 +26,20 @@ def test_falta_de_permiso_de_publicacion_se_senala():
 
 def test_token_invalido():
     assert not M.probar("t", http=lambda ruta, tok, **p: {"error": {"message": "Invalid OAuth"}})["ok"]
+
+
+def test_programadas_se_leen_en_todas_las_paginas():
+    """3-12-2026: la lectura se cortaba en 50 programadas (había 56); ahora sigue el cursor de paginación."""
+    base = falso(["pages_manage_posts", "instagram_content_publish"])
+    todas = [{"id": f"P{i}", "scheduled_publish_time": 1000 + i, "message": f"m{i}"} for i in range(56)]
+    def http(ruta, tok, **p):
+        if ruta.endswith("/scheduled_posts"):
+            ini = int(p.get("after") or 0); pag = todas[ini: ini + 50]
+            d = {"data": pag}
+            if ini + 50 < len(todas): d["paging"] = {"cursors": {"after": str(ini + 50)}, "next": "https://graph.facebook.com/siguiente"}
+            return d
+        return base(ruta, tok, **p)
+    r = M.probar("t", http=http)
+    import json
+    det = next(c["detalle"] for c in r["comprobaciones"] if "programadas" in c["prueba"])
+    assert len(json.loads(det)) == 56

@@ -41,8 +41,13 @@ def probar(tok, page_id=None, http=get):
     ok("lectura de la Página", "error" not in pag, json.dumps({k: pag.get(k) for k in ("name", "username", "followers_count")}, ensure_ascii=False))
     ig = pag.get("instagram_business_account") or {}
     ok("Instagram vinculado", ig.get("username") == IG_ESPERADO, json.dumps(ig, ensure_ascii=False))
-    prog = http(f"{pid}/scheduled_posts", tok, fields="id,message,scheduled_publish_time", limit=50)
-    lista = [{"id": p.get("id"), "hora": p.get("scheduled_publish_time"), "texto": (p.get("message") or "")[:50]} for p in prog.get("data", [])]
+    # Todas las páginas de resultados (3-12-2026: con 56 programadas la lista se cortaba en 50 y no aparecían las más próximas).
+    lista, despues = [], None
+    for _ in range(10):
+        prog = http(f"{pid}/scheduled_posts", tok, fields="id,message,scheduled_publish_time", limit=50, **({"after": despues} if despues else {}))
+        lista += [{"id": p.get("id"), "hora": p.get("scheduled_publish_time"), "texto": (p.get("message") or "")[:50]} for p in prog.get("data", [])]
+        despues = ((prog.get("paging") or {}).get("cursors") or {}).get("after") if (prog.get("paging") or {}).get("next") else None
+        if "error" in prog or not despues: break
     ok("publicaciones programadas en la Página (lectura)", "error" not in prog, json.dumps(lista, ensure_ascii=False))
     res["ok"] = all(c["resultado"] == "OK" for c in res["comprobaciones"])
     return res
