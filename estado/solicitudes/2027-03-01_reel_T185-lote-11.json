@@ -2,22 +2,22 @@
   "fecha": "2027-03-01",
   "formato": "reel",
   "tema_id": "T185",
-  "titulo": "¿Tu patrón puede negarse a reinstalarte?",
-  "gancho": "¿Tu patrón puede negarse a reinstalarte?",
-  "pregunta": "¿Tu patrón puede negarse a reinstalarte?",
-  "tipo_pregunta": "legalidad",
+  "titulo": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+  "gancho": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+  "pregunta": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+  "tipo_pregunta": "obligacion",
   "carril": "A",
-  "fuentes_sugeridas": "LFT art. 49",
+  "fuentes_sugeridas": "LFT art. 25 fr. VI y VII",
   "riesgo_exactitud": "",
   "lote": "lote-11",
-  "motivo_seleccion": "LFT art. 49 (texto oficial cotejado el 02-12-2026 con verificador.contiene, registro/textos/LFT_49.json; última reforma de la ley 2026-05-14): «La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones que se determinan en el artículo 50 en los casos siguientes» «Cuando se trate de trabajadores que tengan una antigüedad menor de un año» Respuesta: sí, solo en los casos de la lista literal del artículo (antigüedad menor de un año; contacto directo y permanente si el Tribunal estima que no es posible la relación; confianza; trabajo del hogar; eventuales; plataformas digitales) y pagando las indemnizaciones del art. 50. Excepción literal: en plataformas digitales la reinstalación es obligatoria si se violan derechos colectivos. No afirmar que el patrón puede negarse siempre.",
+  "motivo_seleccion": "LFT art. 25 fr. VI y VII (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/LFT_25.json; última reforma de la ley 2026-05-14): «El escrito en que consten las condiciones de trabajo deberá contener» «La forma y el monto del salario» «El día y el lugar de pago del salario» Respuesta: sí; el escrito de condiciones de trabajo debe contener la forma y el monto del salario (fr. VI) y el día y el lugar de pago (fr. VII). Alcance federal (LFT). No tocar beneficiarios (fr. X; LIC 56 del 20-02) ni periodo de prueba (LFT 39-A del 16 y 18-02). Sustituye a LFT 49/50 (dos descartes del tema: la auditoría exige los seis supuestos, la excepción de derechos colectivos y la impugnación, que no caben en una pieza corta).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270301-T185",
   "archivo": "2027-03-01_reel_T185-lote-11.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": false, \"faltantes\": [\"La excepción de reinstalación obligatoria en caso de violación a derechos colectivos (libertad de asociación, autonomía sindical, derecho de huelga y de contratación colectiva).\", \"Los supuestos de trabajadores eventuales y personas trabajadoras en plataformas",
   "ultima_categoria": "juridico",
   "huella_entrada": "812e00c8ddf67536",
@@ -28,7 +28,14 @@
       "motivo": "1.er descarte: narración de 697 a 733 caracteres (máx. 620), encabezado incoherente y «despido» sin sustento en el art. 49 → ángulo acotado con lista de 3 elementos y tope de 520 caracteres",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 697 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 77: recorta al menos 137 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\"
+    },
+    {
+      "fecha": "2026-12-03",
+      "por": "Claude (operación diaria 3-12)",
+      "motivo": "pregunta sustituida tras el 2.º descarte del tema (LFT art. 49: la auditoría pide todos los supuestos y condiciones, que no caben en la pieza): ahora LFT art. 25 fr. VI y VII, respuesta literal, alcance federal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": false, \"faltantes\": [\"La excepción de reinstalación obligatoria en caso de violación a derechos colectivos (libertad de asociación, autonomía sindical, derecho de huelga y de contratación colectiva).\", \"Los"
     }
   ],
-  "angulo": "LFT art. 49. Respuesta corta (empieza con «Sí, en ciertos casos»): «Sí, en ciertos casos, si te paga la indemnización que fija la ley.» Escena de cita: «La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones». Lista de exactamente 3 elementos cortos (≤ 28 caracteres): «Menos de un año» (fr. I), «Personal de confianza» (fr. III), «Trabajo del hogar» (fr. IV); y una frase: «hay otros casos en la ley». No decir «despido» (el art. 49 no lo menciona) ni «reinstalación obligatoria». No mencionar plataformas digitales ni derechos colectivos. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 520 caracteres (máximo absoluto 620): pregunta, respuesta, cita, lista, cierre de una frase."
+  "angulo": "LFT art. 25 fr. VI y VII. Respuesta corta (empieza con «Sí»): «Sí. El escrito de tus condiciones de trabajo debe decir la forma y el monto del salario, y el día y el lugar de pago.» Escena de cita: «El escrito en que consten las condiciones de trabajo deberá contener». Lista de exactamente 2 elementos (≤ 28 caracteres): «Forma y monto del salario» y «Día y lugar de pago». Una frase: el artículo pide también otros datos, como la jornada y el lugar de trabajo. No hablar de despido, de multas ni de lo que pasa si no hay contrato. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 520 caracteres (máximo absoluto 620)."
 }
