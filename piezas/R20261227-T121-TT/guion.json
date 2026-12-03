@@ -1,0 +1,261 @@
+{
+  "id": "R20261227-T121-TT",
+  "formato": "reel",
+  "titulo": "¿Una tienda en línea debe darte su domicilio y teléfono antes de comprar?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T121",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "76 Bis",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 76 Bis",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-03"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "76 Bis",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor para presentarle sus reclamaciones o solicitarle aclaraciones",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 76 Bis",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-03"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "76 Bis",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Las disposiciones del presente Capítulo aplican a las relaciones entre proveedores y consumidores en las transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 76 Bis",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-03"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "76 Bis",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor para presentarle sus reclamaciones o solicitarle aclaraciones",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 76 Bis",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-03"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Una tienda en línea debe darte su domicilio y teléfono antes de comprar?",
+      "titulo": [
+        "¿COMPRAS",
+        "EN LÍNEA?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, en las transacciones efectuadas por medios electrónicos, el proveedor tiene la obligación clara de proporcionar toda su información de contacto antes de realizar la compra.",
+      "titulo": [
+        "SÍ, ES SU",
+        "OBLIGACIÓN"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley establece textualmente lo siguiente: El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor para presentarle sus reclamaciones o solicitarle aclaraciones.",
+      "etiqueta": "Ley Federal de Protección al Consumidor, art. 76 Bis",
+      "afirmaciones_aprobadas": [
+        {
+          "fuente": "F1",
+          "tipo": "hecho_normativo",
+          "texto": "Esos datos son para que el consumidor pueda presentar reclamaciones o solicitar aclaraciones.",
+          "cita_literal": "El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor para presentarle sus reclamaciones o solicitarle aclaraciones"
+        }
+      ],
+      "cita": "El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El proveedor debe proporcionar su domicilio físico y números telefónicos antes de celebrar la transacción.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "La regla aplica específicamente a transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología disponible en el mercado actual.",
+      "encabezado": "Compras por medios electrónicos u ópticos",
+      "detalle": "O de cualquier otra tecnología",
+      "fuente_corta": "LFPC, art. 76 Bis",
+      "afirmaciones_aprobadas": [
+        {
+          "fuente": "F1",
+          "tipo": "hecho_normativo",
+          "texto": "La regla aplica a transacciones efectuadas a través de medios electrónicos, ópticos o de cualquier otra tecnología.",
+          "cita_literal": "Las disposiciones del presente Capítulo aplican a las relaciones entre proveedores y consumidores en las transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología"
+        }
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Esos datos son para que el consumidor pueda presentar reclamaciones o solicitar aclaraciones.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, al realizar una adquisición digital, la plataforma comercial debe exhibir obligatoriamente su ubicación física y números telefónicos previos a la confirmación de la operación para cualquier aclaración posterior.",
+      "titulo": [
+        "EJEMPLO",
+        "PRÁCTICO"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "La regla aplica a transacciones efectuadas a través de medios electrónicos, ópticos o de cualquier otra tecnología.",
+          "fuente": "F3"
+        },
+        {
+          "id": "A4",
+          "tipo": "interpretacion",
+          "texto": "Al adquirir un producto por medios digitales, la tienda exhibe su ubicación y números para facilitar cualquier aclaración.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Una tienda en línea debe darte su domicilio y teléfono antes de que compres?",
+    "conceptos_centrales": "transacciones efectuadas a través del uso de medios electrónicos",
+    "respuesta_corta": "Sí, el proveedor debe proporcionar su domicilio físico y números telefónicos antes de que realices la compra para atender reclamaciones o aclaraciones.",
+    "reglas": [
+      {
+        "conclusion": "En las compras por internet o medios tecnológicos, el vendedor tiene la obligación legal de mostrar su ubicación física y contacto telefónico previo al pago.",
+        "fuente": "F1",
+        "cita_literal": "El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor",
+        "condiciones": [
+          "Aplica a transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología",
+          "La información debe entregarse antes de celebrar la transacción"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "76 Bis"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El proveedor debe entregar su domicilio físico, números telefónicos y otros medios para presentar reclamaciones o solicitar aclaraciones.",
+        "fuente": "F1",
+        "cita_literal": "su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor para presentarle sus reclamaciones o solicitarle aclaraciones"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Esta obligación debe cumplirse obligatoriamente antes de que se concrete la operación de compra.",
+        "fuente": "F1",
+        "cita_literal": "El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "La tienda debe facilitar canales de contacto directo más allá del correo electrónico.",
+        "condicion": "Cuando el texto menciona 'demás medios', se entiende como una apertura a otras tecnologías de comunicación.",
+        "base": "F1, fracción III: 'y demás medios a los que pueda acudir el propio consumidor'"
+      }
+    ],
+    "distinciones": [],
+    "limites": "Los textos proporcionados no establecen las sanciones específicas por no mostrar estos datos, ni el procedimiento de denuncia ante la autoridad."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-03T17:37:25+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Una tienda en línea debe darte su domicilio y teléfono antes de que compres?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "Sí, cuando compras por internet u otro medio electrónico. El artículo 76 Bis, fracción III, de la Ley Federal de Protección al Consumidor dice: «El proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir el propio consumidor para presentarle sus reclamaciones o solicitarle aclaraciones».\n\nEsta regla es para las transacciones «efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología».\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "En las compras por internet o medios tecnológicos, el vendedor tiene la obligación legal de mostrar su ubicación física y contacto telefónico previo al pago.",
+              "sostenida": "si",
+              "motivo": "El artículo 76 Bis, fracción III, establece explícitamente esta obligación para el proveedor antes de celebrar la transacción."
+            },
+            {
+              "conclusion": "La tienda debe facilitar canales de contacto directo más allá del correo electrónico.",
+              "sostenida": "si",
+              "motivo": "La interpretación es válida al leer 'demás medios' en conjunto con la obligación de proporcionar domicilio físico y números telefónicos, lo cual implica una comunicación efectiva para reclamaciones."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20261227-T121",
+    "huella_guion_base": "8e1cce7b935cd9fc9ade21ed296a4b60f3fc902ffbeb09da35da7faa528ce858",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agregó un ejemplo práctico sobre la exhibición obligatoria de datos de contacto y ubicación en adquisiciones digitales."
+    },
+    "version_base": "6d3e35a862190be5",
+    "fecha_calendario": "2026-12-19"
+  }
+}
