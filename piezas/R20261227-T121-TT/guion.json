@@ -64,7 +64,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "Sí, en las transacciones efectuadas por medios electrónicos, el proveedor tiene la obligación clara de proporcionar toda su información de contacto antes de realizar la compra.",
+      "texto": "Sí. Cuando la compra se hace por medios electrónicos, el proveedor tiene que darte su domicilio físico y sus números telefónicos antes de celebrar la transacción.",
       "titulo": [
         "SÍ, ES SU",
         "OBLIGACIÓN"
@@ -97,7 +97,7 @@
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "La regla aplica específicamente a transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología disponible en el mercado actual.",
+      "texto": "La regla aplica a las transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología.",
       "encabezado": "Compras por medios electrónicos u ópticos",
       "detalle": "O de cualquier otra tecnología",
       "fuente_corta": "LFPC, art. 76 Bis",
@@ -111,31 +111,31 @@
       ],
       "afirmaciones": [
         {
-          "id": "A2",
+          "id": "A3",
           "tipo": "hecho_normativo",
-          "texto": "Esos datos son para que el consumidor pueda presentar reclamaciones o solicitar aclaraciones.",
-          "fuente": "F2"
+          "texto": "La regla aplica a transacciones efectuadas a través de medios electrónicos, ópticos o de cualquier otra tecnología.",
+          "fuente": "F3"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "Por ejemplo, al realizar una adquisición digital, la plataforma comercial debe exhibir obligatoriamente su ubicación física y números telefónicos previos a la confirmación de la operación para cualquier aclaración posterior.",
+      "texto": "Por ejemplo: si compras en una tienda en línea, antes de cerrar la compra la tienda debe darte su domicilio físico, sus números telefónicos y los demás medios para presentarle una reclamación o pedirle una aclaración.",
       "titulo": [
         "EJEMPLO",
         "PRÁCTICO"
       ],
       "afirmaciones": [
         {
-          "id": "A3",
+          "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "La regla aplica a transacciones efectuadas a través de medios electrónicos, ópticos o de cualquier otra tecnología.",
-          "fuente": "F3"
+          "texto": "Esos datos son para que el consumidor pueda presentar reclamaciones o solicitar aclaraciones.",
+          "fuente": "F2"
         },
         {
           "id": "A4",
           "tipo": "interpretacion",
-          "texto": "Al adquirir un producto por medios digitales, la tienda exhibe su ubicación y números para facilitar cualquier aclaración.",
+          "texto": "Al comprar en una tienda en línea, antes de cerrar la compra, la tienda debe darte su domicilio físico, sus números telefónicos y los demás medios para presentarle reclamaciones o pedirle aclaraciones.",
           "fuente": "F4"
         }
       ]
@@ -257,5 +257,12 @@
     },
     "version_base": "6d3e35a862190be5",
     "fecha_calendario": "2026-12-19"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-03",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la va6559d59f78f3387: la escena 2 generalizaba («toda su información de contacto»); la escena 4 agregaba «disponible en el mercado actual», que no está en el art. 76 Bis; el ejemplo (escena 5) no era un ejemplo, decía «exhibir» y «ubicación» en vez de «proporcionar» y «domicilio físico» y tenía «previos a»; y las afirmaciones A2 (reclamaciones, F2) y A3 (alcance, F3) estaban en la escena equivocada → escena 2 con lo que dice la fr. III; escena 4 con el texto del primer párrafo sin agregados; ejemplo en lenguaje llano con la misma regla de la fr. III (A2 + A4); A3 en la escena 4. Gancho, cita, rótulos y cierre sin cambios. LFPC 76 Bis cotejado en registro/textos."
+    }
+  ]
 }
