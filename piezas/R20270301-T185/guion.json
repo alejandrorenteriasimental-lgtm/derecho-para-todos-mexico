@@ -1,0 +1,260 @@
+{
+  "id": "R20270301-T185",
+  "formato": "reel",
+  "titulo": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T185",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "25",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario;",
+      "cita": "Ley Federal del Trabajo, artículo 25",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-03"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+      "titulo": [
+        "¿CUÁNTO TE PAGAN?",
+        "¿DICE TU CONTRATO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí. Debe indicar la forma, el monto, el día y el lugar de pago.",
+      "titulo": [
+        "FORMA Y MONTO",
+        "DEL SALARIO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley señala: \"El escrito en que consten las condiciones de trabajo deberá contener\"",
+      "etiqueta": "Ley Federal del Trabajo, artículo 25",
+      "cita": "El escrito en que consten las condiciones de trabajo deberá contener",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El escrito debe indicar forma, monto, día y lugar de pago.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Tu documento debe señalar estos puntos sobre tu pago:",
+      "items": [
+        "Forma y monto del salario",
+        "Día y lugar de pago"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Pide también jornada y lugar de trabajo.",
+      "encabezado": "Otros datos",
+      "detalle": "Jornada y lugar",
+      "fuente_corta": "Ley, art. 25",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Debe indicar forma, monto, día y lugar de pago.",
+      "titulo": [
+        "DÍA Y LUGAR",
+        "DE PAGO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+    "concepto_central": "escrito de condiciones de trabajo",
+    "respuesta_corta": "Sí, el escrito de condiciones de trabajo debe indicar la forma, el monto, el día y el lugar de pago del salario.",
+    "reglas": [
+      {
+        "conclusion": "El escrito que contiene las condiciones de trabajo debe señalar la forma, el monto, el día y el lugar de pago del salario.",
+        "fuente": "F1",
+        "cita_literal": "VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario;",
+        "condiciones": [],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "25"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El documento de condiciones laborales debe especificar cuánto y cómo se paga el salario.",
+        "fuente": "F1",
+        "cita_literal": "VI. La forma y el monto del salario; VII. El día y el lugar de pago del salario;",
+        "motivo": ""
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "no_aplica",
+        "respuesta": "La norma no establece requisitos o condiciones especiales para que esta obligación sea aplicable.",
+        "fuente": "F1",
+        "cita_literal": "El escrito en que consten las condiciones de trabajo deberá contener:",
+        "motivo": "La ley señala la obligación de forma general para el escrito de condiciones de trabajo sin imponer condiciones adicionales."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no establece sanciones ni consecuencias específicas por omitir estos datos en el documento."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-03T13:06:22+00:00",
+    "solicitud": "2027-03-01_reel_T185-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 9,
+        "auditor": 3
+      },
+      "llamadas_ia_total": 12,
+      "intentos_analisis": 3,
+      "intentos_redaccion": 4,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?\n\nSí, el escrito de condiciones de trabajo debe indicar la forma, el monto, el día y el lugar de pago del salario.\n\nFuente: Ley Federal del Trabajo, artículo 25.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": [
+          "[sustento] La cita de la conclusión «El escrito de condiciones de trabajo debe especificar la for» no está en Ley Federal del Trabajo, art. 25."
+        ]
+      },
+      {
+        "etapa": "analisis",
+        "intento": 1,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El escrito de condiciones de trabajo debe contener la forma y el monto del salario, así como el día y el lugar de pago.",
+              "sostenida": "si",
+              "motivo": "La conclusión se deriva directamente de las fracciones VI y VII del artículo 25 de la Ley Federal del Trabajo."
+            },
+            {
+              "conclusion": "La renuncia es la separación decidida por la persona trabajadora, mientras que el despido es la separación decidida por el patrón.",
+              "sostenida": "no",
+              "motivo": "El texto oficial proporcionado (artículo 25 de la LFT) no contiene información, definiciones ni distinciones sobre la renuncia o el despido."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "razonamiento.distinciones",
+              "problema": "Se introdujo información jurídica externa (conceptos de renuncia y despido) que no está contenida en el texto oficial suministrado, violando la regla de usar solo los textos entregados.",
+              "correccion": "Eliminar la sección de distinciones, ya que el artículo 25 no aborda la terminación de la relación laboral, sino los elementos que debe contener el escrito de condiciones de trabajo."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 631 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 11: recorta al menos 71 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+          "[coherencia] Escena 5: el encabezado visible «Otros datos del documento» no corresponde a lo que se narra («El artículo pide también otros datos, como la jornada y el lugar de tr»)."
+        ],
+        "visible": "  \n ¿Tu contrato de trabajo debe decir cuánto y cómo te pagan? \n ¿CUÁNTO Y CÓMO \n TE PAGAN? \n EN TU CONTRATO \n Sí. El escrito de tus condiciones de trabajo debe decir la forma y el monto del salario, y el día y el lugar de pago. \n CONDICIONES \n DE TRABAJO \n De acuerdo con la ley, El escrito en que consten las condiciones de trabajo deberá contener datos esenciales. \n El escrito en que consten las condiciones de trabajo deberá contener \n Los puntos indispensables que debe incluir el documento son los siguientes: \n Forma y monto del salario \n Día y lugar de pago \n El artículo pide también otros datos, como la jornada y el lugar de trabajo. \n Otros datos del documento \n Jornada y lugar de traba"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "errores_esquema": [
+          "escena 0: línea de título demasiado larga para pantalla («¿LO DICE TU CONTRATO?», 21 caracteres; máximo 20): pártela en otra línea o acórtala",
+          "narración de 655 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 35: recorta al menos 95 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Sabes si tu contrato de trabajo debe decir cuánto y cómo te pagan? \n ¿CUÁNTO TE PAGAN? \n ¿LO DICE TU CONTRATO? \n Sí. El escrito de tus condiciones de trabajo debe decir la forma y el monto del salario, y el día y el lugar de pago. \n FORMA Y MONTO \n DEL SALARIO \n La ley indica claramente: \"El escrito en que consten las condiciones de trabajo deberá contener\" estos datos esenciales. \n El escrito en que consten las condiciones de trabajo deberá contener \n Tu documento laboral debe señalar obligatoriamente estos dos puntos fundamentales sobre tu pago: \n Forma y monto del salario \n Día y lugar de pago \n El artículo pide también otros datos, como la jornada y el lugar de trabajo. \n Otros dato"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 2,
+        "errores": [
+          "escena 0: línea de título demasiado larga para pantalla («¿LO DICE TU CONTRATO?», 21 caracteres; máximo 20): pártela en otra línea o acórtala",
+          "narración de 655 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 35: recorta al menos 95 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 2,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El escrito de condiciones de trabajo debe contener la forma, el monto, el día y el lugar de pago del salario.",
+              "sostenida": "si",
+              "motivo": "El artículo 25 de la Ley Federal del Trabajo establece de manera obligatoria que el escrito debe contener estos elementos en sus fracciones VI y VII."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

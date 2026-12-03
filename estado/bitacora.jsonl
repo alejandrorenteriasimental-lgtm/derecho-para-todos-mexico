@@ -3105,3 +3105,20 @@
 {"ts": "2026-12-03T12:45:31+00:00", "evento": "tiktok_largo", "pieza": "R20261225-T119-TT", "resultado": "revision_humana", "version": "1375121ee8c64ec2", "duracion_s": 63.1}
 {"ts": "2026-12-03T12:49:20+00:00", "pieza": "I20270302-T186", "evento": "transicion", "a": "PENDIENTE", "motivo": "edición editorial (Claude, revisión delegada 03-12): titular, bajada y respuesta corta generalizaban la regla de LAmp 15 sin su condición (posible desaparición forzada en el amparo) y la publicación tenía relleno → titular y bajada con la condición, OJO en lenguaje llano, publicación con las frases literales; a re-producción"}
 {"ts": "2026-12-03T12:49:20+00:00", "pieza": "I20270303-T187", "evento": "transicion", "a": "PENDIENTE", "motivo": "edición editorial (Claude, revisión delegada 03-12): el OJO presentaba el mandato del art. 28 («perseguirán con eficacia») como hecho y la publicación tenía relleno → OJO como mandato constitucional, publicación sin relleno con la cita completa; a re-producción"}
+{"ts": "2026-12-03T12:57:55+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-12-03T13:06:22+00:00", "evento": "redactada", "pieza": "R20270301-T185", "solicitud": "2027-03-01_reel_T185-lote-11.json"}
+{"ts": "2026-12-03T13:07:36+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-02_reel_T186-lote-11.json", "categoria": "tecnico", "transitoria": true, "motivo": "modelo no disponible: gemini-3.1-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"}
+{"ts": "2026-12-03T13:08:13+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-01_imagen_T185-lote-11.json", "categoria": "tecnico", "transitoria": true, "motivo": "modelo no disponible: gemini-3.1-flash-lite: falló repetidamente en este ciclo (no se vuelve a llamar)"}
+{"ts": "2026-12-03T13:08:13+00:00", "pieza": "R20270301-T185", "evento": "encolado"}
+{"ts": "2026-12-03T13:09:26+00:00", "pieza": "R20270301-T185", "evento": "transicion", "a": "PRODUCIDO", "motivo": "32.2"}
+{"ts": "2026-12-03T13:09:30+00:00", "pieza": "R20270301-T185", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-03T13:09:30+00:00", "evento": "revision_preparada", "pieza": "R20270301-T185", "version": "e40eb479da7a7091", "canal": "chat"}
+{"ts": "2026-12-03T13:09:42+00:00", "pieza": "I20270302-T186", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-03T13:09:46+00:00", "pieza": "I20270302-T186", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-03T13:09:46+00:00", "evento": "revision_preparada", "pieza": "I20270302-T186", "version": "3f78a74b9f3ab9d3", "canal": "chat"}
+{"ts": "2026-12-03T13:10:20+00:00", "pieza": "I20270303-T187", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-03T13:10:23+00:00", "pieza": "I20270303-T187", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-03T13:10:23+00:00", "evento": "revision_preparada", "pieza": "I20270303-T187", "version": "693a913ab4caeb41", "canal": "chat"}
+{"ts": "2026-12-03T13:10:23+00:00", "evento": "fin_ciclo", "redactadas": 1, "descartadas": 0, "producidas": 3, "retenidas": 0, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 3}
+{"ts": "2026-12-03T13:14:03+00:00", "evento": "tiktok_largo", "pieza": "R20261226-T120-TT", "resultado": "revision_humana", "version": "9cdd39eff9766676", "duracion_s": 65.6}
+{"ts": "2026-12-03T13:18:14+00:00", "evento": "tiktok_largo", "pieza": "R20261225-T119-TT", "resultado": "revision_humana", "version": "8e6917e0b41fb6a9", "duracion_s": 62.6}
