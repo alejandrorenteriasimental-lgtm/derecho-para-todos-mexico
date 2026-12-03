@@ -1,38 +1,40 @@
 {
  "tema_id": "T186",
  "pregunta": "¿Un menor de edad puede pedir un amparo sin sus padres?",
- "fecha": "2026-12-03T17:30:49+00:00",
+ "fecha": "2026-12-03T19:52:45+00:00",
  "objetado": false,
  "mapa": {
   "suficiente": true,
   "pregunta": "¿Un menor de edad puede pedir un amparo sin sus padres?",
-  "concepto_central": "amparo por persona menor de edad sin representante",
-  "respuesta_corta": "Sí, cuando su representante esté ausente, se ignore quién sea, esté impedido o se niegue a promoverlo.",
+  "concepto_central": "pedir amparo sin la intervención de representante",
+  "respuesta_corta": "Sí, un menor de edad puede pedir amparo sin sus padres cuando estos se hallen ausentes, se ignore quién sean, estén impedidos o se nieguen a promoverlo.",
   "reglas": [
    {
-    "conclusion": "La persona menor de edad puede pedir amparo por sí misma o a través de otra persona sin su representante si este se halla ausente, se ignora quién sea, está impedido o se niega a promoverlo.",
+    "conclusion": "La persona menor de edad podrá pedir amparo sin la intervención de su representante cuando este ausente, se ignore quién sea, esté impedido o se niegue a promoverlo.",
     "fuente": "F1",
-    "cita_literal": "La persona menor de edad, persona con discapacidad o mayor sujeta a interdicción podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante",
+    "cita_literal": "podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante cuando ésta se halle ausente, se ignore quién sea, esté impedida o se negare a promoverlo.",
     "condiciones": [
-     "cuando su legítimo o legítima representante se halle ausente, se ignore quién sea, esté impedida o se negare a promoverlo"
+     "que el representante se halle ausente, se ignore quién sea, esté impedido o se niegue a promoverlo"
     ],
     "excepciones": []
    },
    {
-    "conclusion": "El órgano jurisdiccional debe nombrar un representante especial para que intervenga en el juicio, prefiriendo a un familiar cercano.",
+    "conclusion": "El órgano jurisdiccional nombrará un representante especial, prefiriendo a un familiar cercano, salvo que haya conflicto de intereses o motivos que justifiquen la designación de una persona diversa.",
     "fuente": "F1",
-    "cita_literal": "El órgano jurisdiccional, sin perjuicio de dictar las providencias que sean urgentes, le nombrará un o una representante especial para que intervenga en el juicio, debiendo preferir a una persona familiar cercana",
-    "condiciones": [],
+    "cita_literal": "le nombrará un o una representante especial para que intervenga en el juicio, debiendo preferir a una persona familiar cercana, salvo cuando haya conflicto de intereses o motivo que justifiquen la designación de persona diversa.",
+    "condiciones": [
+     "el nombramiento de representante especial por el órgano jurisdiccional"
+    ],
     "excepciones": [
      "salvo cuando haya conflicto de intereses o motivo que justifiquen la designación de persona diversa"
     ]
    },
    {
-    "conclusion": "Si la persona menor de edad tiene catorce años o más, puede designar directamente a su representante en el escrito de demanda.",
+    "conclusion": "Si la persona menor de edad tiene catorce años o más, puede designar representante en el escrito de demanda.",
     "fuente": "F1",
     "cita_literal": "Si la persona menor de edad hubiere cumplido catorce años, podrá hacer la designación de representante en el escrito de demanda.",
     "condiciones": [
-     "si la persona menor de edad hubiere cumplido catorce años"
+     "haber cumplido catorce años"
     ],
     "excepciones": []
    }
@@ -41,14 +43,14 @@
    {
     "elemento": "efecto",
     "estado": "cubierto",
-    "respuesta": "El órgano jurisdiccional le nombrará un representante especial para que intervenga en el juicio.",
+    "respuesta": "La solicitud de amparo es válida y el órgano jurisdiccional debe nombrar un representante especial para que intervenga en el juicio.",
     "fuente": "F1",
-    "cita_literal": "El órgano jurisdiccional, sin perjuicio de dictar las providencias que sean urgentes, le nombrará un o una representante especial para que intervenga en el juicio"
+    "cita_literal": "le nombrará un o una representante especial para que intervenga en el juicio"
    }
   ],
   "interpretaciones": [],
   "distinciones": [],
-  "limites": "El texto oficial solo regula el amparo sin representante cuando este se halla ausente, se ignora quién sea, está impedido o se niega a promoverlo.",
+  "limites": "El texto se limita a los supuestos en que el representante legítimo está ausente, se ignora quién sea, está impedido o se niega a promover, sin detallar otros trámites judiciales.",
   "fuentes_irrelevantes": []
  }
 }

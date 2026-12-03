@@ -1,51 +1,50 @@
 {
  "solicitud": "2027-03-01_imagen_T185-lote-11.json",
- "fecha": "2026-12-03T12:27:59+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Depende de si el contrato es por tiempo determinado, indeterminado o para plataformas digi».\", \"[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («La cantidad a pagar está condicionada a si la relación labor",
+ "fecha": "2026-12-03T19:55:04+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Aplica al documento escrito en que consten las condiciones de trabajo.»), pero la pieza no lo dice: agrégalo al texto visible.\"], \"visible\": \"  \\n   \\n Sí. Debe indicar el lugar o los lugares donde deba prestarse el trabajo.",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
-   "errores": [
-    "[cobertura] El elemento «condiciones» («La forma de cálculo depende de si la relación es por tiempo ») no trae una cita literal que esté en el texto oficial de su fuente."
-   ]
-  },
-  {
-   "etapa": "analisis",
-   "intento": 1,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[sustento] «Conforme a la Ley Federal del Trabajo, artículo 50, el monto que te deben pagar » habla de reinstalación, pero ninguno de los artículos que cita la pieza lo establece."
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Aplica al documento escrito en que consten las condiciones de trabajo.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Depende de si el contrato es por tiempo determinado, indeterminado o plataformas, sumando tres meses de salario y salarios vencidos. \n Si la relación de trabajo fuere por tiempo indeterminado, la indemnización consistirá en veinte días de salario \n Varía según tu tipo de relación laboral."
+   "visible": "  \n   \n Sí. Debe indicar el lugar o los lugares donde deba prestarse el trabajo. \n El lugar o los lugares donde deba prestarse el trabajo \n El servicio se determina con precisión."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Aplica al documento escrito en que consten las condiciones de trabajo.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Aplica al documento escrito en que consten las condiciones de trabajo.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Depende de si el contrato es por tiempo determinado, indeterminado o para plataformas digitales, sumando tres meses y salarios vencidos. \n Además de las indemnizaciones a que se refieren las fracciones anteriores, en el importe de tres meses de salario \n Consulta el artículo 50 de la ley."
+   "visible": "  \n   \n Sí. Debe indicar el lugar o los lugares donde deba prestarse el trabajo. \n El lugar o los lugares donde deba prestarse el trabajo \n El servicio se determina con precisión."
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 2,
    "errores": [
-    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Aplica al documento escrito en que consten las condiciones de trabajo.»), pero la pieza no lo dice: agrégalo al texto visible."
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Depende de si el contrato es por tiempo determinado, indeterminado o para plataformas digi».",
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («La cantidad a pagar está condicionada a si la relación laboral es por tiempo determinado, indeterminado o si se trata de plataformas digitales.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Aplica al documento escrito en que consten las condiciones de trabajo.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Depende del tipo de contrato, sumando tres meses y salarios. \n Además de las indemnizaciones a que se refieren las fracciones anteriores, en el importe de tres meses de salario \n Consulta el artículo 50 de la ley."
+   "visible": "  \n   \n Sí. Debe indicar el lugar o los lugares donde deba prestarse el trabajo. \n El lugar o los lugares donde deba prestarse el trabajo \n El servicio se determina con precisión."
   }
  ]
 }
