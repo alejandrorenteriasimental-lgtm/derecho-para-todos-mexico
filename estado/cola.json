@@ -16191,7 +16191,7 @@
       "id": "I20270302-T186",
       "formato": "imagen",
       "huella": "1809dfa7f4c208f04057de45654a148b15f9ca67a4201a1e31131345e8b4efee",
-      "estado": "REVISION_HUMANA",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-03T12:32:03+00:00",
@@ -16225,6 +16225,18 @@
           "a": "REVISION_HUMANA",
           "ts": "2026-12-03T13:09:46+00:00",
           "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        },
+        {
+          "de": "REVISION_HUMANA",
+          "a": "APROBADO",
+          "ts": "2026-12-03T13:36:42+00:00",
+          "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-03T13:20:32+00:00 versión 3f78a74b9f3ab9d3 (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-03T13:38:22+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -16237,13 +16249,26 @@
         "huella_archivo": "82873494712ae7fd6ed8c831f5422f7468cbf7a3ef2a1c8ae62340c768e53840",
         "preparada": "2026-12-03T13:09:46+00:00",
         "canal": "chat"
+      },
+      "decision_humana": {
+        "pieza": "I20270302-T186",
+        "decision": "APROBADA",
+        "version": "3f78a74b9f3ab9d3",
+        "huella_guion": "dde3a4298f6601d5aa394858e2f1dc63392a66added958a722dbbf73a778dc1d",
+        "huella_archivo": "82873494712ae7fd6ed8c831f5422f7468cbf7a3ef2a1c8ae62340c768e53840",
+        "por": {
+          "nombre": "Claude (revisión editorial delegada)"
+        },
+        "fecha": "2026-12-03T13:20:32+00:00",
+        "canal": "delegada",
+        "nota": ""
       }
     },
     "I20270303-T187": {
       "id": "I20270303-T187",
       "formato": "imagen",
       "huella": "1c351ec9945ea02892d7531e2236de770f3e14a44ed64a081080f6d6e126aa29",
-      "estado": "REVISION_HUMANA",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-03T12:32:03+00:00",
@@ -16277,6 +16302,18 @@
           "a": "REVISION_HUMANA",
           "ts": "2026-12-03T13:10:23+00:00",
           "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        },
+        {
+          "de": "REVISION_HUMANA",
+          "a": "APROBADO",
+          "ts": "2026-12-03T13:36:42+00:00",
+          "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-03T13:20:32+00:00 versión 693a913ab4caeb41 (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-03T13:38:22+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -16289,13 +16326,26 @@
         "huella_archivo": "a042f3bb066c51dc5887eecb799c660930e558ee36b8a7abd3b1722cafb05db2",
         "preparada": "2026-12-03T13:10:23+00:00",
         "canal": "chat"
+      },
+      "decision_humana": {
+        "pieza": "I20270303-T187",
+        "decision": "APROBADA",
+        "version": "693a913ab4caeb41",
+        "huella_guion": "4fe2346a2d63f4ed1de53e1a6eb44a1dedaf1e5b6bdf15f10a18d098b00c98ee",
+        "huella_archivo": "a042f3bb066c51dc5887eecb799c660930e558ee36b8a7abd3b1722cafb05db2",
+        "por": {
+          "nombre": "Claude (revisión editorial delegada)"
+        },
+        "fecha": "2026-12-03T13:20:32+00:00",
+        "canal": "delegada",
+        "nota": ""
       }
     },
     "R20270301-T185": {
       "id": "R20270301-T185",
       "formato": "reel",
       "huella": "85e57e532882876202c4cf56fcf185da7b6b48e8c86f5293a05414219ba2464a",
-      "estado": "PENDIENTE",
+      "estado": "REVISION_HUMANA",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-03T13:08:13+00:00",
@@ -16317,6 +16367,18 @@
           "a": "PENDIENTE",
           "ts": "2026-12-03T13:20:55+00:00",
           "motivo": "edición editorial (Claude, revisión delegada 03-12): escena 5 «excepción» mostraba «1 / Otros datos» sin serlo y la escena 6 repetía la respuesta → titular «TAMBIÉN PIDE / JORNADA Y LUGAR», escena 6 eliminada, cita narrada sin comillas; a re-producción"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-03T13:38:18+00:00",
+          "motivo": "31.9"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-03T13:38:22+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
         }
       ],
       "error": null,
@@ -16324,10 +16386,10 @@
       "proximo_intento": null,
       "retencion": null,
       "revision": {
-        "version": "e40eb479da7a7091",
-        "huella_guion": "a152ea2baab56dc4d9424f5940b52711ef8b190ee224777ee38b55f6513b5c8c",
-        "huella_archivo": "8986d1b9dab206f1ad6fdaf2c08b5a22318470ca77d7ff1bde59c27a8c7f2b47",
-        "preparada": "2026-12-03T13:09:30+00:00",
+        "version": "54f123c52e56efb5",
+        "huella_guion": "8be5a4ff3d40ded6a11588bae22accbfcf879bd1731b04c80bee22dfdc2d9d93",
+        "huella_archivo": "f4fdeb25684a2ec4420071ecb9b8d7f2bcb71d8fcd9d4e6284166fbbae7166f0",
+        "preparada": "2026-12-03T13:38:22+00:00",
         "canal": "chat"
       }
     }

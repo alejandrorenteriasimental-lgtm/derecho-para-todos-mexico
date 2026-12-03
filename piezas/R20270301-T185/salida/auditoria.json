@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "32.2 s"
+      "detalle": "31.9 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "32.2 s"
+      "detalle": "31.9 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -43,7 +43,7 @@
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.7 dBTP"
+      "detalle": "-1.8 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "8986d1b9dab206f1"
+      "detalle": "f4fdeb25684a2ec4"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 7 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270301-T185",
     "titulo": "¿Tu contrato de trabajo debe decir cuánto y cómo te pagan?",
-    "fecha": "2026-12-03T13:09:26+00:00",
-    "sha256": "8986d1b9dab206f1ad6fdaf2c08b5a22318470ca77d7ff1bde59c27a8c7f2b47",
-    "duracion_s": 32.2,
+    "fecha": "2026-12-03T13:38:18+00:00",
+    "sha256": "f4fdeb25684a2ec4420071ecb9b8d7f2bcb71d8fcd9d4e6284166fbbae7166f0",
+    "duracion_s": 31.9,
     "estado": "APTO",
-    "huella_guion": "85e57e532882876202c4cf56fcf185da7b6b48e8c86f5293a05414219ba2464a",
+    "huella_guion": "344146cc0f2324615a28f9d52a1779d86c7a03ba833baf9532511438036d718b",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 9.9,
-      "musica": 1.4,
-      "render_video": 19.6,
-      "mezcla_audio": 1.2,
-      "auditoria_tecnica": 4.0
+      "narracion": 12.7,
+      "musica": 1.5,
+      "render_video": 23.6,
+      "mezcla_audio": 1.4,
+      "auditoria_tecnica": 4.7
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.6,
-      "computo_equivalente_runner_usd": 0.0036,
+      "computo_minutos": 0.73,
+      "computo_equivalente_runner_usd": 0.0044,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 964,
-    "caracteres_narrados": 430
+    "frames": 955,
+    "caracteres_narrados": 436
   }
 }
