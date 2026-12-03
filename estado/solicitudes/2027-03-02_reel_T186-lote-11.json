@@ -2,22 +2,22 @@
   "fecha": "2027-03-02",
   "formato": "reel",
   "tema_id": "T186",
-  "titulo": "¿Alguien más puede pedir un amparo por ti si estás desaparecido?",
-  "gancho": "¿Alguien más puede pedir un amparo por ti si estás desaparecido?",
-  "pregunta": "¿Alguien más puede pedir un amparo por ti si estás desaparecido?",
+  "titulo": "¿Un menor de edad puede pedir un amparo sin sus padres?",
+  "gancho": "¿Un menor de edad puede pedir un amparo sin sus padres?",
+  "pregunta": "¿Un menor de edad puede pedir un amparo sin sus padres?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
-  "fuentes_sugeridas": "LAmp art. 15",
+  "fuentes_sugeridas": "LAmp art. 8",
   "riesgo_exactitud": "",
   "lote": "lote-11",
-  "motivo_seleccion": "LAmp art. 15 (texto oficial cotejado el 02-12-2026 con verificador.contiene, registro/textos/LAmp_15.json; última reforma de la ley 2025-10-16): «y la persona agraviada se encuentre imposibilitada para promover el amparo, podrá hacerlo cualquiera otra persona en su nombre, aunque sea menor de edad» «el juez o jueza tendrá un término no mayor de veinticuatro horas para darle trámite al amparo» Respuesta: sí; cuando se trate de los actos que enumera el artículo (entre ellos desaparición forzada, incomunicación, peligro de privación de la vida) y la persona agraviada esté imposibilitada, cualquier otra persona puede promoverlo en su nombre, aunque sea menor de edad. En posible desaparición forzada el juez tiene no más de 24 horas para darle trámite.",
+  "motivo_seleccion": "LAmp art. 8 (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/LAmp_8.json; última reforma de la ley 2025-10-16): «La persona menor de edad, persona con discapacidad o mayor sujeta a interdicción podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante cuando ésta se halle ausente, se ignore quién sea, esté impedida o se negare a promoverlo» «Si la persona menor de edad hubiere cumplido catorce años, podrá hacer la designación de representante en el escrito de demanda» Respuesta: sí, puede pedirlo por sí o por cualquier persona en su nombre sin la intervención de su representante, cuando éste se halle ausente, se ignore quién sea, esté impedido o se niegue a promoverlo; el órgano jurisdiccional le nombra un representante especial (de preferencia un familiar cercano); desde los 14 años puede designarlo en la demanda. Alcance federal. Sustituye a LAmp 15 en el Reel (dos descartes: el modelo insistía en una lista larga de medidas).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270302-T186",
   "archivo": "2027-03-02_reel_T186-lote-11.json",
-  "intentos": 3,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"escena 3: elemento de lista demasiado largo («Suspender actos y ordenar loca…»)\"], \"visible\": \"  \\n ¿Alguien más puede pedir un amparo por ti si estás desaparecido? \\n PEDIR UN AMPARO \\n POR TI \\n Sí. Si se trata de una desaparición forzada y no puedes promoverlo, cualquier otra persona puede hacerlo en tu nombre. \\n OTRA PERSONA \\n EN SU N",
   "ultima_categoria": "redaccion",
   "huella_entrada": "bedeefe27574eea1",
@@ -28,7 +28,14 @@
       "motivo": "1.er descarte: narración de 650 a 739 caracteres (máx. 620); el bloqueo de «24 horas» era una falla del sistema (faltaba «veinticuatro» en la tabla de números de razonamiento.py; corregido con prueba de regresión el 03-12) → ángulo con tope de 520 caracteres",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 650 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 30: recorta al menos 90 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[sustento] «El j"
+    },
+    {
+      "fecha": "2026-12-03",
+      "por": "Claude (operación diaria 3-12)",
+      "motivo": "pregunta sustituida tras el 2.º descarte del tema (LAmp 15: narración larga y lista con elementos demasiado largos pese al ángulo): ahora LAmp art. 8, respuesta literal, alcance federal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"escena 3: elemento de lista demasiado largo («Suspender actos y ordenar loca…»)\"], \"visible\": \"  \\n ¿Alguien más puede pedir un amparo por ti si estás desaparecido? \\n PEDIR UN AMPARO \\n POR TI \\n Sí. Si se trata de una desaparición forzada y no puedes promoverlo, c"
     }
   ],
-  "angulo": "LAmp art. 15. Respuesta corta (empieza con «Sí»): «Sí. Si se trata de una desaparición forzada y no puedes promoverlo, cualquier otra persona puede hacerlo en tu nombre.» Escena de cita: «podrá hacerlo cualquiera otra persona en su nombre, aunque sea menor de edad». Segundo dato (literal): en una posible desaparición forzada, el juez o jueza tiene «un término no mayor de veinticuatro horas para darle trámite al amparo». Condición: cuando la persona comparece debe ratificar la demanda en tres días. Sin lista o, si la hay, 2 elementos de ≤ 28 caracteres. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 520 caracteres (máximo absoluto 620): pregunta, respuesta, cita, 24 horas, ratificación, cierre de una frase."
+  "angulo": "LAmp art. 8. Respuesta corta (empieza con «Sí, en ciertos casos»): «Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo.» Escena de cita: «podrá pedir amparo por sí o por cualquier persona en su nombre». Segundo dato (literal): el órgano jurisdiccional le nombra un representante especial, de preferencia una persona familiar cercana; desde los catorce años puede designarlo en la demanda. SIN escena de lista. No hablar de discapacidad ni de interdicción (fuera del tema). El encabezado visible de cada escena debe repetir palabras de lo que se narra. Narración total ≤ 520 caracteres (máximo absoluto 620)."
 }
