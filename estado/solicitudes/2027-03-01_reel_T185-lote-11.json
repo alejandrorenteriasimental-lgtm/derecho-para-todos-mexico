@@ -12,13 +12,23 @@
   "lote": "lote-11",
   "motivo_seleccion": "LFT art. 49 (texto oficial cotejado el 02-12-2026 con verificador.contiene, registro/textos/LFT_49.json; última reforma de la ley 2026-05-14): «La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones que se determinan en el artículo 50 en los casos siguientes» «Cuando se trate de trabajadores que tengan una antigüedad menor de un año» Respuesta: sí, solo en los casos de la lista literal del artículo (antigüedad menor de un año; contacto directo y permanente si el Tribunal estima que no es posible la relación; confianza; trabajo del hogar; eventuales; plataformas digitales) y pagando las indemnizaciones del art. 50. Excepción literal: en plataformas digitales la reinstalación es obligatoria si se violan derechos colectivos. No afirmar que el patrón puede negarse siempre.",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270301-T185",
   "archivo": "2027-03-01_reel_T185-lote-11.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 697 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 77: recorta al menos 137 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Tu patrón puede negarse a reinstalarte? \\n ¿TU PATRÓN PUEDE \\n NEGARSE A ",
   "ultima_categoria": "redaccion",
-  "huella_entrada": "fa8064929335c6ca"
+  "huella_entrada": "fa8064929335c6ca",
+  "historial": [
+    {
+      "fecha": "2026-12-03",
+      "por": "Claude (operación diaria 3-12)",
+      "motivo": "1.er descarte: narración de 697 a 733 caracteres (máx. 620), encabezado incoherente y «despido» sin sustento en el art. 49 → ángulo acotado con lista de 3 elementos y tope de 520 caracteres",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 697 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 77: recorta al menos 137 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\"
+    }
+  ],
+  "angulo": "LFT art. 49. Respuesta corta (empieza con «Sí, en ciertos casos»): «Sí, en ciertos casos, si te paga la indemnización que fija la ley.» Escena de cita: «La persona empleadora quedará eximida de la obligación de reinstalar a la persona trabajadora, mediante el pago de las indemnizaciones». Lista de exactamente 3 elementos cortos (≤ 28 caracteres): «Menos de un año» (fr. I), «Personal de confianza» (fr. III), «Trabajo del hogar» (fr. IV); y una frase: «hay otros casos en la ley». No decir «despido» (el art. 49 no lo menciona) ni «reinstalación obligatoria». No mencionar plataformas digitales ni derechos colectivos. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 520 caracteres (máximo absoluto 620): pregunta, respuesta, cita, lista, cierre de una frase."
 }

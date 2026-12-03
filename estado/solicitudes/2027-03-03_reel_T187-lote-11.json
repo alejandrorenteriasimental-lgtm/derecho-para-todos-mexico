@@ -12,13 +12,23 @@
   "lote": "lote-11",
   "motivo_seleccion": "CPEUM art. 28 (texto oficial cotejado el 02-12-2026 con verificador.contiene, registro/textos/CPEUM_28.json; última reforma de la ley 2026-10-07): «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes» Respuesta: sí, en los términos y condiciones que fijan las leyes (condición literal; la Constitución prevé excepciones en el mismo artículo que no deben omitirse si se mencionan).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270303-T187",
   "archivo": "2027-03-03_reel_T187-lote-11.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 761 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 141: recorta al menos 201 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, ",
   "ultima_categoria": "juridico",
-  "huella_entrada": "38778bb270878fc5"
+  "huella_entrada": "38778bb270878fc5",
+  "historial": [
+    {
+      "fecha": "2026-12-03",
+      "por": "Claude (operación diaria 3-12)",
+      "motivo": "1.er descarte: narración de 648 a 912 caracteres (máx. 620), encabezados incoherentes y la consecuencia del análisis sin decir en lo visible → ángulo acotado sin lista, con la consecuencia literal y tope de 520 caracteres",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 761 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 141: recorta al menos 201 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[cobertura] El"
+    }
+  ],
+  "angulo": "CPEUM art. 28. Respuesta corta (empieza con «Sí»): «Sí. La Constitución prohíbe los monopolios y las prácticas monopólicas, en los términos que fijan las leyes.» Escena de cita: «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas» (sin el resto de la enumeración). Consecuencia (literal, debe decirse en el texto visible): «la ley castigará severamente, y las autoridades perseguirán con eficacia» la concentración o acaparamiento de artículos de consumo necesario para subir los precios. Una sola frase de condición: hay áreas y derechos que la Constitución no considera monopolios. Sin lista. No hablar de propiedad intelectual, áreas estratégicas ni de autoridades por su nombre. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 520 caracteres (máximo absoluto 620)."
 }

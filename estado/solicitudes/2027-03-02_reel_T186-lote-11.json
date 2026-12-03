@@ -12,13 +12,23 @@
   "lote": "lote-11",
   "motivo_seleccion": "LAmp art. 15 (texto oficial cotejado el 02-12-2026 con verificador.contiene, registro/textos/LAmp_15.json; última reforma de la ley 2025-10-16): «y la persona agraviada se encuentre imposibilitada para promover el amparo, podrá hacerlo cualquiera otra persona en su nombre, aunque sea menor de edad» «el juez o jueza tendrá un término no mayor de veinticuatro horas para darle trámite al amparo» Respuesta: sí; cuando se trate de los actos que enumera el artículo (entre ellos desaparición forzada, incomunicación, peligro de privación de la vida) y la persona agraviada esté imposibilitada, cualquier otra persona puede promoverlo en su nombre, aunque sea menor de edad. En posible desaparición forzada el juez tiene no más de 24 horas para darle trámite.",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270302-T186",
   "archivo": "2027-03-02_reel_T186-lote-11.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 650 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 30: recorta al menos 90 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[sustento] «El juez debe tramitarlo en 24 horas y dictar medidas para localizar a la persona",
   "ultima_categoria": "juridico",
-  "huella_entrada": "13c48688c8457c7c"
+  "huella_entrada": "13c48688c8457c7c",
+  "historial": [
+    {
+      "fecha": "2026-12-03",
+      "por": "Claude (operación diaria 3-12)",
+      "motivo": "1.er descarte: narración de 650 a 739 caracteres (máx. 620); el bloqueo de «24 horas» era una falla del sistema (faltaba «veinticuatro» en la tabla de números de razonamiento.py; corregido con prueba de regresión el 03-12) → ángulo con tope de 520 caracteres",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 650 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 30: recorta al menos 90 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[sustento] «El j"
+    }
+  ],
+  "angulo": "LAmp art. 15. Respuesta corta (empieza con «Sí»): «Sí. Si se trata de una desaparición forzada y no puedes promoverlo, cualquier otra persona puede hacerlo en tu nombre.» Escena de cita: «podrá hacerlo cualquiera otra persona en su nombre, aunque sea menor de edad». Segundo dato (literal): en una posible desaparición forzada, el juez o jueza tiene «un término no mayor de veinticuatro horas para darle trámite al amparo». Condición: cuando la persona comparece debe ratificar la demanda en tres días. Sin lista o, si la hay, 2 elementos de ≤ 28 caracteres. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 520 caracteres (máximo absoluto 620): pregunta, respuesta, cita, 24 horas, ratificación, cierre de una frase."
 }

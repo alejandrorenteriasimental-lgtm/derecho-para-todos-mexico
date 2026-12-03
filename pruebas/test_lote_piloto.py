@@ -520,6 +520,19 @@ def test_plazos_con_numeros_compuestos_en_letra():
     assert razonamiento.consecuencias_sin_sustento("Hasta 8 horas.", [cpeum16])
 
 
+def test_plazos_veintitantos_en_letra():
+    """R20270302-T186 (3-12-2026): LAmp 15 dice «un término no mayor de veinticuatro horas»; «veinticuatro» no estaba en la
+    tabla de números y la pieza con «24 horas» se descartaba. Un plazo distinto sigue bloqueándose."""
+    lamp15 = ("el juez o jueza tendrá un término no mayor de veinticuatro horas para darle trámite al amparo, dictar la "
+              "suspensión de los actos reclamados")
+    assert razonamiento.consecuencias_sin_sustento("El juez debe tramitarlo en 24 horas.", [lamp15]) == []
+    assert razonamiento.consecuencias_sin_sustento("En veinticuatro horas.", [lamp15]) == []
+    assert razonamiento.consecuencias_sin_sustento("En 4 horas.", [lamp15])
+    assert razonamiento.consecuencias_sin_sustento("En 48 horas.", [lamp15])
+    for letra, n in [("veintitres", 23), ("veintiseis", 26), ("veintisiete", 27), ("veintiocho", 28), ("veintinueve", 29)]:
+        assert razonamiento.consecuencias_sin_sustento(f"En {n} días.", [f"dentro de los {letra} días siguientes"]) == []
+
+
 def test_plazos_con_centenas_en_letra():
     """R20270125-T150 (14-11-2026): LFT 39-A dice «hasta ciento ochenta días»; se leía «ochenta días» y el análisis con
     «180 días» se descartaba. Un plazo distinto sigue bloqueándose."""
