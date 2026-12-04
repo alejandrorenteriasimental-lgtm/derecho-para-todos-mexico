@@ -3262,3 +3262,13 @@
 {"ts": "2026-12-04T14:03:05+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 0, "producidas": 3, "retenidas": 1, "simuladas": 2, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 2, "en_revision": 2}
 {"ts": "2026-12-04T14:07:48+00:00", "evento": "tiktok_largo", "pieza": "R20261230-T124-TT", "resultado": "revision_humana", "version": "0d37e764799fa8e1", "duracion_s": 63.4}
 {"ts": "2026-12-04T14:13:26+00:00", "evento": "tiktok_largo", "pieza": "R20270102-T127-TT", "resultado": "revision_humana", "version": "bb713ffffcbe1992", "duracion_s": 68.0}
+{"ts": "2026-12-04T18:09:27+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-12-04T18:10:26+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-07_imagen_T191-lote-11.json", "categoria": "tecnico", "transitoria": true, "motivo": "modelo no disponible: gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"}
+{"ts": "2026-12-04T18:10:26+00:00", "pieza": "I20270304-T188", "evento": "transicion", "a": "PENDIENTE", "motivo": "el guion cambió; se vuelve a verificar"}
+{"ts": "2026-12-04T18:11:32+00:00", "pieza": "I20270304-T188", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-04T18:11:34+00:00", "pieza": "I20270304-T188", "evento": "transicion", "a": "RETENIDO", "motivo": "RETENIDO: Regla: Leyenda de jurisdicción en temas penales o locales"}
+{"ts": "2026-12-04T18:11:34+00:00", "evento": "alerta", "mensaje": "I20270304-T188 retenido: RETENIDO"}
+{"ts": "2026-12-04T18:11:34+00:00", "pieza": "R20270306-T190", "evento": "transicion", "a": "SIMULADO", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"}
+{"ts": "2026-12-04T18:11:34+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 0, "producidas": 1, "retenidas": 1, "simuladas": 1, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0}
+{"ts": "2026-12-04T18:12:19+00:00", "evento": "tiktok_largo", "pieza": "R20270101-T126-TT", "resultado": "descartada", "motivo": "modelo no disponible: gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"}
+{"ts": "2026-12-04T18:12:42+00:00", "evento": "tiktok_largo", "pieza": "R20270104-T129-TT", "resultado": "descartada", "motivo": "modelo no disponible: gemini-3.5-flash-lite: falló repetidamente en este ciclo (no se vuelve a llamar)"}

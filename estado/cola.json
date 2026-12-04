@@ -16751,7 +16751,7 @@
       "id": "R20270306-T190",
       "formato": "reel",
       "huella": "cb69f756a7268a25f7b621c9f8a6348a112f4d123876fa126b1410f3c973562f",
-      "estado": "APROBADO",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-04T12:54:34+00:00",
@@ -16791,6 +16791,12 @@
           "a": "APROBADO",
           "ts": "2026-12-04T13:58:21+00:00",
           "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-04T13:48:47+00:00 versión 5e64f81d3935684b (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-04T18:11:34+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -16821,7 +16827,7 @@
     "I20270304-T188": {
       "id": "I20270304-T188",
       "formato": "imagen",
-      "huella": "f472d83e2335788978c23ff89751c2f1edd697b14204ee9a15e971b8514b6d0a",
+      "huella": "b7dea7f3a19d077a157e1f103abdb05a76f4bae8da2f3b1bba4b3491f6144e68",
       "estado": "RETENIDO",
       "prioridad": 0,
       "intentos": 0,
@@ -16856,6 +16862,24 @@
           "a": "RETENIDO",
           "ts": "2026-12-04T14:02:48+00:00",
           "motivo": "RETENIDO: Regla: Leyenda de jurisdicción en temas penales o locales"
+        },
+        {
+          "de": "RETENIDO",
+          "a": "PENDIENTE",
+          "ts": "2026-12-04T18:10:26+00:00",
+          "motivo": "el guion cambió; se vuelve a verificar"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-04T18:11:32+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "RETENIDO",
+          "ts": "2026-12-04T18:11:34+00:00",
+          "motivo": "RETENIDO: Regla: Leyenda de jurisdicción en temas penales o locales"
         }
       ],
       "error": null,
@@ -16863,7 +16887,7 @@
       "proximo_intento": null,
       "retencion": {
         "tipo": "sustantivo",
-        "desde": "2026-12-04T14:02:48+00:00"
+        "desde": "2026-12-04T18:11:34+00:00"
       },
       "revision": {
         "version": "c3a43265c04ded3c",
