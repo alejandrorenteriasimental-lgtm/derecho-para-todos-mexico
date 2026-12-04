@@ -1,0 +1,27 @@
+# Regraba el video de demostración para la auditoría de TikTok contra el sitio PUBLICADO en GitHub Pages
+# (el dominio del video debe coincidir con el «Website URL» del formulario). Solo manual. No toca TikTok. Costo: 0.
+name: demo-tiktok
+on:
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Playwright y ffmpeg
+        run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y -qq ffmpeg
+      - name: Grabar contra GitHub Pages
+        run: |
+          node auditoria_tiktok/grabar_demo.js /tmp/demo.webm
+          ffmpeg -y -loglevel error -i /tmp/demo.webm -c:v libx264 -preset slow -crf 24 -pix_fmt yuv420p -vf scale=1280:720 -r 30 -movflags +faststart -an auditoria_tiktok/demo.mp4
+      - name: Guardar
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add auditoria_tiktok/demo.mp4
+          git diff --cached --quiet || (git commit -m "demo-tiktok ${{ github.run_id }}: demo grabada contra GitHub Pages" && git pull --rebase -q && git push)
