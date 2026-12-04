@@ -1,0 +1,24 @@
+# Sitio público de la app (GitHub Pages): copia sitio/ a la rama gh-pages cuando cambia. Sin acciones de terceros. Costo: 0.
+# Pages se sirve desde la rama gh-pages (raíz). La carpeta docs/ (documentación interna) NO se publica como sitio.
+name: sitio
+on:
+  push:
+    branches: [main]
+    paths: ["sitio/**"]
+  workflow_dispatch: {}
+concurrency: { group: sitio, cancel-in-progress: true }
+permissions: { contents: write }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Copiar sitio/ a gh-pages
+        run: |
+          cp -r sitio /tmp/sitio && cd /tmp/sitio
+          git init -q -b gh-pages
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "sitio desde main ${GITHUB_SHA::8}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
