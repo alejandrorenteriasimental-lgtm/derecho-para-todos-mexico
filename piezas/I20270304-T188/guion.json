@@ -8,13 +8,13 @@
   "tema_id": "T188",
   "pieza": {
     "titular": "¿Qué es el daño moral?",
-    "bajada": "Afectación en sentimientos, honor, vida privada, aspecto físico o consideración.",
+    "bajada": "Afectar tus sentimientos, honor, vida privada o aspecto físico, o cómo te ven los demás.",
     "cita": "Por daño moral se entiende la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación",
     "etiqueta_cita": "Código Civil Federal, artículo 1916",
-    "ojo": "Si hay ilícitos, se repara con indemnización.",
+    "ojo": "Si lo causa un hecho u omisión ilícitos, el responsable debe indemnizar en dinero.",
     "fuente_visible": "Código Civil Federal, art. 1916"
   },
-  "copy": "De acuerdo con el Código Civil Federal, el daño moral comprende diversas afectaciones a la persona.\n\nEl artículo 1916 señala que se trata de perjuicios sufridos en los sentimientos, afectos, creencias, decoro, honor, reputación, vida privada y aspecto físico.\n\nAsimismo, la ley establece que se presume la existencia de este daño cuando se vulnera ilegítimamente la libertad o la integridad física o psíquica.\n\nGuarda y comparte esta información de «Aquí Dice la Ley» para conocer más sobre tus derechos.\n\nEsto es información general, no es asesoría legal. Las leyes penales y civiles pueden variar según tu estado.",
+  "copy": "¿Qué es el daño moral? Según el artículo 1916 del Código Civil Federal, «Por daño moral se entiende la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físicos, o bien en la consideración que de sí misma tienen los demás». Y «Cuando un hecho u omisión ilícitos produzcan un daño moral, el responsable del mismo tendrá la obligación de repararlo mediante una indemnización en dinero».\n\nEs el Código Civil Federal; cada estado tiene su propio código civil.\n\nEsto es información general, no es asesoría legal.",
   "alt": "Imagen informativa que explica el concepto de daño moral según el Código Civil Federal.",
   "relacion_reel": "independiente",
   "fuentes": {
@@ -28,21 +28,38 @@
       "cita": "Código Civil Federal, artículo 1916",
       "jurisdiccion": "federal (cada estado tiene su código civil)",
       "consultado": "2026-12-04"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "1916",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "Cuando un hecho u omisión ilícitos produzcan un daño moral, el responsable del mismo tendrá la obligación de repararlo mediante una indemnización en dinero",
+      "cita": "Código Civil Federal, artículo 1916",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-04"
     }
   },
   "afirmaciones": [
     {
       "id": "A1",
       "tipo": "hecho_normativo",
-      "texto": "El daño moral es la afectación sufrida en diversos aspectos personales, presumiéndose al vulnerar la libertad o integridad.",
+      "texto": "El daño moral es la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físicos, o en la consideración que de sí misma tienen los demás.",
       "fuente": "F1"
+    },
+    {
+      "id": "A2",
+      "tipo": "hecho_normativo",
+      "texto": "Cuando un hecho u omisión ilícitos produzcan un daño moral, el responsable debe repararlo mediante una indemnización en dinero.",
+      "fuente": "F2"
     }
   ],
   "razonamiento": {
     "suficiente": true,
     "pregunta": "¿Qué es el daño moral según la ley?",
     "concepto_central": "daño moral",
-    "respuesta_corta": "Significa la afectación en sentimientos, honor, vida privada, aspecto físico o consideración propia, y se presume al vulnerar la libertad o integridad.",
+    "respuesta_corta": "Afectar tus sentimientos, honor, vida privada o aspecto físico, o cómo te ven los demás.",
     "reglas": [
       {
         "conclusion": "El daño moral es la afectación sufrida en diversos aspectos personales de un individuo, presumiéndose cuando se vulnera ilegítimamente su libertad o integridad.",
@@ -50,6 +67,19 @@
         "cita_literal": "Por daño moral se entiende la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físicos, o bien en la consideración que de sí misma tienen los demás.",
         "condiciones": [
           "Cuando un hecho u omisión ilícitos produzcan un daño moral"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "1916"
+        }
+      },
+      {
+        "conclusion": "Quien cause un daño moral por un hecho u omisión ilícitos debe repararlo mediante una indemnización en dinero.",
+        "fuente": "F2",
+        "cita_literal": "Cuando un hecho u omisión ilícitos produzcan un daño moral, el responsable del mismo tendrá la obligación de repararlo mediante una indemnización en dinero",
+        "condiciones": [
+          "Que el daño moral lo produzca un hecho u omisión ilícitos."
         ],
         "excepciones": [],
         "ref": {
@@ -137,5 +167,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la vc3a43265: bajada telegráfica («…o consideración», sin decir de quién); OJO vago («Si hay ilícitos, se repara con indemnización»); publicación con relleno, «perjuicios» (término distinto) y una leyenda sobre leyes penales que no aplica → bajada en lenguaje llano con la definición literal, OJO con el segundo párrafo literal (hecho u omisión ilícitos; indemnización en dinero; F2 y A2), publicación con las dos frases literales y la nota de jurisdicción civil. CCF 1916 cotejado en registro/textos (descargado el 04-12). Titular y cita sin cambios."
+    }
+  ]
 }

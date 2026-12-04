@@ -64,7 +64,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "No. La normativa laboral protege tu dinero estableciendo que tú dispones libremente de tu salario, por lo que cualquier intento de controlarlo queda sin efecto legal alguno en todo momento.",
+      "texto": "No. La ley dice que tú dispones libremente de tu salario, y que cualquier medida que desvirtúe ese derecho es nula.",
       "titulo": [
         "NO, ES TU SALARIO",
         "Y TÚ DISPONES"
@@ -78,58 +78,59 @@
       "cita": "Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula.",
       "afirmaciones": [
         {
-          "id": "A4",
+          "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "El trabajador tiene el derecho legal de decidir el uso de su salario sin que el patrón pueda imponer medidas que lo limiten.",
-          "fuente": "F4",
+          "texto": "Los trabajadores dispondrán libremente de sus salarios y cualquier disposición o medida que desvirtúe este derecho será nula.",
+          "fuente": "F1",
           "comparar_literal": true
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "Asimismo, la legislación protege tus decisiones al prohibir ciertas prácticas abusivas por parte de quienes fungen como empleadores en el centro laboral.",
-      "titulo": [
-        "PROHIBICIONES",
-        "PATRONALES"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A1",
-          "tipo": "hecho_normativo",
-          "texto": "El trabajador tiene el derecho legal de decidir el uso de su salario sin que el patrón pueda imponer medidas que lo limiten.",
-          "fuente": "F1"
-        }
-      ]
-    },
-    {
-      "tipo": "titular",
-      "texto": "El artículo 133 establece en su fracción segunda que queda prohibido exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
+      "texto": "Y el artículo 133, en su fracción segunda, prohíbe a los patrones y a sus representantes exigir que compres tus artículos de consumo en una tienda o lugar determinado.",
       "titulo": [
         "NI TIENDA",
         "OBLIGADA"
-      ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "titular",
-      "texto": "Por ejemplo, si intentan obligarte a realizar tus compras cotidianas en un negocio específico que ellos eligen, esa regla patronal carece completamente de validez.",
-      "titulo": [
-        "EJEMPLO:",
-        "COMPRAS LIBRES"
       ],
       "afirmaciones": [
         {
           "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "Queda prohibido a las personas empleadoras exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
+          "texto": "Queda prohibido a los patrones exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
           "fuente": "F2"
-        },
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo: si tu patrón te exige comprar tu despensa en la tienda que él escoge, o te dice que solo puedes gastar tu sueldo ahí, eso le está prohibido. Tu salario es tuyo, y tú decides dónde lo gastas.",
+      "titulo": [
+        "EJEMPLO:",
+        "LA DESPENSA"
+      ],
+      "afirmaciones": [
         {
           "id": "A3",
           "tipo": "interpretacion",
-          "texto": "El patrón no puede condicionar las compras del trabajador a establecimientos específicos bajo reglas internas obligatorias.",
+          "texto": "Exigir al trabajador comprar su despensa en una tienda elegida por el patrón es exigirle comprar sus artículos de consumo en tienda o lugar determinado, lo cual está prohibido.",
           "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Otro ejemplo: si un reglamento de la empresa te obliga a gastar tu salario de cierta forma, esa medida desvirtúa tu derecho y, según el artículo 98, es nula.",
+      "titulo": [
+        "UNA REGLA ASÍ",
+        "ES NULA"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "interpretacion",
+          "texto": "Una disposición de la empresa que obligue a gastar el salario de cierta forma desvirtúa el derecho a disponer libremente de él y es nula.",
+          "fuente": "F4"
         }
       ]
     },
@@ -256,5 +257,12 @@
     },
     "version_base": "e5b4837a18a05a29",
     "fecha_calendario": "2026-12-24"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la v0bf7531c: relleno («La normativa laboral protege tu dinero…», «en todo momento», «prácticas abusivas por parte de quienes fungen como empleadores»); la escena «PROHIBICIONES PATRONALES» no decía nada concreto; el ejemplo afirmaba que la regla «carece completamente de validez», consecuencia que el art. 133 no dice → titular con la nulidad literal del art. 98, sin la escena vaga, fr. II del art. 133 con sus sujetos (patrones y representantes), ejemplo de la despensa como interpretación anclada en la fr. II. LFT 98 y 133 cotejados en registro/textos. Segundo ejemplo (reglamento que obliga a gastar el salario de cierta forma: nulo según el art. 98; interpretación anclada en su texto literal)."
+    }
+  ]
 }
