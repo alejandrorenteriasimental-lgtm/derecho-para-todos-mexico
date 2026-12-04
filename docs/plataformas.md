@@ -74,3 +74,12 @@ Falta, del responsable:
 - Prueba real: el Reel del 23-11 (R20261123-T031) quedó **EN_BANDEJA** como borrador (run 42315270922). El ciclo nocturno no lo vuelve a enviar (libro de operaciones).
 - Modo Sandbox/sin auditoría: TikTok solo recibe borradores; el responsable los publica desde la app.
 - Nombre visible «Aquí Dice la Ley»: confirmado en la pantalla de autorización de TikTok.
+
+## TikTok: publicación directa preparada (3-12-2026)
+- Preparado para pedir la auditoría de TikTok (App Review + Direct Post) y pasar a publicación directa cuando la aprueben:
+  requisitos, riesgos y pasos en `docs/tiktok_auditoria.md`; textos del formulario en `auditoria_tiktok/formulario.md`;
+  video de demostración en `auditoria_tiktok/demo.mp4`.
+- Sitio público de la app (fuente `sitio/`, rama `gh-pages`): `https://alejandrorenteriasimental-lgtm.github.io/derecho-para-todos-mexico/`
+  — falta que el responsable active GitHub Pages (Settings → Pages → `gh-pages` / root).
+- Nada cambia hasta que el responsable ponga `TIKTOK_MODO="directo"` en `data/lanzamiento.json` (hoy `"bandeja"`) y
+  reconecte con `video.publish`. Nueva URL de autorización: la de arriba con `scope=user.info.basic,video.upload,video.publish`.
