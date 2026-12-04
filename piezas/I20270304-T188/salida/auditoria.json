@@ -8,7 +8,7 @@
     {
       "control": "Peso menor a 8 MB",
       "resultado": "APROBADO",
-      "detalle": "1170 KB"
+      "detalle": "1183 KB"
     },
     {
       "control": "Tamaño mínimo de texto ≥ 24 px (cuerpo ≥ 32)",
@@ -28,17 +28,17 @@
     {
       "control": "Contenido sin invadir el pie",
       "resultado": "APROBADO",
-      "detalle": "fin del contenido en y=1056"
+      "detalle": "fin del contenido en y=1078"
     },
     {
       "control": "Contenido ≤ 60 palabras (una idea central; el resto va en el copy)",
       "resultado": "APROBADO",
-      "detalle": "47 palabras sin cabecera ni pie"
+      "detalle": "59 palabras sin cabecera ni pie"
     },
     {
       "control": "OCR: el texto renderizado es legible y completo (≥ 90 %)",
       "resultado": "APROBADO",
-      "detalle": "100% de 43 palabras reconocidas"
+      "detalle": "100% de 51 palabras reconocidas"
     },
     {
       "control": "Firma de marca y aviso presentes",
@@ -57,9 +57,11 @@
     }
   ],
   "juridica": {
-    "decision": "APTO",
-    "tipo_retencion": null,
-    "motivos": [],
+    "decision": "RETENIDO",
+    "tipo_retencion": "sustantivo",
+    "motivos": [
+      "Regla: Leyenda de jurisdicción en temas penales o locales"
+    ],
     "verificacion": "APTA",
     "carril": "A",
     "reglas": [
@@ -70,7 +72,7 @@
       },
       {
         "control": "Leyenda de jurisdicción en temas penales o locales",
-        "resultado": "APROBADO",
+        "resultado": "FALLA",
         "detalle": "Requerida si se cita derecho penal"
       },
       {
@@ -96,22 +98,28 @@
     "titulo": "¿Qué es el daño moral?",
     "plantilla": "concepto",
     "archivo": "I20270304-T188.png",
-    "sha256": "d1d4cc6a5e73f151afad3214fded864f3608c39c1b178485f007b766127e44e1",
-    "ahash": "1000111111111111111111111111111111111111111111111111111111111111100000000001111110000111111111111111111111111111111111111111111110000000000000011000000000000001100000000000000110000000000000011111111111111111111111111111111111111111111111111111111111111101",
-    "huella_guion": "f472d83e2335788978c23ff89751c2f1edd697b14204ee9a15e971b8514b6d0a",
+    "sha256": "b7dcd1d7a37615ce3f858e5a0c6b80f1463eefb18675c478ae34122a0b2ca07a",
+    "ahash": "1001111111111111111111111111111111111111111111111111111111111111100000000001111110000111111111111111111111111111111111111111111110000000000000011000000000000001100000000000000110000000000000011111111111111111111111111111111111111111111111111111111111111101",
+    "huella_guion": "b7dea7f3a19d077a157e1f103abdb05a76f4bae8da2f3b1bba4b3491f6144e68",
     "texto_alternativo": "Imagen informativa que explica el concepto de daño moral según el Código Civil Federal.",
-    "copy": "De acuerdo con el Código Civil Federal, el daño moral comprende diversas afectaciones a la persona.\n\nEl artículo 1916 señala que se trata de perjuicios sufridos en los sentimientos, afectos, creencias, decoro, honor, reputación, vida privada y aspecto físico.\n\nAsimismo, la ley establece que se presume la existencia de este daño cuando se vulnera ilegítimamente la libertad o la integridad física o psíquica.\n\nGuarda y comparte esta información de «Aquí Dice la Ley» para conocer más sobre tus derechos.\n\nEsto es información general, no es asesoría legal. Las leyes penales y civiles pueden variar según tu estado.",
+    "copy": "¿Qué es el daño moral? Según el artículo 1916 del Código Civil Federal, «Por daño moral se entiende la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físicos, o bien en la consideración que de sí misma tienen los demás». Y «Cuando un hecho u omisión ilícitos produzcan un daño moral, el responsable del mismo tendrá la obligación de repararlo mediante una indemnización en dinero».\n\nEs el Código Civil Federal; cada estado tiene su propio código civil.\n\nEsto es información general, no es asesoría legal.",
     "fuentes": [
       {
         "id": "F1",
         "documento": "Código Civil Federal",
         "articulo": "1916",
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
+      },
+      {
+        "id": "F2",
+        "documento": "Código Civil Federal",
+        "articulo": "1916",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
       }
     ],
     "relacion_reel": "independiente",
-    "estado": "APTO",
-    "fecha": "2026-12-04T13:30:14+00:00",
+    "estado": "RETENIDO",
+    "fecha": "2026-12-04T14:02:45+00:00",
     "costo": {
       "apis_de_pago_usd": 0.0,
       "nota": "Pillow + tesseract, locales y gratuitos"
