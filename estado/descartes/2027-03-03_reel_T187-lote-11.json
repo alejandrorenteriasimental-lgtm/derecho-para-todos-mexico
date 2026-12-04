@@ -1,63 +1,69 @@
 {
  "solicitud": "2027-03-03_reel_T187-lote-11.json",
- "fecha": "2026-12-03T12:01:18+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 761 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 141: recorta al menos 201 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, ",
+ "fecha": "2026-12-04T12:01:48+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 636 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 16: recorta al menos 76 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Están prohibidos los monopolios en México? \\n ¿PROHIBIDOS LOS \\n MONOPOLIO",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "narración de 657 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 37: recorta al menos 97 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La ley prevé castigos severos y la persecución de concentraciones que busquen el alza de precios o eviten la libre competencia.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "narración de 625 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 5: recorta al menos 65 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Se prohíben los monopolios en México? \n ¿HAY MONOPOLIOS? \n EN MÉXICO? \n Sí, pero las áreas estratégicas no se consideran monopolios. \n SÍ, PERO HAY \n EXCEPCIONES \n \"En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes.\" \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes. \n Áreas exclusivas del Estado: \n Correos y telégrafos \n Litio y energía nuclear \n Petróle"
+   "visible": "  \n ¿Están prohibidos los monopolios en México? \n ¿PROHIBIDOS LOS \n MONOPOLIOS EN \n MÉXICO? \n Sí. La Constitución prohíbe los monopolios y las prácticas monopólicas, en los términos que fijan las leyes. \n LA CONSTITUCIÓN \n PROHÍBE MONOPOLIOS \n El texto dicta: «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas». \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas \n Por ello, la ley castigará severamente, y las autoridades perseguirán con eficacia la concentración de artículos de consumo necesario para subir los precios. \n AUTORIDADES \n PERSEGUIRÁN CON \n EFICACIA \n Sin embargo, hay áreas y derechos que la Const"
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 1,
    "errores": [
-    "narración de 657 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 37: recorta al menos 97 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La ley prevé castigos severos y la persecución de concentraciones que busquen el alza de precios o eviten la libre competencia.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "narración de 625 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 5: recorta al menos 65 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
+   "errores_esquema": [
+    "[coherencia] Escena 5: el encabezado visible «DERECHOS NO MONOPÓLICOS» no corresponde a lo que se narra («La ley castigará severamente, y las autoridades perseguirán con eficac»)."
+   ],
+   "visible": "  \n ¿Están prohibidos los monopolios en México? \n ¿PROHIBIDOS LOS \n MONOPOLIOS EN \n MÉXICO? \n Sí. La Constitución prohíbe los monopolios y las prácticas monopólicas, en los términos que fijan las leyes. \n LA CONSTITUCIÓN \n PROHÍBE MONOPOLIOS \n La ley dice: «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas». \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas \n «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas». \n AUTORIDADES \n PERSEGUIRÁN CON \n EFICACIA \n La ley castigará severamente, y las autoridades perseguirán con eficacia la concentración de consumo para elevar"
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
      "faltantes": [
-      "La limitación procesal de que los actos impugnados no son objeto de suspensión, salvo en casos específicos de multas o desincorporación de activos."
+      "La explicación clara de las excepciones a la prohibición de monopolios en la parte visible de la pieza (escenas), ya que solo se mencionan de forma genérica sin detallar cuáles son."
      ]
     },
     "conclusiones": [
      {
-      "conclusion": "La Constitución establece una prohibición general contra los monopolios y las prácticas que limitan la competencia.",
+      "conclusion": "En México existe una prohibición general contra los monopolios y las prácticas que limiten la libre competencia.",
       "sostenida": "si",
-      "motivo": "El texto constitucional prohíbe explícitamente los monopolios y las prácticas monopólicas."
+      "motivo": "El artículo 28 establece la prohibición expresa."
      },
      {
-      "conclusion": "Ciertas actividades estratégicas operadas por el Estado no entran en la categoría de monopolio prohibido.",
-      "sostenida": "si",
-      "motivo": "El artículo 28 señala textualmente qué funciones el Estado puede ejercer de manera exclusiva sin que constituyan monopolios."
-     },
-     {
-      "conclusion": "Los actos de la autoridad en materia de competencia pueden ser impugnados mediante juicio de amparo indirecto.",
+      "conclusion": "Las actividades exclusivas que el Estado realiza en sectores estratégicos no se consideran legalmente como monopolios.",
       "sostenida": "parcial",
-      "motivo": "Si bien identifica la vía correcta, omite la restricción fundamental de que estos actos no son objeto de suspensión, salvo excepciones específicas."
+      "motivo": "Aunque el razonamiento lo contempla, la parte visible de la pieza (escenas) no explica esta distinción, lo que puede confundir al lector."
      }
     ],
     "objeciones": [
      {
-      "donde": "Los actos de la autoridad en materia de competencia pueden ser impugnados mediante juicio de amparo indirecto.",
-      "problema": "Omisión de una limitación procesal crítica. La norma establece que estos actos 'no serán objeto de suspensión', salvo en casos de multas o desincorporación de activos. Omitir esto impide al usuario entender que el acto impugnado seguirá surtiendo efectos durante el juicio.",
-      "correccion": "Los actos de la autoridad en materia de competencia pueden ser impugnados únicamente mediante el juicio de amparo indirecto, con la salvedad de que, por regla general, no serán objeto de suspensión (excepto en casos de multas o desincorporación de activos)."
+      "donde": "Escena 5 (Excepción)",
+      "problema": "La afirmación A3 no corresponde al título de la escena ni al contenido de la excepción; repite la prohibición en lugar de explicar las excepciones.",
+      "correccion": "Cambiar la afirmación A3 por una que explique brevemente las excepciones (ej. funciones del Estado, propiedad intelectual, asociaciones) citando el artículo 28."
+     },
+     {
+      "donde": "Escena 6 (Conclusión)",
+      "problema": "La conclusión es demasiado absoluta al decir 'están prohibidos por la ley' sin matizar que existen excepciones constitucionales, lo cual contradice la regla de no usar lenguaje absoluto.",
+      "correccion": "Añadir que la prohibición es la regla general, pero existen excepciones específicas previstas en la Constitución."
      }
     ]
    }
@@ -70,30 +76,67 @@
   {
    "etapa": "redaccion",
    "intento": 0,
-   "errores_esquema": [
-    "narración de 912 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 292: recorta al menos 352 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 5: el encabezado visible «Funciones exclusivas del Estado» no corresponde a lo que se narra («Ciertas áreas a cargo del Gobierno no se consideran monopolios legales»).",
-    "[coherencia] Escena 6: el encabezado visible «Propiedad Intelectual» no corresponde a lo que se narra («Tampoco son monopolios los derechos temporales para autores e inventor»)."
-   ],
-   "visible": "  \n ¿Sabías que en México los monopolios están prohibidos por la Constitución? \n ¿MONOPOLIOS \n PROHIBIDOS? \n Sí, están prohibidos por regla general, aunque la Constitución establece excepciones para funciones estratégicas del Estado, propiedad intelectual y asociaciones. \n REGLA \n GENERAL \n Nuestra ley máxima es clara: En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes. \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de "
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza menciona que existen excepciones, pero no las enumera ni explica cuáles son, dejando al lector sin la información completa sobre qué actividades sí están permitidas bajo el concepto de 'no monopolios' (como las áreas estratégicas del Estado o las asociaciones de trabajadores)."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La Constitución prohíbe los monopolios y las prácticas monopólicas en los términos fijados por la ley.",
+      "sostenida": "si",
+      "motivo": "El texto oficial establece explícitamente la prohibición y la remisión a las leyes para sus términos y condiciones."
+     },
+     {
+      "conclusion": "La ley castigará severamente y las autoridades perseguirán con eficacia la concentración para subir precios.",
+      "sostenida": "si",
+      "motivo": "El artículo 28 establece la obligación de las autoridades de perseguir y castigar la concentración que tenga por objeto el alza de precios."
+     },
+     {
+      "conclusion": "Existen áreas y derechos que la Constitución no considera monopolios.",
+      "sostenida": "si",
+      "motivo": "El artículo 28 enumera explícitamente actividades (áreas estratégicas, banco central, asociaciones de trabajadores, derechos de autor) que no constituyen monopolios."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena 'excepcion' (número 1)",
+      "problema": "La pieza introduce el concepto de excepciones pero no las desarrolla, limitándose a decir que 'la Constitución no los considera'. Esto es insuficiente para el lector, pues no aclara qué actividades están exentas.",
+      "correccion": "Debe incluirse una breve lista de las excepciones mencionadas en el artículo 28, como las funciones exclusivas del Estado en áreas estratégicas (ej. correos, litio, electricidad) o las asociaciones de trabajadores, para dar claridad jurídica."
+     },
+     {
+      "donde": "Escena 'lista'",
+      "problema": "La afirmación A2 repite la prohibición general sin añadir valor, y la escena 'excepcion' tiene una afirmación (A3) que repite el contenido de la escena 'lista' (la persecución de la concentración), creando redundancia innecesaria.",
+      "correccion": "Eliminar la redundancia y utilizar el espacio para explicar las excepciones que se mencionan en el título de la escena."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "narración de 648 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 28: recorta al menos 88 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 6: el encabezado visible «PROPIEDAD INTELECTUAL» no corresponde a lo que se narra («Tampoco los privilegios para autores e inventores.»)."
+    "narración de 750 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 130: recorta al menos 190 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Están prohibidos los monopolios en México? \n ¿PROHIBIDOS LOS \n MONOPOLIOS EN \n MÉXICO? \n Sí, pero con excepciones para el Estado, autores e inventores. \n REGLA GENERAL \n Y EXCEPCIONES \n La Constitución dice: \"En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes.\" \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes. \n Se castiga el acaparamiento para subir prec"
+   "visible": "  \n ¿Están prohibidos los monopolios en México? \n ¿PROHIBIDOS LOS \n MONOPOLIOS? \n Sí. La Constitución prohíbe los monopolios y las prácticas monopólicas, en los términos que fijan las leyes. \n PROHIBIDOS POR \n LA CONSTITUCIÓN \n La ley dice: «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes.». \n ARTÍCULO 28 \n CONSTITUCIONAL \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fi"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "narración de 750 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 130: recorta al menos 190 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "narración de 761 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 141: recorta al menos 201 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La ley castigará y las autoridades perseguirán el acaparamiento de artículos de consumo necesario que busque subir precios o evitar la competencia.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "narración de 636 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 16: recorta al menos 76 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Están prohibidos los monopolios en México? \n ¿MONOPOLIOS \n PROHIBIDOS \n EN MÉXICO? \n Sí, están prohibidos por regla general, aunque existen excepciones para áreas estratégicas. \n REGLA \n GENERAL \n La ley dice: «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes.». \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes. \n El Ejecutivo Federal investiga y combate"
+   "visible": "  \n ¿Están prohibidos los monopolios en México? \n ¿PROHIBIDOS LOS \n MONOPOLIOS? \n Sí. La Constitución los prohíbe en los términos que fijan las leyes. \n PROHIBIDOS POR \n LA CONSTITUCIÓN \n La ley dice: «En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes.». \n ARTÍCULO 28 \n CONSTITUCIONAL \n En los Estados Unidos Mexicanos quedan prohibidos los monopolios, las prácticas monopólicas, los estancos, las condonaciones de impuestos y las exenciones de impuestos en los términos y condiciones que fijan las leyes. \n La ley castigará y las "
   }
  ]
 }

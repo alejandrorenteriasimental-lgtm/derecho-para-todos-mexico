@@ -1,0 +1,53 @@
+{
+ "tema_id": "T189",
+ "pregunta": "¿Cuánto te pueden descontar de tu sueldo si le debes dinero a tu patrón?",
+ "fecha": "2026-12-04T12:04:37+00:00",
+ "objetado": false,
+ "mapa": {
+  "suficiente": true,
+  "pregunta": "¿Cuánto te pueden descontar de tu sueldo si le debes dinero a tu patrón?",
+  "concepto_central": "descuento en el salario por deudas contraídas con el patrón",
+  "respuesta_corta": "El descuento se acuerda entre trabajador y patrón, pero no puede ser mayor del 30% del excedente del salario mínimo ni exigir más de un mes de salario.",
+  "reglas": [
+   {
+    "conclusion": "El descuento a aplicarse al salario se determina por convenio entre el trabajador y el patrón, con un límite tope del treinta por ciento del excedente del salario mínimo.",
+    "fuente": "F1",
+    "cita_literal": "el descuento será al que convengan el trabajador y el patrón, sin que pueda ser mayor del treinta por ciento del excedente del salario mínimo",
+    "condiciones": [
+     "Que el descuento derive de deudas contraídas por anticipo de salarios, pagos en exceso, errores, pérdidas, averías o adquisición de artículos de la empresa",
+     "Que exista convenio entre el trabajador y el patrón"
+    ],
+    "excepciones": []
+   },
+   {
+    "conclusion": "El importe total cobrable de la deuda con el patrón no puede rebasar el equivalente a un mes de salario.",
+    "fuente": "F1",
+    "cita_literal": "La cantidad exigible en ningún caso podrá ser mayor del importe de los salarios de un mes",
+    "condiciones": [
+     "Aplica para el pago de deudas contraídas con el patrón señaladas en la fracción I del artículo 110"
+    ],
+    "excepciones": []
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "contenido",
+    "estado": "cubierto",
+    "respuesta": "El descuento debe acordarse entre el trabajador y el patrón, no puede ser mayor al treinta por ciento del excedente del salario mínimo y la cantidad exigible no rebasará un mes de salario.",
+    "fuente": "F1",
+    "cita_literal": "el descuento será al que convengan el trabajador y el patrón, sin que pueda ser mayor del treinta por ciento del excedente del salario mínimo"
+   },
+   {
+    "elemento": "condiciones",
+    "estado": "cubierto",
+    "respuesta": "Aplica para el pago de deudas generadas por anticipo de salarios, pagos hechos con exceso, errores, pérdidas, averías o compra de artículos producidos por la empresa.",
+    "fuente": "F1",
+    "cita_literal": "Pago de deudas contraídas con el patrón por anticipo de salarios, pagos hechos con exceso al trabajador, errores, pérdidas, averías o adquisición de artículos producidos por la empresa o establecimiento."
+   }
+  ],
+  "interpretaciones": [],
+  "distinciones": [],
+  "limites": "El texto oficial no especifica el procedimiento ante la falta de acuerdo entre trabajador y patrón ni prevé consecuencias jurídicas expresas en este artículo por el incumplimiento del límite fijado.",
+  "fuentes_irrelevantes": []
+ }
+}

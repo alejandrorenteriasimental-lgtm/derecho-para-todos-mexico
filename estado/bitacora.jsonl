@@ -3153,3 +3153,30 @@
 {"ts": "2026-12-03T19:56:14+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 1, "producidas": 0, "retenidas": 0, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0}
 {"ts": "2026-12-03T19:58:45+00:00", "evento": "tiktok_largo", "pieza": "R20261227-T121-TT", "resultado": "revision_humana", "version": "0c36c5f457b74533", "duracion_s": 62.8}
 {"ts": "2026-12-03T20:00:59+00:00", "evento": "tiktok_largo", "pieza": "R20261229-T123-TT", "resultado": "descartada", "motivo": "modelo no disponible: gemini-3.1-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"}
+{"ts": "2026-12-04T11:48:36+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-12-04T11:55:06+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-02_reel_T186-lote-11.json", "categoria": "juridico", "transitoria": false, "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale».\"], \"v"}
+{"ts": "2026-12-04T12:01:48+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-03_reel_T187-lote-11.json", "categoria": "redaccion", "transitoria": false, "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 636 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 16: recorta al menos 76 caracteres (meta ≤ 560) quitando fr"}
+{"ts": "2026-12-04T12:03:54+00:00", "evento": "redactada", "pieza": "R20270304-T188", "solicitud": "2027-03-04_reel_T188-lote-11.json"}
+{"ts": "2026-12-04T12:05:41+00:00", "evento": "redactada", "pieza": "R20270305-T189", "solicitud": "2027-03-05_reel_T189-lote-11.json"}
+{"ts": "2026-12-04T12:06:31+00:00", "evento": "redactada", "pieza": "I20270301-T185", "solicitud": "2027-03-01_imagen_T185-lote-11.json"}
+{"ts": "2026-12-04T12:07:07+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-04_imagen_T188-lote-11.json", "categoria": "juridico", "transitoria": false, "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[condiciones] Frase absoluta «Opera al causar daño por cualquier medio.» sobre una regla condicionada de F1 («…derecho en proteccion de bienes juridicos propios o aje"}
+{"ts": "2026-12-04T12:07:53+00:00", "evento": "redactada", "pieza": "I20270305-T189", "solicitud": "2027-03-05_imagen_T189-lote-11.json"}
+{"ts": "2026-12-04T12:07:53+00:00", "pieza": "I20270301-T185", "evento": "encolado"}
+{"ts": "2026-12-04T12:07:53+00:00", "pieza": "I20270305-T189", "evento": "encolado"}
+{"ts": "2026-12-04T12:07:53+00:00", "pieza": "R20270304-T188", "evento": "encolado"}
+{"ts": "2026-12-04T12:07:53+00:00", "pieza": "R20270305-T189", "evento": "encolado"}
+{"ts": "2026-12-04T12:11:08+00:00", "pieza": "R20270304-T188", "evento": "transicion", "a": "PRODUCIDO", "motivo": "40.3"}
+{"ts": "2026-12-04T12:11:13+00:00", "pieza": "R20270304-T188", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-04T12:11:13+00:00", "evento": "revision_preparada", "pieza": "R20270304-T188", "version": "e5c464a319c9e742", "canal": "chat"}
+{"ts": "2026-12-04T12:15:42+00:00", "pieza": "R20270305-T189", "evento": "transicion", "a": "PRODUCIDO", "motivo": "40.3"}
+{"ts": "2026-12-04T12:15:46+00:00", "pieza": "R20270305-T189", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-04T12:15:46+00:00", "evento": "revision_preparada", "pieza": "R20270305-T189", "version": "bb45abeee61bc0d8", "canal": "chat"}
+{"ts": "2026-12-04T12:16:43+00:00", "pieza": "I20270301-T185", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-04T12:16:46+00:00", "pieza": "I20270301-T185", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-04T12:16:46+00:00", "evento": "revision_preparada", "pieza": "I20270301-T185", "version": "370d361fb14f1eec", "canal": "chat"}
+{"ts": "2026-12-04T12:17:44+00:00", "pieza": "I20270305-T189", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-04T12:17:48+00:00", "pieza": "I20270305-T189", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-04T12:17:48+00:00", "evento": "revision_preparada", "pieza": "I20270305-T189", "version": "f44d42595cbd31ab", "canal": "chat"}
+{"ts": "2026-12-04T12:17:48+00:00", "evento": "fin_ciclo", "redactadas": 4, "descartadas": 3, "producidas": 4, "retenidas": 0, "simuladas": 0, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 4}
+{"ts": "2026-12-04T12:21:10+00:00", "evento": "tiktok_largo", "pieza": "R20261228-T122-TT", "resultado": "descartada", "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 860 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 70: amplía el ejemplo o la condici"}
+{"ts": "2026-12-04T12:27:33+00:00", "evento": "tiktok_largo", "pieza": "R20261231-T125-TT", "resultado": "revision_humana", "version": "45039dccc81ee129", "duracion_s": 63.8}

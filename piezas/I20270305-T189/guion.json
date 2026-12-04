@@ -1,0 +1,135 @@
+{
+  "id": "I20270305-T189",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Te pueden descontar la cuota sindical?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T189",
+  "pieza": {
+    "titular": "¿Te pueden descontar la cuota sindical?",
+    "bajada": "No, siempre que manifiestes por escrito tu voluntad de que no se te aplique dicha cuota.",
+    "cita": "El trabajador podrá manifestar por escrito su voluntad de que no se le aplique la cuota sindical",
+    "etiqueta_cita": "Ley Federal del Trabajo, artículo 110",
+    "ojo": "Debes manifestarlo por escrito.",
+    "fuente_visible": "Ley Federal del Trabajo, art. 110"
+  },
+  "copy": "Conforme a la Ley Federal del Trabajo, los descuentos en los salarios están prohibidos, salvo en los casos expresamente señalados por la normativa oficial.\n\nRespecto a las cuotas sindicales ordinarias previstas en los estatutos, la ley contempla una protección específica para el trabajador que no desee pagarlas.\n\nDe acuerdo con la Ley Federal del Trabajo en su artículo 110, el patrón no podrá realizar el descuento si presentas tu negativa de manera formal.\n\nGuarda y comparte esta información para que más personas conozcan los detalles que establece la ley sobre sus salarios.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Imagen informativa que explica que no te pueden descontar la cuota sindical si manifiestas por escrito tu voluntad de no pagarla, según la Ley Federal del Trabajo.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "110",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "El trabajador podrá manifestar por escrito su voluntad de que no se le aplique la cuota sindical, en cuyo caso el patrón no podrá descontarla;",
+      "cita": "Ley Federal del Trabajo, artículo 110",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-04"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "El patrón tiene prohibido descontar la cuota sindical si el trabajador manifiesta por escrito su voluntad de que no se le aplique.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te pueden descontar la cuota sindical si no quieres pagarla?",
+    "concepto_central": "cuota sindical",
+    "respuesta_corta": "No, siempre que manifiestes por escrito tu voluntad de que no se te aplique dicha cuota.",
+    "reglas": [
+      {
+        "conclusion": "El patrón no puede descontar la cuota sindical si el trabajador manifiesta por escrito su voluntad de no aplicarla.",
+        "fuente": "F1",
+        "cita_literal": "El trabajador podrá manifestar por escrito su voluntad de que no se le aplique la cuota sindical, en cuyo caso el patrón no podrá descontarla;",
+        "condiciones": [
+          "manifestar por escrito la voluntad de que no se aplique la cuota sindical"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "110"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "El patrón tiene prohibido descontar la cuota sindical si el trabajador expresa por escrito su negativa.",
+        "fuente": "F1",
+        "cita_literal": "El trabajador podrá manifestar por escrito su voluntad de que no se le aplique la cuota sindical, en cuyo caso el patrón no podrá descontarla;"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no establece un plazo específico para entregar el escrito ni el procedimiento formal para hacerlo."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-04T12:07:53+00:00",
+    "solicitud": "2027-03-05_imagen_T189-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Te pueden descontar la cuota sindical si no quieres pagarla?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El patrón no puede descontar la cuota sindical si el trabajador manifiesta por escrito su voluntad de no aplicarla.",
+              "sostenida": "si",
+              "motivo": "El artículo 110, fracción VI de la Ley Federal del Trabajo establece explícitamente esta facultad del trabajador y la prohibición correlativa para el patrón una vez que se cumple la condición de la manifestación por escrito."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

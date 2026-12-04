@@ -1,0 +1,59 @@
+{
+ "pieza": "R20261228-T122-TT",
+ "fecha": "2026-12-04T12:21:10+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 860 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 70: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial\", \"[sustento] «Por ejemplo, frente a demandas de cobro mercantil, los patrones no están obligad» habla de demanda, pero ninguno de",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[sustento] «Esto protege tu ingreso frente a deudas de tarjetas o préstamos personales, pues» habla de amparo, pero ninguno de los artículos que cita la pieza lo establece."
+   ],
+   "visible": "  \n ¿Te preocupa que embarguen tu sueldo por alguna deuda? \n ¿TE PUEDEN \n EMBARGAR? \n Por regla general, no: tu salario no puede ser embargado. La única excepción es la pensión alimenticia decretada por la autoridad competente. \n NO POR \n DEUDAS \n Los salarios de los trabajadores no podrán ser embargados, salvo el caso de pensiones alimenticias decretadas por la autoridad competente. \n Los salarios de los trabajadores no podrán ser embargados, salvo el caso de pensiones alimenticias decretadas por la autoridad competente \n Y si llega otra orden de embargo, judicial o administrativa, el patrón no está obligado a cumplirla. \n OTRAS ÓRDENES \n NO OBLIGAN \n Por ejemplo, si una institución financiera o comercial busca cobrar una deuda civil mediante el embargo de tu nómina, el patrón no está obligado a realizar el descuento. La ley es clara al señalar que los patrones no deben cumplir órdenes "
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "El salario de los trabajadores no puede ser embargado, salvo en el supuesto de pensiones alimenticias dictadas por la autoridad competente.",
+      "sostenida": "si",
+      "motivo": "El artículo 112 de la LFT establece explícitamente esta regla general y su única excepción."
+     },
+     {
+      "conclusion": "Los patrones no están obligados a cumplir ninguna otra orden judicial o administrativa de embargo.",
+      "sostenida": "si",
+      "motivo": "Es una transcripción directa de la segunda parte del artículo 112."
+     },
+     {
+      "conclusion": "Las deudas con bancos o tiendas no permiten el embargo del salario al no ser pensiones alimenticias.",
+      "sostenida": "si",
+      "motivo": "Es una inferencia lógica válida derivada de la prohibición general de embargo salvo por pensión alimenticia."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena: titular (ejemplo deudas comunes)",
+      "problema": "La pieza afirma: 'La ley protege tu ingreso frente a este tipo de cobros comerciales o civiles'. Si bien es cierto que el salario es inembargable por estas deudas, la redacción sugiere una protección absoluta del ingreso que podría confundirse con la protección de la cuenta bancaria donde se deposita el salario, la cual se rige por otras leyes (como la Ley de Instituciones de Crédito o el Código de Comercio).",
+      "correccion": "Aclarar que la protección del artículo 112 de la LFT se refiere específicamente a la relación laboral y al patrón, no necesariamente a la protección del dinero una vez que ya ha sido depositado en una cuenta bancaria personal."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "narración de 860 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 70: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial",
+    "[sustento] «Por ejemplo, frente a demandas de cobro mercantil, los patrones no están obligad» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
+   ],
+   "visible": "  \n ¿Te preocupa que embarguen tu sueldo por alguna deuda? \n ¿TE PUEDEN \n EMBARGAR? \n Por regla general, esto no ocurre: tu ingreso salarial se encuentra protegido y no puede ser embargado. La única excepción permitida es la pensión alimenticia. \n NO POR \n DEUDAS \n La legislación federal establece textualmente lo siguiente: Los salarios de los trabajadores no podrán ser embargados, salvo el caso de pensiones alimenticias decretadas por la autoridad competente. \n Los salarios de los trabajadores no podrán ser embargados, salvo el caso de pensiones alimenticias decretadas por la autoridad competente \n Esto significa que si llega cualquier otra clase de orden al lugar donde laboras, se determina que los patrones no están obligados a cumplir ninguna otra orden judicial o administrativa de embargo. \n OTRAS ÓRDENES \n NO OBLIGAN \n Por ejemplo, frente a demandas de cobro mercantil, los patrones "
+  }
+ ]
+}
