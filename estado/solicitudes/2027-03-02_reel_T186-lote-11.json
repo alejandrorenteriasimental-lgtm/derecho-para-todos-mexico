@@ -2,22 +2,22 @@
   "fecha": "2027-03-02",
   "formato": "reel",
   "tema_id": "T186",
-  "titulo": "¿Un menor de edad puede pedir un amparo sin sus padres?",
-  "gancho": "¿Un menor de edad puede pedir un amparo sin sus padres?",
-  "pregunta": "¿Un menor de edad puede pedir un amparo sin sus padres?",
+  "titulo": "¿Puedes pedir un amparo a cualquier hora?",
+  "gancho": "¿Puedes pedir un amparo a cualquier hora?",
+  "pregunta": "¿Puedes pedir un amparo a cualquier hora?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
-  "fuentes_sugeridas": "LAmp art. 8",
+  "fuentes_sugeridas": "LAmp art. 20",
   "riesgo_exactitud": "",
   "lote": "lote-11",
-  "motivo_seleccion": "LAmp art. 8 (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/LAmp_8.json; última reforma de la ley 2025-10-16): «La persona menor de edad, persona con discapacidad o mayor sujeta a interdicción podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante cuando ésta se halle ausente, se ignore quién sea, esté impedida o se negare a promoverlo» «Si la persona menor de edad hubiere cumplido catorce años, podrá hacer la designación de representante en el escrito de demanda» Respuesta: sí, puede pedirlo por sí o por cualquier persona en su nombre sin la intervención de su representante, cuando éste se halle ausente, se ignore quién sea, esté impedido o se niegue a promoverlo; el órgano jurisdiccional le nombra un representante especial (de preferencia un familiar cercano); desde los 14 años puede designarlo en la demanda. Alcance federal. Sustituye a LAmp 15 en el Reel (dos descartes: el modelo insistía en una lista larga de medidas).",
+  "motivo_seleccion": "LAmp art. 20 (texto oficial descargado el 04-12-2026 con textos.yml, registro/textos/LAmp_20.json; última reforma de la ley 2025-10-16; fragmentos cotejados con verificador.contiene): «El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación, deportación o expulsión, proscripción o destierro, extradición, desaparición forzada de personas…» «En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión». Respuesta: sí, en cualquier día y hora, pero solo si se trata de esos actos graves. Alcance federal. Sustituye a LAmp 8 en el Reel (dos descartes: narración larga y respuesta corta distinta de lo visible). Ningún fundamento de piezas ya en el calendario.",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270302-T186",
   "archivo": "2027-03-02_reel_T186-lote-11.json",
-  "intentos": 2,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 626 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 6: recorta al menos 66 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí ",
   "ultima_categoria": "juridico",
   "huella_entrada": "6005bcc08cb47786",
@@ -42,7 +42,14 @@
       "motivo": "1.er descarte de LAmp 8 (el anterior fue transitorio, HTTP 503): la respuesta corta del análisis no coincidía con la escena titular → reabierta con la instrucción de usar la respuesta corta tal cual en la escena titular",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale».\"], \"visible\": \"  \\n ¿Un menor de edad puede pedir un amparo sin sus padres? \\n ¿PEDIR AMPARO \\n SIN SUS PADRES? \\n Sí, en ciertos casos: si su representante está ausente, no se sabe"
+    },
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (operación diaria 4-12, 4.ª ronda)",
+      "motivo": "pregunta sustituida tras el 2.º descarte de LAmp 8 (narración de 626 caracteres y respuesta corta distinta de lo visible): ahora LAmp art. 20, respuesta literal, alcance federal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 626 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 6: recorta al menos 66 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí "
     }
   ],
-  "angulo": "LAmp art. 8. Respuesta corta (empieza con «Sí, en ciertos casos»): «Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo.» Escena de cita: «podrá pedir amparo por sí o por cualquier persona en su nombre». Segundo dato (literal): el órgano jurisdiccional le nombra un representante especial, de preferencia una persona familiar cercana; desde los catorce años puede designarlo en la demanda. SIN escena de lista. No hablar de discapacidad ni de interdicción (fuera del tema). El encabezado visible de cada escena debe repetir palabras de lo que se narra. Narración total ≤ 520 caracteres (máximo absoluto 620). La escena titular debe decir EXACTAMENTE la respuesta corta (el control compara la respuesta corta con lo visible; el 04-12 se descartó porque la respuesta corta decía otra cosa: «Sí, puede hacerlo por sí mismo o a través de otra persona…»)."
+  "angulo": "LAmp art. 20. Respuesta corta (empieza con «Sí, pero solo»): «Sí, pero solo en casos graves, como peligro de perder la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.» Escena de cita: «El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora». Segundo dato (literal): en esos casos «cualquier hora será hábil para tramitar el incidente de suspensión». No decir que vale para cualquier amparo: la condición (actos graves) es obligatoria. SOLO cuatro escenas además del cierre: gancho, titular con la respuesta corta tal cual, cita, el dato de la suspensión. SIN escena de lista. No hablar de oficinas de comunicaciones ni de plazos. El encabezado visible de cada escena debe repetir palabras de lo que se narra. Narración total ≤ 480 caracteres (máximo absoluto 620)."
 }
