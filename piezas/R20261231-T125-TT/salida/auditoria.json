@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "63.8 s"
+      "detalle": "62.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "63.8 s"
+      "detalle": "62.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "49 bloques"
+      "detalle": "51 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "80f38f11a7b2e981"
+      "detalle": "ddc4dc3a621098f0"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 31 ms en 10 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -85,6 +85,7 @@
     "decision": "APTO_CON_CRITERIO",
     "tipo_retencion": null,
     "motivos": [
+      "A2: REQUIERE_CRITERIO",
       "A3: REQUIERE_CRITERIO"
     ],
     "verificacion": "APTA_CON_CRITERIO",
@@ -120,27 +121,27 @@
   "registro": {
     "id": "R20261231-T125-TT",
     "titulo": "¿Tu patrón tiene prohibido acosarte sexualmente en el trabajo?",
-    "fecha": "2026-12-04T12:27:29+00:00",
-    "sha256": "80f38f11a7b2e9811c4a45889f468fa8c7ca7b02042997e3baea100fc823a7f5",
-    "duracion_s": 63.8,
+    "fecha": "2026-12-04T13:09:59+00:00",
+    "sha256": "ddc4dc3a621098f0b16ff9f1e3ce95bd13e2b0320f80d46085869630af24e3c7",
+    "duracion_s": 62.5,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "44b3476978b9675dbf9ab8eeee3518e9e188ed51ce21919ad5709a1cb2a328e1",
+    "huella_guion": "1f7cdfd7214781a403a2087d11ef22a47e909edcb8db61b2edf0dc3ca3aea445",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 24.5,
-      "musica": 3.1,
-      "render_video": 45.5,
-      "mezcla_audio": 2.6,
-      "auditoria_tecnica": 9.5
+      "narracion": 19.3,
+      "musica": 2.7,
+      "render_video": 37.6,
+      "mezcla_audio": 2.2,
+      "auditoria_tecnica": 7.6
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.42,
-      "computo_equivalente_runner_usd": 0.0085,
+      "computo_minutos": 1.16,
+      "computo_equivalente_runner_usd": 0.0069,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1912,
-    "caracteres_narrados": 948
+    "frames": 1874,
+    "caracteres_narrados": 938
   }
 }

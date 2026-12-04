@@ -1,7 +1,7 @@
 {
  "solicitud": "2027-03-02_reel_T186-lote-11.json",
- "fecha": "2026-12-04T11:55:06+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale».\"], \"visible\": \"  \\n ¿Un menor de edad puede pedir un amparo sin sus padres? \\n ¿PEDIR AMPARO \\n SIN SUS PADRES? \\n Sí, en ciertos casos: si su representante está ausente, no se sabe",
+ "fecha": "2026-12-04T12:45:39+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 626 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 6: recorta al menos 66 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí ",
  "historial": [
   {
    "etapa": "analisis",
@@ -12,98 +12,28 @@
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "narración de 704 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 84: recorta al menos 144 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ],
-   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n ¿AMPARO SIN \n SUS PADRES? \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo. \n SÍ, EN \n CIERTOS CASOS \n La ley indica que la persona menor \"podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante\". \n podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante \n En estos casos, el órgano jurisdiccional le nombrará un representante especial para intervenir en el juicio. \n Nombra representante \n Prefiere familiar \n Cuida sus intereses \n Si "
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "narración de 704 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 84: recorta al menos 144 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ]
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "La persona menor de edad podrá pedir amparo sin la intervención de su representante cuando este ausente, se ignore quién sea, esté impedido o se niegue a promoverlo.",
-      "sostenida": "si",
-      "motivo": "La conclusión es una transcripción fiel de las condiciones establecidas en el artículo 8."
-     },
-     {
-      "conclusion": "El órgano jurisdiccional nombrará un representante especial, prefiriendo a un familiar cercano, salvo que haya conflicto de intereses o motivos que justifiquen la designación de una persona diversa.",
-      "sostenida": "si",
-      "motivo": "La conclusión respeta las condiciones y la excepción señalada en el texto oficial."
-     },
-     {
-      "conclusion": "Si la persona menor de edad tiene catorce años o más, puede designar representante en el escrito de demanda.",
-      "sostenida": "si",
-      "motivo": "Coincide exactamente con la disposición del último párrafo del artículo 8."
-     },
-     {
-      "conclusion": "En estos casos, el órgano le nombrará un representante especial para el juicio. [Nombra representante, Prefiere familiar, Cuida sus intereses]",
-      "sostenida": "parcial",
-      "motivo": "El texto oficial no menciona que la función del representante sea 'cuidar sus intereses'; solo indica que intervendrá en el juicio."
-     },
-     {
-      "conclusion": "Desde los 14 años, puede designar a su representante en la demanda. [Afirmación A2: El órgano jurisdiccional debe nombrar un representante especial]",
-      "sostenida": "no",
-      "motivo": "Existe un error de asociación lógica. La obligación del órgano de nombrar un representante especial surge de la ausencia, desconocimiento, impedimento o negativa del representante legítimo, no del hecho de que el menor tenga 14 años."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Escena de tipo 'lista'",
-      "problema": "Inclusión de información no contenida en el texto oficial ('Cuida sus intereses').",
-      "correccion": "Eliminar el ítem 'Cuida sus intereses' para evitar interpretaciones que no están en el texto proporcionado."
-     },
-     {
-      "donde": "Escena de tipo 'excepcion'",
-      "problema": "Error de causalidad. Se presenta la designación de un representante especial por parte del órgano como una consecuencia de la edad (14 años), cuando es una consecuencia de la situación del representante legítimo.",
-      "correccion": "Separar la facultad del menor de 14 años para designar su propio representante de la obligación del órgano jurisdiccional de nombrar un representante especial ante la falta o impedimento del legítimo."
-     }
-    ]
-   }
-  },
-  {
-   "etapa": "analisis",
-   "intento": 0,
-   "errores": []
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 0,
-   "errores_esquema": [
-    "narración de 631 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 11: recorta al menos 71 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "narración de 638 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 18: recorta al menos 78 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
     "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale»."
    ],
-   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n ¿AMPARO SIN \n SUS PADRES? \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo. \n SÍ, EN \n CIERTOS CASOS \n La ley establece que el menor \"podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante\". \n podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante \n En estos casos, el órgano jurisdiccional le nombrará un representante especial, de preferencia un familiar cercano. \n REPRESENTANTE ESPECIAL \n Designado por el juez \n Además, si ya cum"
+   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n MENOR DE EDAD \n AMPARO \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo. \n SÍ, EN \n CIERTOS CASOS \n La ley dice: «podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante». \n podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante \n El órgano jurisdiccional le nombrará un representante especial. Desde los catorce años puede designarlo directamente en la demanda. \n REPRESENTANTE ESPECIAL \n Juez nombra un familiar cercano \n Sí, en cier"
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "narración de 726 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 106: recorta al menos 166 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale».",
-    "[coherencia] Escena 5: el encabezado visible «MENORES DE 14 AÑOS O MÁS» no corresponde a lo que se narra («Si el menor cumplió catorce años, podrá hacer la designación de repres»)."
+    "narración de 630 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 10: recorta al menos 70 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale»."
    ],
-   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n ¿SIN PADRES? \n AMPARO PARA \n MENORES \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo. \n SÍ, EN CIERTOS \n CASOS \n La ley establece que la persona menor de edad \"podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante\". \n podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante \n El órgano jurisdiccional le nombrará un representante especial, de preferencia una persona familiar cercana. \n Nombramiento de un \n representante especial \n "
+   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n MENOR \n AMPARO \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se negare a promoverlo. \n SÍ \n CASOS \n La ley señala que podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante. \n podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante \n El órgano jurisdiccional le nombrará un representante especial. Desde los catorce años puede designarlo en la demanda. \n REPRESENTANTE ESPECIAL \n Nombrado por el juez \n Sí, en ciertos casos: si su representante está ause"
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
+    "narración de 626 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 6: recorta al menos 66 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
     "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale»."
    ],
-   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n ¿PEDIR AMPARO \n SIN SUS PADRES? \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo. \n SÍ, EN CERTIOS \n CASOS \n La Ley de Amparo indica que la persona menor podrá pedir amparo por sí o por cualquier persona en su nombre sin su representante. \n podrá pedir amparo por sí o por cualquier persona en su nombre \n En estos casos, el órgano jurisdiccional le nombrará un representante especial, prefiriendo a una persona familiar cercana. \n REPRESENTANTE \n ESPECIAL \n Si cumplió catorce años, podrá hacer la designación de representante en el escrito de demanda. \n CUMPLIÓ CATORC"
+   "visible": "  \n ¿Un menor de edad puede pedir un amparo sin sus padres? \n ¿MENOR DE EDAD \n SIN PADRES? \n Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se negare a promoverlo. \n SÍ EN \n CIERTOS CASOS \n La ley señala que podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante. \n podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante \n El órgano jurisdiccional le nombrará un representante especial. A los catorce años puede designarlo en la demanda. \n Representante especial \n Preferir familiar cercano. \n Sí, en ciertos casos: si"
   }
  ]
 }
