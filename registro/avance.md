@@ -17,4 +17,4 @@ Próximos huecos: ninguno
 
 Cola: RETENIDO 7, REVISION_HUMANA 1, SIMULADO 205
 
-_Generado 2026-12-04T20:05:25+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
+_Generado 2026-12-04T22:51:54+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
