@@ -17,6 +17,28 @@
       "cita": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 105",
       "jurisdiccion": "general",
       "consultado": "2026-12-04"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+      "articulo": "105",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf",
+      "texto_literal": "sin que, en modo alguno, se autorice a estos el uso del castigo corporal ni el trato humillante",
+      "cita": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 105",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-04"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+      "articulo": "105",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf",
+      "texto_literal": "Las niñas, niños y adolescentes tienen derecho a recibir orientación, educación, cuidado y disciplina de su madre, su padre o de quienes ejerzan la patria potestad, tutela o guarda, custodia y crianza, así como de los encargados y el personal de instituciones educativas, deportivas, religiosas, de salud",
+      "cita": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 105",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-04"
     }
   },
   "escenas": [
@@ -32,10 +54,10 @@
     },
     {
       "tipo": "titular",
-      "texto": "No, la ley prohíbe el uso del castigo corporal y el trato humillante para disciplinar a niñas, niños y adolescentes.",
+      "texto": "No. La ley prohíbe el castigo corporal y humillante.",
       "titulo": [
-        "RESPUESTA",
-        "CLARA"
+        "NO: ESTÁ",
+        "PROHIBIDO"
       ],
       "afirmaciones": []
     },
@@ -44,33 +66,48 @@
       "texto": "Queda prohibido que quienes tengan trato con niñas, niños y adolescentes ejerzan cualquier tipo de violencia en su contra, en particular el castigo corporal y humillante.",
       "etiqueta": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 105",
       "cita": "Queda prohibido que quienes tengan trato con niñas, niños y adolescentes ejerzan cualquier tipo de violencia en su contra, en particular el castigo corporal y humillante.",
-      "afirmaciones": []
-    },
-    {
-      "tipo": "lista",
-      "texto": "Aplica para quienes conviven con menores.",
-      "items": [
-        "Madres y padres",
-        "Tutores legales",
-        "Personal de instituciones"
-      ],
       "afirmaciones": [
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "Prohibición de ejercer cualquier tipo de violencia y castigo corporal contra menores",
-          "fuente": "F1"
+          "texto": "Queda prohibido que quienes tengan trato con niñas, niños y adolescentes ejerzan violencia en su contra, en particular el castigo corporal y humillante.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Y vale para madres, padres, tutores y personal de escuelas, deportivos, iglesias o centros de salud.",
+      "items": [
+        "Madres y padres",
+        "Tutores y custodios",
+        "Escuelas, deportivos y más"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La disciplina pueden darla la madre, el padre, quienes ejerzan la patria potestad, tutela o guarda, y el personal de instituciones educativas, deportivas, religiosas o de salud.",
+          "fuente": "F3"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "Ningún derecho de orientación autoriza el castigo.",
+      "texto": "Tienen derecho a recibir disciplina, pero sin que se autorice el castigo corporal ni el trato humillante.",
       "titulo": [
-        "CONCLUSIÓN",
-        "JURÍDICA"
+        "DISCIPLINA, SÍ;",
+        "GOLPES, NO"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "El derecho a recibir disciplina no autoriza en modo alguno el castigo corporal ni el trato humillante.",
+          "fuente": "F2"
+        }
+      ]
     },
     {
       "tipo": "cierre",
@@ -156,7 +193,7 @@
   "pregunta_original": "¿La ley permite pegarles a los niños para disciplinarlos?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿La ley permite pegarles a los niños para disciplinarlos?\n\nNo, la ley prohíbe el uso del castigo corporal y el trato humillante para disciplinar a niñas, niños y adolescentes.\n\nFuente: Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 105.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿La ley permite pegarles a los niños para disciplinarlos?\n\nNo. La ley dice: «Queda prohibido que quienes tengan trato con niñas, niños y adolescentes ejerzan cualquier tipo de violencia en su contra, en particular el castigo corporal y humillante». Tienen derecho a recibir disciplina de sus padres, tutores y del personal de escuelas u otras instituciones, «sin que, en modo alguno, se autorice a estos el uso del castigo corporal ni el trato humillante».\n\nFuente: Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 105.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemma-4-26b-a4b-it",
@@ -207,5 +244,12 @@
       }
     ],
     "familia_distinta": true
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la v62fa4a70: encabezados genéricos («RESPUESTA CLARA», «CONCLUSIÓN JURÍDICA»); «quienes conviven con menores» y «Ningún derecho de orientación autoriza el castigo» sin anclar (la ley dice «disciplina» y «en modo alguno»); la escena de cita sin afirmación literal → encabezados con lo que se narra, lista con los sujetos literales del segundo párrafo de la fr. IV (F3), escena final con «sin que, en modo alguno, se autorice…» (F2), cita con su afirmación literal (F1), publicación con las dos frases literales. LGDNNA 105 cotejado en registro/textos (reforma DOF 15-01-2026). Titular más corto para no pasar de 45 s. Gancho y cita sin cambios."
+    }
+  ]
 }
