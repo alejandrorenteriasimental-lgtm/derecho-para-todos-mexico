@@ -65,7 +65,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "El descuento se acuerda sin exceder el 30% del excedente del salario mínimo.",
+      "texto": "Lo que acuerden, sin pasar del 30% del excedente del salario mínimo.",
       "titulo": [
         "DESCUENTO AL",
         "SALARIO"
@@ -89,18 +89,18 @@
     },
     {
       "tipo": "lista",
-      "texto": "Aplica en deudas por anticipos, errores o pérdidas.",
+      "texto": "Aplica a deudas por anticipos, pagos en exceso, errores, pérdidas, averías o artículos de la empresa.",
       "items": [
-        "Anticipo de salarios",
-        "Pagos hechos con exceso",
-        "Errores, pérdidas o averías"
+        "Anticipos o pagos en exceso",
+        "Errores, pérdidas o averías",
+        "Artículos de la empresa"
       ],
       "afirmaciones": [
         {
           "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "El convenio entre trabajador y patrón para el descuento no puede superar el treinta por ciento del excedente del salario mínimo.",
-          "fuente": "F2"
+          "texto": "Los descuentos aplican por deudas de anticipos de salarios, pagos en exceso, errores, pérdidas, averías o compra de artículos de la empresa.",
+          "fuente": "F3"
         }
       ]
     },
@@ -114,22 +114,6 @@
       "afirmaciones": [
         {
           "id": "A3",
-          "tipo": "hecho_normativo",
-          "texto": "Los descuentos aplican por deudas de anticipos de salarios, pagos en exceso, errores, pérdidas, averías o compra de artículos de la empresa.",
-          "fuente": "F3"
-        }
-      ]
-    },
-    {
-      "tipo": "titular",
-      "texto": "El descuento se sujeta a los límites legales.",
-      "titulo": [
-        "LÍMITES DEL",
-        "DESCUENTO"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A4",
           "tipo": "hecho_normativo",
           "texto": "El monto exigible por deudas contraídas con el patrón no puede superar un mes de salario.",
           "fuente": "F4"
@@ -227,7 +211,7 @@
   "pregunta_original": "¿Cuánto te pueden descontar de tu sueldo si le debes dinero a tu patrón?",
   "tipo_pregunta": "obligacion",
   "revision_razonamiento": [],
-  "copy": "¿Cuánto te pueden descontar de tu sueldo si le debes dinero a tu patrón?\n\nEl descuento se acuerda entre trabajador y patrón, pero no puede ser mayor del 30% del excedente del salario mínimo ni exigir más de un mes de salario.\n\nFuente: Ley Federal del Trabajo, artículo 110.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Cuánto te pueden descontar de tu sueldo si le debes dinero a tu patrón?\n\nLo que acuerden tú y tu patrón, sin pasar del 30% del excedente del salario mínimo. Aplica a deudas por anticipo de salarios, pagos en exceso, errores, pérdidas, averías o compra de artículos de la empresa, y la cantidad exigible nunca puede ser mayor que un mes de salario.\n\nFuente: Ley Federal del Trabajo, artículo 110, fracción I.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -287,5 +271,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la vbb45abee: la lista omitía la compra de artículos de la empresa (fr. I) y la narración solo nombraba anticipos, errores o pérdidas; el cierre «El descuento se sujeta a los límites legales» era relleno; afirmaciones desalineadas con sus escenas → lista y narración con todos los supuestos de la fr. I, sin el cierre de relleno (los dos topes ya están en la cita y en el recuadro; la narración no pasa de 45 s), afirmaciones en su escena, publicación con los supuestos completos. LFT 110 cotejado en registro/textos (reforma DOF 14-05-2026). Gancho, titular, cita y tope sin cambios."
+    }
+  ]
 }

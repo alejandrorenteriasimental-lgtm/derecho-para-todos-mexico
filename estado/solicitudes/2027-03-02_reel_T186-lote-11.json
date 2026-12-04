@@ -12,12 +12,12 @@
   "lote": "lote-11",
   "motivo_seleccion": "LAmp art. 8 (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/LAmp_8.json; última reforma de la ley 2025-10-16): «La persona menor de edad, persona con discapacidad o mayor sujeta a interdicción podrá pedir amparo por sí o por cualquier persona en su nombre sin la intervención de su legítimo o legítima representante cuando ésta se halle ausente, se ignore quién sea, esté impedida o se negare a promoverlo» «Si la persona menor de edad hubiere cumplido catorce años, podrá hacer la designación de representante en el escrito de demanda» Respuesta: sí, puede pedirlo por sí o por cualquier persona en su nombre sin la intervención de su representante, cuando éste se halle ausente, se ignore quién sea, esté impedido o se niegue a promoverlo; el órgano jurisdiccional le nombra un representante especial (de preferencia un familiar cercano); desde los 14 años puede designarlo en la demanda. Alcance federal. Sustituye a LAmp 15 en el Reel (dos descartes: el modelo insistía en una lista larga de medidas).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270302-T186",
   "archivo": "2027-03-02_reel_T186-lote-11.json",
-  "intentos": 3,
+  "intentos": 1,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale».\"], \"visible\": \"  \\n ¿Un menor de edad puede pedir un amparo sin sus padres? \\n ¿PEDIR AMPARO \\n SIN SUS PADRES? \\n Sí, en ciertos casos: si su representante está ausente, no se sabe",
   "ultima_categoria": "juridico",
   "huella_entrada": "cdf36e033b568811",
@@ -35,7 +35,14 @@
       "motivo": "pregunta sustituida tras el 2.º descarte del tema (LAmp 15: narración larga y lista con elementos demasiado largos pese al ángulo): ahora LAmp art. 8, respuesta literal, alcance federal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"escena 3: elemento de lista demasiado largo («Suspender actos y ordenar loca…»)\"], \"visible\": \"  \\n ¿Alguien más puede pedir un amparo por ti si estás desaparecido? \\n PEDIR UN AMPARO \\n POR TI \\n Sí. Si se trata de una desaparición forzada y no puedes promoverlo, c"
+    },
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (operación diaria 4-12)",
+      "motivo": "1.er descarte de LAmp 8 (el anterior fue transitorio, HTTP 503): la respuesta corta del análisis no coincidía con la escena titular → reabierta con la instrucción de usar la respuesta corta tal cual en la escena titular",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, puede hacerlo por sí mismo o a través de otra persona cuando sus representantes legale».\"], \"visible\": \"  \\n ¿Un menor de edad puede pedir un amparo sin sus padres? \\n ¿PEDIR AMPARO \\n SIN SUS PADRES? \\n Sí, en ciertos casos: si su representante está ausente, no se sabe"
     }
   ],
-  "angulo": "LAmp art. 8. Respuesta corta (empieza con «Sí, en ciertos casos»): «Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo.» Escena de cita: «podrá pedir amparo por sí o por cualquier persona en su nombre». Segundo dato (literal): el órgano jurisdiccional le nombra un representante especial, de preferencia una persona familiar cercana; desde los catorce años puede designarlo en la demanda. SIN escena de lista. No hablar de discapacidad ni de interdicción (fuera del tema). El encabezado visible de cada escena debe repetir palabras de lo que se narra. Narración total ≤ 520 caracteres (máximo absoluto 620)."
+  "angulo": "LAmp art. 8. Respuesta corta (empieza con «Sí, en ciertos casos»): «Sí, en ciertos casos: si su representante está ausente, no se sabe quién es, está impedido o se niega a promoverlo.» Escena de cita: «podrá pedir amparo por sí o por cualquier persona en su nombre». Segundo dato (literal): el órgano jurisdiccional le nombra un representante especial, de preferencia una persona familiar cercana; desde los catorce años puede designarlo en la demanda. SIN escena de lista. No hablar de discapacidad ni de interdicción (fuera del tema). El encabezado visible de cada escena debe repetir palabras de lo que se narra. Narración total ≤ 520 caracteres (máximo absoluto 620). La escena titular debe decir EXACTAMENTE la respuesta corta (el control compara la respuesta corta con lo visible; el 04-12 se descartó porque la respuesta corta decía otra cosa: «Sí, puede hacerlo por sí mismo o a través de otra persona…»)."
 }

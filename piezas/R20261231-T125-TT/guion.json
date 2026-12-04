@@ -64,7 +64,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "Sí. La legislación laboral se lo prohíbe de manera totalmente expresa a las personas empleadoras y a sus representantes legales.",
+      "texto": "Sí. La Ley Federal del Trabajo se lo prohíbe expresamente a los patrones y a sus representantes.",
       "titulo": [
         "SÍ, ESTÁ",
         "PROHIBIDO"
@@ -81,8 +81,14 @@
           "id": "A4",
           "tipo": "hecho_normativo",
           "texto": "Está prohibido a empleadores o sus representantes realizar actos de hostigamiento y acoso sexual en el lugar de trabajo.",
-          "fuente": "F4",
+          "fuente": "F1",
           "comparar_literal": true
+        },
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "La prohibición de realizar actos de hostigamiento y/o acoso sexual protege a cualquier persona en el lugar de trabajo.",
+          "fuente": "F4"
         }
       ]
     },
@@ -97,40 +103,40 @@
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "Está prohibido a empleadores o sus representantes realizar actos de hostigamiento y acoso sexual en el lugar de trabajo.",
-          "fuente": "F1"
-        }
-      ]
-    },
-    {
-      "tipo": "titular",
-      "texto": "Por ejemplo, si un empleador o su representante comete estas conductas dentro de las instalaciones, incumple expresamente con la prohibición legal de realizar actos de hostigamiento y/o acoso sexual en el lugar de trabajo.",
-      "titulo": [
-        "EJEMPLO",
-        "PRÁCTICO"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A2",
-          "tipo": "hecho_normativo",
-          "texto": "Queda prohibido permitir o tolerar actos de hostigamiento y acoso sexual en el centro de trabajo.",
+          "texto": "Está prohibido a los patrones o a sus representantes permitir o tolerar actos de hostigamiento y acoso sexual en el centro de trabajo.",
           "fuente": "F2"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "Esta regla aplica para salvaguardar a cualquier individuo que se encuentre laborando, impidiendo tanto el acto directo como su tolerancia institucional en la empresa.",
+      "texto": "Fíjate en tres palabras: «contra cualquier persona». La prohibición no protege solo a quien tiene contrato. Por ejemplo, también cubre a quien llega a entregar un pedido, a una clienta o a alguien que va a hacer un trámite en ese lugar de trabajo.",
       "titulo": [
-        "PROTECCIÓN",
-        "LABORAL"
+        "CONTRA CUALQUIER",
+        "PERSONA"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "interpretacion",
+          "texto": "La prohibición de la fracción XII protege a cualquier persona en el lugar de trabajo, no solo a quienes trabajan ahí.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Otro ejemplo: si un compañero acosa a una trabajadora y el patrón o su representante lo sabe pero no hace nada, lo está tolerando, y eso también le está prohibido.",
+      "titulo": [
+        "SI LO SABE",
+        "Y NO HACE NADA"
       ],
       "afirmaciones": [
         {
           "id": "A3",
           "tipo": "interpretacion",
-          "texto": "Cuando una persona empleadora incurre en conductas de acoso dentro del espacio laboral, incumple de manera directa con la prohibición legal de realizar dichos actos.",
-          "fuente": "F3"
+          "texto": "Si el patrón conoce actos de acoso en su centro de trabajo y no hace nada, los tolera, lo cual le está prohibido.",
+          "fuente": "F2"
         }
       ]
     },
@@ -267,5 +273,12 @@
     },
     "version_base": "c69ed7cc98aa0e1b",
     "fecha_calendario": "2026-12-22"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la v45039dcc: relleno («de manera totalmente expresa»); el «ejemplo» solo repetía la prohibición; la última escena decía «cualquier individuo que se encuentre laborando», más estrecho que la ley («contra cualquier persona en el lugar de trabajo»), y hablaba de «tolerancia institucional» → ejemplo en lenguaje llano anclado en «contra cualquier persona» (interpretación con su cita literal de la fr. XII) y escena final con un segundo ejemplo de la fr. XIII (el patrón que sabe del acoso y no hace nada lo tolera; interpretación con su cita literal). LFT 133 cotejado en registro/textos. Gancho, cita y escena de la fr. XIII del Reel aprobado sin cambios."
+    }
+  ]
 }

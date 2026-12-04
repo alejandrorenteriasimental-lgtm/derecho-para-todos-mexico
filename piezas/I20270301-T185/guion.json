@@ -8,13 +8,13 @@
   "tema_id": "T185",
   "pieza": {
     "titular": "¿Tu contrato debe decir dónde trabajas?",
-    "bajada": "Sí, el escrito en que consten las condiciones de trabajo debe indicar el lugar o los lugares donde debe prestarse el servicio.",
+    "bajada": "Sí. El escrito con tus condiciones de trabajo debe indicar el lugar o los lugares donde deba prestarse el trabajo.",
     "cita": "El lugar o los lugares donde deba prestarse el trabajo",
     "etiqueta_cita": "Ley Federal del Trabajo, artículo 25",
-    "ojo": "Aplica cuando el servicio deba prestarse en uno o varios lugares.",
+    "ojo": "También debe precisar qué servicio o servicios harás, con la mayor precisión posible.",
     "fuente_visible": "Ley Federal del Trabajo, art. 25"
   },
-  "copy": "La Ley Federal del Trabajo establece lineamientos claros sobre la información que deben contener los documentos laborales firmados entre patrones y trabajadores.\n\nDe acuerdo con el artículo 25 de la legislación, es obligatorio que en el documento se señale con claridad «El lugar o los lugares donde deba prestarse el trabajo» para mayor certeza jurídica de ambas partes.\n\nGuarda esta información y compártela con otras personas para que conozcan sus derechos laborales fundamentales.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Tu contrato de trabajo debe decir dónde vas a trabajar? Sí. Según el artículo 25 de la Ley Federal del Trabajo, el escrito en que consten las condiciones de trabajo debe contener «El lugar o los lugares donde deba prestarse el trabajo» y también «El servicio o servicios que deban prestarse, los que se determinarán con la mayor precisión posible».\n\nEsto es información general, no es asesoría legal.",
   "alt": "Pieza gráfica que explica la obligación de incluir el lugar de trabajo en el contrato laboral según la Ley Federal del Trabajo.",
   "relacion_reel": "independiente",
   "fuentes": {
@@ -28,6 +28,17 @@
       "cita": "Ley Federal del Trabajo, artículo 25",
       "jurisdiccion": "federal (aplica en todo el país)",
       "consultado": "2026-12-04"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "25",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "III. El servicio o servicios que deban prestarse, los que se determinarán con la mayor precisión posible;",
+      "cita": "Ley Federal del Trabajo, artículo 25",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-04"
     }
   },
   "afirmaciones": [
@@ -36,18 +47,37 @@
       "tipo": "hecho_normativo",
       "texto": "El escrito de condiciones de trabajo debe señalar el lugar de las labores.",
       "fuente": "F1"
+    },
+    {
+      "id": "A2",
+      "tipo": "hecho_normativo",
+      "texto": "El escrito de condiciones de trabajo debe contener el servicio o servicios que deban prestarse, determinados con la mayor precisión posible.",
+      "fuente": "F2"
     }
   ],
   "razonamiento": {
     "suficiente": true,
     "pregunta": "¿Tu contrato de trabajo debe decir dónde vas a trabajar?",
     "concepto_central": "lugar de trabajo",
-    "respuesta_corta": "Sí, el contrato o escrito de condiciones de trabajo debe indicar el lugar o los lugares donde debe prestarse el servicio.",
+    "respuesta_corta": "Sí. El escrito con tus condiciones de trabajo debe indicar el lugar o los lugares donde deba prestarse el trabajo.",
     "reglas": [
       {
         "conclusion": "El documento que contiene las condiciones de trabajo debe señalar específicamente el lugar o los lugares donde se desarrollarán las labores.",
         "fuente": "F1",
         "cita_literal": "IV. El lugar o los lugares donde deba prestarse el trabajo;",
+        "condiciones": [
+          "Debe constar en el escrito en que se establecen las condiciones de trabajo."
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "25"
+        }
+      },
+      {
+        "conclusion": "El escrito de condiciones de trabajo también debe contener el servicio o servicios que deban prestarse, determinados con la mayor precisión posible.",
+        "fuente": "F2",
+        "cita_literal": "III. El servicio o servicios que deban prestarse, los que se determinarán con la mayor precisión posible;",
         "condiciones": [
           "Debe constar en el escrito en que se establecen las condiciones de trabajo."
         ],
@@ -153,5 +183,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v370d361f: el «OJO» («Aplica cuando el servicio deba prestarse en uno o varios lugares») no agregaba nada y sugería que la regla tiene una condición que la ley no pone → OJO con la fr. III (servicio o servicios, con la mayor precisión posible; afirmación A2 y regla con su cita literal); bajada con «el trabajo» como dice la fr. IV (decía «el servicio»); publicación sin relleno («lineamientos claros», «Guarda esta información…») con las dos frases literales. LFT 25 cotejado en registro/textos (reforma DOF 14-05-2026). Titular y cita sin cambios."
+    }
+  ]
 }
