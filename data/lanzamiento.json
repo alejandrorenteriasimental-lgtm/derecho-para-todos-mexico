@@ -7,6 +7,7 @@
  "IG_REEL_MAX_S": "45.5",
  "YOUTUBE": "1",
  "TIKTOK": "1",
+ "TIKTOK_MODO": "bandeja",
  "autorizado_por": "César Alejandro Rentería Simental (responsable)",
  "fecha_autorizacion": "2026-10-28T17:18-06:00",
  "texto_autorizacion": "autorizo todo",
@@ -89,5 +90,11 @@
   "implementacion": "sistema/esquema_documental.py, sistema/documental.py, sistema/render_documental.py, .github/workflows/documental.yml; docs/operacion_autonoma.md (Documentales semanales)"
  },
  "IG_VENTANA_H": "18",
- "ig_ventana_nota": "23-11-2026: el cron de GitHub se retrasó hasta 8 h y el Reel del 22-11 no salió en Instagram; la ventana pasa de 3 a 12 h"
+ "ig_ventana_nota": "23-11-2026: el cron de GitHub se retrasó hasta 8 h y el Reel del 22-11 no salió en Instagram; la ventana pasa de 3 a 12 h",
+ "tiktok_directo": {
+  "fecha": "2026-12-03",
+  "estado": "preparado, NO activo",
+  "regla": "TIKTOK_MODO=\"bandeja\" (flujo actual: borrador en la bandeja). Solo el responsable puede cambiarlo a \"directo\", y únicamente después de que TikTok apruebe la auditoría (App Review + Direct Post) y de reconectar la cuenta con video.publish. Aun en modo directo, solo se publica la versión exacta con su consentimiento registrado (página «Programar publicaciones» → issue → tiktok-consentimiento.yml); lo demás sigue a la bandeja.",
+  "documentacion": "docs/tiktok_auditoria.md"
+ }
 }

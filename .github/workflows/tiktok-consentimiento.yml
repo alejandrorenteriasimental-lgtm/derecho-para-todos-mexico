@@ -1,0 +1,43 @@
+# TikTok · registra el consentimiento por pieza que el responsable da en la página «Programar publicaciones».
+# La página abre un issue prellenado ([TikTok] Programar …); este flujo SOLO actúa si lo abrió el dueño del repositorio,
+# valida el bloque JSON contra estado/tiktok_programacion.json y lo guarda en estado/tiktok_consentimientos.json.
+# El cuerpo del issue se pasa por variable de entorno (nunca se interpola en el script). No publica nada. Costo: 0.
+name: tiktok-consentimiento
+on:
+  issues:
+    types: [opened]
+concurrency: { group: tiktok-consentimiento, cancel-in-progress: false }
+permissions: { contents: write, issues: write }
+jobs:
+  registrar:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[TikTok]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Validar y registrar
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          REPO_OWNER: ${{ github.repository_owner }}
+          RESULTADO: /tmp/consentimiento.json
+        run: python sistema/tiktok_programar.py consentir
+      - name: Guardar
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add estado/tiktok_consentimientos.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "tiktok-consentimiento #${{ github.event.issue.number }}" && git pull --rebase -q && git push)
+      - name: Responder en el issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          python -c "import json;r=json.load(open('/tmp/consentimiento.json'));open('/tmp/resp.md','w').write(('✅ ' if r['ok'] else '❌ ')+r['mensaje'])"
+          gh issue comment "$NUMERO" --repo "$GITHUB_REPOSITORY" --body-file /tmp/resp.md
+          if python -c "import json,sys;sys.exit(0 if json.load(open('/tmp/consentimiento.json'))['ok'] else 1)"; then
+            gh issue close "$NUMERO" --repo "$GITHUB_REPOSITORY" --reason completed
+          else
+            gh issue close "$NUMERO" --repo "$GITHUB_REPOSITORY" --reason "not planned"
+          fi

@@ -1,0 +1,32 @@
+# TikTok · prepara lo que muestra la página «Programar publicaciones» (sitio/programar.html, GitHub Pages):
+# estado/tiktok_programacion.json = piezas aprobadas de los próximos 7 días + creator_info (solo con TIKTOK_MODO=directo).
+# No publica nada. No escribe tokens: solo apodo, usuario, avatar y opciones de publicación de la cuenta. Costo: 0.
+name: tiktok-programacion
+on:
+  schedule:
+    - cron: "23 15 * * *"     # 09:23 CDMX
+    - cron: "23 23 * * *"     # 17:23 CDMX (antes del corte de las 20:30)
+  workflow_dispatch: {}
+concurrency: { group: tiktok, cancel-in-progress: false }   # misma cola que tiktok.yml: nunca dos renovaciones de token a la vez
+permissions: { contents: write }
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q "cryptography>=42"
+      - name: Programación de la semana y creator_info
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TIKTOK: ${{ vars.TIKTOK }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
+        run: python sistema/tiktok_programar.py preparar 7
+      - name: Guardar
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add estado/tiktok_programacion.json estado/tiktok_token.enc 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "tiktok-programacion ${{ github.run_id }}" && git pull --rebase -q && git push)

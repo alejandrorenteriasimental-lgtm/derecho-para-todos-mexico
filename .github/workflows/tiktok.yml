@@ -1,13 +1,18 @@
 # TikTok: cada noche envía a la bandeja de @aquidicelaley, como borrador, el Reel aprobado del día siguiente.
 # El responsable lo publica desde la app (recordatorio diario a las 19:47 CDMX). Sin TIKTOK=1, secretos y conexión, solo simula.
+# 3-12-2026 · modo directo (solo tras la auditoría de TikTok y con TIKTOK_MODO=directo en data/lanzamiento.json): la corrida
+# de las 19:53 CDMX (fase «directo») publica la pieza de HOY si tiene el consentimiento del responsable; con el modo
+# «bandeja» (el de hoy) esa corrida termina sin hacer nada. La corrida de las 20:41 no manda a la bandeja lo ya consentido.
 name: tiktok
 on:
   schedule:
     - cron: "41 2 * * *"      # 20:41 CDMX: borrador del día siguiente
+    - cron: "53 1 * * *"      # 19:53 CDMX: publicación directa de hoy (solo con TIKTOK_MODO=directo)
   workflow_dispatch:
     inputs:
       fecha: { description: "fecha del calendario (AAAA-MM-DD); vacío = mañana", required: false, default: "" }
       reenviar: { description: "texto cualquiera para volver a enviar a la bandeja una pieza ya enviada", required: false, default: "" }
+      fase: { description: "bandeja (pieza de mañana) o directo (pieza de hoy; solo con TIKTOK_MODO=directo)", required: false, default: "bandeja" }
 concurrency: { group: tiktok, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
@@ -33,6 +38,7 @@ jobs:
           TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
           FECHA: ${{ inputs.fecha }}
           TIKTOK_REENVIO: ${{ inputs.reenviar }}
+          TIKTOK_FASE: ${{ github.event.schedule == '53 1 * * *' && 'directo' || inputs.fase || 'bandeja' }}
         run: python sistema/tiktok.py $FECHA
       - name: Guardar registros y tokens cifrados
         if: always()

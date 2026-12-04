@@ -15,5 +15,8 @@ if __name__ == "__main__":
     if "code=" in codigo:                      # se pegó la dirección completa de la barra del navegador
         codigo = urllib.parse.parse_qs(urllib.parse.urlparse(codigo).query).get("code", [""])[0]
     r = tiktok.canjear_codigo(env, codigo, env["TIKTOK_REDIRECT"].strip())
-    print(json.dumps({"conectado": True, "alcances": r.get("alcances")}, ensure_ascii=False))
-    if "video.upload" not in (r.get("alcances") or ""): sys.exit("la autorización no incluye video.upload")
+    alc = r.get("alcances") or ""
+    print(json.dumps({"conectado": True, "alcances": alc, "publicacion_directa": "video.publish" in alc}, ensure_ascii=False))
+    if "video.upload" not in alc: sys.exit("la autorización no incluye video.upload")
+    if "video.publish" not in alc:   # 3-12-2026: el modo directo (TIKTOK_MODO=directo) lo necesita; la bandeja sigue funcionando
+        print("aviso: la autorización no incluye video.publish; la publicación directa no funcionará (docs/tiktok_auditoria.md §5)")
