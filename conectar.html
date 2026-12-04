@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conectar TikTok · Aquí Dice la Ley</title>
+<meta name="titulo-es" content="Conectar TikTok · Aquí Dice la Ley">
+<meta name="titulo-en" content="Connect TikTok · Aquí Dice la Ley">
+<meta name="description" content="Conecta tu cuenta de TikTok con la app Aquí Dice la Ley.">
+<link rel="icon" href="img/simbolo.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="idioma.js"></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="logo" href="index.html"><img src="img/logo_oscuro.png" alt="Aquí Dice la Ley" width="176" height="44"></a>
+    <nav aria-label="Principal">
+      <a href="index.html" data-pag="index"><span lang="es">Inicio</span><span lang="en">Home</span></a>
+      <a href="programar.html" data-pag="programar"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+      <a href="conectar.html" data-pag="conectar" aria-current="page"><span lang="es">Conectar TikTok</span><span lang="en">Connect TikTok</span></a>
+      <a href="privacidad.html" data-pag="privacidad"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a>
+      <a href="terminos.html" data-pag="terminos"><span lang="es">Términos</span><span lang="en">Terms</span></a>
+      <span class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-idioma="es">ES</button><button type="button" data-idioma="en">EN</button></span>
+    </nav>
+  </div>
+</header>
+
+<main class="envoltura estrecha">
+  <h1><span lang="es">Conectar tu cuenta de TikTok</span><span lang="en">Connect your TikTok account</span></h1>
+  <p lang="es">Para publicar en tu cuenta, la app necesita tu autorización en TikTok (Login Kit). Te pediremos estos permisos, y solo estos:</p>
+  <p lang="en">To post to your account, the app needs your authorization on TikTok (Login Kit). We request these permissions, and only these:</p>
+  <ul lang="es">
+    <li><code>user.info.basic</code>: tu nombre visible y foto, para mostrarte en qué cuenta se publicará.</li>
+    <li><code>video.publish</code>: publicar en tu cuenta los videos que programes, con las opciones que elijas.</li>
+    <li><code>video.upload</code>: dejar un video como borrador en tu bandeja de TikTok cuando no se pueda publicar a su hora, para que tú decidas.</li>
+  </ul>
+  <ul lang="en">
+    <li><code>user.info.basic</code>: your display name and avatar, to show you which account will receive each post.</li>
+    <li><code>video.publish</code>: post to your account the videos you schedule, with the options you choose.</li>
+    <li><code>video.upload</code>: leave a video as a draft in your TikTok inbox when it cannot be posted on time, so you decide.</li>
+  </ul>
+  <div id="estado-conexion"></div>
+  <div class="botones">
+    <a class="boton oscuro" id="boton-conectar" href="#" aria-disabled="true"><span lang="es">Continuar con TikTok</span><span lang="en">Continue with TikTok</span></a>
+    <a class="boton claro" href="programar.html"><span lang="es">Ir a Programar publicaciones</span><span lang="en">Go to Schedule posts</span></a>
+  </div>
+  <p class="nota" lang="es">Puedes retirar el acceso cuando quieras en TikTok → Configuración y privacidad → Seguridad → Apps y servicios con permisos. Consulta el <a href="privacidad.html">Aviso de privacidad</a>.</p>
+  <p class="nota" lang="en">You can revoke access at any time in TikTok → Settings and privacy → Security → Apps and services permissions. See the <a href="privacidad.html">Privacy Policy</a>.</p>
+</main>
+<script src="config.js"></script>
+<script src="conectar.js"></script>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="enlaces">
+      <a href="privacidad.html"><span lang="es">Aviso de privacidad</span><span lang="en">Privacy Policy</span></a>
+      <a href="terminos.html"><span lang="es">Términos del servicio</span><span lang="en">Terms of Service</span></a>
+      <a href="programar.html"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+    </div>
+    <div>© 2026 Aquí Dice la Ley · <span lang="es">Divulgación jurídica, Ciudad de México</span><span lang="en">Legal literacy outlet, Mexico City</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
