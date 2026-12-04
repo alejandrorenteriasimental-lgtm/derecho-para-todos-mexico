@@ -453,21 +453,33 @@
   "version_base": "03c420e8c608119c",
   "fecha_calendario": "2026-12-25",
   "huella_guion_base": "31f063982687fde767479ee58cc299f380e5f73f314af00f12d4fc051afbb1a7",
-  "fecha": "2026-12-04T18:11:34+00:00",
-  "intentos": 1,
-  "estado": "PENDIENTE",
-  "motivo": "modelo no disponible: gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
-  "categoria": "tecnico"
+  "fecha": "2026-12-04T19:58:34+00:00",
+  "intentos": 2,
+  "estado": "DESCARTADA",
+  "categoria": "juridico",
+  "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"No se puede coartar el derecho a reunirse pacíficamente con un objeto lícito.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 9 establece explícitamente que no se podrá coartar el derecho de asociarse o reunirse pacíficamente con"
  },
  "R20270104-T129-TT": {
   "de": "R20270104-T129",
   "version_base": "39de3fddff758c73",
   "fecha_calendario": "2026-12-26",
   "huella_guion_base": "61694c53b3031ede071d86364e63af03a0ef0cfec951d33546289377976e9468",
-  "fecha": "2026-12-04T18:12:19+00:00",
+  "fecha": "2026-12-04T20:00:17+00:00",
   "intentos": 1,
-  "estado": "PENDIENTE",
-  "motivo": "modelo no disponible: gemini-3.5-flash-lite: falló repetidamente en este ciclo (no se vuelve a llamar)",
-  "categoria": "tecnico"
+  "estado": "REVISION_HUMANA",
+  "categoria": "tecnico",
+  "duracion_s": 65.7,
+  "sha256": "e927f60dc0c1dce4b6f6ccd744399babc193ecaa17a8345fc47a4bd73ae71d6e",
+  "asset_id": 833754553,
+  "release": "piezas-2026-12",
+  "dictamen": "APTO",
+  "fallas_tecnicas": [],
+  "archivo": "R20270104-T129-TT_final.mp4",
+  "revision": {
+   "version": "9a910c29e19b50ea",
+   "huella_guion": "6fa3102a5ed0198e79fb2425fe03608805ac4ccb1cb3e8ec32eedfca8e456225",
+   "huella_archivo": "e927f60dc0c1dce4b6f6ccd744399babc193ecaa17a8345fc47a4bd73ae71d6e",
+   "preparada": "2026-12-04T20:04:56+00:00"
+  }
  }
 }
