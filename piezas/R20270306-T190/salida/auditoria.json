@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "36.6 s"
+      "detalle": "39.7 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "36.6 s"
+      "detalle": "39.7 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "27 bloques"
+      "detalle": "30 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "7162adfd15cbb3fe"
+      "detalle": "2c421d0e43c2e363"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270306-T190",
     "titulo": "¿La ley permite pegarles a los niños para disciplinarlos?",
-    "fecha": "2026-12-04T13:00:57+00:00",
-    "sha256": "7162adfd15cbb3feeed6d394e2cc87407bd7574fc2250fb1043d5c4fb78c326a",
-    "duracion_s": 36.6,
+    "fecha": "2026-12-04T13:27:08+00:00",
+    "sha256": "2c421d0e43c2e3633760d8c57be49d8669efd2941f34a0e2960c4c02c18d5109",
+    "duracion_s": 39.7,
     "estado": "APTO",
-    "huella_guion": "cb69f756a7268a25f7b621c9f8a6348a112f4d123876fa126b1410f3c973562f",
+    "huella_guion": "c1d75a37b147f7452c58c63af6582f1311b5f2d72dbc76270eb027f6187a4d06",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 10.6,
-      "musica": 1.6,
-      "render_video": 25.1,
-      "mezcla_audio": 1.3,
-      "auditoria_tecnica": 4.5
+      "narracion": 13.9,
+      "musica": 1.9,
+      "render_video": 34.7,
+      "mezcla_audio": 1.7,
+      "auditoria_tecnica": 5.7
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.72,
-      "computo_equivalente_runner_usd": 0.0043,
+      "computo_minutos": 0.97,
+      "computo_equivalente_runner_usd": 0.0058,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1095,
-    "caracteres_narrados": 518
+    "frames": 1190,
+    "caracteres_narrados": 568
   }
 }

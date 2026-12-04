@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "41.5 s"
+      "detalle": "42.2 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "41.5 s"
+      "detalle": "42.2 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,7 +38,7 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.1 LUFS"
+      "detalle": "-14.2 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "c4361200e4d98737"
+      "detalle": "51151b46c2725280"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -82,11 +82,9 @@
     }
   ],
   "juridica": {
-    "decision": "RETENIDO",
-    "tipo_retencion": "sustantivo",
-    "motivos": [
-      "Regla: Leyenda de jurisdicción en temas penales o locales"
-    ],
+    "decision": "APTO",
+    "tipo_retencion": null,
+    "motivos": [],
     "verificacion": "APTA",
     "carril": "A",
     "reglas": [
@@ -97,7 +95,7 @@
       },
       {
         "control": "Leyenda de jurisdicción en temas penales o locales",
-        "resultado": "FALLA",
+        "resultado": "APROBADO",
         "detalle": "Requerida si se cita derecho penal"
       },
       {
@@ -120,27 +118,27 @@
   "registro": {
     "id": "R20270304-T188",
     "titulo": "¿Defenderte de una agresión es delito en México?",
-    "fecha": "2026-12-04T12:56:37+00:00",
-    "sha256": "c4361200e4d987378d430f7c205c91bfa543db9ea76142e357f80f2e106fbb76",
-    "duracion_s": 41.5,
-    "estado": "RETENIDO",
-    "huella_guion": "9caa2005ce2215554e60eaaea989ad4b93c05388fa845fa252bf00d7735fffb3",
+    "fecha": "2026-12-04T13:25:36+00:00",
+    "sha256": "51151b46c2725280f965f0e78ea8aa675e0f960624e28fe71917b6ecb2754b63",
+    "duracion_s": 42.2,
+    "estado": "APTO",
+    "huella_guion": "f677ca3bfa4a36a1a83fbc2c47237f941b507970285ca22915d59f2398bd7a33",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 12.9,
-      "musica": 1.8,
-      "render_video": 29.9,
-      "mezcla_audio": 1.5,
-      "auditoria_tecnica": 5.0
+      "narracion": 15.5,
+      "musica": 2.0,
+      "render_video": 36.8,
+      "mezcla_audio": 1.8,
+      "auditoria_tecnica": 6.1
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.85,
-      "computo_equivalente_runner_usd": 0.0051,
+      "computo_minutos": 1.04,
+      "computo_equivalente_runner_usd": 0.0062,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1242,
-    "caracteres_narrados": 590
+    "frames": 1263,
+    "caracteres_narrados": 604
   }
 }

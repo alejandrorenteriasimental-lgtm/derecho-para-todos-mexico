@@ -1,0 +1,260 @@
+{
+  "id": "R20270102-T127-TT",
+  "formato": "reel",
+  "titulo": "¿Tu patrón puede decidir en qué gastas tu sueldo?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T127",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "98",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula.",
+      "cita": "Ley Federal del Trabajo, artículo 98",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-04"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "133",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado;",
+      "cita": "Ley Federal del Trabajo, artículo 133",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-04"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "133",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado;",
+      "cita": "Ley Federal del Trabajo, artículo 133",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-04"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "98",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula.",
+      "cita": "Ley Federal del Trabajo, artículo 98",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-04"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Tu patrón puede decidir en qué gastas tu sueldo?",
+      "titulo": [
+        "¿TU PATRÓN DECIDE",
+        "EN QUÉ GASTAS?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "No. La normativa laboral protege tu dinero estableciendo que tú dispones libremente de tu salario, por lo que cualquier intento de controlarlo queda sin efecto legal alguno en todo momento.",
+      "titulo": [
+        "NO, ES TU SALARIO",
+        "Y TÚ DISPONES"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "El artículo 98 de la Ley Federal del Trabajo dispone textualmente: «Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula».",
+      "etiqueta": "Ley Federal del Trabajo, art. 98",
+      "cita": "Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula.",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "El trabajador tiene el derecho legal de decidir el uso de su salario sin que el patrón pueda imponer medidas que lo limiten.",
+          "fuente": "F4",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Asimismo, la legislación protege tus decisiones al prohibir ciertas prácticas abusivas por parte de quienes fungen como empleadores en el centro laboral.",
+      "titulo": [
+        "PROHIBICIONES",
+        "PATRONALES"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El trabajador tiene el derecho legal de decidir el uso de su salario sin que el patrón pueda imponer medidas que lo limiten.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "El artículo 133 establece en su fracción segunda que queda prohibido exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
+      "titulo": [
+        "NI TIENDA",
+        "OBLIGADA"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, si intentan obligarte a realizar tus compras cotidianas en un negocio específico que ellos eligen, esa regla patronal carece completamente de validez.",
+      "titulo": [
+        "EJEMPLO:",
+        "COMPRAS LIBRES"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Queda prohibido a las personas empleadoras exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
+          "fuente": "F2"
+        },
+        {
+          "id": "A3",
+          "tipo": "interpretacion",
+          "texto": "El patrón no puede condicionar las compras del trabajador a establecimientos específicos bajo reglas internas obligatorias.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Tu patrón puede decidir en qué gastas tu sueldo?",
+    "concepto_central": "disposición libre del salario",
+    "respuesta_corta": "No. Los trabajadores dispondrán libremente de sus salarios y cualquier disposición o medida que desvirtúe ese derecho será nula; además, el patrón no puede exigir que compren sus artículos de consumo en tienda o lugar determinado.",
+    "reglas": [
+      {
+        "conclusion": "Los trabajadores dispondrán libremente de sus salarios; cualquier disposición o medida que desvirtúe este derecho será nula.",
+        "fuente": "F1",
+        "cita_literal": "Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula.",
+        "condiciones": [
+          "Aplica para toda persona con calidad de trabajador"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "98"
+        }
+      },
+      {
+        "conclusion": "Queda prohibido a las personas empleadoras o a sus representantes exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
+        "fuente": "F2",
+        "cita_literal": "Exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado;",
+        "condiciones": [
+          "Aplica a las personas empleadoras o a sus representantes"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "133"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "Cualquier instrucción o regla impuesta por el patrón que intente controlar el gasto del salario no tiene validez legal.",
+        "fuente": "F1",
+        "cita_literal": "Cualquier disposición o medida que desvirtúe este derecho será nula.",
+        "motivo": null
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "El patrón no puede condicionar el pago del salario a que se adquieran productos o servicios en establecimientos específicos.",
+        "condicion": "Si dicha acción impide que el trabajador decida libremente sobre su dinero.",
+        "base": "La nulidad de cualquier medida que desvirtúe el derecho a la libre disposición."
+      }
+    ],
+    "distinciones": [],
+    "limites": "Los textos proporcionados no mencionan sanciones administrativas para el patrón, ni el procedimiento de denuncia, ni los plazos para reclamar ante una autoridad."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-04T13:39:19+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Tu patrón puede decidir en qué gastas tu sueldo?",
+  "variante": "tiktok",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Tu patrón puede decidir en qué gastas tu sueldo?\n\nNo. El artículo 98 de la Ley Federal del Trabajo dice: «Los trabajadores dispondrán libremente de sus salarios. Cualquier disposición o medida que desvirtúe este derecho será nula». Y el artículo 133 prohíbe a las personas empleadoras o a sus representantes «Exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado» (fracción II).\n\nFuente: Ley Federal del Trabajo, artículos 98 y 133, fracción II.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los trabajadores dispondrán libremente de sus salarios; cualquier disposición o medida que desvirtúe este derecho será nula.",
+              "sostenida": "si",
+              "motivo": "El artículo 98 de la Ley Federal del Trabajo establece explícitamente este derecho y la consecuencia de nulidad para cualquier medida contraria."
+            },
+            {
+              "conclusion": "Queda prohibido a las personas empleadoras exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado.",
+              "sostenida": "si",
+              "motivo": "La fracción II del artículo 133 de la Ley Federal del Trabajo prohíbe expresamente esta conducta a los empleadores."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270102-T127",
+    "huella_guion_base": "52eccb8e6184af044ba6671cee7c7fd01c1e0e5a408623e22791195412d13c87",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agregó un ejemplo práctico sobre la prohibición de exigir compras en una tienda o lugar determinado, clasificado como interpretación con su respectiva cita literal."
+    },
+    "version_base": "e5b4837a18a05a29",
+    "fecha_calendario": "2026-12-24"
+  }
+}

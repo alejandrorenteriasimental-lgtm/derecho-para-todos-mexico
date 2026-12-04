@@ -1,0 +1,279 @@
+{
+  "id": "R20270307-T191",
+  "formato": "reel",
+  "titulo": "¿Cuánto tiempo dura el Fiscal General de la República?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T191",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "102",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente:",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 102",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-04"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "102",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "El Fiscal General podrá ser removido por el Ejecutivo Federal por las causas graves que establezca la ley.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 102",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-04"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Cuánto tiempo dura en su cargo el Fiscal General de la República?",
+      "titulo": [
+        "¿CUÁNTO DURA",
+        "EL FISCAL",
+        "GENERAL?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "El Fiscal General de la República dura en su encargo nueve años, sujeto a remoción.",
+      "titulo": [
+        "DURACIÓN",
+        "DE 9 AÑOS"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "El texto oficial indica: El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente:",
+      "etiqueta": "Constitución, artículo 102",
+      "cita": "El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente:",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "lista",
+      "texto": "Los puntos clave son:",
+      "items": [
+        "Nueve años de encargo",
+        "Sujeto a remoción",
+        "Causas graves"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Duración del encargo del Fiscal General",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "El Fiscal General podrá ser removido por el Ejecutivo Federal por las causas graves que establezca la ley.",
+      "encabezado": "Remoción por causas graves",
+      "detalle": "Objeción posible del Senado",
+      "fuente_corta": "Constitución, art. 102",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "En conclusión, el encargo dura nueve años.",
+      "titulo": [
+        "EN RESUMEN",
+        "NUEVE AÑOS"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Remoción por causas graves",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Cuánto tiempo dura en su cargo el Fiscal General de la República?",
+    "concepto_central": "duración en el encargo del Fiscal General de la República",
+    "respuesta_corta": "El Fiscal General de la República dura en su encargo nueve años, estando sujeto a la remoción por las causas graves que establezca la ley.",
+    "reglas": [
+      {
+        "conclusion": "El periodo de duración en el encargo del Fiscal General de la República es de nueve años.",
+        "fuente": "F1",
+        "cita_literal": "El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente:",
+        "condiciones": [
+          "sujeto al procedimiento de designación y a las causas de remoción previstas en la Constitución"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "102"
+        }
+      },
+      {
+        "conclusion": "El Fiscal General puede ser removido por el Ejecutivo Federal por causas graves.",
+        "fuente": "F1",
+        "cita_literal": "El Fiscal General podrá ser removido por el Ejecutivo Federal por las causas graves que establezca la ley.",
+        "condiciones": [
+          "por las causas graves que establezca la ley"
+        ],
+        "excepciones": [
+          "La remoción podrá ser objetada por el voto de la mayoría de los miembros presentes de la Cámara de Senadores"
+        ],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "102"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El tiempo que dura el Fiscal General de la República en su encargo es de nueve años.",
+        "fuente": "F1",
+        "cita_literal": "El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente:",
+        "motivo": ""
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "El encargo está sujeto a la posibilidad de remoción por parte del Ejecutivo Federal por causas graves previstas en la ley.",
+        "fuente": "F1",
+        "cita_literal": "El Fiscal General podrá ser removido por el Ejecutivo Federal por las causas graves que establezca la ley.",
+        "motivo": ""
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "La Constitución no detalla cuáles son específicamente las 'causas graves' para la remoción, ya que remite a lo que establezca la ley secundaria."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-04T13:21:56+00:00",
+    "solicitud": "2027-03-07_reel_T191-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 5,
+        "auditor": 3
+      },
+      "llamadas_ia_total": 8,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 3,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Cuánto tiempo dura en su cargo el Fiscal General de la República?",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Cuánto tiempo dura en su cargo el Fiscal General de la República?\n\nEl Fiscal General de la República dura en su encargo nueve años, estando sujeto a la remoción por las causas graves que establezca la ley.\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 102.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "reutilizado": true,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "la posibilidad de remoción anticipada por causas graves"
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El Fiscal General de la República ejerce su función por un periodo de nueve años.",
+              "sostenida": "parcial",
+              "motivo": "Aunque el artículo 102 establece la duración de nueve años, la conclusión es parcial porque omite que este periodo puede interrumpirse mediante la remoción prevista en la fracción IV."
+            },
+            {
+              "conclusion": "la duración oficial y definitiva establecida para este encargo es de nueve años.",
+              "sostenida": "no",
+              "motivo": "El término 'definitiva' es jurídicamente incorrecto, ya que la Constitución establece un mecanismo de remoción por parte del Ejecutivo Federal por causas graves, lo que impide que el periodo sea inamovible o definitivo."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "Titular y conclusión de la pieza",
+              "problema": "Uso de lenguaje absoluto e incorrecto ('periodo exacto', 'duración oficial y definitiva').",
+              "correccion": "Debe redactarse indicando que el periodo de encargo es de nueve años, pero aclarando que está sujeto a la remoción por las causas graves que establezca la ley."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 636 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 16: recorta al menos 76 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+          "[coherencia] Escena 5: el encabezado visible «Posibilidad de remoción» no corresponde a lo que se narra («El Fiscal General puede ser removido por causas graves, sujeto a la po»)."
+        ],
+        "visible": "  \n ¿Sabes cuánto tiempo dura en su cargo el Fiscal General de la República? \n FISCAL \n GENERAL \n DE LA REPÚBLICA \n El Fiscal General de la República dura en su encargo nueve años, estando sujeto a la remoción por las causas graves que establezca la ley. \n DURACIÓN \n DEL CARGO \n La ley dice: «El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente:». \n El Fiscal General durará en su encargo nueve años, y será designado y removido conforme a lo siguiente: \n Aspectos normativos esenciales sobre la función: \n Duración de nueve años \n Designación constitucional \n Sujeto a remoción legal \n El Fiscal General puede ser removido por causas graves, sujet"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El periodo de duración en el encargo del Fiscal General de la República es de nueve años.",
+              "sostenida": "si",
+              "motivo": "El artículo 102, apartado A, de la Constitución establece explícitamente que el Fiscal General durará en su encargo nueve años."
+            },
+            {
+              "conclusion": "El Fiscal General puede ser removido por el Ejecutivo Federal por causas graves.",
+              "sostenida": "si",
+              "motivo": "El artículo 102, apartado A, fracción IV, prevé esta facultad del Ejecutivo sujeta a las causas graves que establezca la ley."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
