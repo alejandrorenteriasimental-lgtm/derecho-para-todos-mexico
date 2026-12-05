@@ -1,53 +1,43 @@
 {
  "solicitud": "2027-03-07_imagen_T191-lote-11.json",
- "fecha": "2026-12-05T11:56:03+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Se requiere ser mexicano por nacimiento, tener 35 años, ser abogado con 10 años de antigüe».\", \"[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Estos requisitos son indispensables para que cualquier perso",
+ "fecha": "2026-12-05T18:20:58+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «No. Para ser titular de la Fiscalía General de la República se requiere, entre otros requi».\"], \"visible\": \"  \\n   \\n No. Se exige no haber sido condenada por la comisión de delito doloso. \\n gozar de buena reputación, y no haber sido condenada por la comisión de delito dol",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Estos requisitos son indispensables para que cualquier persona pueda ser considerada para la titularidad de la institución.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «No. Para ser titular de la Fiscalía General de la República se requiere, entre otros requi»."
    ],
-   "visible": "  \n   \n Ser mexicano por nacimiento, tener 35 años, abogado con 10 años de antigüedad, buena reputación y sin condenas dolosas. \n ser ciudadana mexicana por nacimiento, en ejercicio de sus derechos; tener cuando menos treinta y cinco años cumplidos el día de la designación \n Solo aplica para delitos dolosos."
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Estos requisitos son indispensables para que cualquier persona pueda ser considerada para la titularidad de la institución.»), pero la pieza no lo dice: agrégalo al texto visible."
-   ]
+   "visible": "  \n   \n No. La Constitución exige no haber sido condenada por la comisión de delito doloso. \n no haber sido condenada por la comisión de delito doloso. \n Requisito junto a la ciudadanía por nacimiento y 35 años."
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Estos requisitos son indispensables para que cualquier persona pueda ser considerada para la titularidad de la institución.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
    ],
-   "visible": "  \n   \n Conoce los requisitos de ley para ocupar este cargo. \n ser ciudadana mexicana por nacimiento, en ejercicio de sus derechos; tener cuando menos treinta y cinco años cumplidos el día de la designación \n Solo aplica para delitos dolosos."
+   "visible": "  \n   \n No. Para ser titular de la Fiscalía General de la República se requiere no haber sido condenada por la comisión de delito doloso. \n gozar de buena reputación, y no haber sido condenada por la comisión de delito doloso. \n Requisito junto a ciudadanía mexicana y 35 años."
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 2,
    "errores": [
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Estos requisitos son indispensables para que cualquier persona pueda ser considerada para la titularidad de la institución.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Se requiere ser mexicano por nacimiento, tener 35 años, ser abogado con 10 años de antigüe».",
-    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Estos requisitos son indispensables para que cualquier persona pueda ser considerada para la titularidad de la institución.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «No. Para ser titular de la Fiscalía General de la República se requiere, entre otros requi»."
    ],
-   "visible": "  \n   \n Conoce los requisitos de ley para ocupar este cargo. \n ser ciudadana mexicana por nacimiento, en ejercicio de sus derechos; tener cuando menos treinta y cinco años cumplidos el día de la designación \n Solo aplica para delitos dolosos."
+   "visible": "  \n   \n No. Se exige no haber sido condenada por la comisión de delito doloso. \n gozar de buena reputación, y no haber sido condenada por la comisión de delito doloso. \n Requisito constitucional."
   }
  ]
 }

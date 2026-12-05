@@ -1,11 +1,11 @@
 {
  "solicitud": "2027-03-03_reel_T187-lote-11.json",
- "fecha": "2026-12-05T11:54:54+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"No se menciona que la bonificación es independiente de la indemnización por daños y perjuicios, lo cual es un derecho del consumidor.\", \"No se aclara que la bonificación es un derecho adicional a la reparación o restitución del bien, no un sustituto único.\"]}, ",
+ "fecha": "2026-12-05T18:19:53+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 680 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 60: recorta al menos 120 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Te arrepentiste de una compra hecha a domicilio? \\n COMPRA HECHA \\n A DOM",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
@@ -14,34 +14,40 @@
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
-     "responde_nucleo": true,
+     "responde_nucleo": false,
      "faltantes": [
-      "La pieza no menciona que la bonificación es independiente de la indemnización por daños y perjuicios, lo cual es un derecho relevante para el consumidor.",
-      "No se aclara que la bonificación es un derecho adicional y no excluye la posibilidad de reclamar daños y perjuicios ante la autoridad judicial."
+      "La pieza omite mencionar que el derecho de revocación aplica específicamente a ventas a domicilio, ventas fuera de local comercial o ventas a distancia, según el contexto del artículo 56 de la LFPC, y no a cualquier compra.",
+      "No se explica el procedimiento formal para realizar la revocación (aviso personal, correo registrado, etc.), lo cual es esencial para que el consumidor ejerza su derecho correctamente.",
+      "Se omite la advertencia sobre los costos de flete y seguro, que corren a cargo del consumidor."
      ]
     },
     "conclusiones": [
      {
-      "conclusion": "Los prestadores de servicios de mantenimiento o reparación tienen la obligación de bonificar al consumidor si el bien se pierde o sufre un deterioro que lo haga total o parcialmente inapropiado para su uso debido a una deficiencia del servicio.",
+      "conclusion": "El consumidor puede revocar su consentimiento sin responsabilidad en las ventas a domicilio dentro de los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato.",
       "sostenida": "si",
-      "motivo": "El artículo 61 de la LFPC establece explícitamente esta obligación bajo las condiciones mencionadas."
+      "motivo": "El artículo 56 establece el plazo de cinco días hábiles y la facultad de revocación sin responsabilidad."
      },
      {
-      "conclusion": "La bonificación no puede ser menor al veinte por ciento del precio pagado y se efectúa sin perjuicio de la indemnización por daños y perjuicios que corresponda.",
+      "conclusion": "La revocación deja sin efecto la operación y obliga al proveedor a reintegrar el precio pagado.",
       "sostenida": "si",
-      "motivo": "El artículo 92 Ter de la LFPC establece el porcentaje mínimo y la independencia de la indemnización por daños y perjuicios."
+      "motivo": "El artículo 56 señala explícitamente que la revocación deja sin efecto la operación y obliga al reintegro del precio."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena 'titular' (segunda mención)",
-      "problema": "La pieza afirma: 'Esta bonificación no podrá ser menor al veinte por ciento del precio pagado por el servicio realizado'. Aunque es correcto, omite mencionar que este pago es independiente de la indemnización por daños y perjuicios, lo cual es un derecho fundamental del consumidor según el artículo 92 Ter.",
-      "correccion": "Incluir que la bonificación se otorga 'sin perjuicio de la indemnización que en su caso corresponda por daños y perjuicios', tal como lo señala el artículo 92 Ter."
+      "donde": "Razonamiento, sección 'limites'",
+      "problema": "El redactor inventa una excepción: 'No aplica a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado'. Esta excepción no aparece en el texto oficial proporcionado del artículo 56.",
+      "correccion": "Eliminar dicha excepción, ya que no está contenida en el texto legal entregado."
      },
      {
-      "donde": "Razonamiento / Interpretaciones",
-      "problema": "La pieza menciona en sus interpretaciones que la autoridad judicial considera la bonificación al determinar daños y perjuicios, pero esta información no se traslada al contenido visible para el usuario, dejando fuera un aspecto importante sobre cómo interactúan ambos conceptos.",
-      "correccion": "Integrar en el texto visible que, en caso de acudir a la vía judicial por daños y perjuicios, la autoridad considerará la bonificación ya recibida para determinar el monto de la indemnización."
+      "donde": "Escenas, sección 'titular'",
+      "problema": "La pieza afirma: 'Sí. En una venta a domicilio tienes cinco días hábiles...'. Aunque es correcto, la pieza no explica cómo se debe notificar la revocación, lo cual es un requisito formal indispensable según el artículo 56.",
+      "correccion": "Incluir que la revocación debe hacerse mediante aviso o entrega del bien en forma personal, por correo registrado o certificado, o por otro medio fehaciente."
+     },
+     {
+      "donde": "Escenas, sección 'titular'",
+      "problema": "Se omite mencionar que los costos de flete y seguro corren a cargo del consumidor, lo cual es una consecuencia económica directa de la revocación establecida en la ley.",
+      "correccion": "Añadir que, en caso de revocación, los costos de flete y seguro correrán a cargo del consumidor."
      }
     ]
    }
@@ -50,54 +56,24 @@
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "narración de 639 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 19: recorta al menos 79 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 682 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 62: recorta al menos 122 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Llevaste tu aparato a reparar y te lo entregaron peor de como estaba? \n ¿LO ARRUINARON? \n EN EL TALLER \n Sí. Si por una falla del servicio tu aparato se pierde o ya no sirve para su uso, el taller debe bonificarte. \n SÍ, DEBEN \n BONIFICARTE \n La ley establece que «Los prestadores de servicios de mantenimiento o reparación deberán bonificar al consumidor» si por deficiencia del servicio el bien se pierde o queda inservible. \n Los prestadores de servicios de mantenimiento o reparación deberán bonificar al consumidor \n Esta bonificación no podrá ser menor al veinte por ciento del precio pagado. Se otorga sin perjuicio de la indemnización por daños y perjuicios; el juez considerará este pag"
+   "visible": "  \n ¿Te arrepentiste de una compra hecha a domicilio? \n COMPRA HECHA \n A DOMICILIO \n Sí. En una venta a domicilio tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna. \n CINCO DÍAS \n HÁBILES \n La ley señala: «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». \n REVOCAR SU \n CONSENTIMIENTO \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna \n El plazo corre a partir de la entrega del bien o de la firma del contrato, lo último que suceda. La revocación deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado. El a"
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 2,
    "errores": [
-    "narración de 639 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 19: recorta al menos 79 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 682 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 62: recorta al menos 122 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": [
-      "No se menciona que la bonificación es independiente de la indemnización por daños y perjuicios, lo cual es un derecho del consumidor.",
-      "No se aclara que la bonificación es un derecho adicional a la reparación o restitución del bien, no un sustituto único."
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Los prestadores de servicios de mantenimiento o reparación tienen la obligación de bonificar al consumidor si el bien se pierde o sufre un deterioro que lo haga total o parcialmente inapropiado para su uso debido a una deficiencia del servicio.",
-      "sostenida": "si",
-      "motivo": "El artículo 61 de la LFPC establece explícitamente esta obligación bajo las condiciones descritas."
-     },
-     {
-      "conclusion": "La bonificación no puede ser menor al veinte por ciento del precio pagado y se efectúa sin perjuicio de la indemnización por daños y perjuicios que corresponda.",
-      "sostenida": "si",
-      "motivo": "El artículo 92 Ter de la LFPC establece tanto el porcentaje mínimo como la independencia de la indemnización por daños y perjuicios."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Escena 'titular' (segunda mención)",
-      "problema": "La pieza menciona que la bonificación se da 'además de la indemnización por daños y perjuicios', pero no explica que la autoridad judicial, al determinar los daños, considerará la bonificación ya pagada, lo cual es una precisión importante del artículo 92 Ter.",
-      "correccion": "Añadir que, al determinar el pago de daños y perjuicios, la autoridad judicial considerará la bonificación que el proveedor ya haya pagado."
-     },
-     {
-      "donde": "Razonamiento / Interpretaciones",
-      "problema": "La pieza menciona que la bonificación es distinta de la restitución del precio pagado, pero no aclara que la bonificación es un derecho que surge ante la deficiencia del servicio, independientemente de si el consumidor busca la reparación o la devolución del dinero.",
-      "correccion": "Clarificar que la bonificación es un derecho adicional ante la deficiencia del servicio, sin perjuicio de otras acciones legales que el consumidor pueda ejercer."
-     }
-    ]
-   }
+   "errores_esquema": [
+    "narración de 680 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 60: recorta al menos 120 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Te arrepentiste de una compra hecha a domicilio? \n COMPRA HECHA \n A DOMICILIO \n Sí. En una venta a domicilio tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna. \n CINCO DÍAS \n HÁBILES \n La ley dice: «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». \n REVOCAR SU \n CONSENTIMIENTO \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna \n El plazo corre a partir de la entrega del bien o de la firma del contrato, lo último que suceda. La revocación deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado. El avi"
   }
  ]
 }
