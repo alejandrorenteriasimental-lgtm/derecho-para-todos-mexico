@@ -346,6 +346,23 @@ def _ya_enviado(e, env):
     return None
 
 
+ADELANTO_MAX_DIAS = 3
+
+
+def siguiente_sin_enviar(desde, env, cal=None, ver=None):
+    """4-12: TikTok lleva su propia secuencia (el responsable publica a mano y puede ir adelantado). Cada noche se manda
+    la PRIMERA pieza del calendario, a partir de mañana, que aún no esté en la bandeja; nunca más de ADELANTO_MAX_DIAS
+    por delante ni dos veces la misma. Si todo está enviado en ese tramo, devuelve None (no se manda nada nuevo)."""
+    ver = ver or _ya_enviado
+    dias = {d["fecha"]: d for d in (cal or json.loads(publicador.CAL.read_text()))["dias"]}
+    for n in range(ADELANTO_MAX_DIAS):
+        f = (desde + timedelta(days=n)).isoformat()
+        d = dias.get(f)
+        if not d or "reel" not in d: return f
+        if not ver(d["reel"], env): return f
+    return None
+
+
 def ejecutar(fecha=None, env=os.environ, http=publicar.http_real, bajar=publicador.descargar, carpeta="/tmp/tiktok", ahora=None,
              fase=None, consentimientos=None):
     """fase «bandeja» (cada noche, pieza de MAÑANA; flujo de siempre) o «directo» (a la hora de publicar, pieza de HOY;
@@ -357,6 +374,8 @@ def ejecutar(fecha=None, env=os.environ, http=publicar.http_real, bajar=publicad
     if fase == "directo" and not directo:
         return {"ahora": ahora.isoformat(timespec="minutes"), "red": "tiktok", "fase": fase, "estado": "MODO_BANDEJA"}
     hoy = ahora.astimezone(publicador.MX).date()
+    if not fecha and fase != "directo":
+        fecha = siguiente_sin_enviar(hoy + timedelta(days=1), env)
     fecha = fecha or (hoy if fase == "directo" else hoy + timedelta(days=1)).isoformat()
     res = {"ahora": ahora.isoformat(timespec="minutes"), "fecha": fecha, "red": "tiktok"}
     if directo: res.update(modo_tiktok="directo", fase=fase)
