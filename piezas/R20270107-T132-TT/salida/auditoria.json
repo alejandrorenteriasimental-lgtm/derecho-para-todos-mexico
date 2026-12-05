@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "63.8 s"
+      "detalle": "64.7 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "63.8 s"
+      "detalle": "64.7 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -43,7 +43,7 @@
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.5 dBTP"
+      "detalle": "-1.7 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "9d438fa801217544"
+      "detalle": "738f93fd10a6e0d6"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 7 oraciones"
+      "detalle": "desfase máximo 30 ms en 8 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -85,7 +85,8 @@
     "decision": "APTO_CON_CRITERIO",
     "tipo_retencion": null,
     "motivos": [
-      "A3: REQUIERE_CRITERIO"
+      "A4: REQUIERE_CRITERIO",
+      "A5: REQUIERE_CRITERIO"
     ],
     "verificacion": "APTA_CON_CRITERIO",
     "carril": "A",
@@ -120,27 +121,27 @@
   "registro": {
     "id": "R20270107-T132-TT",
     "titulo": "¿Los papás están obligados a mandar a sus hijos a la escuela?",
-    "fecha": "2026-12-04T22:48:41+00:00",
-    "sha256": "9d438fa80121754489faff65086044ca9a6496165ab054f2b163016049921e73",
-    "duracion_s": 63.8,
+    "fecha": "2026-12-05T12:06:08+00:00",
+    "sha256": "738f93fd10a6e0d6ea8cc797fb397d173a491ecaf58f0c6192409190edff66e6",
+    "duracion_s": 64.7,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "c20ba3874b310e99ae30a43d022f995b99033614a70e484b75e173b2b3f8d63a",
+    "huella_guion": "563adc45ca422b7eb8efca8b430f07b3532d72627bf5c5d84c9cce2e8b3f08a1",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 21.2,
-      "musica": 2.8,
-      "render_video": 42.9,
-      "mezcla_audio": 2.2,
-      "auditoria_tecnica": 7.8
+      "narracion": 35.4,
+      "musica": 3.6,
+      "render_video": 53.6,
+      "mezcla_audio": 2.4,
+      "auditoria_tecnica": 8.5
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.28,
-      "computo_equivalente_runner_usd": 0.0077,
+      "computo_minutos": 1.73,
+      "computo_equivalente_runner_usd": 0.0104,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1912,
-    "caracteres_narrados": 948
+    "frames": 1939,
+    "caracteres_narrados": 951
   }
 }

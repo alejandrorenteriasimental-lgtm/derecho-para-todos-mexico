@@ -1,0 +1,205 @@
+{
+  "id": "R20270302-T186",
+  "formato": "reel",
+  "titulo": "¿Puedes pedir un amparo a cualquier hora?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T186",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Amparo",
+      "articulo": "20",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf",
+      "texto_literal": "El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida",
+      "cita": "Ley de Amparo, artículo 20",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-05"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Amparo",
+      "articulo": "20",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf",
+      "texto_literal": "En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión",
+      "cita": "Ley de Amparo, artículo 20",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-05"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Sabías que la justicia no descansa?",
+      "titulo": [
+        "JUSTICIA NO",
+        "DESCANSA"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, solo en casos graves: peligro de perder la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
+      "titulo": [
+        "SÍ, PERO SOLO",
+        "CASOS GRAVES"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley señala: \"El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida\".",
+      "etiqueta": "Ley de Amparo, artículo 20",
+      "cita": "El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El amparo puede promoverse a cualquier hora en casos de peligro de privación de la vida o ataques a la libertad.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "\"En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión\" y dictar las medidas necesarias para que se cumpla.",
+      "titulo": [
+        "HORA HÁBIL",
+        "SUSPENSIÓN"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "En casos urgentes de peligro a la vida o libertad, cualquier hora es hábil para tramitar la suspensión.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Puedes pedir un amparo a cualquier hora?",
+    "concepto_central": "promoción del juicio de amparo",
+    "respuesta_corta": "Sí, en cualquier día y hora, exclusivamente si se trata de actos que ponen en peligro la vida, la libertad u otros actos urgentes.",
+    "reglas": [
+      {
+        "conclusion": "El juicio de amparo puede promoverse en cualquier día y hora tratándose de actos urgentes específicos que afectan la vida o la libertad.",
+        "fuente": "F1",
+        "cita_literal": "El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida",
+        "condiciones": [
+          "si se trata de actos que importen peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación, deportación o expulsión, proscripción o destierro, extradición, desaparición forzada, prohibidos por el artículo 22 constitucional o incorporación forzosa al Ejército, Armada o Fuerza Aérea"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley de Amparo",
+          "articulo": "20"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "Cualquier hora es hábil para tramitar el incidente de suspensión y dictar providencias urgentes para cumplir la resolución.",
+        "fuente": "F1",
+        "cita_literal": "En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión y dictar las providencias urgentes a fin de que se cumpla la resolución en que se haya concedido."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial solo regula la presentación a cualquier hora para actos específicos relacionados con peligro a la vida o la libertad, sin detallar las reglas generales para otros tipos de actos o juicios."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-05T11:51:11+00:00",
+    "solicitud": "2027-03-02_reel_T186-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 2,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Puedes pedir un amparo a cualquier hora?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Puedes pedir un amparo a cualquier hora?\n\nSí, en cualquier día y hora, exclusivamente si se trata de actos que ponen en peligro la vida, la libertad u otros actos urgentes.\n\nFuente: Ley de Amparo, artículo 20.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "reutilizado": true,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 632 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 12: recorta al menos 72 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Sabías que hay momentos en los que la justicia no descansa? \n JUSTICIA NO \n DESCANSA \n Sí, pero solo en casos graves, como peligro de perder la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada. \n SÍ, PERO SOLO \n CASOS GRAVES \n La ley señala que \"El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida\". \n El juicio puede promoverse por escrito, comparecencia o medios electrónicos en cualquier día y hora, si se trata de actos que importen peligro de privación de la vida \n En estos casos urgentes, \"cualquier hora será hábil para tr"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 632 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 12: recorta al menos 72 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El amparo puede promoverse a cualquier hora en casos de peligro de privación de la vida o ataques a la libertad.",
+              "sostenida": "si",
+              "motivo": "El artículo 20 de la Ley de Amparo establece explícitamente que el juicio puede promoverse en cualquier día y hora ante actos que importen peligro de privación de la vida o ataques a la libertad personal fuera de procedimiento."
+            },
+            {
+              "conclusion": "En casos urgentes de peligro a la vida o libertad, cualquier hora es hábil para tramitar la suspensión.",
+              "sostenida": "si",
+              "motivo": "El artículo 20 de la Ley de Amparo señala textualmente que en estos casos, cualquier hora será hábil para tramitar el incidente de suspensión."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
