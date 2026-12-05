@@ -33,19 +33,19 @@
   "escenas": [
     {
       "tipo": "gancho",
-      "texto": "¿Un amparo solo se puede pedir en horario de oficina?",
+      "texto": "¿Un amparo se puede pedir a cualquier hora, incluso de noche?",
       "titulo": [
-        "¿SOLO EN HORARIO",
-        "DE OFICINA?"
+        "¿AMPARO A",
+        "CUALQUIER HORA?"
       ],
       "afirmaciones": []
     },
     {
       "tipo": "titular",
-      "texto": "Sí, pero solo en casos graves, como peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
+      "texto": "Sí, en casos graves, como peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
       "titulo": [
-        "SÍ, PERO SOLO",
-        "CASOS GRAVES"
+        "SÍ, EN CASOS",
+        "GRAVES"
       ],
       "afirmaciones": []
     },
@@ -91,7 +91,7 @@
     "suficiente": true,
     "pregunta": "¿Puedes pedir un amparo a cualquier hora?",
     "concepto_central": "promoción del juicio de amparo",
-    "respuesta_corta": "Sí, pero solo en casos graves, como peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
+    "respuesta_corta": "Sí, en casos graves, como peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
     "reglas": [
       {
         "conclusion": "El juicio de amparo puede promoverse en cualquier día y hora tratándose de actos urgentes específicos que afectan la vida o la libertad.",
@@ -150,7 +150,7 @@
   "pregunta_original": "¿Puedes pedir un amparo a cualquier hora?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Puedes pedir un amparo a cualquier hora?\n\nSí, pero solo en casos graves. La Ley de Amparo permite promoverlo en cualquier día y hora si se trata de actos que importen peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación, deportación o expulsión, desaparición forzada de personas, entre otros que enumera el artículo 20. En esos casos, cualquier hora es hábil para tramitar el incidente de suspensión.\n\nFuente: Ley de Amparo, artículo 20.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Puedes pedir un amparo a cualquier hora?\n\nSí, en casos graves. La Ley de Amparo permite promoverlo en cualquier día y hora si se trata de actos que importen peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación, deportación o expulsión, desaparición forzada de personas, entre otros que enumera el artículo 20. En esos casos, cualquier hora es hábil para tramitar el incidente de suspensión.\n\nFuente: Ley de Amparo, artículo 20.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -207,6 +207,11 @@
       "fecha": "2026-12-05",
       "por": "Claude (revisión editorial delegada)",
       "que": "Revisión cuadro por cuadro de la v6ae73c95: la publicación y la respuesta corta decían «u otros actos urgentes» y «la libertad» (generalización: el art. 20 enumera supuestos concretos, p. ej. ataques a la libertad personal fuera de procedimiento); el gancho «¿Sabías que la justicia no descansa?» afirmaba de más; la escena 4 mezclaba cita y paráfrasis («medidas necesarias») → gancho como pregunta, respuesta corta con los supuestos literales («como…»), escena 4 con el fragmento literal completo «cualquier hora será hábil para tramitar el incidente de suspensión y dictar las providencias urgentes», publicación con los supuestos literales y «entre otros que enumera el artículo 20». LAmp 20 cotejado en registro/textos (descargado el 04-12; última reforma 2025-10-16). Cita sin cambios."
+    },
+    {
+      "fecha": "2026-12-05",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Segunda revisión (v94b63f08): el gancho «¿Un amparo solo se puede pedir en horario de oficina?» invertía la pregunta y la respuesta «Sí, pero solo en casos graves» quedaba contradictoria (sí = solo en horario); además «solo» afirmaba más de lo que dice el art. 20, que regula los supuestos graves pero no prohíbe ni regula otras vías u horarios (ver «limites») → gancho alineado con el título («¿Un amparo se puede pedir a cualquier hora, incluso de noche?»), respuesta corta, titular y publicación como «Sí, en casos graves, como…» (sin «solo»). LAmp 20 cotejado de nuevo en registro/textos. Citas sin cambios."
     }
   ]
 }
