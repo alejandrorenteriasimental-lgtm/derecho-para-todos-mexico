@@ -24,7 +24,7 @@
       "documento": "Ley de Amparo",
       "articulo": "20",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf",
-      "texto_literal": "En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión",
+      "texto_literal": "En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión y dictar las providencias urgentes",
       "cita": "Ley de Amparo, artículo 20",
       "jurisdiccion": "federal",
       "consultado": "2026-12-05"
@@ -33,16 +33,16 @@
   "escenas": [
     {
       "tipo": "gancho",
-      "texto": "¿Sabías que la justicia no descansa?",
+      "texto": "¿Un amparo solo se puede pedir en horario de oficina?",
       "titulo": [
-        "JUSTICIA NO",
-        "DESCANSA"
+        "¿SOLO EN HORARIO",
+        "DE OFICINA?"
       ],
       "afirmaciones": []
     },
     {
       "tipo": "titular",
-      "texto": "Sí, solo en casos graves: peligro de perder la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
+      "texto": "Sí, pero solo en casos graves, como peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
       "titulo": [
         "SÍ, PERO SOLO",
         "CASOS GRAVES"
@@ -58,7 +58,7 @@
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "El amparo puede promoverse a cualquier hora en casos de peligro de privación de la vida o ataques a la libertad.",
+          "texto": "El amparo puede promoverse en cualquier día y hora si se trata de actos que importen peligro de privación de la vida o ataques a la libertad personal fuera de procedimiento.",
           "fuente": "F1",
           "comparar_literal": true
         }
@@ -66,16 +66,16 @@
     },
     {
       "tipo": "titular",
-      "texto": "\"En estos casos, cualquier hora será hábil para tramitar el incidente de suspensión\" y dictar las medidas necesarias para que se cumpla.",
+      "texto": "En estos casos, «cualquier hora será hábil para tramitar el incidente de suspensión y dictar las providencias urgentes».",
       "titulo": [
-        "HORA HÁBIL",
-        "SUSPENSIÓN"
+        "CUALQUIER HORA",
+        "ES HÁBIL"
       ],
       "afirmaciones": [
         {
           "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "En casos urgentes de peligro a la vida o libertad, cualquier hora es hábil para tramitar la suspensión.",
+          "texto": "En estos casos, cualquier hora es hábil para tramitar el incidente de suspensión y dictar las providencias urgentes.",
           "fuente": "F2"
         }
       ]
@@ -91,7 +91,7 @@
     "suficiente": true,
     "pregunta": "¿Puedes pedir un amparo a cualquier hora?",
     "concepto_central": "promoción del juicio de amparo",
-    "respuesta_corta": "Sí, en cualquier día y hora, exclusivamente si se trata de actos que ponen en peligro la vida, la libertad u otros actos urgentes.",
+    "respuesta_corta": "Sí, pero solo en casos graves, como peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación o desaparición forzada.",
     "reglas": [
       {
         "conclusion": "El juicio de amparo puede promoverse en cualquier día y hora tratándose de actos urgentes específicos que afectan la vida o la libertad.",
@@ -150,7 +150,7 @@
   "pregunta_original": "¿Puedes pedir un amparo a cualquier hora?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Puedes pedir un amparo a cualquier hora?\n\nSí, en cualquier día y hora, exclusivamente si se trata de actos que ponen en peligro la vida, la libertad u otros actos urgentes.\n\nFuente: Ley de Amparo, artículo 20.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Puedes pedir un amparo a cualquier hora?\n\nSí, pero solo en casos graves. La Ley de Amparo permite promoverlo en cualquier día y hora si se trata de actos que importen peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento, incomunicación, deportación o expulsión, desaparición forzada de personas, entre otros que enumera el artículo 20. En esos casos, cualquier hora es hábil para tramitar el incidente de suspensión.\n\nFuente: Ley de Amparo, artículo 20.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -201,5 +201,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-05",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la v6ae73c95: la publicación y la respuesta corta decían «u otros actos urgentes» y «la libertad» (generalización: el art. 20 enumera supuestos concretos, p. ej. ataques a la libertad personal fuera de procedimiento); el gancho «¿Sabías que la justicia no descansa?» afirmaba de más; la escena 4 mezclaba cita y paráfrasis («medidas necesarias») → gancho como pregunta, respuesta corta con los supuestos literales («como…»), escena 4 con el fragmento literal completo «cualquier hora será hábil para tramitar el incidente de suspensión y dictar las providencias urgentes», publicación con los supuestos literales y «entre otros que enumera el artículo 20». LAmp 20 cotejado en registro/textos (descargado el 04-12; última reforma 2025-10-16). Cita sin cambios."
+    }
+  ]
 }
