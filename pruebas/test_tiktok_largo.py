@@ -382,3 +382,41 @@ def test_regresion_cita_del_reel_mas_corta_que_el_texto_literal_de_su_ficha(tmp_
     g = redactor.ampliar_tiktok(base, transporte, simulador_con(redactar=dañar(_largo())), env={}, archivo_uso=tmp_path / "u.jsonl")
     assert corta in [e["cita"] for e in g["escenas"] if e["tipo"] == "cita"]
     assert redactor.controles_ampliacion(g, base) == []
+
+
+def test_regresion_afirmaciones_numeradas_desde_1_vuelven_a_su_escena(tmp_path):
+    """4-12-2026: R20270104-T129-TT y R20270107-T132-TT: el modelo numeró «escena» desde 1 y cada afirmación cayó en la
+    escena siguiente (la línea «Fuente:» del art. 22 Bis decía «art. 22» y viceversa). Las afirmaciones copiadas de las
+    «afirmaciones_aprobadas» vuelven a su escena y la nueva se corrige con el mismo desfase."""
+    b = _largo()
+    i_ej = next(i for i, e in enumerate(b["escenas"]) if e["texto"].startswith("Por ejemplo"))
+    nueva = b["afirmaciones"][-1]
+    b["escenas"][i_ej]["afirmaciones_aprobadas"] = [{k: nueva[k] for k in ("fuente", "tipo", "texto", "cita_literal")}]
+    b["afirmaciones"].append({"escena": len(b["escenas"]) - 1, "fuente": "F1", "tipo": "interpretacion", "duda": None,
+                              "texto": "Una amenaza de cárcel por una deuda civil no tiene sustento en la Constitución.",
+                              "cita_literal": "Nadie puede ser aprisionado por deudas de carácter puramente civil"})
+    for a in b["afirmaciones"]: a["escena"] += 1                                  # numeración desde 1
+    r = redactor.realinear_afirmaciones(copy.deepcopy(b))
+    i_cita = next(i for i, e in enumerate(b["escenas"]) if e["tipo"] == "cita")
+    lugar = {a["texto"]: a["escena"] for a in r["afirmaciones"]}
+    assert lugar[nueva["texto"]] == i_ej and lugar["No hay prisión por deudas civiles."] == i_cita
+    assert lugar["Una amenaza de cárcel por una deuda civil no tiene sustento en la Constitución."] == len(b["escenas"]) - 1
+    assert not any("afirmaciones_aprobadas" in e for e in r["escenas"])
+    g = redactor.ampliar_tiktok(_base(), transporte, simulador_con(redactar=b), env={}, archivo_uso=tmp_path / "u.jsonl")
+    ej = next(e for e in g["escenas"] if e["texto"].startswith("Por ejemplo"))
+    assert any(a["texto"] == nueva["texto"] for a in ej["afirmaciones"])           # la del ejemplo, en el ejemplo
+    assert redactor.fuente_visible_coherente(g) == []
+
+
+def test_linea_de_fuente_de_otro_articulo_no_pasa():
+    base = _base(); g = copy.deepcopy(base); g["variante"] = "tiktok"
+    g["fuentes"]["F9"] = {**next(iter(g["fuentes"].values())), "articulo": "22 Bis", "cita": "Ley Federal del Trabajo, artículo 22 Bis"}
+    g["fuentes"]["F8"] = {**next(iter(g["fuentes"].values())), "articulo": "22", "cita": "Ley Federal del Trabajo, artículo 22"}
+    g["escenas"].insert(-1, {"tipo": "excepcion", "numero": 1, "texto": "x", "encabezado": "y", "detalle": "z",
+                             "fuente_corta": "Ley Federal del Trabajo, art. 22 Bis",
+                             "afirmaciones": [{"id": "A9", "tipo": "hecho_normativo", "texto": "t", "fuente": "F8"}]})
+    assert any("línea «Fuente:»" in e for e in redactor.fuente_visible_coherente(g))
+    g["escenas"][-2]["afirmaciones"][0]["fuente"] = "F9"
+    assert redactor.fuente_visible_coherente(g) == []
+    g["escenas"][-2]["fuente_corta"] = "Constitución, art. 20 B"; g["fuentes"]["F9"]["articulo"] = "20"
+    assert redactor.fuente_visible_coherente(g) == []                             # apartado B del art. 20

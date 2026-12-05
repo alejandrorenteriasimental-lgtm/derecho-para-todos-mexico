@@ -76,29 +76,28 @@
     },
     {
       "tipo": "titular",
-      "texto": "Sí. Si tienes 15 años, necesitas autorización de tus padres o tutores para laborar.",
+      "texto": "Sí. Si tienes 15 años, necesitas autorización de tus padres o tutores para trabajar.",
       "titulo": [
         "SÍ, CON",
         "AUTORIZACIÓN"
       ],
-      "afirmaciones_aprobadas": [
+      "afirmaciones": [
         {
-          "fuente": "F1",
+          "id": "A1",
           "tipo": "hecho_normativo",
           "texto": "Los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores.",
-          "cita_literal": "Los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores y a falta de ellos, del sindicato a que pertenezcan, del Tribunal, del Inspector del Trabajo o de la Autoridad Política."
+          "fuente": "F1"
         }
-      ],
-      "afirmaciones": []
+      ]
     },
     {
       "tipo": "cita",
-      "texto": "La ley señala que los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores de forma específica.",
+      "texto": "El artículo 22 de la Ley Federal del Trabajo dice: «Los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores».",
       "etiqueta": "Ley Federal del Trabajo, artículo 22",
       "cita": "Los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores",
       "afirmaciones": [
         {
-          "id": "A1",
+          "id": "A2",
           "tipo": "hecho_normativo",
           "texto": "Los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores.",
           "fuente": "F1",
@@ -111,36 +110,11 @@
       "numero": 1,
       "texto": "A falta de padres o tutores, la autorización la otorga el sindicato al que pertenezcan, el Tribunal, el Inspector del Trabajo o la Autoridad Política.",
       "encabezado": "Sin padres o tutores",
-      "detalle": "Autoriza sindicato o tribunal",
+      "detalle": "Sindicato, Tribunal u otra autoridad",
       "fuente_corta": "Ley Federal del Trabajo, art. 22",
-      "afirmaciones_aprobadas": [
-        {
-          "fuente": "F1",
-          "tipo": "hecho_normativo",
-          "texto": "A falta de padres o tutores, la autorización la da el sindicato, el Tribunal, el Inspector del Trabajo o la Autoridad Política.",
-          "cita_literal": "Los mayores de quince y menores de dieciséis necesitan autorización de sus padres o tutores y a falta de ellos, del sindicato a que pertenezcan, del Tribunal, del Inspector del Trabajo o de la Autoridad Política."
-        }
-      ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "excepcion",
-      "numero": 2,
-      "texto": "Ojo: si no has terminado la educación básica obligatoria, no puedes trabajar, salvo que la autoridad laboral lo apruebe por ser compatible con tus estudios.",
-      "encabezado": "Sin educación básica",
-      "detalle": "Salvo aprobación de autoridad laboral",
-      "fuente_corta": "Ley Federal del Trabajo, art. 22 Bis",
-      "afirmaciones_aprobadas": [
-        {
-          "fuente": "F2",
-          "tipo": "hecho_normativo",
-          "texto": "Los mayores de quince y menores de dieciocho años que no hayan terminado su educación básica obligatoria no pueden trabajar, salvo que la autoridad laboral apruebe que es compatible con sus estudios.",
-          "cita_literal": "no podrá utilizarse el trabajo de mayores de esta edad y menores de dieciocho años que no hayan terminado su educación básica obligatoria, salvo los casos que apruebe la autoridad laboral correspondiente en que a su juicio haya compatibilidad entre los estudios y el trabajo."
-        }
-      ],
       "afirmaciones": [
         {
-          "id": "A2",
+          "id": "A3",
           "tipo": "hecho_normativo",
           "texto": "A falta de padres o tutores, la autorización la da el sindicato, el Tribunal, el Inspector del Trabajo o la Autoridad Política.",
           "fuente": "F2"
@@ -149,22 +123,14 @@
     },
     {
       "tipo": "excepcion",
-      "numero": 3,
-      "texto": "Además, debes saber que los mayores de quince años pueden prestar libremente sus servicios con las limitaciones que la propia ley establece para protegerlos.",
-      "encabezado": "Libertad de servicios",
-      "detalle": "Con limitaciones de ley",
-      "fuente_corta": "Ley Federal del Trabajo, art. 22",
-      "afirmaciones_aprobadas": [
-        {
-          "fuente": "F1",
-          "tipo": "hecho_normativo",
-          "texto": "Los mayores de quince años pueden prestar libremente sus servicios con las limitaciones establecidas en esta Ley.",
-          "cita_literal": "Los mayores de quince años pueden prestar libremente sus servicios con las limitaciones establecidas en esta Ley."
-        }
-      ],
+      "numero": 2,
+      "texto": "Ojo: si no has terminado la educación básica obligatoria, no puedes trabajar, salvo que la autoridad laboral lo apruebe por ser compatible con tus estudios.",
+      "encabezado": "Sin educación básica",
+      "detalle": "Salvo aprobación de autoridad laboral",
+      "fuente_corta": "Ley Federal del Trabajo, art. 22 Bis",
       "afirmaciones": [
         {
-          "id": "A3",
+          "id": "A4",
           "tipo": "hecho_normativo",
           "texto": "Los mayores de quince y menores de dieciocho años que no hayan terminado su educación básica obligatoria no pueden trabajar, salvo que la autoridad laboral apruebe que es compatible con sus estudios.",
           "fuente": "F3"
@@ -173,30 +139,32 @@
     },
     {
       "tipo": "excepcion",
-      "numero": 4,
-      "texto": "Por otro lado, la normativa establece claramente que los menores trabajadores deben percibir el pago de sus salarios y ejercitar las acciones que les correspondan.",
-      "encabezado": "Pago de salarios",
-      "detalle": "Derecho a cobro directo",
+      "numero": 3,
+      "texto": "La misma ley dice que los mayores de quince años pueden prestar libremente sus servicios, pero siempre con las limitaciones establecidas en esa ley, como las dos que acabas de escuchar.",
+      "encabezado": "Libremente, con limitaciones",
+      "detalle": "Con las limitaciones de la ley",
       "fuente_corta": "Ley Federal del Trabajo, art. 22",
-      "afirmaciones_aprobadas": [
-        {
-          "fuente": "F1",
-          "tipo": "hecho_normativo",
-          "texto": "Los menores trabajadores deben percibir el pago de sus salarios y ejercitar las acciones que les correspondan.",
-          "cita_literal": "Los menores trabajadores deben percibir el pago de sus salarios y ejercitar, en su caso, las acciones que les correspondan."
-        }
-      ],
       "afirmaciones": [
-        {
-          "id": "A4",
-          "tipo": "hecho_normativo",
-          "texto": "Los mayores de quince años pueden prestar libremente sus servicios con las limitaciones establecidas en esta Ley.",
-          "fuente": "F4"
-        },
         {
           "id": "A5",
           "tipo": "hecho_normativo",
-          "texto": "Los menores trabajadores deben percibir el pago de sus salarios y ejercitar las acciones que les correspondan.",
+          "texto": "Los mayores de quince años pueden prestar libremente sus servicios con las limitaciones establecidas en esta Ley.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 4,
+      "texto": "Y si ya trabajas, la ley dice que los menores trabajadores deben percibir el pago de sus salarios y ejercitar, en su caso, las acciones que les correspondan.",
+      "encabezado": "Pago de salarios",
+      "detalle": "Deben percibir su salario",
+      "fuente_corta": "Ley Federal del Trabajo, art. 22",
+      "afirmaciones": [
+        {
+          "id": "A6",
+          "tipo": "hecho_normativo",
+          "texto": "Los menores trabajadores deben percibir el pago de sus salarios y ejercitar, en su caso, las acciones que les correspondan.",
           "fuente": "F5"
         }
       ]
@@ -380,5 +348,12 @@
     },
     "version_base": "39de3fddff758c73",
     "fecha_calendario": "2026-12-26"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión cuadro por cuadro de la v9a910c29: la línea «Fuente:» estaba corrida una escena (la de «Sin educación básica» decía «art. 22» y la de «Libertad de servicios» «art. 22 Bis»; titular y «Sin padres o tutores» sin fuente) porque el modelo numeró las afirmaciones desde 1 → cada afirmación en su escena (corregido también en el sistema: redactor.realinear_afirmaciones y control fuente_visible_coherente, con prueba). «para protegerlos» no está en el art. 22 → fuera; «Derecho a cobro directo» iba más allá del texto → «Deben percibir su salario»; «Autoriza sindicato o tribunal» incompleto → «Sindicato, Tribunal u otra autoridad»; relleno («de forma específica», «Por otro lado, la normativa establece claramente») → cita con su artículo y texto literal. LFT 22 y 22 Bis cotejados en registro/textos."
+    }
+  ]
 }

@@ -980,7 +980,7 @@ Reglas de la ampliación:
   b) una EXCEPCIÓN o CONDICIÓN adicional que esté EXPRESAMENTE en los textos oficiales de arriba (escena «excepcion»), con su
      afirmación "hecho_normativo" y su cita literal copiada exacta (8 a 40 palabras).
 - Copia en «afirmaciones» TODAS las «afirmaciones_aprobadas» de las escenas del Reel (mismo texto, misma fuente y misma cita
-  literal; «escena» = el número que tenga esa escena en tu guion) y agrega la afirmación nueva: la versión larga debe tener más
+  literal; «escena» = la posición de esa escena en tu guion contando desde 0: el gancho es 0, la siguiente 1…) y agrega la afirmación nueva: la versión larga debe tener más
   afirmaciones ancladas que el Reel.
 - Usa solo los artículos de arriba (F1, F2…). No agregues sanciones, casos reales, jurisprudencia ni cambios en la ley.
 Devuelve JSON con la misma estructura del Reel:
@@ -1038,6 +1038,7 @@ def controles_ampliacion(g, base):
         err.append(f"[ampliación] No agrega ningún ejemplo ni condición nueva con su afirmación y su cita literal del texto oficial "
                    f"(el Reel aprobado tiene {n(base)} afirmaciones ancladas y esta versión {n(g)}: conserva TODAS las "
                    f"«afirmaciones_aprobadas» de cada escena del Reel y agrega la del ejemplo o la condición).")
+    err += [f"[ampliación] {x}" for x in fuente_visible_coherente(g)]
     return err
 
 
@@ -1115,6 +1116,60 @@ def restituir_cita(borrador, base, fuentes):
     return borrador
 
 
+def realinear_afirmaciones(borrador):
+    """4-12-2026: en R20270104-T129-TT y R20270107-T132-TT el modelo numeró «escena» desde 1 (no desde 0) y cada afirmación
+    cayó en la escena siguiente: la línea «Fuente:» de la escena 22 Bis decía «art. 22» y la del 22 decía «22 Bis». Cada
+    afirmación que el modelo copió de las «afirmaciones_aprobadas» de una escena (mismo texto y misma fuente) vuelve a esa
+    escena; si todas tenían el mismo desfase, las demás (la de la cita y la nueva) se corrigen con él. No cambia ningún texto
+    ni ninguna cita."""
+    if not isinstance(borrador, dict): return borrador
+    plano = razonamiento.plano
+    escenas = [e for e in borrador.get("escenas") or []]
+    afs = [a for a in borrador.get("afirmaciones") or [] if isinstance(a, dict) and isinstance(a.get("escena"), int)]
+
+    def lugares(a, campo):
+        v = plano(a.get(campo) or "")
+        if not v: return []
+        return [i for i, e in enumerate(escenas) if isinstance(e, dict) and any(
+            isinstance(x, dict) and x.get("fuente") == a.get("fuente") and plano(x.get(campo) or "") == v
+            for x in e.get("afirmaciones_aprobadas") or [])]
+    desfases, sueltas = set(), []
+    for a in afs:
+        hits = lugares(a, "texto")
+        if len(hits) == 1:
+            desfases.add(a["escena"] - hits[0]); a["escena"] = hits[0]
+        else:
+            sueltas.append(a)
+    if len(desfases) == 1:
+        d = desfases.pop()
+        for a in sueltas:
+            if 0 <= a["escena"] - d < len(escenas): a["escena"] -= d
+    for e in escenas:
+        if isinstance(e, dict): e.pop("afirmaciones_aprobadas", None)
+    return borrador
+
+
+def fuente_visible_coherente(g):
+    """4-12-2026: la línea «Fuente:» al pie sale de la primera afirmación de la escena; en una escena con «fuente_corta»
+    (excepción o condición) debe ser del mismo artículo. Devuelve los errores."""
+    import re
+    err, fichas = [], g.get("fuentes") or {}
+    for i, e in enumerate(g.get("escenas") or []):
+        corta = e.get("fuente_corta") or ""
+        m = re.search(r"art(?:[íi]culo|\.)\s*(.+)$", corta, re.I)
+        if not m: continue
+        primera = next(iter(e.get("afirmaciones") or []), None)
+        if not primera: continue                              # sin afirmación no hay línea «Fuente:» que pueda contradecirla
+        f = fichas.get(primera.get("fuente")) or {}
+        art = str(f.get("articulo", "")).strip()
+        num = re.split(r",|;|\s+(?:fr\.|fracci|p[aá]rr|apartado|ap\.|inciso)", m.group(1), flags=re.I)[0].strip(" .")
+        num = re.sub(r"^(" + re.escape(art) + r")\s+[A-Z]$", r"\1", num) if art else num     # «art. 20 B» = apartado B del 20
+        if razonamiento.plano(art) != razonamiento.plano(num):
+            err.append(f"escena {i}: la línea «Fuente:» mostraría «{f.get('cita') or f.get('articulo')}» y la escena es de «{corta}»: "
+                       "cada afirmación va en la escena que la dice")
+    return err
+
+
 def ampliar_tiktok(base, transporte=verificador.transporte_http, simulador=None, env=None, archivo_uso=None):
     """Guion de la versión larga de TikTok a partir del guion del Reel aprobado, o Descartada con el motivo."""
     import os, hashlib
@@ -1155,7 +1210,7 @@ def ampliar_tiktok(base, transporte=verificador.transporte_http, simulador=None,
                 historial.append({"etapa": "reparacion_puntual", "intento": intento, "errores": errores_previos})
             else:
                 borrador = pedir(extra)
-            borrador = restituir_cita({**(borrador if isinstance(borrador, dict) else {}), "razonamiento": mapa}, base, fuentes)
+            borrador = restituir_cita(realinear_afirmaciones({**(borrador if isinstance(borrador, dict) else {}), "razonamiento": mapa}), base, fuentes)
             previo = copy.deepcopy(borrador)
             g = construir_reel(sol, borrador, fuentes)
             # misma pregunta, mismo análisis, mismo gancho y mismo nivel de riesgo que el Reel aprobado
