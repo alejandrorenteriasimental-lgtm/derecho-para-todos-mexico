@@ -1,0 +1,48 @@
+{
+ "solicitud": "2027-03-14_imagen_T198-lote-12.json",
+ "fecha": "2026-12-06T20:03:42+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\", \"imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"imagen: contenido",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "imagen: contenido demasiado largo (66 palabras visibles; máximo 60; sobran 6, quita al menos 11): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "imagen: contenido demasiado largo: invade el pie de la ficha"
+   ],
+   "visible": "  \n   \n Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus derechos, salvo obligación legal. \n Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados \n No procede si existe una obligación legal del responsable."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "imagen: contenido demasiado largo (66 palabras visibles; máximo 60; sobran 6, quita al menos 11): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "imagen: contenido demasiado largo: invade el pie de la ficha"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus inte»."
+   ],
+   "visible": "  \n   \n Sí, si una máquina te evalúa y afecta tus derechos, salvo obligación legal. \n Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados \n No aplica por obligación legal."
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "imagen: contenido demasiado largo: invade el pie de la ficha"
+   ],
+   "visible": "  \n   \n Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus intereses o derechos, salvo obligación legal. \n Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados \n No procede si el tratamiento es por obligación legal."
+  }
+ ]
+}

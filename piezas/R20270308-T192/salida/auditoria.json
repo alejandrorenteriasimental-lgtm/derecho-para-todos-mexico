@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "38.3 s"
+      "detalle": "36.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "38.3 s"
+      "detalle": "36.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.2 LUFS"
+      "detalle": "-14.1 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.8 dBTP"
+      "detalle": "-1.7 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "31 bloques"
+      "detalle": "28 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "e7e46b846e604d39"
+      "detalle": "5bea7c972debd136"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270308-T192",
     "titulo": "¿Tienes derecho a decidir cuántos hijos tener?",
-    "fecha": "2026-12-06T14:14:22+00:00",
-    "sha256": "e7e46b846e604d39e0dd22b6b3d34999d583d74c15e865941cf809bea33d478f",
-    "duracion_s": 38.3,
+    "fecha": "2026-12-06T20:05:06+00:00",
+    "sha256": "5bea7c972debd136c60ce1452ba34caddf3ec3d9ee810fcb3491c225cf29e25d",
+    "duracion_s": 36.5,
     "estado": "APTO",
-    "huella_guion": "2684250e8f54955f761f8c867f494f3d4def6580cc4e2606e28525ff24b16598",
+    "huella_guion": "3d89e8d2179fa0b0198965c19fb3e1d2733bad52c1adc8dfd1b49d6bfd42c198",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 10.7,
-      "musica": 1.6,
-      "render_video": 23.5,
+      "narracion": 10.3,
+      "musica": 1.5,
+      "render_video": 23.7,
       "mezcla_audio": 1.1,
-      "auditoria_tecnica": 3.6
+      "auditoria_tecnica": 3.5
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.68,
-      "computo_equivalente_runner_usd": 0.0041,
+      "computo_minutos": 0.67,
+      "computo_equivalente_runner_usd": 0.004,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1148,
-    "caracteres_narrados": 548
+    "frames": 1093,
+    "caracteres_narrados": 510
   }
 }

@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "62.9 s"
+      "detalle": "61.4 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "62.9 s"
+      "detalle": "61.4 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "48 bloques"
+      "detalle": "47 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "36210727a23a04c6"
+      "detalle": "70d8a9710006a231"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 7 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -82,14 +82,13 @@
     }
   ],
   "juridica": {
-    "decision": "RETENIDO",
-    "tipo_retencion": "sustantivo",
+    "decision": "APTO_CON_CRITERIO",
+    "tipo_retencion": null,
     "motivos": [
-      "A4: REQUIERE_CRITERIO",
-      "Regla: Sin personas reales identificables"
+      "A4: REQUIERE_CRITERIO"
     ],
     "verificacion": "APTA_CON_CRITERIO",
-    "carril": "C",
+    "carril": "A",
     "reglas": [
       {
         "control": "Aviso de información general",
@@ -108,8 +107,8 @@
       },
       {
         "control": "Sin personas reales identificables",
-        "resultado": "FALLA",
-        "detalle": "Carta Magna"
+        "resultado": "APROBADO",
+        "detalle": "ninguna"
       },
       {
         "control": "La fuente al pie de cada cita es el artículo citado",
@@ -121,27 +120,27 @@
   "registro": {
     "id": "R20270115-T140-TT",
     "titulo": "¿La autoridad debe responder a tus peticiones por escrito?",
-    "fecha": "2026-12-06T18:18:04+00:00",
-    "sha256": "36210727a23a04c60305f828cdbe3f0895e1510d610b65acc5bce2480e10dadb",
-    "duracion_s": 62.9,
-    "estado": "RETENIDO",
-    "huella_guion": "9190132f99f2e685bb8459ea27aa2156248055bf607fbb181812437981371122",
-    "carril": "C",
+    "fecha": "2026-12-06T20:15:04+00:00",
+    "sha256": "70d8a9710006a231f4928e62ea0d2bd99db52d2ddaf4a4e380d56f0d37b73eea",
+    "duracion_s": 61.4,
+    "estado": "APTO_CON_CRITERIO",
+    "huella_guion": "a7cd18ea5a47cf7a8e00a3137e93b8a8ace9f23b5495bb4fbcdffcaf50d00ea4",
+    "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 23.4,
-      "musica": 3.0,
-      "render_video": 52.0,
-      "mezcla_audio": 2.5,
-      "auditoria_tecnica": 9.0
+      "narracion": 28.2,
+      "musica": 2.1,
+      "render_video": 41.2,
+      "mezcla_audio": 1.8,
+      "auditoria_tecnica": 5.8
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.5,
-      "computo_equivalente_runner_usd": 0.009,
+      "computo_minutos": 1.32,
+      "computo_equivalente_runner_usd": 0.0079,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1885,
-    "caracteres_narrados": 937
+    "frames": 1839,
+    "caracteres_narrados": 931
   }
 }

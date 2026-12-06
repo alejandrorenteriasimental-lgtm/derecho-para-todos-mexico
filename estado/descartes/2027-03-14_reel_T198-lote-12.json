@@ -1,0 +1,70 @@
+{
+ "solicitud": "2027-03-14_reel_T198-lote-12.json",
+ "fecha": "2026-12-06T20:03:15+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 631 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 11: recorta al menos 71 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Puedes pedirle a una empresa que borre tus datos personales? \\n BORRAR \\n ",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "narración de 675 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 55: recorta al menos 115 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Puedes pedirle a una empresa que borre tus datos personales? \n BORRA TUS \n DATOS \n Sí, tienes derecho a solicitar la cancelación de tus datos personales en todo momento. \n SÍ PUEDES \n PEDIRLO \n La ley señala: La persona titular tendrá en todo momento el derecho a solicitar la cancelación de sus datos personales de los archivos, registros, expedientes y sistemas del responsable. \n La persona titular tendrá en todo momento el derecho a solicitar la cancelación de sus datos personales de los archivos, registros, expedientes y sistemas del responsable \n El proceso contempla las siguientes etapas: \n Periodo de bloqueo \n Supresión del dato \n Aviso a terceros \n El responsable podrá conservarlo"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 675 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 55: recorta al menos 115 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La persona titular tiene derecho a solicitar la cancelación de sus datos personales al responsable",
+      "sostenida": "si",
+      "motivo": "El artículo 24 establece explícitamente este derecho."
+     },
+     {
+      "conclusion": "La solicitud provoca un periodo de bloqueo y posterior supresión de los datos, con la obligación de informar a terceros si fueron transmitidos.",
+      "sostenida": "si",
+      "motivo": "El artículo 24 detalla el proceso de bloqueo, supresión y la obligación de notificar a terceros."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Razonamiento, sección 'reglas', excepciones",
+      "problema": "El redactor inventa excepciones que no están en el texto oficial proporcionado (contratos, disposición legal, actuaciones judiciales, etc.).",
+      "correccion": "Eliminar la lista de excepciones inventadas. El texto oficial solo menciona la excepción de conservación para 'efectos de las responsabilidades nacidas del tratamiento'."
+     },
+     {
+      "donde": "Escenas, tipo 'excepcion', número 1",
+      "problema": "Aunque la conclusión es correcta, el redactor etiqueta la conservación de datos como una 'excepción' de forma ambigua, cuando el texto oficial lo define como una facultad del responsable durante el periodo de bloqueo.",
+      "correccion": "Aclarar que el responsable puede conservar los datos exclusivamente para efectos de las responsabilidades nacidas del tratamiento durante el periodo de bloqueo, no como una excepción general al derecho de cancelación."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "narración de 631 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 11: recorta al menos 71 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Puedes pedirle a una empresa que borre tus datos personales? \n BORRAR \n TUS DATOS \n Sí, tienes derecho a solicitar la cancelación de tus datos personales en todo momento de los archivos y sistemas del responsable. \n DERECHO \n A CANCELAR \n La ley indica: La persona titular tendrá en todo momento el derecho a solicitar la cancelación de sus datos personales de los archivos, registros, expedientes y sistemas \n La persona titular tendrá en todo momento el derecho a solicitar la cancelación de sus datos personales de los archivos, registros, expedientes y sistemas \n El proceso implica: \n Periodo de bloqueo \n Posterior supresión \n Aviso a terceros \n El responsable puede conservar los datos te"
+  }
+ ]
+}

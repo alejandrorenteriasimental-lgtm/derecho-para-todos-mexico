@@ -1,0 +1,272 @@
+{
+  "id": "R20270108-T133-TT",
+  "formato": "reel",
+  "titulo": "¿Un negocio puede negarte la entrada por derecho de admisión?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T133",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "58",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Los proveedores de bienes y servicios que ofrezcan éstos al público en general, no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 58",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "58",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 58",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "58",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "salvo por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas, o se funden en disposiciones expresas de otros ordenamientos legales",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 58",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "58",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "salvo por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas, o se funden en disposiciones expresas de otros ordenamientos legales",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 58",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "58",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 58",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Un negocio puede negarte la entrada por «derecho de admisión»?",
+      "titulo": [
+        "¿TE NEGARON",
+        "LA ENTRADA?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por regla general, un establecimiento comercial no puede hacerlo si ofrece sus bienes o servicios al público en general sin distinción.",
+      "titulo": [
+        "DERECHO DE",
+        "ADMISIÓN"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Los proveedores que ofrecen bienes o servicios al público en general no pueden establecer preferencias o discriminación respecto a los solicitantes del servicio.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "La legislación federal de protección al consumidor señala que los proveedores no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión.",
+      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 58",
+      "cita": "no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La reserva del derecho de admisión es una de las prácticas prohibidas.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "La única salvedad procede por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas.",
+      "encabezado": "Seguridad o tranquilidad",
+      "detalle": "Del lugar o de sus clientes",
+      "fuente_corta": "LFPC, art. 58",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "La excepción procede por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "También se permite cuando las restricciones se funden en disposiciones expresas de otros ordenamientos legales aplicables en la materia.",
+      "encabezado": "Otra ley lo permite",
+      "detalle": "Disposición expresa",
+      "fuente_corta": "LFPC, art. 58",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "También procede cuando se funde en disposiciones expresas de otros ordenamientos legales.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, un local abierto al público general no puede restringir el acceso aplicando criterios de selección de clientela prohibidos por la norma.",
+      "titulo": [
+        "EJEMPLO",
+        "PRÁCTICO"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A5",
+          "tipo": "interpretacion",
+          "texto": "La prohibición de selección de clientela aplica como regla general a los establecimientos abiertos al público.",
+          "fuente": "F5"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Un negocio puede negarte la entrada por «derecho de admisión»?",
+    "concepto_central": "reserva del derecho de admisión",
+    "respuesta_corta": "No, los proveedores no pueden reservarse el derecho de admisión, salvo por causas que afecten la seguridad o tranquilidad del lugar o por disposición legal.",
+    "reglas": [
+      {
+        "conclusion": "Los proveedores de bienes y servicios no pueden reservarse el derecho de admisión ni negar o condicionar el servicio al consumidor por alguna particularidad o discriminación.",
+        "fuente": "F1",
+        "cita_literal": "no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión",
+        "condiciones": [
+          "Que el proveedor ofrezca bienes o servicios al público en general"
+        ],
+        "excepciones": [
+          "Causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas",
+          "Disposiciones expresas de otros ordenamientos legales"
+        ],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "58"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La reserva del derecho de admisión y la selección de clientela están prohibidas para los proveedores de servicios al público en general, salvo por razones de seguridad, tranquilidad o mandatos legales expresos.",
+        "fuente": "F1",
+        "cita_literal": "no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "La Ley Federal de Protección al Consumidor en este artículo establece la prohibición de la reserva del derecho de admisión, pero el texto proporcionado no detalla las sanciones aplicables, multas ni las autoridades ante las cuales denunciar dicha conducta."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-06T20:17:37+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Un negocio puede negarte la entrada por «derecho de admisión»?",
+  "variante": "tiktok",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Un negocio puede negarte la entrada por «derecho de admisión»?\n\nPor regla, no. El artículo 58 de la Ley Federal de Protección al Consumidor dice que los proveedores que ofrezcan bienes y servicios al público en general «no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión».\n\nLas excepciones: «salvo por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas, o se funden en disposiciones expresas de otros ordenamientos legales».\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "[condiciones] Frase absoluta «Por ejemplo, un comercio abierto a todos no puede rechazar la entrada a una pers» sobre una regla condicionada de F2 («…ion a personas con discapacidad y otras practicas similares salvo por causas que afecten la seguridad o tranquilidad del establecimiento de sus client…»).",
+          "[condiciones] Frase absoluta «Por ejemplo, un comercio abierto a todos no puede rechazar la entrada a una pers» sobre una regla condicionada de F3 («…ion a personas con discapacidad y otras practicas similares salvo por causas que afecten la seguridad o tranquilidad del establecimiento de sus client…»).",
+          "[coherencia] Escena 6: el encabezado visible «Otra ley lo permite» no corresponde a lo que se narra («Asimismo, la negativa de entrada también procede cuando se funde de ma»)."
+        ],
+        "visible": "  \n ¿Un negocio puede negarte la entrada por «derecho de admisión»? \n ¿TE NEGARON \n LA ENTRADA? \n Por regla general, la respuesta es no si el establecimiento ofrece sus servicios al público en general. \n DERECHO DE \n ADMISIÓN \n La legislación aplicable señala expresamente que los proveedores «no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión». \n no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión \n Por ejemplo, un comercio abierto a todos no puede rechazar la entrada a una persona bajo el pretexto de aplicar una supuesta selección de clientela o reserva de admisión. \n CASO \n COTIDIANO \n La norma conte"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los proveedores de bienes y servicios no pueden reservarse el derecho de admisión ni negar el servicio por discriminación.",
+              "sostenida": "si",
+              "motivo": "El artículo 58 de la LFPC prohíbe expresamente la reserva del derecho de admisión y la discriminación en la prestación de servicios al público en general."
+            },
+            {
+              "conclusion": "La prohibición de negar el acceso tiene excepciones específicas relacionadas con la seguridad, tranquilidad o disposiciones legales.",
+              "sostenida": "si",
+              "motivo": "El texto legal establece claramente que la restricción es válida solo por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas, o por otras leyes."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270108-T133",
+    "huella_guion_base": "2da5bf881b20fd35c82ce254e3d885952a23dd6b4704e7fbc10dc2fc1e8a7535",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agregó un ejemplo práctico ilustrando la prohibición de selección de clientela con base en el artículo 58 de la Ley Federal de Protección al Consumidor."
+    },
+    "version_base": "81ad548f8b511556",
+    "fecha_calendario": "2027-01-07"
+  }
+}

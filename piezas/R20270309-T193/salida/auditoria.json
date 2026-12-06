@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "41.6 s"
+      "detalle": "38.4 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "41.6 s"
+      "detalle": "38.4 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.1 LUFS"
+      "detalle": "-14.2 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.6 dBTP"
+      "detalle": "-1.7 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "31 bloques"
+      "detalle": "29 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "6b2a33b437a22a95"
+      "detalle": "0adc061501622c89"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270309-T193",
     "titulo": "¿Tienes que pagar por el desgaste de herramientas?",
-    "fecha": "2026-12-06T14:15:38+00:00",
-    "sha256": "6b2a33b437a22a95456cbfe012eb4b5fb4482d67a0917f71d90e573af7ca6649",
-    "duracion_s": 41.6,
+    "fecha": "2026-12-06T20:06:41+00:00",
+    "sha256": "0adc061501622c8921cd0114e485cdeb014c30658a87dab86b61ab390be188a6",
+    "duracion_s": 38.4,
     "estado": "APTO",
-    "huella_guion": "7c08578e6f96e8ae0d197d15e0eec35acdfb607d5546437053fb411deb216ad4",
+    "huella_guion": "c74e02c100b5750223e3ccf771205d27b33f73c922367a1f53ae462a48b74503",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 11.1,
-      "musica": 1.4,
-      "render_video": 23.6,
+      "narracion": 9.8,
+      "musica": 1.6,
+      "render_video": 22.8,
       "mezcla_audio": 1.2,
-      "auditoria_tecnica": 3.8
+      "auditoria_tecnica": 3.6
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.69,
-      "computo_equivalente_runner_usd": 0.0041,
+      "computo_minutos": 0.65,
+      "computo_equivalente_runner_usd": 0.0039,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1245,
-    "caracteres_narrados": 602
+    "frames": 1151,
+    "caracteres_narrados": 544
   }
 }

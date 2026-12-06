@@ -1,0 +1,294 @@
+{
+  "id": "R20270313-T197",
+  "formato": "reel",
+  "titulo": "¿Un medio puede entrevistar a tu hijo sin tu permiso?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T197",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+      "articulo": "78",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf",
+      "texto_literal": "Deberá recabar el consentimiento por escrito o cualquier otro medio, de quienes ejerzan la patria potestad o tutela, así como la opinión de la niña, niño o adolescente",
+      "cita": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 78",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Un medio puede entrevistar a tu hijo sin tu permiso?",
+      "titulo": [
+        "¿MEDIO PUEDE",
+        "ENTREVISTAR",
+        "A TU HIJO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Depende: no se requiere permiso si buscan expresar su opinión.",
+      "titulo": [
+        "REGLA",
+        "GENERAL"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley señala: Deberá recabar el consentimiento por escrito o cualquier otro medio, de quienes ejerzan la patria potestad o tutela, así como la opinión de la niña, niño o adolescente.",
+      "etiqueta": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 78",
+      "cita": "Deberá recabar el consentimiento por escrito o cualquier otro medio, de quienes ejerzan la patria potestad o tutela, así como la opinión de la niña, niño o adolescente",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "lista",
+      "texto": "Reglas:",
+      "items": [
+        "Adolescente da consentimiento",
+        "Opinión libre sin daño",
+        "Sin afectar su reputación"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Los medios deben recabar el consentimiento de quienes ejerzan la patria potestad o tutela y la opinión del menor.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "No se requiere el consentimiento cuando se busca que expresen libremente su opinión en asuntos que les afecten.",
+      "encabezado": "Excepción por libertad de expresión",
+      "detalle": "Sin afectar su honra y reputación",
+      "fuente_corta": "Ley, art. 78",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Depende.",
+      "titulo": [
+        "CONCLUSIÓN",
+        "CLAVE"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Un medio puede entrevistar a tu hijo sin tu permiso?",
+    "concepto_central": "consentimiento para entrevistas a niñas, niños y adolescentes",
+    "respuesta_corta": "Depende: no se requiere permiso si la entrevista busca que expresen su opinión libremente y sin afectar sus derechos.",
+    "reglas": [
+      {
+        "conclusion": "Los medios de comunicación deben recabar el consentimiento de quienes ejercen la patria potestad o tutela y la opinión del menor.",
+        "fuente": "F1",
+        "cita_literal": "Deberá recabar el consentimiento por escrito o cualquier otro medio, de quienes ejerzan la patria potestad o tutela, así como la opinión de la niña, niño o adolescente",
+        "condiciones": [
+          "Recabar el consentimiento por escrito o cualquier otro medio",
+          "Obtener la opinión de la niña, niño o adolescente"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+          "articulo": "78"
+        }
+      },
+      {
+        "conclusion": "Un adolescente puede otorgar su propio consentimiento si no es posible el de sus padres, siempre que no afecte su privacidad, honra o reputación.",
+        "fuente": "F1",
+        "cita_literal": "éste podrá otorgarlo siempre que ello no implique una afectación a su derecho a la privacidad por el menoscabo a su honra o reputación.",
+        "condiciones": [
+          "Que no sea posible recabar el consentimiento de quienes ejercen la patria potestad o tutela de un adolescente"
+        ],
+        "excepciones": [
+          "Siempre que ello no implique una afectación a su derecho a la privacidad por el menoscabo a su honra o reputación"
+        ],
+        "ref": {
+          "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+          "articulo": "78"
+        }
+      },
+      {
+        "conclusion": "No se requiere el consentimiento de los padres cuando la entrevista tiene por objeto que expresen libremente su opinión en asuntos que les afecten, sin dañar sus derechos.",
+        "fuente": "F1",
+        "cita_literal": "No se requerirá el consentimiento de quienes ejerzan la patria potestad o tutela de niñas, niños o adolescentes, cuando la entrevista tenga por objeto que éstos expresen libremente",
+        "condiciones": [
+          "Que la entrevista tenga por objeto que expresen libremente su opinión respecto de los asuntos que les afecten directamente"
+        ],
+        "excepciones": [
+          "Siempre que ello no implique una afectación a sus derechos, en especial a su honra y reputación"
+        ],
+        "ref": {
+          "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+          "articulo": "78"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La consecuencia jurídica es que la difusión de entrevistas requiere por regla general el consentimiento parental, salvo en los supuestos de excepción previstos por la ley.",
+        "fuente": "F1",
+        "cita_literal": "Cualquier medio de comunicación que difunda entrevistas a niñas, niños y adolescentes, procederá como sigue"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no establece sanciones específicas por la difusión de entrevistas sin cumplir con los requisitos de consentimiento."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T20:00:20+00:00",
+    "solicitud": "2027-03-13_reel_T197-lote-12.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 5,
+        "auditor": 3
+      },
+      "llamadas_ia_total": 8,
+      "intentos_analisis": 2,
+      "intentos_redaccion": 3,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Un medio puede entrevistar a tu hijo sin tu permiso?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Un medio puede entrevistar a tu hijo sin tu permiso?\n\nDepende: no se requiere permiso si la entrevista busca que expresen su opinión libremente y sin afectar sus derechos.\n\nFuente: Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 78.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "La pieza no menciona que, incluso en las excepciones de libertad de expresión, la entrevista no debe afectar la honra o reputación del menor."
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los medios de comunicación deben obtener el consentimiento de padres, madres o tutores para difundir entrevistas a menores.",
+              "sostenida": "si",
+              "motivo": "La cita literal respalda la obligación de recabar el consentimiento de quienes ejercen la patria potestad o tutela."
+            },
+            {
+              "conclusion": "No se necesita el consentimiento de quienes ejercen la patria potestad cuando la entrevista busca que los menores expresen su opinión libremente.",
+              "sostenida": "parcial",
+              "motivo": "La conclusión omite la condición limitante indispensable: que dicha expresión no implique una afectación a sus derechos, en especial a su honra y reputación."
+            },
+            {
+              "conclusion": "Un adolescente puede dar su propio consentimiento si no es posible obtener el de sus padres o tutores.",
+              "sostenida": "parcial",
+              "motivo": "La conclusión omite la condición de que esto solo es posible siempre que no implique una afectación a su derecho a la privacidad por el menoscabo a su honra o reputación."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "reglas[1]",
+              "problema": "Omisión de una excepción/límite crítico en la conclusión sobre la libertad de expresión.",
+              "correccion": "Debe indicarse que la falta de consentimiento solo es válida si la entrevista no afecta los derechos del menor, especialmente su honra y reputación."
+            },
+            {
+              "donde": "reglas[2]",
+              "problema": "Omisión de una condición de validez para el consentimiento del adolescente.",
+              "correccion": "Debe precisarse que el adolescente puede otorgarlo siempre que ello no afecte su derecho a la privacidad por menoscabo a su honra o reputación."
+            },
+            {
+              "donde": "escenas[4]",
+              "problema": "La lista de excepciones es incompleta y presenta la libertad de expresión como una regla absoluta sin sus límites legales.",
+              "correccion": "Incluir que estas excepciones están sujetas a que no se afecte la honra y reputación de las niñas, niños o adolescentes."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 765 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 145: recorta al menos 205 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Un medio puede entrevistar a tu hijo sin tu permiso? \n ¿MEDIO PUEDE \n ENTREVISTAR \n A TU HIJO? \n Depende: no se requiere permiso si la entrevista busca que expresen su opinión libremente y sin afectar sus derechos. \n REGLA \n GENERAL \n La ley señala que los medios deben recabar el permiso de los padres: Deberá recabar el consentimiento por escrito o cualquier otro medio, de quienes ejerzan la patria potestad o tutela, así como la opinión de la niña, niño o adolescente. \n Deberá recabar el consentimiento por escrito o cualquier otro medio, de quienes ejerzan la patria potestad o tutela, así como la opinión de la niña, niño o adolescente \n Considera las reglas y excepciones aplicables: \n A"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 765 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 145: recorta al menos 205 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los medios de comunicación deben recabar el consentimiento de quienes ejercen la patria potestad o tutela y la opinión del menor.",
+              "sostenida": "si",
+              "motivo": "El artículo 78, fracción I, establece explícitamente esta obligación como regla general para cualquier medio de comunicación."
+            },
+            {
+              "conclusion": "Un adolescente puede otorgar su propio consentimiento si no es posible el de sus padres, siempre que no afecte su privacidad, honra o reputación.",
+              "sostenida": "si",
+              "motivo": "El artículo 78 prevé esta excepción específica para adolescentes cuando no es posible obtener el consentimiento de los tutores, condicionada a la protección de su honra y reputación."
+            },
+            {
+              "conclusion": "No se requiere el consentimiento de los padres cuando la entrevista tiene por objeto que expresen libremente su opinión en asuntos que les afecten, sin dañar sus derechos.",
+              "sostenida": "si",
+              "motivo": "El último párrafo del artículo 78 establece esta excepción clara al consentimiento parental, siempre que no se afecten los derechos del menor."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
