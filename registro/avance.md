@@ -15,6 +15,6 @@ Reserva para lanzar el 2026-11-16: 104/45 días consecutivos
 
 Próximos huecos: ninguno
 
-Cola: PENDIENTE 1, RETENIDO 7, REVISION_HUMANA 6, SIMULADO 210
+Cola: RETENIDO 7, REVISION_HUMANA 7, SIMULADO 210
 
-_Generado 2026-12-06T20:20:13+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
+_Generado 2026-12-06T22:37:43+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._

@@ -17715,15 +17715,35 @@
       "id": "R20270313-T197",
       "formato": "reel",
       "huella": "05ac3982b91cbf92ff2c6ad31a940ccb062a595690c7bb1317516d972e3ae9d8",
-      "estado": "PENDIENTE",
+      "estado": "REVISION_HUMANA",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-06T20:03:42+00:00",
-      "historial": [],
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-06T22:32:24+00:00",
+          "motivo": "36.9"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-06T22:32:27+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        }
+      ],
       "error": null,
       "publicaciones": {},
       "proximo_intento": null,
-      "retencion": null
+      "retencion": null,
+      "revision": {
+        "version": "7002013d11f03d10",
+        "huella_guion": "dc30d0ac86b3f4a0a7a8ba05a9405fd3776ece9da7303b58fa06c6ffc130fb75",
+        "huella_archivo": "048c1b7a78a17bcdff1255197e268a408d7e7c308d0076ef9d55c0a5cd6054fc",
+        "preparada": "2026-12-06T22:32:27+00:00",
+        "canal": "chat"
+      }
     }
   }
 }
