@@ -1,0 +1,292 @@
+{
+  "id": "R20270310-T194",
+  "formato": "reel",
+  "titulo": "¿Las estadísticas oficiales son obligatorias para el gobierno?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T194",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "26",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 26",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Las estadísticas oficiales son obligatorias para las autoridades del gobierno?",
+      "titulo": [
+        "¿ESTADÍSTICAS",
+        "OFICIALES?",
+        "OBLIGATORIAS"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, son obligatorias en los términos que la ley establezca.",
+      "titulo": [
+        "USO OBLIGATORIO",
+        "PARA EL GOBIERNO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley dice: «Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.».",
+      "etiqueta": "Constitución, art. 26",
+      "cita": "Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "lista",
+      "texto": "Los niveles de gobierno obligados son:",
+      "items": [
+        "La Federación",
+        "Entidades federativas",
+        "Los Municipios",
+        "Demarcaciones de la CDMX"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Los datos del Sistema son de uso obligatorio para los niveles de gobierno previstos en la norma.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Son obligatorias según la ley.",
+      "titulo": [
+        "EN RESUMEN",
+        "USO OBLIGATORIO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Las estadísticas oficiales son obligatorias para el gobierno?",
+    "concepto_central": "uso obligatorio de los datos del Sistema Nacional de Información Estadística y Geográfica",
+    "respuesta_corta": "Sí, son de uso obligatorio para los niveles de gobierno señalados por la ley en los términos que esta establezca.",
+    "reglas": [
+      {
+        "conclusion": "Los datos del Sistema Nacional de Información Estadística y Geográfica son de uso obligatorio para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México en los términos que establezca la ley.",
+        "fuente": "F1",
+        "cita_literal": "Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.",
+        "condiciones": [
+          "en los términos que establezca la ley"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "26"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "Los datos contenidos en el Sistema son de uso obligatorio para los niveles de gobierno previstos.",
+        "fuente": "F1",
+        "cita_literal": "Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no detalla las consecuencias específicas ni las sanciones aplicables en caso de incumplimiento de esta obligación."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T18:04:57+00:00",
+    "solicitud": "2027-03-10_reel_T194-lote-12.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 7,
+        "auditor": 4
+      },
+      "llamadas_ia_total": 11,
+      "intentos_analisis": 2,
+      "intentos_redaccion": 5,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Las estadísticas oficiales son obligatorias para el gobierno?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Las estadísticas oficiales son obligatorias para el gobierno?\n\nSí, son de uso obligatorio para los niveles de gobierno señalados por la ley en los términos que esta establezca.\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 26.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 653 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 33: recorta al menos 93 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Las estadísticas oficiales son obligatorias para el gobierno? \n ¿ESTADÍSTICAS \n OFICIALES \n OBLIGATORIAS? \n Sí, los datos son de uso obligatorio para las instancias de gobierno. \n USO \n OBLIGATORIO \n La Constitución señala textualmente: Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley. \n Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley. \n Los niveles de g"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 653 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 33: recorta al menos 93 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "La mención de las demarcaciones territoriales de la Ciudad de México en la lista de niveles de gobierno obligados."
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los datos del Sistema son de uso obligatorio para los distintos niveles de gobierno en los términos que señale la ley.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una paráfrasis exacta de la condición establecida en el artículo 26, apartado B."
+            },
+            {
+              "conclusion": "Los datos contenidos en el Sistema tienen el efecto jurídico de ser de uso obligatorio para las autoridades gubernamentales conforme a la ley.",
+              "sostenida": "si",
+              "motivo": "Se ajusta estrictamente al texto constitucional."
+            },
+            {
+              "conclusion": "Los niveles de gobierno obligados son: Federación, Entidades federativas, Municipios",
+              "sostenida": "parcial",
+              "motivo": "La conclusión omite un sujeto obligado mencionado explícitamente en el texto oficial: las demarcaciones territoriales de la Ciudad de México."
+            },
+            {
+              "conclusion": "Sí, lo son para todos los niveles de gobierno.",
+              "sostenida": "parcial",
+              "motivo": "Aunque es una respuesta directa, el uso de 'todos' es un lenguaje absoluto que la ley no emplea, y la lista previa omitió a las demarcaciones territoriales de la CDMX."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "lista (items)",
+              "problema": "Omisión de un sujeto obligado.",
+              "correccion": "Incluir 'Demarcaciones territoriales de la Ciudad de México' en la lista de niveles de gobierno obligados para cumplir con la exactitud del artículo 26, apartado B."
+            },
+            {
+              "donde": "titular (CONCLUSIÓN OFICIAL)",
+              "problema": "Uso de lenguaje absoluto no presente en la norma.",
+              "correccion": "Cambiar 'Sí, lo son para todos los niveles de gobierno' por 'Sí, son de uso obligatorio para los niveles de gobierno señalados por la ley' para evitar la generalización absoluta que el texto no contiene."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "mención de las demarcaciones territoriales de la Ciudad de México en la lista de sujetos obligados"
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los datos del Sistema Nacional de Información Estadística y Geográfica son de uso obligatorio para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México en los términos que establezca la ley.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una transcripción exacta de la obligación contenida en el artículo 26, apartado B, de la Constitución."
+            },
+            {
+              "conclusion": "Los datos del Sistema son de uso obligatorio para los niveles de gobierno previstos.",
+              "sostenida": "si",
+              "motivo": "Es una síntesis jurídica correcta de la norma."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "escenas -> tipo: lista",
+              "problema": "La lista de los sujetos obligados es incompleta. Aunque el razonamiento interno es correcto, la parte visible (la lista) omite a las 'demarcaciones territoriales de la Ciudad de México', que son sujetos expresamente señalados por la Constitución.",
+              "correccion": "Incluir 'demarcaciones territoriales de la Ciudad de México' en la lista de elementos obligados para que coincida con el texto constitucional."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "errores_esquema": [
+          "narración de 643 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 23: recorta al menos 83 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Las estadísticas oficiales son obligatorias para las autoridades del gobierno? \n ¿ESTADÍSTICAS \n OFICIALES? \n OBLIGATORIAS \n Sí, son de uso obligatorio para los niveles de gobierno señalados por la ley en los términos que esta establezca. \n USO OBLIGATORIO \n PARA EL GOBIERNO \n La ley dice: «Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.». \n Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio "
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 2,
+        "errores": [
+          "narración de 643 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 23: recorta al menos 83 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 2,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los datos del Sistema Nacional de Información Estadística y Geográfica son de uso obligatorio para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México en los términos que establezca la ley.",
+              "sostenida": "si",
+              "motivo": "La afirmación es una síntesis precisa del artículo 26, apartado B, de la Constitución, respetando estrictamente la condición de que la obligatoriedad está supeditada a lo que disponga la ley."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

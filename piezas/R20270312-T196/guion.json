@@ -1,0 +1,236 @@
+{
+  "id": "R20270312-T196",
+  "formato": "reel",
+  "titulo": "¿Un autofinanciamiento puede operar sin autorización?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T196",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "63",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "sólo podrán ponerse en práctica previa autorización de la Secretaría",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 63",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Un autofinanciamiento puede operar sin autorización?",
+      "titulo": [
+        "¿AUTOFINANCIAMIENTO",
+        "SIN",
+        "AUTORIZACIÓN?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "No, requiere la autorización previa de la Secretaría.",
+      "titulo": [
+        "NO PUEDE",
+        "OPERAR"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley establece que los sistemas de comercialización sólo podrán ponerse en práctica previa autorización de la Secretaría.",
+      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 63",
+      "cita": "sólo podrán ponerse en práctica previa autorización de la Secretaría",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "lista",
+      "texto": "Opera para la adquisición de bienes o servicios específicos:",
+      "items": [
+        "Bienes muebles o inmuebles",
+        "Servicios de construcción"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Los sistemas de comercialización requieren autorización previa de la Secretaría para operar.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "La Secretaría puede autorizar servicios de construcción si se garantizan los derechos de los consumidores.",
+      "encabezado": "Autorización de servicios",
+      "detalle": "Condiciones del mercado",
+      "fuente_corta": "Ley, art. 63",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Requiere autorización previa para operar.",
+      "titulo": [
+        "AUTORIZACIÓN",
+        "PREVIA"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Un autofinanciamiento puede operar sin autorización?",
+    "concepto_central": "autorización para la operación de sistemas de comercialización",
+    "respuesta_corta": "No, un autofinanciamiento no puede operar sin autorización, ya que requiere contar con la autorización previa de la Secretaría.",
+    "reglas": [
+      {
+        "conclusion": "Los sistemas de comercialización o autofinanciamiento requieren de la autorización previa de la Secretaría para poder operar.",
+        "fuente": "F1",
+        "cita_literal": "sólo podrán ponerse en práctica previa autorización de la Secretaría",
+        "condiciones": [
+          "operar para efectos de adquisición de bienes determinados o determinables, sean muebles nuevos o inmuebles destinados a la habitación o a su uso como locales comerciales"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "63"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La consecuencia jurídica es que la autorización previa es obligatoria para que el sistema pueda ponerse en práctica.",
+        "fuente": "F1",
+        "cita_literal": "sólo podrán ponerse en práctica previa autorización de la Secretaría",
+        "motivo": ""
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no señala de forma expresa las sanciones aplicables en caso de operar sin dicha autorización."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T18:06:13+00:00",
+    "solicitud": "2027-03-12_reel_T196-lote-12.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 4,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 6,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 3,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Un autofinanciamiento puede operar sin autorización?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Un autofinanciamiento puede operar sin autorización?\n\nNo, un autofinanciamiento no puede operar sin autorización, ya que requiere contar con la autorización previa de la Secretaría.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 63.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los sistemas de comercialización o autofinanciamiento requieren de la autorización previa de la Secretaría para poder operar.",
+              "sostenida": "si",
+              "motivo": "El artículo 63 establece explícitamente que estos sistemas 'sólo podrán ponerse en práctica previa autorización de la Secretaría'."
+            },
+            {
+              "conclusion": "El autofinanciamiento opera exclusivamente para bienes muebles nuevos, inmuebles habitacionales y locales comerciales.",
+              "sostenida": "parcial",
+              "motivo": "La pieza omite mencionar que la Secretaría puede autorizar también servicios de construcción, remodelación y ampliación de inmuebles, según el segundo párrafo del artículo 63."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "Escena 'lista', ítem 'Opera exclusivamente para:'",
+              "problema": "La pieza presenta una lista cerrada de objetos de comercialización, omitiendo que la ley permite expresamente incluir servicios de construcción, remodelación y ampliación de inmuebles bajo ciertas condiciones.",
+              "correccion": "Incluir en la lista: 'Servicios de construcción, remodelación y ampliación de inmuebles (cuando la Secretaría lo autorice)'."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "errores_esquema": [
+          "narración de 655 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 35: recorta al menos 95 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Un autofinanciamiento puede operar sin autorización? \n ¿AUTOFINANCIAMIENTO \n SIN \n AUTORIZACIÓN? \n No, un autofinanciamiento no puede operar sin autorización, ya que requiere contar con la autorización previa de la Secretaría. \n NO PUEDE \n OPERAR \n La ley establece que los sistemas de comercialización sólo podrán ponerse en práctica previa autorización de la Secretaría. \n sólo podrán ponerse en práctica previa autorización de la Secretaría \n Opera para la adquisición de bienes o servicios específicos: \n Bienes muebles o inmuebles \n Servicios de construcción \n La Secretaría puede autorizar servicios de construcción si se garantizan los derechos de los consumidores. \n Autorización de serv"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 2,
+        "errores": [
+          "narración de 655 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 35: recorta al menos 95 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 2,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los sistemas de comercialización requieren autorización previa de la Secretaría para operar.",
+              "sostenida": "si",
+              "motivo": "El artículo 63 establece explícitamente que estos sistemas sólo pueden ponerse en práctica previa autorización de la Secretaría."
+            },
+            {
+              "conclusion": "La Secretaría puede autorizar servicios de construcción bajo ciertas condiciones.",
+              "sostenida": "si",
+              "motivo": "El artículo 63 faculta a la Secretaría para autorizar servicios de construcción, remodelación y ampliación cuando se demuestre que las condiciones del mercado lo ameriten y se garanticen los derechos de los consumidores."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

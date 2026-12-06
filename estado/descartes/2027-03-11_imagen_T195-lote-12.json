@@ -1,0 +1,52 @@
+{
+ "solicitud": "2027-03-11_imagen_T195-lote-12.json",
+ "fecha": "2026-12-06T18:07:24+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\"], \"visible\": \"  \\n   \\n Depende: a falta de los padres, los ascendientes más próximos. \\n la obligación recae en los demás ascendientes por ambas líneas que estuvieren más próximos en grado. ",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse"
+   ],
+   "visible": "  \n   \n Depende: a falta o imposibilidad de los padres, la obligación recae en los demás ascendientes más próximos en grado. \n la obligación recae en los demás ascendientes por ambas líneas que estuvieren más próximos en grado. \n Aplica a falta o por imposibilidad de los padres."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "errores_esquema": [
+    "imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "imagen: contenido demasiado largo: invade el pie de la ficha"
+   ],
+   "visible": "  \n   \n Depende: a falta o imposibilidad de los padres, la obligación recae en los demás ascendientes más próximos en grado. \n la obligación recae en los demás ascendientes por ambas líneas que estuvieren más próximos en grado. \n La obligación recae en los ascendientes por ambas líneas que estuvieren más próximos en grado."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
+    "imagen: contenido demasiado largo: invade el pie de la ficha"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse"
+   ],
+   "visible": "  \n   \n Depende: a falta de los padres, los ascendientes más próximos. \n la obligación recae en los demás ascendientes por ambas líneas que estuvieren más próximos en grado. \n Recae en los ascendientes más próximos."
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "I20270310-T194",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Quién norma la información estadística oficial?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T194",
+  "pieza": {
+    "titular": "¿Quién norma la información estadística oficial?",
+    "bajada": "Está a cargo de un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios.",
+    "cita": "La responsabilidad de normar y coordinar dicho Sistema estará a cargo de un organismo con autonomía técnica y de gestión",
+    "etiqueta_cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 26",
+    "ojo": "Tiene facultades para regular captación y publicación.",
+    "fuente_visible": "Constitución Política de los Estados Unidos Mexicanos, art. 26"
+  },
+  "copy": "De acuerdo con la Constitución Política de los Estados Unidos Mexicanos, artículo 26, el Estado cuenta con un Sistema Nacional de Información Estadística y Geográfica cuyos datos son oficiales.\n\nLa responsabilidad de normar y coordinar dicho Sistema estará a cargo de un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios.\n\nAsimismo, este organismo cuenta con las facultades necesarias para regular la captación, procesamiento y publicación de la información.\n\nGuarda esta información y compártela para difundir el conocimiento jurídico.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Imagen informativa que explica quién norma la información estadística oficial de México conforme a la Constitución.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "26",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "La responsabilidad de normar y coordinar dicho Sistema estará a cargo de un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 26",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "26",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "con las facultades necesarias para regular la captación, procesamiento y publicación de la información que se genere y proveer a su observancia.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 26",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "La normatividad y coordinación del Sistema corresponde a un organismo autónomo.",
+      "fuente": "F1"
+    },
+    {
+      "id": "A2",
+      "tipo": "hecho_normativo",
+      "texto": "El organismo regula la captación, procesamiento y publicación de la información.",
+      "fuente": "F2"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Quién norma la información estadística oficial de México?",
+    "concepto_central": "Sistema Nacional de Información Estadística y Geográfica",
+    "respuesta_corta": "La normatividad está a cargo de un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios.",
+    "reglas": [
+      {
+        "conclusion": "La normatividad y coordinación del Sistema Nacional de Información Estadística y Geográfica corresponde a un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios.",
+        "fuente": "F1",
+        "cita_literal": "La responsabilidad de normar y coordinar dicho Sistema estará a cargo de un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios",
+        "condiciones": [],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "26"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El organismo cuenta con las facultades necesarias para regular la captación, procesamiento y publicación de la información oficial.",
+        "fuente": "F1",
+        "cita_literal": "con las facultades necesarias para regular la captación, procesamiento y publicación de la información que se genere y proveer a su observancia."
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "no_aplica",
+        "respuesta": "",
+        "fuente": "F1",
+        "cita_literal": "",
+        "motivo": "la norma no establece condiciones previas para que el organismo ejerza su facultad de normar."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "Los textos oficiales no mencionan el nombre comercial específico del organismo en este fragmento, solo lo definen por sus características estructurales."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T18:06:46+00:00",
+    "solicitud": "2027-03-10_imagen_T194-lote-12.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Quién norma la información estadística oficial de México?",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La responsabilidad de normar y coordinar el Sistema Nacional de Información Estadística y Geográfica recae en un organismo con autonomía técnica y de gestión.",
+              "sostenida": "si",
+              "motivo": "El artículo 26, apartado B, de la Constitución establece explícitamente que la responsabilidad de normar y coordinar dicho sistema recae en un organismo con autonomía técnica y de gestión, personalidad jurídica y patrimonio propios."
+            },
+            {
+              "conclusion": "El organismo encargado tiene facultades para regular la captación, procesamiento y publicación de la información oficial.",
+              "sostenida": "si",
+              "motivo": "El artículo 26, apartado B, de la Constitución otorga expresamente al organismo las facultades necesarias para regular la captación, procesamiento y publicación de la información que se genere."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

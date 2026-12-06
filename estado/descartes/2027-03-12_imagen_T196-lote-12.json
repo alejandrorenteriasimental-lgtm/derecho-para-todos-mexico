@@ -1,0 +1,70 @@
+{
+ "solicitud": "2027-03-12_imagen_T196-lote-12.json",
+ "fecha": "2026-12-06T18:08:14+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\", \"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n  ",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+   ],
+   "visible": "  \n   \n Sirven para adquirir bienes muebles nuevos o inmuebles para habitación o comercio, y para servicios de construcción, remodelación y ampliación bajo autorización \n sean muebles nuevos o inmuebles destinados a la habitación o a su uso como locales comerciales \n Plazos: 5 años (muebles) y 15 años (inmuebles)."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La obligación de registrar los contratos de adhesión ante la Procuraduría Federal del Consumidor, lo cual es un requisito indispensable para que el sistema pueda operar legalmente."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Los sistemas de autofinanciamiento pueden usarse para la adquisición de bienes muebles nuevos o inmuebles destinados a la habitación o locales comerciales.",
+      "sostenida": "si",
+      "motivo": "El artículo 63 establece explícitamente que estos sistemas operan para la adquisición de dichos bienes."
+     },
+     {
+      "conclusion": "También pueden usarse para servicios de construcción, remodelación y ampliación de inmuebles si la Secretaría lo autoriza.",
+      "sostenida": "si",
+      "motivo": "El artículo 63 faculta a la Secretaría para autorizar estos servicios bajo condiciones específicas."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Copy",
+      "problema": "La pieza omite un paso fundamental para la seguridad del consumidor: el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor.",
+      "correccion": "Incluir que, una vez obtenida la autorización de la Secretaría y antes de comenzar a operar, el proveedor debe solicitar el registro de los contratos de adhesión ante la Procuraduría Federal del Consumidor."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+    "imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+   ],
+   "visible": "  \n   \n Sirven para adquirir bienes muebles nuevos o inmuebles y para construcción o remodelación, previa autorización de la Secretaría y con plazos límite. \n únicamente podrán operar para efectos de adquisición de bienes determinados o determinables, sean muebles nuevos o inmuebles \n Máximo 5 años para muebles y 15 para inmuebles."
+  }
+ ]
+}

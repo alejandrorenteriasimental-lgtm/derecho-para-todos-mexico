@@ -1,0 +1,59 @@
+{
+ "pieza": "R20270108-T133-TT",
+ "fecha": "2026-12-06T18:20:29+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «No, los proveedores no pueden reservarse el derecho de admisión, salvo por causas que afec».\", \"[coherencia] Escena 5: el encabezado visible «Otra ley lo permite» no corresponde a lo que se narra («También resulta válido cuando las medidas restrictivas se fundan en di»).\"],",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[coherencia] Escena 5: el encabezado visible «Otra ley lo permite» no corresponde a lo que se narra («O cuando las restricciones o limitaciones se funden en disposiciones e»)."
+   ],
+   "visible": "  \n ¿Un negocio puede negarte la entrada por «derecho de admisión»? \n ¿TE NEGARON \n LA ENTRADA? \n Por regla general, un establecimiento comercial o de servicios no puede negarte el acceso si atiende al público en general sin distinción alguna. \n DERECHO DE \n ADMISIÓN \n La ley señala de manera muy clara que los proveedores: «no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión». \n no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión \n La única excepción procede por causas justificadas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas. \n Seguridad "
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Los proveedores de bienes y servicios no pueden reservarse el derecho de admisión ni negar o condicionar el servicio al consumidor por alguna particularidad o discriminación.",
+      "sostenida": "parcial",
+      "motivo": "La norma condiciona esta prohibición específicamente a los proveedores que ofrecen bienes o servicios al público en general."
+     },
+     {
+      "conclusion": "La reserva del derecho de admisión y selección de clientela están prohibidas por ley.",
+      "sostenida": "parcial",
+      "motivo": "La prohibición no es absoluta para todo proveedor, sino que aplica a aquellos que ofrecen sus bienes o servicios al público en general."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "escena de tipo 'excepcion' número 1 (afirmación A3)",
+      "problema": "Uso de lenguaje absoluto ('únicamente') que restringe erróneamente las causas de excepción. La ley contempla dos excepciones: la seguridad/tranquilidad Y las disposiciones de otros ordenamientos legales.",
+      "correccion": "Eliminar la palabra 'únicamente' para no excluir la segunda excepción legal prevista en el artículo 58."
+     },
+     {
+      "donde": "escena de tipo 'excepcion' número 3 (afirmación A5)",
+      "problema": "Error de categorización conceptual. La obligación de brindar facilidades a personas con discapacidad no es una 'excepción' a la prohibición del derecho de admisión, sino una obligación distinta y autónoma establecida en el mismo artículo.",
+      "correccion": "Presentar este punto como una obligación adicional o un derecho relacionado, en lugar de clasificarlo como una excepción a la regla de admisión."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «No, los proveedores no pueden reservarse el derecho de admisión, salvo por causas que afec».",
+    "[coherencia] Escena 5: el encabezado visible «Otra ley lo permite» no corresponde a lo que se narra («También resulta válido cuando las medidas restrictivas se fundan en di»)."
+   ],
+   "visible": "  \n ¿Un negocio puede negarte la entrada por «derecho de admisión»? \n ¿TE NEGARON \n LA ENTRADA? \n Por regla general, no se puede negar el acceso si el establecimiento comercial ofrece sus bienes o servicios al público en general. \n DERECHO DE \n ADMISIÓN \n La norma indica textualmente que no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión. \n no podrán establecer preferencias o discriminación alguna respecto a los solicitantes del servicio, tales como selección de clientela, condicionamiento del consumo, reserva del derecho de admisión \n Se permite la restricción por causas que afecten la seguridad o tranquilidad del establecimiento, de sus clientes o de las personas discapacitadas. \n Seguridad o tranquilidad \n Del lugar o de sus clientes \n Tambi"
+  }
+ ]
+}
