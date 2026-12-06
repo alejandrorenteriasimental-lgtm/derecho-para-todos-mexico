@@ -17,16 +17,27 @@
       "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 26",
       "jurisdiccion": "federal",
       "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "26",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "El Estado contará con un Sistema Nacional de Información Estadística y Geográfica cuyos datos serán considerados oficiales.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 26",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
     }
   },
   "escenas": [
     {
       "tipo": "gancho",
-      "texto": "¿Las estadísticas oficiales son obligatorias para las autoridades del gobierno?",
+      "texto": "¿Las estadísticas oficiales son obligatorias para el gobierno?",
       "titulo": [
-        "¿ESTADÍSTICAS",
-        "OFICIALES?",
-        "OBLIGATORIAS"
+        "¿SON OBLIGATORIAS",
+        "LAS ESTADÍSTICAS",
+        "OFICIALES?"
       ],
       "afirmaciones": []
     },
@@ -41,14 +52,14 @@
     },
     {
       "tipo": "cita",
-      "texto": "La ley dice: «Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.».",
-      "etiqueta": "Constitución, art. 26",
+      "texto": "La Constitución dice: para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.",
+      "etiqueta": "Constitución, art. 26, apartado B",
       "cita": "Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley.",
       "afirmaciones": []
     },
     {
       "tipo": "lista",
-      "texto": "Los niveles de gobierno obligados son:",
+      "texto": "Es decir: Federación, entidades federativas, municipios y demarcaciones de la Ciudad de México.",
       "items": [
         "La Federación",
         "Entidades federativas",
@@ -66,16 +77,23 @@
     },
     {
       "tipo": "titular",
-      "texto": "Son obligatorias según la ley.",
+      "texto": "Además, los datos de este Sistema serán considerados oficiales.",
       "titulo": [
-        "EN RESUMEN",
-        "USO OBLIGATORIO"
+        "DATOS",
+        "OFICIALES"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Los datos del Sistema Nacional de Información Estadística y Geográfica serán considerados oficiales.",
+          "fuente": "F2"
+        }
+      ]
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "texto": "Información general, no asesoría legal. Síguenos.",
       "aviso": "Información general, no asesoría legal.",
       "afirmaciones": []
     }
@@ -143,7 +161,7 @@
   "pregunta_original": "¿Las estadísticas oficiales son obligatorias para el gobierno?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Las estadísticas oficiales son obligatorias para el gobierno?\n\nSí, son de uso obligatorio para los niveles de gobierno señalados por la ley en los términos que esta establezca.\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 26.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Las estadísticas oficiales son obligatorias para el gobierno?\n\nSí, en los términos que establezca la ley. La Constitución dice: «Para la Federación, las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, los datos contenidos en el Sistema serán de uso obligatorio en los términos que establezca la ley».\n\nSe trata del Sistema Nacional de Información Estadística y Geográfica, cuyos datos «serán considerados oficiales».\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 26, apartado B.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -288,5 +306,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-06",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v26aa65fd: el título del gancho terminaba en «OBLIGATORIAS» sin signo de pregunta (se leía como afirmación); la cita de la Constitución se narraba como «La ley dice»; la lista de cuatro niveles de gobierno no se narraba y el cuarto punto no alcanzaba a verse; el cierre «EN RESUMEN… según la ley» no agregaba nada. → Gancho «¿SON OBLIGATORIAS LAS ESTADÍSTICAS OFICIALES?»; «La Constitución dice»; lista narrada; cierre «DATOS OFICIALES» con la frase literal del mismo apartado (F2, afirmación A2); publicación con la cita literal y el apartado B. CPEUM 26 B cotejado en registro/textos (última reforma 07-10-2026)."
+    }
+  ]
 }

@@ -17,6 +17,28 @@
       "cita": "Ley Federal de Protección al Consumidor, artículo 63",
       "jurisdiccion": "federal",
       "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "63",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Los sistemas de comercialización consistentes en la integración de grupos de consumidores que aportan periódicamente sumas de dinero para ser administradas por un tercero, únicamente podrán operar para efectos de adquisición de bienes determinados o determinables, sean muebles nuevos o inmuebles destinados a la habitación o a su uso como locales comerciales",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 63",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "63",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "La Secretaría podrá autorizar, en su caso, que estos sistemas de comercialización tengan por objeto los servicios de construcción, remodelación y ampliación de inmuebles, cuando se demuestre que las condiciones del mercado así lo ameriten y que se garanticen los derechos e intereses de los consumidores.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 63",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
     }
   },
   "escenas": [
@@ -32,7 +54,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "No, requiere la autorización previa de la Secretaría.",
+      "texto": "No, sin autorización no puede operar.",
       "titulo": [
         "NO PUEDE",
         "OPERAR"
@@ -41,17 +63,18 @@
     },
     {
       "tipo": "cita",
-      "texto": "La ley establece que los sistemas de comercialización sólo podrán ponerse en práctica previa autorización de la Secretaría.",
+      "texto": "La ley los describe como grupos de consumidores que aportan dinero periódicamente para que lo administre un tercero, y dice que sólo podrán ponerse en práctica previa autorización de la Secretaría.",
       "etiqueta": "Ley Federal de Protección al Consumidor, artículo 63",
       "cita": "sólo podrán ponerse en práctica previa autorización de la Secretaría",
       "afirmaciones": []
     },
     {
       "tipo": "lista",
-      "texto": "Opera para la adquisición de bienes o servicios específicos:",
+      "texto": "Y solo sirven para adquirir muebles nuevos, o inmuebles para vivienda o locales comerciales.",
       "items": [
-        "Bienes muebles o inmuebles",
-        "Servicios de construcción"
+        "Muebles nuevos",
+        "Inmuebles para vivienda",
+        "Locales comerciales"
       ],
       "afirmaciones": [
         {
@@ -59,30 +82,34 @@
           "tipo": "hecho_normativo",
           "texto": "Los sistemas de comercialización requieren autorización previa de la Secretaría para operar.",
           "fuente": "F1"
+        },
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Estos sistemas únicamente pueden operar para adquirir bienes determinados o determinables: muebles nuevos o inmuebles destinados a la habitación o a locales comerciales.",
+          "fuente": "F2"
         }
       ]
     },
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "La Secretaría puede autorizar servicios de construcción si se garantizan los derechos de los consumidores.",
-      "encabezado": "Autorización de servicios",
-      "detalle": "Condiciones del mercado",
+      "texto": "La Secretaría también puede autorizarlos para construir, remodelar o ampliar inmuebles, si el mercado lo amerita y se garantizan los derechos de los consumidores.",
+      "encabezado": "Construcción o remodelación",
+      "detalle": "Si el mercado lo amerita",
       "fuente_corta": "Ley, art. 63",
-      "afirmaciones": []
-    },
-    {
-      "tipo": "titular",
-      "texto": "Requiere autorización previa para operar.",
-      "titulo": [
-        "AUTORIZACIÓN",
-        "PREVIA"
-      ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "La Secretaría puede autorizar que estos sistemas tengan por objeto servicios de construcción, remodelación y ampliación de inmuebles si las condiciones del mercado lo ameritan y se garantizan los derechos de los consumidores.",
+          "fuente": "F3"
+        }
+      ]
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "texto": "Información general, no asesoría legal. Síguenos.",
       "aviso": "Información general, no asesoría legal.",
       "afirmaciones": []
     }
@@ -151,7 +178,7 @@
   "pregunta_original": "¿Un autofinanciamiento puede operar sin autorización?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Un autofinanciamiento puede operar sin autorización?\n\nNo, un autofinanciamiento no puede operar sin autorización, ya que requiere contar con la autorización previa de la Secretaría.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 63.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Un autofinanciamiento puede operar sin autorización?\n\nNo. La Ley Federal de Protección al Consumidor dice que estos sistemas de comercialización —grupos de consumidores que aportan periódicamente sumas de dinero para ser administradas por un tercero— «sólo podrán ponerse en práctica previa autorización de la Secretaría».\n\nAdemás, únicamente pueden operar para adquirir muebles nuevos o inmuebles destinados a la habitación o a locales comerciales. La Secretaría puede autorizar que tengan por objeto la construcción, remodelación y ampliación de inmuebles cuando las condiciones del mercado lo ameriten y se garanticen los derechos de los consumidores.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 63.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -232,5 +259,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-06",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la va9468b52: no se explicaba qué es un autofinanciamiento (la ley habla de «sistemas de comercialización»); la lista ponía «Bienes muebles o inmuebles» y «Servicios de construcción» como objetos ordinarios, cuando la ley exige muebles NUEVOS o inmuebles para habitación o locales comerciales, y la construcción solo con autorización especial; la excepción omitía remodelación y ampliación y la condición del mercado en la narración; el cierre repetía la respuesta. → Cita con la descripción legal de estos sistemas; lista literal (F2, A2); excepción completa (F3, A3); sin el cierre repetido; publicación con las citas. LFPC 63 cotejado en registro/textos (última reforma 12-12-2025)."
+    }
+  ]
 }

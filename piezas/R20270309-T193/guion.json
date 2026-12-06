@@ -17,6 +17,17 @@
       "cita": "Ley Federal del Trabajo, artículo 134",
       "jurisdiccion": "federal (aplica en todo el país)",
       "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "134",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Restituir al patrón los materiales no usados y conservar en buen estado los instrumentos y útiles que les haya dado para el trabajo, no siendo responsables por el deterioro que origine el uso de estos objetos, ni del ocasionado por caso fortuito, fuerza mayor, o por mala calidad o defectuosa construcción;",
+      "cita": "Ley Federal del Trabajo, artículo 134, fracción VI",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-06"
     }
   },
   "escenas": [
@@ -32,23 +43,23 @@
     },
     {
       "tipo": "titular",
-      "texto": "No, las personas trabajadoras no son responsables por el deterioro que origine el uso de los instrumentos y útiles de trabajo.",
+      "texto": "No, si el deterioro viene del uso: no eres responsable por el deterioro que origine el uso de los instrumentos y útiles de trabajo.",
       "titulo": [
-        "NO ES TU",
-        "RESPONSABILIDAD"
+        "NO, SI ES",
+        "POR EL USO"
       ],
       "afirmaciones": []
     },
     {
       "tipo": "cita",
-      "texto": "La ley señala con claridad que el trabajador queda protegido frente al desgaste natural: no siendo responsables por el deterioro que origine el uso de estos objetos.",
-      "etiqueta": "Ley Federal del Trabajo, artículo 134",
+      "texto": "La Ley Federal del Trabajo dice: no siendo responsables por el deterioro que origine el uso de estos objetos.",
+      "etiqueta": "Ley Federal del Trabajo, artículo 134, fracción VI",
       "cita": "no siendo responsables por el deterioro que origine el uso de estos objetos",
       "afirmaciones": [
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "No hay responsabilidad por el desgaste natural de las herramientas.",
+          "texto": "Las personas trabajadoras no son responsables por el deterioro que origine el uso de los instrumentos y útiles de trabajo.",
           "fuente": "F1",
           "comparar_literal": true
         }
@@ -56,26 +67,40 @@
     },
     {
       "tipo": "lista",
-      "texto": "Se excluye el pago cuando ocurre por:",
+      "texto": "Tampoco respondes por el daño de caso fortuito, fuerza mayor, o por mala calidad o defectuosa construcción.",
       "items": [
-        "Uso de los objetos",
-        "Caso fortuito",
-        "Mala calidad"
+        "El uso normal",
+        "Caso fortuito o fuerza mayor",
+        "Mala calidad o defecto"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Tampoco son responsables del deterioro ocasionado por caso fortuito, fuerza mayor, o por mala calidad o defectuosa construcción.",
+          "fuente": "F2"
+        }
+      ]
     },
     {
       "tipo": "titular",
-      "texto": "No, las personas trabajadoras no son responsables por el deterioro que origine el uso de los instrumentos y útiles proporcionados.",
+      "texto": "Eso sí: debes conservarlos en buen estado y devolver al patrón los materiales no usados.",
       "titulo": [
-        "PROTEGE TUS",
-        "DERECHOS"
+        "PERO",
+        "CUÍDALOS"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Las personas trabajadoras deben restituir al patrón los materiales no usados y conservar en buen estado los instrumentos y útiles que les haya dado para el trabajo.",
+          "fuente": "F2"
+        }
+      ]
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "texto": "Información general, no asesoría legal. Síguenos.",
       "aviso": "Información general, no asesoría legal.",
       "afirmaciones": []
     }
@@ -150,7 +175,7 @@
   "pregunta_original": "¿Tienes que pagar si se desgasta la herramienta del trabajo?",
   "tipo_pregunta": "obligacion",
   "revision_razonamiento": [],
-  "copy": "¿Tienes que pagar si se desgasta la herramienta del trabajo?\n\nNo, las personas trabajadoras no son responsables por el deterioro que origine el uso de los instrumentos y útiles de trabajo.\n\nFuente: Ley Federal del Trabajo, artículo 134.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Tienes que pagar si se desgasta la herramienta del trabajo?\n\nNo, si el deterioro viene del uso. La Ley Federal del Trabajo dice que las personas trabajadoras no son responsables «por el deterioro que origine el uso de estos objetos, ni del ocasionado por caso fortuito, fuerza mayor, o por mala calidad o defectuosa construcción».\n\nEso sí: la misma fracción las obliga a conservar en buen estado los instrumentos y útiles que les dio el patrón y a devolverle los materiales no usados.\n\nFuente: Ley Federal del Trabajo, artículo 134, fracción VI.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -181,5 +206,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-06",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la va28fc561: «NO ES TU RESPONSABILIDAD» sin la condición; la cita se presentaba como protección frente al «desgaste natural» (no está en la ley); la lista no nombraba fuerza mayor ni defectuosa construcción y su narración no leía los puntos; se omitía la obligación de la misma fracción (conservar en buen estado los útiles y devolver los materiales no usados); el cierre repetía la respuesta. → Titular «NO, SI ES POR EL USO»; cita introducida con ley, artículo y fracción; lista narrada con los supuestos literales; escena 5 «PERO CUÍDALOS» con la obligación; F2 = fracción VI completa (literal) con afirmaciones A2 y A3; publicación con la cita y la obligación. LFT 134 fr. VI cotejado en registro/textos (descargado el 03-12)."
+    }
+  ]
 }
