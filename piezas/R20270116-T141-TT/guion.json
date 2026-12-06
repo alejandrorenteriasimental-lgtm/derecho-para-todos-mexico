@@ -1,0 +1,304 @@
+{
+  "id": "R20270116-T141-TT",
+  "formato": "reel",
+  "titulo": "¿Desde qué día te paga el IMSS tu incapacidad?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T141",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley del Seguro Social",
+      "articulo": "96",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "texto_literal": "En caso de enfermedad no profesional, el asegurado tendrá derecho a un subsidio en dinero que se otorgará cuando la enfermedad lo incapacite para el trabajo",
+      "cita": "Ley del Seguro Social, artículo 96",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley del Seguro Social",
+      "articulo": "96",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "texto_literal": "El subsidio se pagará a partir del cuarto día del inicio de la incapacidad, mientras dure ésta y hasta por el término de cincuenta y dos semanas",
+      "cita": "Ley del Seguro Social, artículo 96",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley del Seguro Social",
+      "articulo": "97",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "texto_literal": "El asegurado sólo percibirá el subsidio que se establece en el artículo anterior, cuando tenga cubiertas por lo menos cuatro cotizaciones semanales inmediatamente anteriores a la enfermedad",
+      "cita": "Ley del Seguro Social, artículo 97",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley del Seguro Social",
+      "articulo": "97",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "texto_literal": "Los trabajadores eventuales percibirán el subsidio cuando tengan cubiertas seis cotizaciones semanales en los últimos cuatro meses anteriores a la enfermedad",
+      "cita": "Ley del Seguro Social, artículo 97",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley del Seguro Social",
+      "articulo": "96",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "texto_literal": "Si al concluir dicho período el asegurado continuare incapacitado, previo dictamen del Instituto, se podrá prorrogar el pago del subsidio hasta por veintiséis semanas más",
+      "cita": "Ley del Seguro Social, artículo 96",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    },
+    "F6": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley del Seguro Social",
+      "articulo": "96",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "texto_literal": "En caso de enfermedad no profesional, el asegurado tendrá derecho a un subsidio en dinero que se otorgará cuando la enfermedad lo incapacite para el trabajo",
+      "cita": "Ley del Seguro Social, artículo 96",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Desde qué día paga el IMSS la incapacidad?",
+      "titulo": [
+        "¿DESDE QUÉ DÍA",
+        "TE PAGA EL IMSS",
+        "LA INCAPACIDAD?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "El pago comienza exactamente desde el cuarto día de la incapacidad por enfermedad no profesional que afecte al asegurado.",
+      "titulo": [
+        "DESDE EL",
+        "CUARTO DÍA"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "En enfermedad no profesional que incapacite para el trabajo, el asegurado tiene derecho a un subsidio en dinero.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley establece textualmente: «El subsidio se pagará a partir del cuarto día del inicio de la incapacidad, mientras dure ésta y hasta por el término de cincuenta y dos semanas».",
+      "etiqueta": "Ley del Seguro Social, artículo 96",
+      "cita": "El subsidio se pagará a partir del cuarto día del inicio de la incapacidad, mientras dure ésta y hasta por el término de cincuenta y dos semanas",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "El subsidio se paga desde el cuarto día de la incapacidad, mientras dure y hasta 52 semanas.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Ojo: necesitas tener cubiertas al menos cuatro cotizaciones semanales justo antes de enfermarte; si eres trabajador eventual, requieres seis en los últimos cuatro meses.",
+      "encabezado": "Cuatro cotizaciones semanales previas",
+      "detalle": "Eventuales: seis en cuatro meses",
+      "fuente_corta": "Ley del Seguro Social, art. 97",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Solo se percibe el subsidio con al menos cuatro cotizaciones semanales inmediatamente anteriores a la enfermedad.",
+          "fuente": "F3"
+        },
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "Los trabajadores eventuales necesitan seis cotizaciones semanales en los cuatro meses anteriores a la enfermedad.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Si al concluir dicho periodo el asegurado continúa incapacitado, previo dictamen del Instituto se podrá prorrogar el pago del subsidio hasta por veintiséis semanas más.",
+      "titulo": [
+        "¿SIGUES",
+        "INCAPACITADO?"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "Si al concluir el periodo continúa la incapacidad, previo dictamen del Instituto, se puede prorrogar el pago hasta 26 semanas más.",
+          "fuente": "F5"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, si la enfermedad no profesional incapacita al asegurado para el trabajo, el subsidio en dinero se otorgará aplicando estrictamente las reglas sobre los días y plazos que la propia legislación señala.",
+      "titulo": [
+        "EJEMPLO",
+        "PRÁCTICO"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A6",
+          "tipo": "interpretacion",
+          "texto": "Aplicación práctica del subsidio en dinero cuando la enfermedad no profesional incapacita para el trabajo.",
+          "fuente": "F6"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Desde qué día te paga el IMSS una incapacidad por enfermedad?",
+    "concepto_central": "subsidio por enfermedad no profesional",
+    "respuesta_corta": "A partir del cuarto día del inicio de la incapacidad por enfermedad no profesional, hasta por 52 semanas y con posibilidad de prórroga.",
+    "reglas": [
+      {
+        "conclusion": "El subsidio por enfermedad no profesional se paga a partir del cuarto día del inicio de la incapacidad.",
+        "fuente": "F1",
+        "cita_literal": "El subsidio se pagará a partir del cuarto día del inicio de la incapacidad, mientras dure ésta",
+        "condiciones": [
+          "enfermedad no profesional",
+          "que la enfermedad incapacite para el trabajo"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley del Seguro Social",
+          "articulo": "96"
+        }
+      },
+      {
+        "conclusion": "El subsidio se otorga hasta por cincuenta y dos semanas, con posibilidad de prórroga por veintiséis semanas más previo dictamen del Instituto.",
+        "fuente": "F1",
+        "cita_literal": "y hasta por el términod e cincuenta y dos semanas. Si al concluir dicho período el asegurado continuare incapacitado, previo dictamen del Instituto, se podrá prorrogar",
+        "condiciones": [
+          "que el asegurado continúe incapacitado al concluir el período",
+          "previo dictamen del Instituto"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley del Seguro Social",
+          "articulo": "96"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El IMSS paga un subsidio en dinero a partir del cuarto día de incapacidad, hasta por 52 semanas, prorrogables por 26 semanas más.",
+        "fuente": "F1",
+        "cita_literal": "El subsidio se pagará a partir del cuarto día del inicio de la incapacidad, mientras dure ésta y hasta por el términod e cincuenta y dos semanas."
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Aplica en casos de enfermedad no profesional que incapacite para el trabajo y, para la prórroga, se requiere dictamen del Instituto.",
+        "fuente": "F1",
+        "cita_literal": "En caso de enfermedad no profesional, el asegurado tendrá derecho a un subsidio en dinero que se otorgará cuando la enfermedad lo incapacite para el trabajo."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no detalla el porcentaje del salario que se paga como subsidio ni los trámites específicos ante ventanilla."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-06T13:34:21+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Desde qué día te paga el IMSS una incapacidad por enfermedad?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Desde qué día te paga el IMSS una incapacidad por enfermedad no profesional?\n\nDesde el cuarto día. El artículo 96 de la Ley del Seguro Social dice: «El subsidio se pagará a partir del cuarto día del inicio de la incapacidad, mientras dure ésta y hasta por el término de cincuenta y dos semanas». Si al terminar ese periodo sigues incapacitado, «previo dictamen del Instituto, se podrá prorrogar el pago del subsidio hasta por veintiséis semanas más».\n\nOjo, el artículo 97 pide cotizaciones previas: «cuando tenga cubiertas por lo menos cuatro cotizaciones semanales inmediatamente anteriores a la enfermedad». Si eres trabajador eventual, «seis cotizaciones semanales en los últimos cuatro meses anteriores a la enfermedad».\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El subsidio por enfermedad no profesional se paga a partir del cuarto día del inicio de la incapacidad.",
+              "sostenida": "si",
+              "motivo": "El artículo 96 de la Ley del Seguro Social establece explícitamente que el subsidio se pagará a partir del cuarto día."
+            },
+            {
+              "conclusion": "El subsidio se otorga hasta por cincuenta y dos semanas, con posibilidad de prórroga por veintiséis semanas más previo dictamen del Instituto.",
+              "sostenida": "si",
+              "motivo": "El artículo 96 de la Ley del Seguro Social contempla el periodo de 52 semanas y la prórroga de 26 semanas previo dictamen."
+            },
+            {
+              "conclusion": "Se requiere tener cubiertas al menos cuatro cotizaciones semanales previas a la enfermedad (seis para trabajadores eventuales).",
+              "sostenida": "si",
+              "motivo": "El artículo 97 de la Ley del Seguro Social establece estos requisitos específicos de cotización para acceder al subsidio."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270116-T141",
+    "huella_guion_base": "2ff8305762d893b6ae1b617f76bd152535e3bddaaf056af2c3b0771eeab7fb8f",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agregó un ejemplo práctico de la aplicación del subsidio por enfermedad no profesional y sus plazos."
+    },
+    "version_base": "7ac881c00f7809c6",
+    "fecha_calendario": "2027-01-05"
+  }
+}
