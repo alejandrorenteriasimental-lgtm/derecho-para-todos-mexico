@@ -1,0 +1,142 @@
+{
+  "id": "I20270307-T191",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "NO PUEDE",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T191",
+  "pieza": {
+    "titular": "NO PUEDE",
+    "bajada": "No. La Constitución exige no haber sido condenada por la comisión de delito doloso.",
+    "cita": "no haber sido condenada por la comisión de delito doloso",
+    "etiqueta_cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 102",
+    "fuente_visible": "Constitución Política de los Estados Unidos Mexicanos, art. 102"
+  },
+  "copy": "La Constitución Política de los Estados Unidos Mexicanos, en su artículo 102, apartado A, establece los requisitos para ser titular de la Fiscalía General de la República.\n\nPara ocupar este cargo, la norma exige explícitamente «no haber sido condenada por la comisión de delito doloso». Este es un requisito obligatorio de elegibilidad para quien pretenda dirigir la institución.\n\nEl cumplimiento de esta disposición asegura la probidad en el mando del Ministerio Público de la Federación. Guarda esta información y compártela para conocer tus derechos.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Imagen con el encabezado 'NO PUEDE'. Explica que para ser Fiscal General de la República, la Constitución Mexicana exige no haber sido condenada por la comisión de delito doloso, citando el artículo 102, apartado A.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "102",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "no haber sido condenada por la comisión de delito doloso.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 102",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-06"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "Para ser titular de la Fiscalía General de la República se requiere no haber sido condenada por la comisión de delito doloso.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Puede ser Fiscal General alguien condenado por un delito doloso?",
+    "concepto_central": "requisitos para ser titular de la Fiscalía General de la República",
+    "respuesta_corta": "No. Para ser titular de la Fiscalía General de la República se requiere, entre otros requisitos, no haber sido condenada por la comisión de delito doloso.",
+    "reglas": [
+      {
+        "conclusion": "No puede ser titular de la Fiscalía General de la República una persona que haya sido condenada por la comisión de un delito doloso.",
+        "fuente": "F1",
+        "cita_literal": "gozar de buena reputación, y no haber sido condenada por la comisión de delito doloso.",
+        "condiciones": [
+          "Aplica para ser titular de la Fiscalía General de la República"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "102"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La consecuencia de haber sido persona condenada por un delito doloso es que no se cumple el requisito constitucional para ocupar la titularidad de la Fiscalía General de la República.",
+        "fuente": "F1",
+        "cita_literal": "gozar de buena reputación, y no haber sido condenada por la comisión de delito doloso."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no señala reglas sobre delitos culposos o no dolosos, ni refiere las disposiciones específicas aplicables a las fiscalías de las entidades federativas."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T11:54:49+00:00",
+    "solicitud": "2027-03-07_imagen_T191-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Puede ser Fiscal General alguien condenado por un delito doloso?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "reutilizado": true,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "[respuesta] La respuesta corta no aparece en el contenido visible: «No. Para ser titular de la Fiscalía General de la República se requiere, entre otros requi»."
+        ],
+        "visible": "  \n   \n No. La Constitución exige no haber sido condenada por la comisión de delito doloso. \n no haber sido condenada por la comisión de delito doloso"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "No puede ser titular de la Fiscalía General de la República una persona que haya sido condenada por la comisión de un delito doloso.",
+              "sostenida": "si",
+              "motivo": "El artículo 102, apartado A, de la Constitución Política de los Estados Unidos Mexicanos establece este requisito de forma expresa para ocupar dicho cargo."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

@@ -1,7 +1,7 @@
 {
  "pieza": "R20270109-T134-TT",
- "fecha": "2026-12-05T22:33:44+00:00",
- "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"No se menciona que la expropiación requiere obligatoriamente una causa de utilidad pública y el pago de una indemnización como requisitos previos para la privación de la propiedad.\"]}, \"conclusiones\": [{\"conclusion\": \"Nadie puede ser privado de sus propiedades ",
+ "fecha": "2026-12-06T12:10:53+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"Nadie puede ser privado de sus propiedades o posesiones sino mediante juicio seguido ante los tribunales previamente establecidos.\", \"sostenida\": \"si\", \"motivo\": \"Es una interpretación directa y correcta del artículo 14 const",
  "historial": [
   {
    "etapa": "redaccion",
@@ -9,43 +9,33 @@
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
-     "responde_nucleo": false,
+     "responde_nucleo": true,
      "faltantes": [
-      "La posibilidad de que las autoridades ocupen o administren los bienes antes de que se dicte la sentencia definitiva dentro del procedimiento judicial de expropiación."
+      "Aclarar que la expropiación también requiere de un procedimiento judicial según el artículo 27, para evitar la idea de que es una vía para saltarse el juicio."
      ]
     },
     "conclusiones": [
      {
       "conclusion": "Nadie puede ser privado de sus propiedades o posesiones sino mediante juicio seguido ante los tribunales previamente establecidos.",
       "sostenida": "si",
-      "motivo": "Se extrae directamente del artículo 14 de la Constitución."
+      "motivo": "La conclusión es una transcripción fiel de la garantía de audiencia y legalidad establecida en el artículo 14."
      },
      {
       "conclusion": "El juicio debe cumplir las formalidades esenciales del procedimiento y seguirse conforme a las leyes expedidas con anterioridad al hecho.",
       "sostenida": "si",
-      "motivo": "Se extrae directamente del artículo 14 de la Constitución."
+      "motivo": "La conclusión refleja correctamente los requisitos de validez del procedimiento mencionados en el artículo 14."
      },
      {
       "conclusion": "Las expropiaciones sólo pueden hacerse por causa de utilidad pública y mediante indemnización.",
-      "sostenida": "parcial",
-      "motivo": "Aunque la cita es exacta, la pieza la presenta como una 'excepción' a la regla de que se requiere un juicio, cuando el artículo 27 establece que la expropiación se realiza mediante procedimiento judicial."
-     },
-     {
-      "conclusion": "La ley determina los casos de utilidad pública y la autoridad administrativa debe realizar la declaración correspondiente para la expropiación.",
       "sostenida": "si",
-      "motivo": "Se extrae del artículo 27 de la Constitución."
+      "motivo": "La conclusión es exacta respecto a las condiciones de procedencia de la expropiación según el artículo 27."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena de tipo 'excepcion' (A4)",
-      "problema": "La pieza presenta la expropiación como una excepción a la necesidad de un juicio, lo cual es jurídicamente incorrecto según el texto proporcionado.",
-      "correccion": "Debe aclararse que la expropiación no es una excepción al requisito de juicio, sino un proceso que, según el artículo 27, 'se hará efectivo por el procedimiento judicial'."
-     },
-     {
-      "donde": "Contenido general de la respuesta",
-      "problema": "La pieza no advierte al usuario que, aunque exista un juicio, la autoridad puede tomar posesión o administración del bien antes de la sentencia.",
-      "correccion": "Se debe mencionar que, dentro del procedimiento judicial de expropiación, las autoridades pueden proceder a la ocupación, administración, remate o venta de las tierras o aguas tras la orden de los tribunales, incluso antes de que se dicte la sentencia ejecutoria."
+      "donde": "Sección de 'excepción' (Expropiación)",
+      "problema": "La pieza presenta la expropiación como una 'excepción' a la regla de que se requiere un juicio. Esto es jurídicamente erróneo, ya que el artículo 27 establece explícitamente que el ejercicio de las acciones de la Nación 'se hará efectivo por el procedimiento judicial'. Por tanto, la expropiación no es una excepción al juicio, sino un supuesto de privación que también debe seguir una vía judicial.",
+      "correccion": "Debe reformularse la sección para indicar que la expropiación es un supuesto de privación de propiedad que, además de requerir utilidad pública e indemnización, debe realizarse mediante un procedimiento judicial conforme al artículo 27."
      }
     ]
    }
@@ -53,17 +43,42 @@
   {
    "etapa": "redaccion",
    "intento": 1,
-   "errores_esquema": [
-    "narración de 1127 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 87: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ],
-   "visible": "  \n ¿Te pueden quitar tu casa sin un juicio? \n ¿TE PUEDEN \n QUITAR TU CASA \n SIN UN JUICIO? \n Por regla general, no. La Constitución protege tu patrimonio y exige un proceso legal ante un juez para cualquier privación. \n SE NECESITA \n UN JUICIO \n La ley dice: «Nadie podrá ser privado de la libertad o de sus propiedades, posesiones o derechos, sino mediante juicio seguido ante los tribunales previamente establecidos». \n Nadie podrá ser privado de la libertad o de sus propiedades, posesiones o derechos, sino mediante juicio seguido ante los tribunales previamente establecidos \n Esto significa que el proceso debe cumplir con las formalidades esenciales y basarse en leyes que ya existían antes del conflicto. \n Tribunales ya establecidos \n Formalidades esenciales \n Leyes anteriores al hecho \n Incluso cuando hablamos de expropiación por causa de utilidad pública y con el pago de una indemnizac"
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 2,
-   "errores": [
-    "narración de 1127 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 87: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ]
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Nadie puede ser privado de sus propiedades o posesiones sino mediante juicio seguido ante los tribunales previamente establecidos.",
+      "sostenida": "si",
+      "motivo": "El artículo 14 constitucional establece esta garantía de forma directa."
+     },
+     {
+      "conclusion": "El juicio debe cumplir las formalidades esenciales del procedimiento y seguirse conforme a las leyes expedidas con anterioridad al hecho.",
+      "sostenida": "si",
+      "motivo": "Es una transcripción directa de los requisitos del artículo 14 constitucional."
+     },
+     {
+      "conclusion": "El ejercicio de las acciones que corresponden a la Nación, como la expropiación, se hará efectivo mediante el procedimiento judicial.",
+      "sostenida": "parcial",
+      "motivo": "El artículo 27 constitucional permite que, dentro del procedimiento judicial, las autoridades administrativas ocupen el bien por orden del tribunal, lo cual es una excepción relevante a la regla general de 'juicio previo'."
+     },
+     {
+      "conclusion": "En los juicios civiles, la sentencia definitiva debe ser conforme a la letra o a la interpretación jurídica de la ley.",
+      "sostenida": "si",
+      "motivo": "El artículo 14 constitucional lo establece expresamente para el orden civil."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena de excepción (A4)",
+      "problema": "La pieza omite que, en el caso de expropiación, el artículo 27 permite que las autoridades administrativas ocupen el bien durante el procedimiento judicial por orden del tribunal, sin que esto pueda revocarse antes de la sentencia.",
+      "correccion": "Se debe precisar que, aunque existe un procedimiento judicial, el artículo 27 faculta a las autoridades administrativas para ocupar el bien durante el mismo por orden del tribunal, sin que lo actuado pueda revocarse antes de la sentencia definitiva."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
@@ -72,42 +87,35 @@
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
-     "faltantes": [
-      "No se menciona que la expropiación requiere obligatoriamente una causa de utilidad pública y el pago de una indemnización como requisitos previos para la privación de la propiedad."
-     ]
+     "faltantes": []
     },
     "conclusiones": [
      {
       "conclusion": "Nadie puede ser privado de sus propiedades o posesiones sino mediante juicio seguido ante los tribunales previamente establecidos.",
       "sostenida": "si",
-      "motivo": "La conclusión es una transcripción fiel de la regla establecida en el artículo 14 constitucional."
+      "motivo": "Es una interpretación directa y correcta del artículo 14 constitucional."
      },
      {
-      "conclusion": "El juicio debe cumplir las formalidades esenciales y basarse en leyes que ya existían antes del conflicto.",
+      "conclusion": "El juicio debe cumplir las formalidades esenciales del procedimiento y aplicar leyes expedidas con anterioridad al hecho.",
       "sostenida": "si",
-      "motivo": "Se ajusta a las condiciones de validez del procedimiento mencionadas en el artículo 14."
+      "motivo": "Es una transcripción y síntesis fiel del artículo 14 constitucional."
      },
      {
-      "conclusion": "En caso de expropiación por causa de utilidad pública, la ley señala que el ejercicio de estas acciones se hará efectivo mediante un procedimiento judicial.",
+      "conclusion": "Las expropiaciones sólo pueden hacerse por causa de utilidad pública y mediante indemnización.",
       "sostenida": "si",
-      "motivo": "El artículo 27 establece que el ejercicio de las acciones de la Nación se hará efectivo por el procedimiento judicial."
+      "motivo": "Es una interpretación correcta del artículo 27 constitucional."
      },
      {
-      "conclusion": "Las autoridades administrativas pueden proceder a la ocupación antes de la sentencia definitiva por orden judicial.",
-      "sostenida": "si",
-      "motivo": "El artículo 27 permite la ocupación, administración, remate o venta dentro del procedimiento judicial por orden de los tribunales."
+      "conclusion": "Las autoridades administrativas proceden a la ocupación por orden de los tribunales dentro del procedimiento.",
+      "sostenida": "parcial",
+      "motivo": "La conclusión omite que esta ocupación es una medida específica dentro del procedimiento de ejecución de acciones de la Nación (artículo 27), no una regla general de desalojo para cualquier tipo de juicio."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena de tipo 'excepción' (Ocupación antes de sentencia)",
-      "problema": "La pieza presenta la ocupación administrativa como una 'excepción' a la regla de que no te pueden quitar la casa sin juicio, cuando en realidad es una etapa dentro del mismo procedimiento judicial de expropiación.",
-      "correccion": "Debe aclararse que la ocupación no es una excepción a la necesidad de un juicio, sino una medida que ocurre dentro del proceso judicial de expropiación para asegurar la utilidad pública."
-     },
-     {
-      "donde": "Razonamiento y estructura general",
-      "problema": "La pieza omite integrar en la respuesta principal que la privación de propiedad por parte del Estado (expropiación) tiene requisitos específicos de fondo: utilidad pública e indemnización.",
-      "correccion": "Al responder si 'te pueden quitar tu casa', se debe precisar que, además del juicio, la expropiación exige causa de utilidad pública y el pago de una indemnización según el artículo 27."
+      "donde": "Escena 6 (Ocupación temporal)",
+      "problema": "La pieza presenta la ocupación administrativa como una excepción general o un procedimiento estándar, cuando el artículo 27 se refiere específicamente al ejercicio de las acciones de la Nación (dominio directo, recursos naturales, etc.) y no a un desalojo de vivienda común.",
+      "correccion": "Aclarar que esta facultad de ocupación administrativa por orden judicial se refiere al ejercicio de las acciones de la Nación sobre tierras o aguas, no a un procedimiento de desalojo de vivienda entre particulares."
      }
     ]
    }

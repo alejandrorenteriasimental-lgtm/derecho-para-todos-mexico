@@ -1,26 +1,25 @@
 {
  "tema_id": "T187",
  "pregunta": "¿Puedes arrepentirte de una compra que te hicieron a domicilio?",
- "fecha": "2026-12-05T18:15:50+00:00",
+ "fecha": "2026-12-06T11:50:06+00:00",
  "objetado": false,
  "mapa": {
   "suficiente": true,
   "pregunta": "¿Puedes arrepentirte de una compra que te hicieron a domicilio?",
   "concepto_central": "revocación del consentimiento",
-  "respuesta_corta": "Sí, tienes derecho a revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles contados a partir de la entrega del bien o de la firma.",
+  "respuesta_corta": "Sí, puedes revocar tu consentimiento sin responsabilidad alguna dentro de los cinco días hábiles posteriores a la entrega o la firma, lo último que suceda.",
   "reglas": [
    {
-    "conclusion": "El consumidor puede revocar su consentimiento sin responsabilidad en las ventas a domicilio dentro de los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato.",
+    "conclusion": "El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.",
     "fuente": "F1",
-    "cita_literal": "Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. La revocación deberá hacerse mediante aviso o mediante entrega del bien",
+    "cita_literal": "El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna.",
     "condiciones": [
-     "El plazo es de cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda",
-     "La revocación debe hacerse mediante aviso o entrega del bien en forma personal, por correo registrado o certificado, o por otro medio fehaciente",
-     "Los costos de flete y seguro corren a cargo del consumidor"
+     "Que la revocación se haga mediante aviso o entrega del bien de forma personal, por correo registrado o certificado, o por otro medio fehaciente.",
+     "El plazo se cuenta a partir de la entrega del bien o de la firma del contrato, lo último que suceda."
     ],
     "excepciones": [
-     "Tratándose de servicios, no aplica si la fecha de prestación se encuentra a diez días hábiles o menos de la fecha de la orden de compra",
-     "No aplica a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado"
+     "En servicios, no aplica si la fecha de prestación está a diez días hábiles o menos de la orden de compra.",
+     "Compraventa de bienes perecederos recibidos por el consumidor y pagados de contado."
     ]
    }
   ],
@@ -28,25 +27,31 @@
    {
     "elemento": "efecto",
     "estado": "cubierto",
-    "respuesta": "La revocación deja sin efecto la operación y el proveedor debe reintegrar al consumidor el precio pagado.",
+    "respuesta": "La operación queda sin efecto, el proveedor debe reintegrar el precio pagado y el consumidor debe cubrir los costos de flete y seguro.",
     "fuente": "F1",
-    "cita_literal": "La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado."
+    "cita_literal": "La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado. En este caso, los costos de flete y seguro correrán a cargo del consumidor."
    }
   ],
-  "interpretaciones": [],
+  "interpretaciones": [
+   {
+    "afirmacion": "El consumidor debe conservar el comprobante de envío o acuse de recibo del aviso de revocación.",
+    "condicion": "Para acreditar que la revocación se realizó por un medio fehaciente dentro del plazo legal.",
+    "base": "F1 exige que la revocación se haga por correo registrado, certificado u otro medio fehaciente."
+   }
+  ],
   "distinciones": [
    {
-    "a": "revocación del consentimiento",
-    "b": "devolución de dinero por defecto",
-    "diferencia": "La revocación permite cancelar la compra a domicilio dentro del plazo legal sin responsabilidad, mientras que la devolución del precio por defecto responde a supuestos legales de falla o incumplimiento."
+    "a": "revocacion consentimiento",
+    "b": "garantia",
+    "diferencia": "La revocación es un derecho de arrepentimiento sin causa en ventas a domicilio, mientras que la garantía es un compromiso sobre la calidad o funcionamiento del bien."
    },
    {
-    "a": "revocación del consentimiento",
-    "b": "garantía",
-    "diferencia": "La revocación es la facultad de arrepentirse de la compra realizada fuera del establecimiento, mientras que la garantía cubre la calidad y funcionamiento del producto o servicio."
+    "a": "revocacion consentimiento",
+    "b": "rescision",
+    "diferencia": "La revocación deja sin efecto el contrato en sus primeros días por voluntad del consumidor, mientras que la rescisión ocurre por el incumplimiento de una de las partes."
    }
   ],
-  "limites": "La ley establece que el derecho de revocación no aplica en compraventa de bienes perecederos recibidos y pagados de contado, ni en servicios cuya prestación ocurra en diez días hábiles o menos desde la orden de compra.",
+  "limites": "La ley no establece un derecho general a devolver productos comprados directamente en el establecimiento solo por arrepentimiento; este derecho de revocación es específico para ventas a domicilio o fuera del local.",
   "fuentes_irrelevantes": []
  }
 }
