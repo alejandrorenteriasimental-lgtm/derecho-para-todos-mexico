@@ -54,11 +54,11 @@
     },
     {
       "tipo": "titular",
-      "texto": "Sí. Puedes disponer libremente de tus bienes al ser mayor de edad, salvo las limitaciones que establece la ley.",
+      "texto": "Sí. A los dieciocho años eres mayor de edad y puedes disponer libremente de tus bienes, salvo las limitaciones que establece la ley.",
       "titulo": [
-        "MAYOR EDAD A LOS 18",
-        "DISPONER LIBREMENTE",
-        "DE TUS BIENES"
+        "SÍ, A LOS 18",
+        "DISPONES DE",
+        "TUS BIENES"
       ],
       "afirmaciones": [
         {
@@ -71,7 +71,7 @@
     },
     {
       "tipo": "cita",
-      "texto": "El artículo 646 indica: la mayor edad comienza a los dieciocho años cumplidos.",
+      "texto": "El artículo 646 dice: la mayor edad comienza a los dieciocho años cumplidos.",
       "etiqueta": "Código Civil Federal, art. 646",
       "cita": "La mayor edad comienza a los dieciocho años cumplidos.",
       "afirmaciones": [
@@ -86,7 +86,7 @@
     },
     {
       "tipo": "cita",
-      "texto": "El artículo 24 indica: el mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
+      "texto": "Y el 24: el mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
       "etiqueta": "Código Civil Federal, art. 24",
       "cita": "El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
       "afirmaciones": [
@@ -101,18 +101,18 @@
     },
     {
       "tipo": "titular",
-      "texto": "Estas normas son del Código Civil Federal y pueden variar por estado.",
+      "texto": "Es el Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.",
       "titulo": [
         "CÓDIGO CIVIL",
-        "VARIACIÓN SEGÚN",
-        "TU ESTADO"
+        "CADA ESTADO",
+        "TIENE EL SUYO"
       ],
       "afirmaciones": []
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Las leyes penales y civiles pueden variar según tu estado. Síguenos para entender tus derechos.",
-      "aviso": "Información general, no asesoría legal. Las leyes varían por estado.",
+      "texto": "Información general, no asesoría legal. Síguenos.",
+      "aviso": "Información general, no asesoría legal.",
       "afirmaciones": []
     }
   ],
@@ -120,7 +120,7 @@
     "suficiente": true,
     "pregunta": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
     "concepto_central": "facultad de disposición libre de bienes al alcanzar la mayoría de edad",
-    "respuesta_corta": "Sí, al cumplir 18 años se adquiere la facultad de disponer libremente de los bienes, salvo las limitaciones que establece la ley.",
+    "respuesta_corta": "Sí. A los dieciocho años eres mayor de edad y puedes disponer libremente de tus bienes, salvo las limitaciones que establece la ley.",
     "reglas": [
       {
         "conclusion": "La mayoría de edad inicia al cumplir dieciocho años.",
@@ -194,7 +194,7 @@
   "pregunta_original": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?\n\nSí, al cumplir 18 años se adquiere la facultad de disponer libremente de los bienes, salvo las limitaciones que establece la ley.\n\nFuente: Código Civil Federal, artículo 24; Código Civil Federal, artículo 646.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?\n\nSí. El artículo 646 del Código Civil Federal dice: «La mayor edad comienza a los dieciocho años cumplidos». Y el artículo 24: «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley».\n\nEsto dice el Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.\n\nFuente: Código Civil Federal, artículos 646 y 24.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -265,5 +265,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-06",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v84257c2e: el titular no decía la edad y el rótulo «MAYOR EDAD A LOS 18» era agramatical; la escena 5 decía que «estas normas pueden variar por estado» (lo que varía es el código de cada estado) con un rótulo confuso; el cierre hablaba de «leyes penales» sin venir al caso → titular = respuesta corta con la edad y la salvedad literal (rótulo «SÍ, A LOS 18 DISPONES DE TUS BIENES»), escena 5 con la leyenda «cada estado tiene su propio código civil… según tu estado», cierre estándar; publicación con las dos citas literales y la leyenda. CCF 646 y 24 cotejados en registro/textos (descargados el 06-12). Citas sin cambios."
+    }
+  ]
 }
