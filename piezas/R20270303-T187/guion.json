@@ -1,0 +1,269 @@
+{
+  "id": "R20270303-T187",
+  "formato": "reel",
+  "titulo": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T187",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "24",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
+      "cita": "Código Civil Federal, artículo 24",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "646",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "La mayor edad comienza a los dieciocho años cumplidos.",
+      "cita": "Código Civil Federal, artículo 646",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-06"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "24",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
+      "cita": "Código Civil Federal, artículo 24",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
+      "titulo": [
+        "DECIDIR LIBREMENTE",
+        "SOBRE TUS BIENES",
+        "A LOS 18 AÑOS"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí. Puedes disponer libremente de tus bienes al ser mayor de edad, salvo las limitaciones que establece la ley.",
+      "titulo": [
+        "MAYOR EDAD A LOS 18",
+        "DISPONER LIBREMENTE",
+        "DE TUS BIENES"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Desde los dieciocho años cumplidos se puede disponer libremente de los bienes con las limitaciones de ley.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "El artículo 646 indica: la mayor edad comienza a los dieciocho años cumplidos.",
+      "etiqueta": "Código Civil Federal, art. 646",
+      "cita": "La mayor edad comienza a los dieciocho años cumplidos.",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La mayoría de edad inicia al cumplir dieciocho años.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "El artículo 24 indica: el mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
+      "etiqueta": "Código Civil Federal, art. 24",
+      "cita": "El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "El mayor de edad tiene la facultad de disponer libremente de sus bienes salvo limitaciones legales.",
+          "fuente": "F3",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Estas normas son del Código Civil Federal y pueden variar por estado.",
+      "titulo": [
+        "CÓDIGO CIVIL",
+        "VARIACIÓN SEGÚN",
+        "TU ESTADO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Las leyes penales y civiles pueden variar según tu estado. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal. Las leyes varían por estado.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
+    "concepto_central": "facultad de disposición libre de bienes al alcanzar la mayoría de edad",
+    "respuesta_corta": "Sí, al cumplir 18 años se adquiere la facultad de disponer libremente de los bienes, salvo las limitaciones que establece la ley.",
+    "reglas": [
+      {
+        "conclusion": "La mayoría de edad inicia al cumplir dieciocho años.",
+        "fuente": "F1",
+        "cita_literal": "La mayor edad comienza a los dieciocho años cumplidos.",
+        "condiciones": [
+          "tener dieciocho años cumplidos"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "646"
+        }
+      },
+      {
+        "conclusion": "La persona mayor de edad tiene la facultad de disponer libremente de sus bienes, con las limitaciones previstas en la ley.",
+        "fuente": "F2",
+        "cita_literal": "El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley.",
+        "condiciones": [
+          "ser mayor de edad"
+        ],
+        "excepciones": [
+          "las limitaciones que establece la ley"
+        ],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "24"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "Al llegar a la mayoría de edad, la persona adquiere la facultad legal para disponer libremente de su persona y de sus bienes, salvo las restricciones legales aplicables.",
+        "fuente": "F2",
+        "cita_literal": "El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "Los textos no detallan cuáles son las limitaciones específicas que la ley puede establecer a la disposición de bienes."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T12:52:28+00:00",
+    "solicitud": "2027-03-03_reel_T187-lote-11.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 4,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 6,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 3,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.6-flash"
+    }
+  },
+  "pregunta_original": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?\n\nSí, al cumplir 18 años se adquiere la facultad de disponer libremente de los bienes, salvo las limitaciones que establece la ley.\n\nFuente: Código Civil Federal, artículo 24; Código Civil Federal, artículo 646.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 729 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 109: recorta al menos 169 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿A los 18 años ya puedes decidir libremente sobre tus bienes? \n DECIDIR LIBREMENTE \n SOBRE TUS BIENES \n A LOS 18 AÑOS \n Sí. La mayor edad comienza a los dieciocho años cumplidos y desde ahí puedes disponer libremente de tu persona y de tus bienes, salvo las limitaciones que establece la ley. \n MAYOR EDAD A LOS 18 \n DISPONER LIBREMENTE \n DE TUS BIENES \n Según el artículo 646, la mayor edad comienza a los dieciocho años cumplidos. \n La mayor edad comienza a los dieciocho años cumplidos. \n Y el artículo 24 dicta: el mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n El mayor de edad tiene la facultad de dispon"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 729 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 109: recorta al menos 169 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "errores_esquema": [
+          "narración de 633 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 13: recorta al menos 73 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿A los 18 años ya puedes decidir libremente sobre tus bienes? \n DECIDIR LIBREMENTE \n SOBRE TUS BIENES \n A LOS 18 AÑOS \n Sí. Al ser mayor de edad puedes disponer libremente de tus bienes, salvo las limitaciones que establece la ley. \n MAYOR EDAD A LOS 18 \n DISPONER LIBREMENTE \n DE TUS BIENES \n Según el artículo 646, la mayor edad comienza a los dieciocho años cumplidos. \n La mayor edad comienza a los dieciocho años cumplidos. \n Y el artículo 24 dicta: el mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley. \n El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limita"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 2,
+        "errores": [
+          "narración de 633 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 13: recorta al menos 73 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 2,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Desde los dieciocho años cumplidos se puede disponer libremente de los bienes con las limitaciones de ley.",
+              "sostenida": "si",
+              "motivo": "La conclusión integra correctamente la mayoría de edad (art. 646) con la facultad de disposición (art. 24) y respeta la excepción legal."
+            },
+            {
+              "conclusion": "La mayoría de edad inicia al cumplir dieciocho años.",
+              "sostenida": "si",
+              "motivo": "Es una transcripción directa y precisa del artículo 646 del Código Civil Federal."
+            },
+            {
+              "conclusion": "El mayor de edad tiene la facultad de disponer libremente de sus bienes salvo limitaciones legales.",
+              "sostenida": "si",
+              "motivo": "Es una interpretación fiel del artículo 24 del Código Civil Federal, manteniendo la salvedad legal."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
