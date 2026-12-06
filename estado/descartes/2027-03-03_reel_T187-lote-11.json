@@ -1,165 +1,21 @@
 {
  "solicitud": "2027-03-03_reel_T187-lote-11.json",
- "fecha": "2026-12-06T11:53:53+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 56 de la LFPC establece explícitamente ",
+ "fecha": "2026-12-06T12:24:30+00:00",
+ "motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «A partir de los 18 años cumplidos, edad en la que se adquiere la facultad de disponer libr».\"]}",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
-   "errores": []
-  },
-  {
-   "etapa": "redaccion",
    "intento": 0,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El consumidor puede revocar su consentimiento sin responsabilidad en las ventas a domicilio dentro de los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato.",
-      "sostenida": "parcial",
-      "motivo": "La conclusión omite la condición de temporalidad necesaria para determinar el inicio del plazo ('lo último que suceda') y añade el supuesto de 'ventas a domicilio' que no se menciona explícitamente en el fragmento de texto proporcionado."
-     },
-     {
-      "conclusion": "La revocación deja sin efecto la operación y el proveedor debe reintegrar al consumidor el precio pagado.",
-      "sostenida": "si",
-      "motivo": "Se ajusta exactamente a lo establecido en el artículo 56."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "reglas[0].excepciones y límites",
-      "problema": "Se incluye una excepción referente a la 'compraventa de bienes perecederos recibidos por el consumidor y pagados de contado', la cual no aparece en el texto oficial entregado.",
-      "correccion": "Eliminar la mención a los bienes perecederos, ya que no forma parte de la norma proporcionada."
-     },
-     {
-      "donde": "reglas[0].conclusion",
-      "problema": "Se omite el criterio de desempate para el cómputo del plazo, lo cual es un requisito esencial para la certeza jurídica.",
-      "correccion": "Ajustar la redacción para indicar que el plazo de cinco días se cuenta a partir de la entrega del bien o de la firma del contrato, 'lo último que suceda'."
-     }
-    ]
-   }
+   "errores": [
+    "[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «A partir de los 18 años cumplidos, edad en la que se adquiere la facultad de disponer libr»."
+   ]
   },
   {
    "etapa": "analisis",
-   "intento": 0,
-   "errores": []
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 0,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 establece el derecho de revocación en un plazo de cinco días hábiles contados a partir de la entrega o firma."
-     },
-     {
-      "conclusion": "La ley otorga el derecho de revocación sin que esto genere responsabilidad para el consumidor.",
-      "sostenida": "si",
-      "motivo": "El texto oficial indica explícitamente: 'el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna'."
-     },
-     {
-      "conclusion": "Al revocar, el proveedor tiene la obligación de devolver el dinero pagado por el consumidor.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 señala: 'debiendo el proveedor reintegrar al consumidor el precio pagado'."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Reglas - Excepciones",
-      "problema": "La pieza incluye una excepción sobre 'Compraventa de bienes perecederos recibidos por el consumidor y pagados de contado' que NO aparece en el texto oficial proporcionado (artículo 56 de la LFPC).",
-      "correccion": "Eliminar dicha excepción, ya que no está contenida en el texto oficial entregado."
-     },
-     {
-      "donde": "Escenas - Titular",
-      "problema": "La pieza afirma: 'Sí puedes. En una venta a domicilio tienes cinco días hábiles para revocar tu consentimiento'. Aunque es correcto, el artículo 56 no menciona explícitamente 'ventas a domicilio', sino que regula el perfeccionamiento del contrato y la revocación en términos generales para los supuestos que ahí se describen.",
-      "correccion": "Ajustar la redacción para ser más precisa con el texto oficial, indicando que el derecho aplica al contrato según los términos del artículo 56, sin añadir etiquetas no presentes en la ley."
-     }
-    ]
-   }
-  },
-  {
-   "etapa": "redaccion",
    "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": false,
-     "faltantes": [
-      "La pieza omite mencionar que el derecho de revocación aplica específicamente a ventas a domicilio o fuera del establecimiento, limitándose a preguntar por 'compra a domicilio' pero sin explicar que la norma (Art. 56) está diseñada para ese supuesto específico de contratación.",
-      "La pieza incluye una excepción en el razonamiento ('Compraventa de bienes perecederos recibidos por el consumidor y pagados de contado') que NO aparece en el texto oficial proporcionado del artículo 56. Esto es una invención externa al texto base."
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 establece el plazo de cinco días hábiles y el derecho de revocación."
-     },
-     {
-      "conclusion": "La revocación obliga al proveedor a devolver el dinero pagado.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 señala explícitamente que el proveedor debe reintegrar el precio pagado."
-     },
-     {
-      "conclusion": "Compraventa de bienes perecederos recibidos por el consumidor y pagados de contado (excepción).",
-      "sostenida": "no",
-      "motivo": "Esta excepción no existe en el texto oficial del artículo 56 proporcionado. El redactor inventó una limitante que no está en la ley."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Razonamiento, sección 'reglas', excepciones",
-      "problema": "Se incluye una excepción sobre 'bienes perecederos' que no está contenida en el artículo 56 de la Ley Federal de Protección al Consumidor proporcionado.",
-      "correccion": "Eliminar la mención a bienes perecederos, ya que el texto oficial no la contempla."
-     },
-     {
-      "donde": "Título y Gancho",
-      "problema": "El título y el gancho son ambiguos. La ley (Art. 56) regula la revocación en contratos perfeccionados fuera del establecimiento, pero la pieza no aclara que este derecho es específico para ese tipo de ventas, dando a entender que aplica a cualquier 'compra a domicilio' (incluso si fue solicitada por el consumidor en su casa).",
-      "correccion": "Aclarar en el texto que el derecho de revocación aplica a las ventas realizadas fuera del establecimiento del proveedor."
-     }
-    ]
-   }
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 2,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 de la LFPC establece explícitamente el derecho de revocación en ese plazo."
-     },
-     {
-      "conclusion": "La revocación deja sin efecto la operación y el proveedor debe reintegrar el precio pagado.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 de la LFPC señala que la revocación deja sin efecto la operación y obliga al proveedor a reintegrar el precio."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "razonamiento -> reglas -> excepciones",
-      "problema": "Se incluye como excepción la 'Compraventa de bienes perecederos recibidos por el consumidor y pagados de contado', la cual no aparece en el texto oficial proporcionado (artículo 56 de la LFPC).",
-      "correccion": "Eliminar la mención a bienes perecederos, ya que no está contemplada en el texto legal entregado."
-     }
-    ]
-   }
+   "errores": [
+    "[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «A partir de los 18 años cumplidos, edad en la que se adquiere la facultad de disponer libr»."
+   ]
   }
  ]
 }

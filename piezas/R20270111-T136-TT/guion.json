@@ -1,0 +1,268 @@
+{
+  "id": "R20270111-T136-TT",
+  "formato": "reel",
+  "titulo": "¿Cuánto tiempo tienes para reclamarle a tu patrón un pago?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T136",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "516",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Las acciones de trabajo prescriben en un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible",
+      "cita": "Ley Federal del Trabajo, artículo 516",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-06"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "516",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "contado a partir del día siguiente a la fecha en que la obligación sea exigible",
+      "cita": "Ley Federal del Trabajo, artículo 516",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-06"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "518",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Prescriben en dos meses las acciones de los trabajadores que sean separados del trabajo. La prescripción corre a partir del día siguiente a la fecha de la separación.",
+      "cita": "Ley Federal del Trabajo, artículo 518",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-06"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "518",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Este término se suspenderá a partir de la fecha de presentación de la solicitud de conciliación",
+      "cita": "Ley Federal del Trabajo, artículo 518",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-06"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Cuánto tiempo tienes para reclamarle a tu patrón un pago?",
+      "titulo": [
+        "¿CUÁNTO TIEMPO",
+        "PARA RECLAMAR",
+        "UN PAGO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por regla general, el plazo para exigir un pago a tu patrón es de un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible.",
+      "titulo": [
+        "PLAZO GENERAL",
+        "DE UN AÑO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley establece expresamente: «Las acciones de trabajo prescriben en un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible».",
+      "etiqueta": "Ley Federal del Trabajo, artículo 516",
+      "cita": "Las acciones de trabajo prescriben en un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El plazo general para ejercer acciones legales por falta de pago es de un año.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, si el patrón debió entregarte un pago y no lo hizo, el año para reclamarlo legalmente comienza a contarse justo al día siguiente de esa fecha.",
+      "titulo": [
+        "EJEMPLO DE",
+        "EXIGIBILIDAD"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "interpretacion",
+          "texto": "El conteo del año para reclamar inicia el día posterior a la fecha en que el pago debió realizarse.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Pero ten cuidado con las excepciones: si fuiste separado del trabajo, el plazo para ejercer las acciones derivadas de la separación es de solo dos meses, contados a partir del día siguiente.",
+      "encabezado": "Si te separaron del trabajo",
+      "detalle": "Dos meses para reclamar",
+      "fuente_corta": "Ley Federal del Trabajo, art. 518",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Las acciones de los trabajadores separados del trabajo prescriben en dos meses, desde el día siguiente a la separación.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "Toma en cuenta que dicho término de dos meses se suspenderá desde la fecha de presentación de la solicitud de conciliación, reanudándose según lo dispuesto por la norma.",
+      "encabezado": "Solicitud de conciliación",
+      "detalle": "Suspende el término de dos meses",
+      "fuente_corta": "Ley Federal del Trabajo, art. 518",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "El término de prescripción de dos meses se suspende a partir de la fecha en que se presenta la solicitud de conciliación.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Cuánto tiempo tienes para reclamarle a tu patrón un pago?",
+    "concepto_central": "prescripción de las acciones de trabajo",
+    "respuesta_corta": "Por regla general, tienes un año para reclamar, contado a partir del día siguiente a la fecha en que el pago debió realizarse.",
+    "reglas": [
+      {
+        "conclusion": "El plazo general para ejercer acciones legales por falta de pago es de un año.",
+        "fuente": "F1",
+        "cita_literal": "Las acciones de trabajo prescriben en un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible",
+        "condiciones": [
+          "Que la obligación sea exigible",
+          "Que el plazo se cuente a partir del día siguiente a dicha exigibilidad"
+        ],
+        "excepciones": [
+          "Las acciones de los trabajadores separados del trabajo prescriben en dos meses (art. 518 LFT)."
+        ],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "516"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El tiempo para reclamar un pago es de un año.",
+        "fuente": "F1",
+        "cita_literal": "Las acciones de trabajo prescriben en un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "El conteo del año inicia el día posterior a que el patrón tenía la obligación de pagar.",
+        "fuente": "F1",
+        "cita_literal": "contado a partir del día siguiente a la fecha en que la obligación sea exigible"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "La exigibilidad del pago marca el inicio del plazo.",
+        "condicion": "Depende de la fecha en que, por contrato o ley, el patrón debió entregar el dinero y no lo hizo.",
+        "base": "F1 menciona que el conteo inicia cuando la obligación es exigible."
+      }
+    ],
+    "distinciones": [],
+    "limites": "Los textos proporcionados no detallan cuáles son las excepciones específicas al plazo de un año ni el procedimiento para interrumpir la prescripción."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-06T12:32:21+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.6-flash"
+    }
+  },
+  "pregunta_original": "¿Cuánto tiempo tienes para reclamarle a tu patrón un pago?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Cuánto tiempo tienes para reclamarle a tu patrón un pago?\n\nPor regla general, un año. El artículo 516 de la Ley Federal del Trabajo dice: «Las acciones de trabajo prescriben en un año, contado a partir del día siguiente a la fecha en que la obligación sea exigible, con las excepciones que se consignan en los artículos siguientes».\n\nUna de esas excepciones: si te separaron del trabajo, el artículo 518 dice que «prescriben en dos meses las acciones de los trabajadores que sean separados del trabajo», contados a partir del día siguiente a la separación.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El plazo general para ejercer acciones legales por falta de pago es de un año.",
+              "sostenida": "si",
+              "motivo": "El artículo 516 de la Ley Federal del Trabajo establece explícitamente este plazo general."
+            },
+            {
+              "conclusion": "El conteo del año para reclamar inicia el día posterior a la fecha en que el pago debió realizarse.",
+              "sostenida": "si",
+              "motivo": "El artículo 516 de la Ley Federal del Trabajo precisa que el plazo se cuenta a partir del día siguiente a la fecha en que la obligación es exigible."
+            },
+            {
+              "conclusion": "Las acciones de los trabajadores separados del trabajo prescriben en dos meses, desde el día siguiente a la separación.",
+              "sostenida": "si",
+              "motivo": "El artículo 518 de la Ley Federal del Trabajo establece esta excepción específica para casos de separación."
+            },
+            {
+              "conclusion": "El término de prescripción de dos meses se suspende a partir de la fecha en que se presenta la solicitud de conciliación.",
+              "sostenida": "si",
+              "motivo": "El artículo 518 de la Ley Federal del Trabajo contempla expresamente la suspensión del término mediante la solicitud de conciliación."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270111-T136",
+    "huella_guion_base": "5914a3e111fa5cec6e533563ecd39929482758e814f2718ef1646d931862ce66",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agregaron un ejemplo práctico del conteo del plazo tras ser exigible el pago y la regla de suspensión por presentación de la solicitud de conciliación conforme al artículo 518 de la LFT."
+    },
+    "version_base": "28c47eb0cf59b5f2",
+    "fecha_calendario": "2027-01-03"
+  }
+}
