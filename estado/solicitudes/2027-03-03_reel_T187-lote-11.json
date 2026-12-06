@@ -2,22 +2,22 @@
   "fecha": "2027-03-03",
   "formato": "reel",
   "tema_id": "T187",
-  "titulo": "¿Desde qué edad puedes decidir libremente sobre tus bienes?",
-  "gancho": "¿Desde qué edad puedes decidir libremente sobre tus bienes?",
-  "pregunta": "¿Desde qué edad puedes decidir libremente sobre tus bienes?",
+  "titulo": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
+  "gancho": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
+  "pregunta": "¿A los 18 años ya puedes decidir libremente sobre tus bienes?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
   "fuentes_sugeridas": "CCF art. 646 y art. 24",
   "riesgo_exactitud": "",
   "lote": "lote-11",
-  "motivo_seleccion": "CCF art. 646 y art. 24 (textos oficiales en registro/textos/CCF_646.json y CCF_24.json, descargados de nuevo el 06-12-2026 con textos.yml; fragmentos cotejados con verificador.contiene): «La mayor edad comienza a los dieciocho años cumplidos» (646); «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley» (24). Respuesta literal: a los dieciocho años cumplidos, con la salvedad de las limitaciones que establece la ley. Código Civil Federal: cada estado tiene su propio código civil (leyenda de jurisdicción obligatoria). Sustituye a LFPC 56 y 51 tras dos descartes del tema. Tema nuevo (ningún guion del calendario cita CCF 646 ni 24); materia civil, distinta del Reel del 26-02 (amparo, LAmp 20); el Reel de LGDNNA 5 sobre la niñez (20-01) queda fuera de las 3 semanas previas.",
+  "motivo_seleccion": "CCF art. 646 y art. 24 (textos oficiales en registro/textos/CCF_646.json y CCF_24.json, descargados de nuevo el 06-12-2026 con textos.yml; fragmentos cotejados con verificador.contiene): «La mayor edad comienza a los dieciocho años cumplidos» (646); «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley» (24). Respuesta literal: sí, a los dieciocho años cumplidos, con la salvedad de las limitaciones que establece la ley. Código Civil Federal: cada estado tiene su propio código civil (leyenda de jurisdicción obligatoria). Sustituye a LFPC 56 y 51 tras dos descartes del tema. Tema nuevo (ningún guion del calendario cita CCF 646 ni 24); materia civil, distinta del Reel del 26-02 (amparo, LAmp 20); el Reel de LGDNNA 5 sobre la niñez (20-01) queda fuera de las 3 semanas previas.",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270303-T187",
   "archivo": "2027-03-03_reel_T187-lote-11.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «A partir de los 18 años cumplidos, edad en la que se adquiere la facultad de disponer libr».\"]}",
   "ultima_categoria": "juridico",
   "huella_entrada": "80bab646d99257e2",
@@ -63,7 +63,14 @@
       "motivo": "pregunta sustituida tras el 2.º descarte de LFPC 56 y 51 (auditoría independiente: el análisis añadía una excepción de bienes perecederos que no está en el art. 56 entregado, y antes la narración excedió 620 caracteres): ahora CCF art. 646 y 24, respuesta literal y corta",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 56 de la LFPC establece explícitamente "
+    },
+    {
+      "fecha": "2026-12-06",
+      "por": "Claude (operación diaria 6-12, 2.ª ronda)",
+      "motivo": "1.er descarte de CCF 646 y 24, causa de la solicitud (no del tema): pregunta abierta («¿Desde qué edad…?») con tipo «legalidad», que exige respuesta Sí/No → pregunta cerrada y respuesta corta fija que empieza con «Sí»",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «A partir de los 18 años cumplidos, edad en la que se adquiere la facultad de disponer libr».\"]}"
     }
   ],
-  "angulo": "CCF art. 646 y art. 24. Tipo «legalidad»: el elemento obligatorio es el EFECTO. Respuesta corta EXACTA (idéntica en el análisis y en lo visible): «A los dieciocho años cumplidos: la ley dice que desde ahí puedes disponer libremente de tu persona y de tus bienes.» Escena de cita 1 (CCF 646, literal): «La mayor edad comienza a los dieciocho años cumplidos». Escena de cita 2 / efecto (CCF 24, literal): «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley». La excepción «salvo las limitaciones que establece la ley» va en lo visible y en la narración, sin inventar ejemplos de limitaciones. Cierre con la leyenda: «Es el Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.» SOLO estas escenas: gancho, titular con la respuesta corta, cita 646, cita 24, cierre. Sin listas. No hablar de ciudadanía, votar, matrimonio, contratos, alcohol ni licencias. El encabezado visible de cada escena repite palabras de lo narrado. Narración total ≤ 480 caracteres (máximo absoluto 620)."
+  "angulo": "CCF art. 646 y art. 24. Tipo «legalidad»: el elemento obligatorio es el EFECTO. Respuesta corta EXACTA (empieza con «Sí»; idéntica en el análisis y en lo visible): «Sí. La mayor edad comienza a los dieciocho años cumplidos y desde ahí puedes disponer libremente de tu persona y de tus bienes, salvo las limitaciones que establece la ley.» Escena de cita 1 (CCF 646, literal): «La mayor edad comienza a los dieciocho años cumplidos». Escena de cita 2 / efecto (CCF 24, literal): «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley». La excepción «salvo las limitaciones que establece la ley» va en lo visible y en la narración, sin inventar ejemplos de limitaciones. Cierre con la leyenda: «Es el Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.» SOLO estas escenas: gancho, titular con la respuesta corta, cita 646, cita 24, cierre. Sin listas. No hablar de ciudadanía, votar, matrimonio, contratos, alcohol ni licencias. El encabezado visible de cada escena repite palabras de lo narrado. Narración total ≤ 480 caracteres (máximo absoluto 620)."
 }
