@@ -2,22 +2,22 @@
   "fecha": "2027-03-03",
   "formato": "reel",
   "tema_id": "T187",
-  "titulo": "¿Puedes arrepentirte de una compra que te hicieron a domicilio?",
-  "gancho": "¿Puedes arrepentirte de una compra que te hicieron a domicilio?",
-  "pregunta": "¿Puedes arrepentirte de una compra que te hicieron a domicilio?",
+  "titulo": "¿Desde qué edad puedes decidir libremente sobre tus bienes?",
+  "gancho": "¿Desde qué edad puedes decidir libremente sobre tus bienes?",
+  "pregunta": "¿Desde qué edad puedes decidir libremente sobre tus bienes?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
-  "fuentes_sugeridas": "LFPC art. 56 y art. 51",
+  "fuentes_sugeridas": "CCF art. 646 y art. 24",
   "riesgo_exactitud": "",
   "lote": "lote-11",
-  "motivo_seleccion": "LFPC art. 56 y art. 51 (textos oficiales descargados de nuevo el 05-12-2026 con textos.yml, registro/textos/LFPC_56.json y LFPC_51.json; última reforma de la ley 2025-12-12; fragmentos cotejados con verificador.contiene): «El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda» «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna» «La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado» «En este caso, los costos de flete y seguro correrán a cargo del consumidor» (56); venta a domicilio: «se entiende la que se proponga o lleve a cabo fuera del local o establecimiento del proveedor» (51). Respuesta: sí; en una venta hecha fuera del local o establecimiento del proveedor tienes cinco días hábiles, desde la entrega del bien o la firma del contrato (lo último que suceda), para revocar tu consentimiento sin responsabilidad alguna; la revocación deja sin efecto la operación y el proveedor debe reintegrarte el precio pagado; flete y seguro corren a cargo del consumidor. Alcance federal (LFPC). Ningún fundamento de piezas ya en el calendario (LFPC 56 y 51 no están en ningún guion del calendario); en las 3 semanas previas hay otros temas de consumo (LFPC 13, 18 Bis, 34, 92) pero ninguno sobre ventas fuera del establecimiento ni revocación. Sustituye a LFPC 61 y 92 Ter en el Reel tras dos descartes del tema (narración demasiado larga y auditoría que exige la regla de la indemnización del 92 Ter).",
+  "motivo_seleccion": "CCF art. 646 y art. 24 (textos oficiales en registro/textos/CCF_646.json y CCF_24.json, descargados de nuevo el 06-12-2026 con textos.yml; fragmentos cotejados con verificador.contiene): «La mayor edad comienza a los dieciocho años cumplidos» (646); «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley» (24). Respuesta literal: a los dieciocho años cumplidos, con la salvedad de las limitaciones que establece la ley. Código Civil Federal: cada estado tiene su propio código civil (leyenda de jurisdicción obligatoria). Sustituye a LFPC 56 y 51 tras dos descartes del tema. Tema nuevo (ningún guion del calendario cita CCF 646 ni 24); materia civil, distinta del Reel del 26-02 (amparo, LAmp 20); el Reel de LGDNNA 5 sobre la niñez (20-01) queda fuera de las 3 semanas previas.",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-03T11:46:47Z",
   "pieza_id": "R20270303-T187",
   "archivo": "2027-03-03_reel_T187-lote-11.json",
-  "intentos": 2,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 56 de la LFPC establece explícitamente ",
   "ultima_categoria": "juridico",
   "huella_entrada": "3e8cc41fdd899d2b",
@@ -56,7 +56,14 @@
       "motivo": "1.er descarte de LFPC 56 y 51: narración de 680 caracteres (máx. 620) → reabierta con ángulo más corto: el plazo va dentro de la respuesta corta, sin escena propia; cuatro escenas y tope de 450 caracteres",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 680 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 60: recorta al menos 120 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Te arrepentiste de una compra hecha a domicilio? \\n COMPRA HECHA \\n A DOM"
+    },
+    {
+      "fecha": "2026-12-06",
+      "por": "Claude (operación diaria 6-12)",
+      "motivo": "pregunta sustituida tras el 2.º descarte de LFPC 56 y 51 (auditoría independiente: el análisis añadía una excepción de bienes perecederos que no está en el art. 56 entregado, y antes la narración excedió 620 caracteres): ahora CCF art. 646 y 24, respuesta literal y corta",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"El consumidor tiene derecho a dejar sin efecto la compra realizada fuera del establecimiento del proveedor en un plazo de cinco días hábiles.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 56 de la LFPC establece explícitamente "
     }
   ],
-  "angulo": "LFPC art. 56 (y 51 solo para definir la venta a domicilio, en la publicación). Tipo «legalidad»: el elemento obligatorio es el EFECTO. Respuesta corta (empieza con «Sí»): «Sí. En una venta a domicilio tienes cinco días hábiles para revocar tu consentimiento.» Escena de cita (LFPC 56, literal): «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». Escena del efecto (literal): la revocación «deja sin efecto la operación» y el proveedor debe «reintegrar al consumidor el precio pagado». En la publicación (no en la narración): el plazo se cuenta «a partir de la entrega del bien o de la firma del contrato, lo último que suceda»; venta a domicilio = «fuera del local o establecimiento del proveedor» (art. 51); «los costos de flete y seguro correrán a cargo del consumidor». SOLO estas escenas: gancho, titular con la respuesta corta tal cual, cita, efecto, cierre. SIN escena de lista ni de plazo. No hablar de Profeco, garantías, compras en línea ni multas. El encabezado visible de cada escena debe repetir palabras de lo que se narra. Frases cortas, sin repetir la pregunta. Narración total ≤ 450 caracteres (máximo absoluto 620); el 05-12 se descartó con 680."
+  "angulo": "CCF art. 646 y art. 24. Tipo «legalidad»: el elemento obligatorio es el EFECTO. Respuesta corta EXACTA (idéntica en el análisis y en lo visible): «A los dieciocho años cumplidos: la ley dice que desde ahí puedes disponer libremente de tu persona y de tus bienes.» Escena de cita 1 (CCF 646, literal): «La mayor edad comienza a los dieciocho años cumplidos». Escena de cita 2 / efecto (CCF 24, literal): «El mayor de edad tiene la facultad de disponer libremente de su persona y de sus bienes, salvo las limitaciones que establece la ley». La excepción «salvo las limitaciones que establece la ley» va en lo visible y en la narración, sin inventar ejemplos de limitaciones. Cierre con la leyenda: «Es el Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.» SOLO estas escenas: gancho, titular con la respuesta corta, cita 646, cita 24, cierre. Sin listas. No hablar de ciudadanía, votar, matrimonio, contratos, alcohol ni licencias. El encabezado visible de cada escena repite palabras de lo narrado. Narración total ≤ 480 caracteres (máximo absoluto 620)."
 }
