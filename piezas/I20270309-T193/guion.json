@@ -1,0 +1,158 @@
+{
+  "id": "I20270309-T193",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Puedes usar las herramientas de trabajo para otra cosa?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T193",
+  "pieza": {
+    "titular": "¿Puedes usar las herramientas de trabajo para otra cosa?",
+    "bajada": "No. La ley prohíbe usar las herramientas para un fin distinto.",
+    "cita": "Usar los útiles y herramientas suministrados por el patrón, para objeto distinto de aquél a que están destinados;",
+    "etiqueta_cita": "Ley Federal del Trabajo, artículo 135",
+    "ojo": "Aplica a los útiles suministrados por el patrón.",
+    "fuente_visible": "Ley Federal del Trabajo, art. 135"
+  },
+  "copy": "De acuerdo con la Ley Federal del Trabajo en su artículo 135, existen prohibiciones específicas para quienes desempeñan un empleo.\n\nEspecíficamente, la norma señala la prohibición de utilizar los equipos y herramientas proporcionados para fines ajenos a sus labores.\n\nGuarda y comparte esta información para conocer más sobre las disposiciones legales que aplican en el ámbito laboral.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Infografía sobre la prohibición de usar las herramientas de trabajo para fines distintos al asignado.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "135",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Usar los útiles y herramientas suministrados por el patrón, para objeto distinto de aquél a que están destinados;",
+      "cita": "Ley Federal del Trabajo, artículo 135",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-06"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "Está prohibido para las personas trabajadoras utilizar los útiles y herramientas dados por el patrón para fines distintos a los asignados.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Puedes usar las herramientas del trabajo para otra cosa?",
+    "concepto_central": "uso de las herramientas de trabajo para un objeto distinto de su destino",
+    "respuesta_corta": "No. La ley prohíbe a las personas trabajadoras usar las herramientas suministradas por el patrón para un fin distinto del que están destinadas.",
+    "reglas": [
+      {
+        "conclusion": "Está prohibido para las personas trabajadoras utilizar los útiles y herramientas dados por el patrón para fines distintos a los asignados.",
+        "fuente": "F1",
+        "cita_literal": "Usar los útiles y herramientas suministrados por el patrón, para objeto distinto de aquél a que están destinados;",
+        "condiciones": [
+          "Aplica a los útiles y herramientas suministrados por el patrón a los trabajadores para el desempeño de sus labores."
+        ],
+        "excepciones": [
+          "El texto no prevé excepciones a esta prohibición."
+        ],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "135"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "Utilizar las herramientas de trabajo para algo distinto a su destino es una conducta prohibida por la ley laboral.",
+        "fuente": "F1",
+        "cita_literal": "Usar los útiles y herramientas suministrados por el patrón, para objeto distinto de aquél a que están destinados;"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "La determinación de si una sanción disciplinaria o rescisión aplica por esta causa dependerá de la valoración del caso y de otras disposiciones aplicables, pues este texto solo establece la prohibición.",
+        "condicion": "Cuando el patrón intente sancionar al trabajador por dar un uso distinto a las herramientas.",
+        "base": "El artículo 135 fracción IX de la LFT solo contempla la prohibición explícita, sin señalar expresamente una sanción particular en este apartado."
+      }
+    ],
+    "distinciones": [],
+    "limites": "El texto proporcionado solo establece la prohibición legal y no menciona sanciones específicas, multas, rescisión de contrato ni procedimientos de denuncia."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-06T14:12:53+00:00",
+    "solicitud": "2027-03-09_imagen_T193-lote-12.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 3,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 5,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Puedes usar las herramientas del trabajo para otra cosa?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+        ],
+        "visible": "  \n   \n No. La ley prohíbe a las personas trabajadoras usar las herramientas suministradas por el patrón para un fin distinto. \n Usar los útiles y herramientas suministrados por el patrón, para objeto distinto de aquél a que están destinados; \n Aplica a los útiles suministrados por el patrón."
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Está prohibido para las personas trabajadoras utilizar los útiles y herramientas dados por el patrón para fines distintos a los asignados.",
+              "sostenida": "si",
+              "motivo": "El artículo 135, fracción IX de la Ley Federal del Trabajo establece explícitamente esta prohibición."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
