@@ -12,7 +12,7 @@
   "lote": "lote-12",
   "motivo_seleccion": "LFPDPPP arts. 24 y 25 (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/LFPDPPP_24.json, registro/textos/LFPDPPP_25.json; última reforma de la ley 2025-11-14): «La persona titular tendrá en todo momento el derecho a solicitar la cancelación de sus datos personales» «El responsable no estará obligado a cancelar los datos personales cuando» Respuesta: sí, en todo momento puedes solicitar la cancelación; tras un periodo de bloqueo se suprimen. Excepciones literales del art. 25 (contrato, disposición legal, actuaciones judiciales o fiscales, interés público, entre otras). Ley federal aplicable a particulares en todo el país. (LFPC 76 Bis del 08-02 trata la transmisión de datos por tiendas en línea: tema distinto y fuera de las 3 semanas previas.)",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "R20270314-T198",
@@ -20,5 +20,15 @@
   "intentos": 1,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 631 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 11: recorta al menos 71 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Puedes pedirle a una empresa que borre tus datos personales? \\n BORRAR \\n ",
   "ultima_categoria": "redaccion",
-  "huella_entrada": "3c3195c003ad1d87"
+  "huella_entrada": "3c3195c003ad1d87",
+  "historial": [
+    {
+      "fecha": "2026-12-07",
+      "por": "Claude (operación diaria 7-12)",
+      "motivo": "1.er descarte del tema: narración demasiado larga → reabierta con ángulo acotado (respuesta fija, fragmentos literales cotejados con verificador.contiene)",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 631 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 11: recorta al menos 71 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n"
+    }
+  ],
+  "angulo": "LFPDPPP arts. 24 y 25. Tipo «derecho». Respuesta corta (empieza con «Sí»): «Sí, puedes pedir la cancelación de tus datos en todo momento, salvo excepciones de ley.» Escena de cita (literal, una sola vez): «La persona titular tendrá en todo momento el derecho a solicitar la cancelación de sus datos personales». Escena de excepción (art. 25, literal y breve): «El responsable no estará obligado a cancelar los datos personales cuando» … por ejemplo «Deban ser tratados por disposición legal». En la publicación (no en la narración): el periodo de bloqueo antes de la supresión (art. 24) y la lista completa del art. 25. SOLO cinco escenas: gancho, titular, cita, excepción, cierre. SIN lista. Frases cortas. Narración total ≤ 450 caracteres (máximo absoluto 620); el 06-12 se descartó con 631 y 675."
 }

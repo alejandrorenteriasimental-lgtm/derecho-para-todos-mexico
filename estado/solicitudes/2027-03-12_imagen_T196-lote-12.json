@@ -14,8 +14,8 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "¿Para qué puede usarse un sistema de autofinanciamiento?",
-  "estado": "DESCARTADA",
+  "angulo": "LFPC art. 63. Respuesta corta FIJA: «Solo para adquirir muebles nuevos, o inmuebles para vivienda o locales comerciales.» Cita destacada (literal): «únicamente podrán operar para efectos de adquisición de bienes determinados o determinables, sean muebles nuevos o inmuebles destinados a la habitación o a su uso como locales comerciales». «OJO» (excepción, distinta de la respuesta): «Con autorización, también construcción, remodelación y ampliación de inmuebles.» (literal en el párrafo segundo: «servicios de construcción, remodelación y ampliación de inmuebles»). Sin plazos ni requisitos de la Secretaría. Sin bajada. Máximo 45 palabras visibles. El 06-12 se descartó por «OJO» repetido y 61-62 palabras.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "I20270312-T196",
@@ -23,5 +23,14 @@
   "intentos": 1,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\", \"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n  ",
   "ultima_categoria": "redaccion",
-  "huella_entrada": "49c1125359d94834"
+  "huella_entrada": "49c1125359d94834",
+  "historial": [
+    {
+      "fecha": "2026-12-07",
+      "por": "Claude (operación diaria 7-12)",
+      "motivo": "1.er descarte del tema: «OJO»/longitud/cobertura → reabierta con ángulo acotado (respuesta fija, fragmentos literales cotejados con verificador.contiene)",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\", \"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada"
+    }
+  ]
 }

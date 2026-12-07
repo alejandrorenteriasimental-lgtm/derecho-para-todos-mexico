@@ -12,7 +12,7 @@
   "lote": "lote-12",
   "motivo_seleccion": "CPF art. 336 (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/CPF_336.json; última reforma de la ley 2026-11-13): «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia» «de un mes a cinco años de prisión, o de 180 a 360 días multa» «privación de los derechos de familia» Respuesta: sí, en el Código Penal Federal, cuando es sin motivo justificado y los deja sin recursos para su subsistencia: de un mes a cinco años de prisión o de 180 a 360 días multa, privación de los derechos de familia y pago de las cantidades no suministradas. Jurisdicción: Código Penal Federal (delitos federales); cada estado tiene su propio código penal.",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "R20270311-T195",
@@ -20,5 +20,15 @@
   "intentos": 1,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 646 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 26: recorta al menos 86 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Abandonar a tus hijos sin recursos es delito? \\n ¿ABANDONAR \\n A TUS HIJOS",
   "ultima_categoria": "redaccion",
-  "huella_entrada": "6f783995cde75e88"
+  "huella_entrada": "6f783995cde75e88",
+  "historial": [
+    {
+      "fecha": "2026-12-07",
+      "por": "Claude (operación diaria 7-12)",
+      "motivo": "1.er descarte del tema: narración demasiado larga → reabierta con ángulo acotado (respuesta fija, fragmentos literales cotejados con verificador.contiene)",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 646 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 26: recorta al menos 86 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n"
+    }
+  ],
+  "angulo": "CPF art. 336. Tipo «legalidad». Respuesta corta (empieza con «Sí»): «Sí, si es sin motivo justificado y los deja sin recursos para subsistir.» Escena de cita (literal, una sola vez): «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia». Escena de la pena (literal): «de un mes a cinco años de prisión, o de 180 a 360 días multa». En la publicación (no en la narración): «privación de los derechos de familia» y el pago de las cantidades no suministradas, y que es el Código Penal Federal (cada estado tiene su propio código penal). SOLO cinco escenas: gancho, titular con la respuesta corta tal cual, cita, pena, cierre. SIN lista. No repitas la cita en la narración del titular. Frases cortas. Narración total ≤ 450 caracteres (máximo absoluto 620); el 06-12 se descartó con 636 y 646."
 }
