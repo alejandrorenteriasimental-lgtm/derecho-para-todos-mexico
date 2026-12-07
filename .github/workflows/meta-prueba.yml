@@ -1,12 +1,13 @@
 # Pruebas de la conexión con Meta (Página + Instagram). Manual. NUNCA publica nada visible.
 #  · lectura: solo GET.
+#  · metricas (7-12-2026): solo GET; métricas de FB e IG para la auditoría semanal → registro/metricas_redes/AAAA-MM-DD.json.
 #  · no_publica: foto NO publicada, Reel cargado SIN finalizar y contenedores de Instagram SIN media_publish,
 #    con piezas ya aprobadas descargadas del respaldo. Resultado en registro/meta_prueba_no_publica.json.
 name: meta-prueba
 on:
   workflow_dispatch:
     inputs:
-      modo: { description: "lectura | no_publica", required: true, default: "lectura" }
+      modo: { description: "lectura | no_publica | metricas", required: true, default: "lectura" }
       variante: { description: "diagnóstico IG (no público): vacío | recorte:N | desde:N | silencio", required: false, default: "" }
       reel_pieza: { description: "otro Reel aprobado para el diagnóstico (p. ej. R20261129-T084); vacío = R20261123-T031", required: false, default: "" }
       reel_asset: { description: "asset_id del respaldo de ese Reel (data/calendario_lanzamiento.json)", required: false, default: "" }
@@ -26,6 +27,13 @@ jobs:
           META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
         run: python sistema/meta_prueba.py
+      - name: Métricas (solo lectura)
+        if: inputs.modo == 'metricas'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+        run: python sistema/metricas_redes.py
       - name: Piezas aprobadas desde el respaldo
         if: inputs.modo == 'no_publica'
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
