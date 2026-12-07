@@ -1,72 +1,81 @@
 {
  "solicitud": "2027-03-11_reel_T195-lote-12.json",
- "fecha": "2026-12-07T11:51:39+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[coherencia] Escena 5: el encabezado visible «Sanciones aplicables» no corresponde a lo que se narra («El Código Penal Federal establece penas de prisión.»).\"], \"visible\": \"  \\n ¿Dejar a tus hijos sin sustento es un delito federal? \\n ¿ES DELITO EL \\n ABANDONO \\n FAMILIAR? \\n Sí, si es sin motivo justificado y los deja sin recursos. \\n SÍ, ",
+ "fecha": "2026-12-07T20:02:28+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"La pieza no menciona que el incremento automático debe expresarse siempre en la sentencia o convenio correspondiente.\"]}, \"conclusiones\": [{\"conclusion\": \"La cantidad de alimentos que se debe otorgar depende del equilibrio entre las posibilidades de quien los d",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": [
-      "No se menciona que la sanción también incluye la privación de los derechos de familia y el pago de la reparación del daño en la respuesta corta inicial."
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El abandono de hijos sin recursos y sin motivo justificado se sanciona con prisión, multas, privación de derechos de familia y pago de la reparación del daño.",
-      "sostenida": "si",
-      "motivo": "La conclusión integra todos los elementos punitivos descritos en el artículo 336 del Código Penal Federal."
-     },
-     {
-      "conclusion": "Las penas incluyen prisión y multas económicas.",
-      "sostenida": "si",
-      "motivo": "El texto oficial establece explícitamente la prisión y los días multa."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "escena tipo lista",
-      "problema": "La pieza afirma que 'Cada estado tiene su ley', lo cual es una generalización que no está contenida en el texto oficial proporcionado (Código Penal Federal).",
-      "correccion": "Eliminar la frase 'Cada estado tiene su ley' para ceñirse estrictamente al texto del Código Penal Federal entregado."
-     },
-     {
-      "donde": "respuesta_corta",
-      "problema": "La respuesta corta utiliza el lenguaje absoluto 'siempre que', cuando la norma establece condiciones específicas que deben cumplirse simultáneamente.",
-      "correccion": "Redactar de forma que se entienda que la conducta es delito cuando concurren el abandono sin motivo justificado y la falta de recursos para la subsistencia."
-     }
-    ]
-   }
+   "errores_esquema": [
+    "narración de 687 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 67: recorta al menos 127 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («El incremento automático se basa en el salario mínimo, a menos que el obligado demuestre que sus ingresos subieron en menor proporción.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ],
+   "visible": "  \n ¿Sabes de qué depende la cantidad que se debe pagar por pensión alimenticia? \n ¿DE QUÉ DEPENDE \n LA PENSIÓN? \n Depende de las posibilidades de quien debe darlos y de las necesidades de quien debe recibirlos. \n POSIBILIDADES Y \n NECESIDADES \n El Código Civil Federal establece: Los alimentos han de ser proporcionados a las posibilidades del que debe darlos y a las necesidades de quien debe recibirlos. \n Los alimentos han de ser proporcionados a las posibilidades del que debe darlos y a las necesidades de quien debe recibirlos. \n Esta regla proviene del Código Civil Federal, pero recuerda que cada estado en México tiene su propio código civil. \n CÓDIGO CIVIL \n EN CADA ESTADO \n Por eso, el m"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 687 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 67: recorta al menos 127 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («El incremento automático se basa en el salario mínimo, a menos que el obligado demuestre que sus ingresos subieron en menor proporción.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "narración de 704 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 84: recorta al menos 144 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 629 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 9: recorta al menos 69 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Sabías que dejar a tus hijos sin sustento puede ser un delito federal? \n ¿ES DELITO EL \n ABANDONO \n FAMILIAR? \n Sí, si es sin motivo justificado y los deja sin recursos para subsistir. \n SÍ, ES DELITO \n BAJO CONDICIONES \n La ley dice: «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia». \n Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia \n Quien cometa este delito enfrenta diversas consecuencias legales y la reparación del daño. \n Prisión y multa \n Sin derechos de familia \n Pago de lo adeudado \n El Código Penal Federal establece sancio"
+   "visible": "  \n ¿De qué depende la pensión alimenticia? \n ¿DE QUÉ DEPENDE \n LA PENSIÓN? \n Depende de las posibilidades de quien debe darlos y de las necesidades de quien debe recibirlos. \n POSIBILIDADES Y \n NECESIDADES \n El Código Civil Federal establece: Los alimentos han de ser proporcionados a las posibilidades del que debe darlos y a las necesidades de quien debe recibirlos. \n Los alimentos han de ser proporcionados a las posibilidades del que debe darlos y a las necesidades de quien debe recibirlos. \n El incremento automático se basa en el salario mínimo, a menos que el obligado demuestre que sus ingresos subieron en menor proporción. \n INCREMENTO \n AUTOMÁTICO \n Cada estado de México aplica sus pro"
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 2,
    "errores": [
-    "narración de 704 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 84: recorta al menos 144 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 629 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 9: recorta al menos 69 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
-   "errores_esquema": [
-    "[coherencia] Escena 5: el encabezado visible «Sanciones aplicables» no corresponde a lo que se narra («El Código Penal Federal establece penas de prisión.»)."
-   ],
-   "visible": "  \n ¿Dejar a tus hijos sin sustento es un delito federal? \n ¿ES DELITO EL \n ABANDONO \n FAMILIAR? \n Sí, si es sin motivo justificado y los deja sin recursos. \n SÍ, ES DELITO \n BAJO CONDICIONES \n La ley dice: «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia». \n Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia \n Este delito conlleva sanciones y la reparación del daño. \n Prisión y multa \n Sin derechos de familia \n Pago de lo adeudado \n El Código Penal Federal establece penas de prisión. \n Sanciones aplicables \n De un mes a cinco años de pris"
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza no menciona que el incremento automático debe expresarse siempre en la sentencia o convenio correspondiente."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La cantidad de alimentos que se debe otorgar depende del equilibrio entre las posibilidades de quien los da y las necesidades de quien los recibe.",
+      "sostenida": "si",
+      "motivo": "La cita literal del artículo 311 establece directamente la proporcionalidad entre posibilidades del deudor y necesidades del acreedor."
+     },
+     {
+      "conclusion": "El aumento de la pensión fijada en convenio o sentencia se ajustará al ingreso real si se prueba que este no subió a la par del salario mínimo.",
+      "sostenida": "si",
+      "motivo": "La conclusión refleja fielmente la excepción prevista en el artículo 311 cuando el deudor demuestra que sus ingresos no aumentaron en igual proporción."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "razonamiento.reglas[1]",
+      "problema": "Omisión de un requisito de forma esencial para la aplicación del incremento automático.",
+      "correccion": "Se debe precisar que para que opere el incremento automático, estas prevenciones deben expresarse siempre en la sentencia o convenio correspondiente."
+     },
+     {
+      "donde": "escenas[4].texto",
+      "problema": "Afirmación de contenido no contenido en el texto oficial proporcionado.",
+      "correccion": "La frase 'Cada estado aplica sus propias reglas' no se encuentra en el texto del Código Civil Federal entregado; debe eliminarse para cumplir con la regla de usar SOLO los textos oficiales."
+     }
+    ]
+   }
   }
  ]
 }

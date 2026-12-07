@@ -1,0 +1,282 @@
+{
+  "id": "R20270117-T142-TT",
+  "formato": "reel",
+  "titulo": "¿Puedes citar parte de un libro sin pedir permiso al autor?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T142",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Derecho de Autor",
+      "articulo": "148",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+      "texto_literal": "citando invariablemente la fuente y sin alterar la obra",
+      "cita": "Ley Federal del Derecho de Autor, artículo 148",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-07"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Derecho de Autor",
+      "articulo": "148",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+      "texto_literal": "Las obras literarias y artísticas ya divulgadas podrán utilizarse, siempre que no se afecte la explotación normal de la obra, sin autorización del titular del derecho patrimonial y sin remuneración",
+      "cita": "Ley Federal del Derecho de Autor, artículo 148",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-07"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Derecho de Autor",
+      "articulo": "148",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+      "texto_literal": "siempre que la cantidad tomada no pueda considerarse como una reproducción simulada y sustancial del contenido de la obra",
+      "cita": "Ley Federal del Derecho de Autor, artículo 148",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-07"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Derecho de Autor",
+      "articulo": "148",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+      "texto_literal": "Reproducción de partes de la obra, para la crítica e investigación científica, literaria o artística",
+      "cita": "Ley Federal del Derecho de Autor, artículo 148",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-07"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Puedes citar un libro sin pedir permiso?",
+      "titulo": [
+        "¿CITAR UN LIBRO",
+        "SIN PERMISO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, se puede hacer siempre y cuando la obra ya haya sido divulgada previamente, cites invariablemente la fuente de origen y cuides estrictamente de no alterar en ningún momento la obra original.",
+      "titulo": [
+        "SÍ, CON",
+        "CONDICIONES"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Las obras ya divulgadas pueden citarse sin autorización citando invariablemente la fuente y sin alterar la obra.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "Específicamente, la Ley Federal del Derecho de Autor señala que las obras literarias y artísticas ya divulgadas podrán utilizarse, siempre que no se afecte la explotación normal de la obra, sin autorización del titular del derecho patrimonial y sin remuneración.",
+      "etiqueta": "Ley Federal del Derecho de Autor, artículo 148",
+      "cita": "podrán utilizarse, siempre que no se afecte la explotación normal de la obra, sin autorización del titular del derecho patrimonial y sin remuneración",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Las obras literarias y artísticas ya divulgadas podrán utilizarse sin autorización y sin remuneración si no se afecta su explotación normal.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Debes tomar en cuenta que esto aplica siempre que la cantidad tomada no pueda considerarse como una reproducción simulada y sustancial del contenido de la obra.",
+      "encabezado": "Sin reproducción simulada y sustancial",
+      "detalle": "En la cita de textos",
+      "fuente_corta": "LFDA, art. 148",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "La cita de textos procede siempre que la cantidad tomada no pueda considerarse una reproducción simulada y sustancial del contenido de la obra.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "Asimismo, la normativa vigente contempla de forma expresa la reproducción de partes de la obra, para la crítica e investigación científica, literaria o artística, bajo los mismos principios y límites legales.",
+      "encabezado": "Crítica e investigación",
+      "detalle": "Fines académicos o artísticos",
+      "fuente_corta": "LFDA, art. 148",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "Se permite la reproducción de partes de la obra para fines de crítica e investigación científica, literaria o artística.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Puedes citar parte de un libro sin pedir permiso al autor?",
+    "concepto_central": "cita de textos",
+    "respuesta_corta": "Sí, siempre que la obra esté divulgada, se cite la fuente, no se altere y la cantidad no sea una reproducción simulada y sustancial del contenido original.",
+    "reglas": [
+      {
+        "conclusion": "Es permitido utilizar fragmentos de obras literarias sin autorización del titular ni pago, bajo condiciones específicas de respeto a la obra y su origen.",
+        "fuente": "F1",
+        "cita_literal": "Las obras literarias y artísticas ya divulgadas podrán utilizarse, siempre que no se afecte la explotación normal de la obra, sin autorización del titular del derecho patrimonial y sin remuneración",
+        "condiciones": [
+          "La obra debe estar ya divulgada",
+          "No debe afectarse la explotación normal de la obra",
+          "Se debe citar invariablemente la fuente",
+          "No se debe alterar la obra"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Derecho de Autor",
+          "articulo": "148"
+        }
+      },
+      {
+        "conclusion": "La extensión de la cita tiene un límite legal: no debe equivaler a copiar la obra de forma encubierta.",
+        "fuente": "F1",
+        "cita_literal": "siempre que la cantidad tomada no pueda considerarse como una reproducción simulada y sustancial del contenido de la obra",
+        "condiciones": [
+          "La cantidad tomada no debe ser sustancial"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Derecho de Autor",
+          "articulo": "148"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "El uso de fragmentos es válido y legal sin necesidad de permiso o pago al titular de los derechos patrimoniales.",
+        "fuente": "F1",
+        "cita_literal": "podrán utilizarse, siempre que no se afecte la explotación normal de la obra, sin autorización del titular del derecho patrimonial y sin remuneración"
+      },
+      {
+        "elemento": "vía",
+        "estado": "no_cubierto",
+        "respuesta": "El texto no establece el procedimiento legal a seguir en caso de que un autor intente impedir una cita permitida por ley.",
+        "fuente": "F1",
+        "cita_literal": "N/A"
+      },
+      {
+        "elemento": "autoridad",
+        "estado": "no_cubierto",
+        "respuesta": "La norma no menciona ante qué autoridad se debe acudir para validar el derecho a la cita.",
+        "fuente": "F1",
+        "cita_literal": "N/A"
+      },
+      {
+        "elemento": "plazo",
+        "estado": "no_aplica",
+        "motivo": "La ley no establece un plazo de tiempo para ejercer el derecho de cita; este es permanente mientras se cumplan las condiciones legales.",
+        "respuesta": "N/A",
+        "fuente": "F1",
+        "cita_literal": "N/A"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "La determinación de qué cantidad es 'sustancial' depende de la proporción del fragmento respecto a la totalidad del libro.",
+        "condicion": "Si el fragmento citado permite al lector evitar la compra o consulta de la obra original.",
+        "base": "F1, fracción I: 'siempre que la cantidad tomada no pueda considerarse como una reproducción simulada y sustancial'."
+      }
+    ],
+    "distinciones": [
+      {
+        "a": "Cita de textos",
+        "b": "Reproducción para uso personal",
+        "diferencia": "La cita de textos permite el uso público mencionando la fuente, mientras que la reproducción para uso personal es privada, por una sola vez y sin fines de lucro."
+      }
+    ],
+    "limites": "Estos textos no definen un porcentaje exacto de palabras o páginas para determinar qué es una 'reproducción sustancial', ni mencionan las sanciones por omitir la fuente."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-07T20:21:53+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Puedes citar parte de un libro sin pedir permiso al autor?",
+  "variante": "tiktok",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Puedes citar parte de un libro sin pedir permiso al autor?\n\nSí, con condiciones. El artículo 148 de la Ley Federal del Derecho de Autor dice que las obras literarias y artísticas ya divulgadas «podrán utilizarse, siempre que no se afecte la explotación normal de la obra, sin autorización del titular del derecho patrimonial y sin remuneración, citando invariablemente la fuente y sin alterar la obra».\n\nOjo: en la cita de textos, «siempre que la cantidad tomada no pueda considerarse como una reproducción simulada y sustancial del contenido de la obra».\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Es permitido utilizar fragmentos de obras literarias sin autorización del titular ni pago, bajo condiciones específicas de respeto a la obra y su origen.",
+              "sostenida": "si",
+              "motivo": "El artículo 148 establece explícitamente que las obras divulgadas pueden utilizarse sin autorización ni remuneración, siempre que se cumplan las condiciones de no afectar la explotación normal, citar la fuente y no alterar la obra."
+            },
+            {
+              "conclusion": "La extensión de la cita tiene un límite legal: no debe equivaler a copiar la obra de forma encubierta.",
+              "sostenida": "si",
+              "motivo": "La fracción I del artículo 148 condiciona la cita a que la cantidad tomada no sea una reproducción simulada y sustancial."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270117-T142",
+    "huella_guion_base": "b858885aecf910329f4d6107502bd7ec1114eae3d535a42d6b3a1cedff86d8e8",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se agregó la excepción sobre reproducción para la crítica e investigación científica, literaria o artística con su cita literal."
+    },
+    "version_base": "fb5c40e4c7bb467a",
+    "fecha_calendario": "2027-01-09"
+  }
+}

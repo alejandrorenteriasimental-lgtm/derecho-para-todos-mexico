@@ -1,48 +1,60 @@
 {
  "solicitud": "2027-03-14_imagen_T198-lote-12.json",
- "fecha": "2026-12-06T20:03:42+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\", \"imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"imagen: contenido",
+ "fecha": "2026-12-07T20:17:31+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus inte».\", \"[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Tienes el derecho a oponerte al tratamiento de tus datos o a exi",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (66 palabras visibles; máximo 60; sobran 6, quita al menos 11): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "imagen: contenido demasiado largo: invade el pie de la ficha"
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus inte».",
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Tienes el derecho a oponerte al tratamiento de tus datos o a exigir que este cese.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus derechos, salvo obligación legal. \n Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados \n No procede si existe una obligación legal del responsable."
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "imagen: contenido demasiado largo (66 palabras visibles; máximo 60; sobran 6, quita al menos 11): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "imagen: contenido demasiado largo: invade el pie de la ficha"
-   ]
+   "visible": "  \n   \n estén destinados a evaluar, sin intervención humana \n No procede ante una obligación legal del responsable."
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "errores_esquema": [
-    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus inte»."
-   ],
-   "visible": "  \n   \n Sí, si una máquina te evalúa y afecta tus derechos, salvo obligación legal. \n Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados \n No aplica por obligación legal."
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Puedes oponerte al tratamiento automatizado de tus datos cuando esté destinado a evaluarte sin intervención humana y afecte tus derechos o intereses.",
+      "sostenida": "si",
+      "motivo": "El artículo 26, fracción II, establece explícitamente este supuesto como causa para ejercer el derecho de oposición."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Bajada: 'Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus derechos. Tienes derecho a oponerte o exigir que cese.'",
+      "problema": "La redacción es imprecisa al omitir la condición de que el tratamiento debe producir 'efectos jurídicos no deseados' o afectar 'de manera significativa' los intereses, derechos o libertades. La ley no otorga el derecho de oposición ante cualquier evaluación automatizada, sino solo ante aquellas que cumplen con esos umbrales de afectación.",
+      "correccion": "Ajustar la redacción para incluir que el tratamiento debe producir efectos jurídicos no deseados o afectar de manera significativa los intereses, derechos o libertades del titular."
+     },
+     {
+      "donde": "Cita: 'estén destinados a evaluar, sin intervención humana'",
+      "problema": "La cita está incompleta y descontextualizada. Al cortar la frase, se pierde la referencia a qué es lo que se evalúa (rendimiento profesional, situación económica, etc.) y, más importante, se omite la condición de que dicho tratamiento debe producir efectos jurídicos no deseados o afectar significativamente al titular.",
+      "correccion": "Incluir la parte del artículo 26, fracción II, que menciona los efectos jurídicos no deseados o la afectación significativa, para que la cita sea jurídicamente precisa."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
-    "imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "imagen: contenido demasiado largo: invade el pie de la ficha"
+    "[respuesta] La respuesta corta no aparece en el contenido visible: «Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus inte».",
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Tienes el derecho a oponerte al tratamiento de tus datos o a exigir que este cese.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Sí, cuando un tratamiento automatizado te evalúe sin intervención humana y afecte tus intereses o derechos, salvo obligación legal. \n Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados \n No procede si el tratamiento es por obligación legal."
+   "visible": "  \n   \n estén destinados a evaluar, sin intervención humana, determinados aspectos personales \n No procede si hay obligación legal."
   }
  ]
 }
