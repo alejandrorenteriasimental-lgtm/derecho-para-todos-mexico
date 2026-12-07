@@ -2,22 +2,22 @@
   "fecha": "2027-03-11",
   "formato": "reel",
   "tema_id": "T195",
-  "titulo": "¿Abandonar a tus hijos sin recursos es delito?",
-  "gancho": "¿Abandonar a tus hijos sin recursos es delito?",
-  "pregunta": "¿Abandonar a tus hijos sin recursos es delito?",
-  "tipo_pregunta": "legalidad",
+  "titulo": "¿De qué depende cuánto se paga de pensión alimenticia?",
+  "gancho": "¿De qué depende cuánto se paga de pensión alimenticia?",
+  "pregunta": "¿De qué depende cuánto se paga de pensión alimenticia?",
+  "tipo_pregunta": "obligacion",
   "carril": "A",
-  "fuentes_sugeridas": "CPF art. 336",
+  "fuentes_sugeridas": "CCF art. 311",
   "riesgo_exactitud": "",
   "lote": "lote-12",
-  "motivo_seleccion": "CPF art. 336 (texto oficial cotejado el 03-12-2026 con verificador.contiene, registro/textos/CPF_336.json; última reforma de la ley 2026-11-13): «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia» «de un mes a cinco años de prisión, o de 180 a 360 días multa» «privación de los derechos de familia» Respuesta: sí, en el Código Penal Federal, cuando es sin motivo justificado y los deja sin recursos para su subsistencia: de un mes a cinco años de prisión o de 180 a 360 días multa, privación de los derechos de familia y pago de las cantidades no suministradas. Jurisdicción: Código Penal Federal (delitos federales); cada estado tiene su propio código penal.",
+  "motivo_seleccion": "CCF art. 311, primer párrafo (texto oficial cotejado el 07-12-2026 con verificador.contiene, registro/textos/CCF_311.json, descargado el 03-12; última reforma de la ley 2025-11-14): «Los alimentos han de ser proporcionados a las posibilidades del que debe darlos y a las necesidades de quien debe recibirlos.» Respuesta: depende de dos cosas: las posibilidades de quien debe darlos y las necesidades de quien debe recibirlos. Jurisdicción: Código Civil Federal; cada estado tiene su propio código civil. No tocar el incremento automático (segundo párrafo: menciona el «Distrito Federal» y el salario mínimo; requiere explicación que no cabe). Distinto de la imagen del mismo día (CCF 303: quién debe darlos). Sustituye a CPF 336 (dos descartes del tema: narración demasiado larga y encabezado de la pena incoherente con lo narrado).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "R20270311-T195",
   "archivo": "2027-03-11_reel_T195-lote-12.json",
-  "intentos": 2,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[coherencia] Escena 5: el encabezado visible «Sanciones aplicables» no corresponde a lo que se narra («El Código Penal Federal establece penas de prisión.»).\"], \"visible\": \"  \\n ¿Dejar a tus hijos sin sustento es un delito federal? \\n ¿ES DELITO EL \\n ABANDONO \\n FAMILIAR? \\n Sí, si es sin motivo justificado y los deja sin recursos. \\n SÍ, ",
   "ultima_categoria": "tecnico",
   "huella_entrada": "ed5b0bdb4b50ddbe",
@@ -28,7 +28,14 @@
       "motivo": "1.er descarte del tema: narración demasiado larga → reabierta con ángulo acotado (respuesta fija, fragmentos literales cotejados con verificador.contiene)",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 646 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 26: recorta al menos 86 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n"
+    },
+    {
+      "fecha": "2026-12-07",
+      "por": "Claude (operación diaria 7-12)",
+      "motivo": "pregunta sustituida tras el 2.º descarte del tema (CPF 336: narración larga y encabezado «Sanciones aplicables» incoherente con lo narrado): ahora CCF art. 311, primer párrafo, respuesta literal, alcance federal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[coherencia] Escena 5: el encabezado visible «Sanciones aplicables» no corresponde a lo que se narra («El Código Penal Federal establece penas de prisión.»).\"], \"visible\": \"  \\n ¿Dejar a tus hijos sin sustento es un delito federal? \\n ¿ES DELITO EL \\n ABANDONO \\n FA"
     }
   ],
-  "angulo": "CPF art. 336. Tipo «legalidad». Respuesta corta (empieza con «Sí»): «Sí, si es sin motivo justificado y los deja sin recursos para subsistir.» Escena de cita (literal, una sola vez): «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia». Escena de la pena (literal): «de un mes a cinco años de prisión, o de 180 a 360 días multa». En la publicación (no en la narración): «privación de los derechos de familia» y el pago de las cantidades no suministradas, y que es el Código Penal Federal (cada estado tiene su propio código penal). SOLO cinco escenas: gancho, titular con la respuesta corta tal cual, cita, pena, cierre. SIN lista. No repitas la cita en la narración del titular. Frases cortas. Narración total ≤ 450 caracteres (máximo absoluto 620); el 06-12 se descartó con 636 y 646."
+  "angulo": "CCF art. 311, primer párrafo. Tipo «obligacion». Respuesta corta: «Depende de las posibilidades de quien debe darlos y de las necesidades de quien debe recibirlos.» Escena de cita (literal, una sola vez): «Los alimentos han de ser proporcionados a las posibilidades del que debe darlos y a las necesidades de quien debe recibirlos.» Una escena breve: es el Código Civil Federal; cada estado tiene su propio código civil. SOLO cinco escenas: gancho, titular con la respuesta corta, cita, jurisdicción, cierre. SIN lista. No hablar de porcentajes, montos fijos, salario mínimo ni del incremento automático. El encabezado visible de cada escena debe repetir palabras de lo que se narra en esa escena. Narración total ≤ 480 caracteres (máximo absoluto 620)."
 }
