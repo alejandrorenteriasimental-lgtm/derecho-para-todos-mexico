@@ -149,6 +149,37 @@ def leer_todo(tok, desde=LANZAMIENTO, hasta=None):
                       "url": v.get("permalink_url"), "insights": ins})
     out["facebook"]["reels"] = lista
     if err_reel: out["errores"]["reel_insights"] = err_reel
+    # --- Verificación por pieza (7-12-2026): published_posts exige pages_read_user_content, que la app no tiene; se lee
+    #     cada objeto que el publicador confirmó (estado/operaciones.jsonl) y cuya hora programada ya pasó.
+    horas = {}
+    cal = RAIZ / "data" / "calendario_lanzamiento.json"
+    if cal.exists():
+        for d in json.loads(cal.read_text()).get("dias", []):
+            for f in ("imagen", "reel"):
+                if d.get(f): horas[d[f]["pieza"]] = f"{d['fecha']}T{d[f].get('hora', '00:00')}"
+    hoy = datetime.now(timezone(timedelta(hours=-6))).strftime("%Y-%m-%dT%H:%M")
+    por_pieza, err_pp = [], {}
+    for oid, info in mapa_piezas().items():
+        if info["red"] != "facebook" or not (desde <= horas.get(info["pieza"], "9999") <= hoy): continue
+        es_video = info["pieza"].startswith("R")
+        if es_video:
+            nodo = get(oid, tok, fields="status,published,created_time,permalink_url,length,post_id")
+            ins, ee = insights(oid, tok, M_REEL, sufijo="video_insights")
+        else:
+            nodo = get(f"{PAGINA}_{oid}", tok, fields="is_published,created_time,permalink_url,shares,"
+                       "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)")
+            ins, ee = insights(f"{PAGINA}_{oid}", tok, M_POST)
+        for k, x in ee.items(): err_pp.setdefault(k, x)
+        por_pieza.append({"id": oid, **info, "programada_cdmx": horas.get(info["pieza"]), "error_nodo": err(nodo),
+                          "publicada": nodo.get("published", nodo.get("is_published")),
+                          "estado_video": (nodo.get("status") or {}).get("video_status"),
+                          "creado": nodo.get("created_time"), "url": nodo.get("permalink_url"),
+                          "duracion_s": nodo.get("length"),
+                          "reacciones": ((nodo.get("reactions") or {}).get("summary") or {}).get("total_count"),
+                          "comentarios": ((nodo.get("comments") or {}).get("summary") or {}).get("total_count"),
+                          "compartidos": (nodo.get("shares") or {}).get("count"), "insights": ins})
+    out["facebook"]["por_pieza"] = sorted(por_pieza, key=lambda x: x["programada_cdmx"] or "")
+    if err_pp: out["errores"]["por_pieza_insights"] = err_pp
     # --- Instagram
     cta = get(IG, tok, fields="username,followers_count,follows_count,media_count")
     out["instagram"]["cuenta"] = cta if "error" not in cta else {}
