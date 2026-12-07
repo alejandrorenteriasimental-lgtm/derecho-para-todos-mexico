@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "36.9 s"
+      "detalle": "42.7 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "36.9 s"
+      "detalle": "42.7 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,7 +38,7 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.1 LUFS"
+      "detalle": "-14.0 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "29 bloques"
+      "detalle": "33 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "048c1b7a78a17bcd"
+      "detalle": "c73ae5a151044401"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 7 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270313-T197",
     "titulo": "¿Un medio puede entrevistar a tu hijo sin tu permiso?",
-    "fecha": "2026-12-06T22:32:24+00:00",
-    "sha256": "048c1b7a78a17bcdff1255197e268a408d7e7c308d0076ef9d55c0a5cd6054fc",
-    "duracion_s": 36.9,
+    "fecha": "2026-12-07T04:02:40+00:00",
+    "sha256": "c73ae5a151044401baf998e0d1725aeb1b0c5c7f1bd109714b1b65b5e1b4f83c",
+    "duracion_s": 42.7,
     "estado": "APTO",
-    "huella_guion": "05ac3982b91cbf92ff2c6ad31a940ccb062a595690c7bb1317516d972e3ae9d8",
+    "huella_guion": "c3d5959a964f5ade2f078f3b457ccca8e2fdad011f46be11193092c20054f141",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 10.4,
-      "musica": 1.5,
-      "render_video": 24.6,
-      "mezcla_audio": 1.1,
-      "auditoria_tecnica": 3.4
+      "narracion": 12.6,
+      "musica": 1.9,
+      "render_video": 31.8,
+      "mezcla_audio": 1.5,
+      "auditoria_tecnica": 5.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.68,
-      "computo_equivalente_runner_usd": 0.0041,
+      "computo_minutos": 0.89,
+      "computo_equivalente_runner_usd": 0.0053,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1106,
-    "caracteres_narrados": 508
+    "frames": 1280,
+    "caracteres_narrados": 620
   }
 }
