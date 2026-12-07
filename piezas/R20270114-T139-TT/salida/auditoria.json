@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "63.5 s"
+      "detalle": "63.2 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "63.5 s"
+      "detalle": "63.2 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.0 LUFS"
+      "detalle": "-14.1 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.8 dBTP"
+      "detalle": "-1.7 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "edaaa6d1aa28ef73"
+      "detalle": "10acd37e6e42fe59"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 7 oraciones"
+      "detalle": "desfase máximo 30 ms en 8 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -120,27 +120,27 @@
   "registro": {
     "id": "R20270114-T139-TT",
     "titulo": "¿Cuenta como jornada tu hora de comida si no puedes salir?",
-    "fecha": "2026-12-06T22:36:57+00:00",
-    "sha256": "edaaa6d1aa28ef7395b107d3285501d66735926903c86ce009aa9c0dc47ebda0",
-    "duracion_s": 63.5,
+    "fecha": "2026-12-07T12:06:57+00:00",
+    "sha256": "10acd37e6e42fe59ea484fe570f494627b8c7fd2db98b721093d35069189e94f",
+    "duracion_s": 63.2,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "259d2c191eea7cc35cf233fec23147a8c4316d944a571bfcc457188fc7b2cd19",
+    "huella_guion": "a8d451929146a962559ab76492be58f56c4e1818b238aa106fe0ab48ccb58ec0",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 17.8,
-      "musica": 2.6,
-      "render_video": 44.0,
-      "mezcla_audio": 1.8,
-      "auditoria_tecnica": 5.9
+      "narracion": 20.6,
+      "musica": 2.9,
+      "render_video": 46.0,
+      "mezcla_audio": 2.2,
+      "auditoria_tecnica": 7.9
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.2,
-      "computo_equivalente_runner_usd": 0.0072,
+      "computo_minutos": 1.33,
+      "computo_equivalente_runner_usd": 0.008,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1902,
+    "frames": 1895,
     "caracteres_narrados": 974
   }
 }

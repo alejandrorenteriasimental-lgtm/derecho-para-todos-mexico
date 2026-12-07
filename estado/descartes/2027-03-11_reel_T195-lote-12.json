@@ -1,72 +1,72 @@
 {
  "solicitud": "2027-03-11_reel_T195-lote-12.json",
- "fecha": "2026-12-06T18:05:41+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 646 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 26: recorta al menos 86 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Abandonar a tus hijos sin recursos es delito? \\n ¿ABANDONAR \\n A TUS HIJOS",
+ "fecha": "2026-12-07T11:51:39+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[coherencia] Escena 5: el encabezado visible «Sanciones aplicables» no corresponde a lo que se narra («El Código Penal Federal establece penas de prisión.»).\"], \"visible\": \"  \\n ¿Dejar a tus hijos sin sustento es un delito federal? \\n ¿ES DELITO EL \\n ABANDONO \\n FAMILIAR? \\n Sí, si es sin motivo justificado y los deja sin recursos. \\n SÍ, ",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
-   "errores_esquema": [
-    "narración de 636 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 16: recorta al menos 76 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ],
-   "visible": "  \n ¿Abandonar a tus hijos sin recursos es delito? \n ¿HIJOS SIN \n RECURSOS? \n ¡ATENCIÓN! \n Sí, siempre que sea sin motivo justificado y deje a los hijos sin recursos para subsistir. \n LO QUE \n DICE LA LEY \n El Código Penal Federal establece que: Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia, se le aplicarán de un mes a cinco años de prisión. \n Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia, se le aplicarán de un mes a cinco años de prisión \n Las consecuencias de este delito son: \n Prisión de 1 a 5 años \n Multas aplicables \n Reparació"
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "narración de 636 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 16: recorta al menos 76 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ]
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 1,
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
      "faltantes": [
-      "La pieza no menciona que el artículo 336 del Código Penal Federal también contempla la privación de los derechos de familia como una sanción específica, limitándose a mencionar prisión, multas y reparación del daño en la lista de consecuencias."
+      "No se menciona que la sanción también incluye la privación de los derechos de familia y el pago de la reparación del daño en la respuesta corta inicial."
      ]
     },
     "conclusiones": [
      {
-      "conclusion": "El abandono de hijos sin recursos y sin motivo justificado se sanciona con prisión, multas, privación de derechos de familia y pago de reparación del daño.",
+      "conclusion": "El abandono de hijos sin recursos y sin motivo justificado se sanciona con prisión, multas, privación de derechos de familia y pago de la reparación del daño.",
       "sostenida": "si",
-      "motivo": "El artículo 336 del Código Penal Federal enumera explícitamente estas consecuencias."
+      "motivo": "La conclusión integra todos los elementos punitivos descritos en el artículo 336 del Código Penal Federal."
      },
      {
-      "conclusion": "El abandono familiar es un delito, no una deuda civil.",
-      "sostenida": "parcial",
-      "motivo": "Aunque el abandono es un delito, la pieza omite que el propio artículo 336 incluye el 'pago, como reparación del daño, de las cantidades no suministradas oportunamente', lo cual tiene una naturaleza resarcitoria económica similar a una deuda, aunque enmarcada en un proceso penal."
+      "conclusion": "Las penas incluyen prisión y multas económicas.",
+      "sostenida": "si",
+      "motivo": "El texto oficial establece explícitamente la prisión y los días multa."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena tipo lista: 'Consecuencias'",
-      "problema": "La lista omite la 'privación de los derechos de familia', la cual es una sanción expresa establecida en el artículo 336 del Código Penal Federal.",
-      "correccion": "Incluir en la lista: 'Privación de los derechos de familia'."
+      "donde": "escena tipo lista",
+      "problema": "La pieza afirma que 'Cada estado tiene su ley', lo cual es una generalización que no está contenida en el texto oficial proporcionado (Código Penal Federal).",
+      "correccion": "Eliminar la frase 'Cada estado tiene su ley' para ceñirse estrictamente al texto del Código Penal Federal entregado."
      },
      {
-      "donde": "Escena tipo cierre: 'Esto es información general, no asesoría legal. Las leyes penales y civiles pueden variar según tu estado.'",
-      "problema": "El texto utiliza el Código Penal Federal. Sugerir que las leyes penales 'varían según tu estado' puede confundir al usuario, ya que el Código Penal Federal es aplicable en toda la República para delitos federales, y el abandono de personas es un delito que también se tipifica en los códigos penales locales, pero la pieza no aclara que está citando una norma federal específica.",
-      "correccion": "Aclarar que la información se basa en el Código Penal Federal, el cual es aplicable a nivel nacional para delitos de competencia federal, y que existen códigos penales locales con disposiciones similares."
+      "donde": "respuesta_corta",
+      "problema": "La respuesta corta utiliza el lenguaje absoluto 'siempre que', cuando la norma establece condiciones específicas que deben cumplirse simultáneamente.",
+      "correccion": "Redactar de forma que se entienda que la conducta es delito cuando concurren el abandono sin motivo justificado y la falta de recursos para la subsistencia."
      }
     ]
    }
   },
   {
    "etapa": "redaccion",
+   "intento": 1,
+   "errores_esquema": [
+    "narración de 704 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 84: recorta al menos 144 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Sabías que dejar a tus hijos sin sustento puede ser un delito federal? \n ¿ES DELITO EL \n ABANDONO \n FAMILIAR? \n Sí, si es sin motivo justificado y los deja sin recursos para subsistir. \n SÍ, ES DELITO \n BAJO CONDICIONES \n La ley dice: «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia». \n Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia \n Quien cometa este delito enfrenta diversas consecuencias legales y la reparación del daño. \n Prisión y multa \n Sin derechos de familia \n Pago de lo adeudado \n El Código Penal Federal establece sancio"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "narración de 704 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 84: recorta al menos 144 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
+  },
+  {
+   "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "narración de 646 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 26: recorta al menos 86 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "[coherencia] Escena 5: el encabezado visible «Sanciones aplicables» no corresponde a lo que se narra («El Código Penal Federal establece penas de prisión.»)."
    ],
-   "visible": "  \n ¿Abandonar a tus hijos sin recursos es delito? \n ¿ABANDONAR \n A TUS HIJOS \n ES DELITO? \n Sí, siempre que sea sin motivo justificado y deje a los hijos sin recursos para subsistir. \n SÍ ES DELITO \n FEDERAL \n El Código Penal Federal señala lo siguiente: Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia, se le aplicarán de un mes a cinco años de prisión. \n Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia, se le aplicarán de un mes a cinco años de prisión \n Las consecuencias establecidas por la ley son: \n Prisión de uno a cinco años \n Priv"
+   "visible": "  \n ¿Dejar a tus hijos sin sustento es un delito federal? \n ¿ES DELITO EL \n ABANDONO \n FAMILIAR? \n Sí, si es sin motivo justificado y los deja sin recursos. \n SÍ, ES DELITO \n BAJO CONDICIONES \n La ley dice: «Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia». \n Al que sin motivo justificado abandone a sus hijos o a su cónyuge, sin recursos para atender a sus necesidades de subsistencia \n Este delito conlleva sanciones y la reparación del daño. \n Prisión y multa \n Sin derechos de familia \n Pago de lo adeudado \n El Código Penal Federal establece penas de prisión. \n Sanciones aplicables \n De un mes a cinco años de pris"
   }
  ]
 }
