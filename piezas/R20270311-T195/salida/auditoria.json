@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "39.2 s"
+      "detalle": "42.0 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "39.2 s"
+      "detalle": "42.0 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "28 bloques"
+      "detalle": "29 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "a36837db6b164973"
+      "detalle": "bfade8999b85d085"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 7 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270311-T195",
     "titulo": "¿De qué depende cuánto se paga de pensión?",
-    "fecha": "2026-12-08T20:01:43+00:00",
-    "sha256": "a36837db6b164973241e9a0cc6873ceec1a4c85a6a502150dfa05d4cff3d4f9c",
-    "duracion_s": 39.2,
+    "fecha": "2026-12-08T20:30:26+00:00",
+    "sha256": "bfade8999b85d08530d4d6737b60a5a8da7e68f1849625b0c1d398468be6ab2c",
+    "duracion_s": 42.0,
     "estado": "APTO",
-    "huella_guion": "5db11a408d46969618bba32ee9423b0c30400aabee0d261cc0cf3f31685c2720",
+    "huella_guion": "bc8c5fdd283596f3fde403d66932c28e5dc5ad424259d0ba83be41b148d0e2f4",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 12.2,
-      "musica": 1.9,
-      "render_video": 24.6,
+      "narracion": 12.3,
+      "musica": 2.0,
+      "render_video": 28.4,
       "mezcla_audio": 1.4,
-      "auditoria_tecnica": 4.7
+      "auditoria_tecnica": 4.8
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.75,
-      "computo_equivalente_runner_usd": 0.0045,
+      "computo_minutos": 0.81,
+      "computo_equivalente_runner_usd": 0.0049,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1174,
-    "caracteres_narrados": 552
+    "frames": 1258,
+    "caracteres_narrados": 612
   }
 }

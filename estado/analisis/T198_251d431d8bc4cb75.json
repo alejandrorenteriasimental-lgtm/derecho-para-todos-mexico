@@ -1,30 +1,41 @@
 {
  "tema_id": "T198",
  "pregunta": "¿Qué significa que te detengan en flagrancia?",
- "fecha": "2026-12-08T19:58:07+00:00",
+ "fecha": "2026-12-08T20:27:07+00:00",
  "objetado": false,
  "mapa": {
   "suficiente": true,
   "pregunta": "¿Qué significa que te detengan en flagrancia?",
-  "concepto_central": "flagrancia",
-  "respuesta_corta": "Significa ser detenido sin orden judicial al momento de cometer un delito o inmediatamente después, bajo persecución constante o señalamiento directo.",
+  "concepto_central": "detención en flagrancia",
+  "respuesta_corta": "Significa que una persona es detenida sin orden judicial al momento de cometer un delito o inmediatamente después bajo los supuestos previstos en la ley.",
   "reglas": [
    {
-    "conclusion": "La flagrancia es una situación legal que permite detener a alguien sin necesidad de una orden judicial previa.",
+    "conclusion": "La detención sin orden judicial procede en caso de flagrancia al momento de cometer un delito.",
     "fuente": "F1",
     "cita_literal": "Se podrá detener a una persona sin orden judicial en caso de flagrancia. Se entiende que hay flagrancia cuando: I. La persona es detenida en el momento de estar cometiendo un delito",
     "condiciones": [
-     "Que la detención ocurra en el momento de la comisión del delito"
+     "Que la detención ocurra al momento exacto de la comisión del delito"
     ],
     "excepciones": []
    },
    {
-    "conclusion": "También se considera flagrancia la detención posterior al delito si existe una persecución física que no se haya interrumpido.",
+    "conclusion": "Existe flagrancia inmediatamente después de cometer el delito si la persona es sorprendida y perseguida ininterrumpidamente.",
     "fuente": "F1",
     "cita_literal": "Inmediatamente después de cometerlo es detenida, en virtud de que: a) Es sorprendida cometiendo el delito y es perseguida material e ininterrumpidamente",
     "condiciones": [
-     "La persecución debe ser material",
-     "La persecución no debe interrumpirse"
+     "Que la detención sea inmediatamente después de cometer el delito",
+     "Que exista persecución material e ininterrumpida"
+    ],
+    "excepciones": []
+   },
+   {
+    "conclusion": "Procede la detención en flagrancia por señalamiento si la persona lleva consigo objetos del delito o si se cuenta con datos e información que presuman fundadamente su intervención.",
+    "fuente": "F1",
+    "cita_literal": "o se cuente con información o indicios que hagan presumir fundadamente que intervino en el mismo.",
+    "condiciones": [
+     "Que exista señalamiento por la víctima, ofendido, testigo presencial o cointerviniente",
+     "Que se tengan en poder objetos, instrumentos o productos del delito, o bien información o indicios fundados",
+     "Que no se haya interrumpido la búsqueda o localización inmediatamente después del delito"
     ],
     "excepciones": []
    }
@@ -33,22 +44,14 @@
    {
     "elemento": "definicion",
     "estado": "cubierto",
-    "on_aplica": null,
-    "respuesta": "Es el supuesto jurídico donde una persona es capturada en el acto o tras un señalamiento directo con objetos del delito, sin que se interrumpa su búsqueda.",
+    "respuesta": "Significa la detención de una persona sin orden judicial al estar cometiendo un delito o inmediatamente después por persecución o señalamiento con objetos, instrumentos o indicios.",
     "fuente": "F1",
-    "cita_literal": "cuando la persona sea señalada por la víctima u ofendido, algún testigo presencial de los hechos o quien hubiere intervenido con ella en la comisión del delito",
-    "motivo": null
+    "cita_literal": "Se podrá detener a una persona sin orden judicial en caso de flagrancia. Se entiende que hay flagrancia cuando: I. La persona es detenida en el momento de estar cometiendo un delito"
    }
   ],
-  "interpretaciones": [
-   {
-    "afirmacion": "La validez de la detención por señalamiento depende de la existencia de objetos o indicios que vinculen a la persona con el hecho.",
-    "condicion": "Cuando la persona tenga en su poder instrumentos, productos del delito o información que haga presumir su intervención.",
-    "base": "F1, fracción II, inciso b"
-   }
-  ],
+  "interpretaciones": [],
   "distinciones": [],
-  "limites": "El texto no define la duración máxima permitida para una persecución ni especifica qué autoridades están facultadas para realizar la detención.",
+  "limites": "La ley no detalla el procedimiento posterior a la detención ni los plazos ante el Ministerio Público en este artículo específico.",
   "fuentes_irrelevantes": []
  }
 }
