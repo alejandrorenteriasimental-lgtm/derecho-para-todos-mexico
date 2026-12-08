@@ -3524,3 +3524,14 @@
 {"ts": "2026-12-07T23:04:58+00:00", "evento": "tiktok_largo", "pieza": "R20270121-T146-TT", "resultado": "retenida", "motivo": "verificación jurídica: RETENER"}
 {"ts": "2026-12-07T23:07:28+00:00", "evento": "tiktok_largo", "pieza": "R20270123-T148-TT", "resultado": "revision_humana", "version": "5cd73d9923d503d8", "duracion_s": 69.3}
 {"ts": "2026-12-08T03:51:27+00:00", "pieza": "I20270311-T195", "evento": "transicion", "a": "PENDIENTE", "motivo": "edición editorial (Claude, revisión delegada 07-12, 4.ª ronda): RETENIDO por «Leyenda de jurisdicción» → publicación con «puede variar según tu estado»; a re-producción"}
+{"ts": "2026-12-08T03:59:58+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-12-08T04:01:00+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-11_reel_T195-lote-12.json", "categoria": "tecnico", "transitoria": true, "motivo": "modelo no disponible: gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"}
+{"ts": "2026-12-08T04:01:03+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-12_imagen_T196-lote-12.json", "categoria": "tecnico", "transitoria": true, "motivo": "modelo no disponible: gemini-3.5-flash-lite: falló repetidamente en este ciclo (no se vuelve a llamar)"}
+{"ts": "2026-12-08T04:01:03+00:00", "pieza": "R20270314-T198", "evento": "transicion", "a": "APROBADO", "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-08T03:44:16+00:00 versión d435a0c0f66bc325 (delegada)"}
+{"ts": "2026-12-08T04:01:39+00:00", "pieza": "I20270311-T195", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-08T04:01:42+00:00", "pieza": "I20270311-T195", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-08T04:01:42+00:00", "evento": "revision_preparada", "pieza": "I20270311-T195", "version": "4f501b51099edc41", "canal": "chat"}
+{"ts": "2026-12-08T04:01:42+00:00", "pieza": "R20270314-T198", "evento": "transicion", "a": "SIMULADO", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"}
+{"ts": "2026-12-08T04:01:42+00:00", "evento": "fin_ciclo", "redactadas": 0, "descartadas": 0, "producidas": 1, "retenidas": 0, "simuladas": 1, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 1, "en_revision": 1}
+{"ts": "2026-12-08T04:03:01+00:00", "evento": "tiktok_largo", "pieza": "R20270117-T142-TT", "resultado": "revision_humana", "version": "5ad178d135b777c7", "duracion_s": 62.3}
+{"ts": "2026-12-08T04:05:41+00:00", "evento": "tiktok_largo", "pieza": "R20270121-T146-TT", "resultado": "revision_humana", "version": "a0fdf9ffe72a922a", "duracion_s": 64.1}
