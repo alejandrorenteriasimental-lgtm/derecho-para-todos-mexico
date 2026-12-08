@@ -7,20 +7,20 @@
   "pregunta": "¿Si un taller arruina tu aparato, te deben compensar?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
-  "fuentes_sugeridas": "LFPC art. 61",
+  "fuentes_sugeridas": "LFPC arts. 61, 92 Ter",
   "riesgo_exactitud": "",
   "lote": "lote-12",
   "motivo_seleccion": "LFPC art. 61 (texto oficial cotejado el 07-12-2026 con verificador.contiene, registro/textos/LFPC_61.json, descargado el 06-12; última reforma de la ley 2025-12-12): «Los prestadores de servicios de mantenimiento o reparación deberán bonificar al consumidor en términos del artículo 92 TER si por deficiencia del servicio el bien se pierde o sufre tal deterioro que resulte total o parcialmente inapropiado para el uso a que esté destinado.» Respuesta: sí, deben bonificarte si por deficiencia del servicio el bien se pierde o queda total o parcialmente inservible. Alcance federal. Fundamento nunca usado en guiones ni en el lote 13. Distinto del Reel del mismo día (LFPC 63: autofinanciamiento). Sustituye a LFPC 63 (tres descartes: «OJO», longitud y el auditor pidió el registro de contratos de adhesión que la pregunta no trata).",
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "LFPC art. 61. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Sí, deben bonificarte si por deficiencia del servicio tu bien se pierde o queda inservible.» Cita destacada (literal y corta): «si por deficiencia del servicio el bien se pierde o sufre tal deterioro». «OJO» (distinto de la respuesta): «Aplica a servicios de mantenimiento o reparación; el monto se fija en términos del artículo 92 TER.» No dar porcentajes ni montos. Sin bajada. Máximo 45 palabras visibles.",
-  "estado": "DESCARTADA",
+  "angulo": "LFPC art. 61 y art. 92 TER. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Sí, deben bonificarte si por deficiencia del servicio tu bien se pierde o queda inservible.» Cita destacada (literal y corta, art. 61): «si por deficiencia del servicio el bien se pierde o sufre tal deterioro». «OJO» (distinto de la respuesta): «Aplica a servicios de mantenimiento o reparación; la bonificación se fija en términos del artículo 92 TER.» El art. 92 TER solo sirve para explicar la remisión; no des porcentajes ni montos en lo visible (el 92 TER habla de la bonificación de los arts. 92 y 92 Bis). Sin bajada. Máximo 40 palabras visibles.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "I20270312-T196",
   "archivo": "2027-03-12_imagen_T196-lote-12.json",
-  "intentos": 3,
+  "intentos": 0,
   "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos proporcionados no detallan en qué consiste la bonificación (monto o forma), ya que remiten al artículo 92 TER, el cual no está disponible en la fuente.",
   "ultima_categoria": "juridico",
   "huella_entrada": "4c5a2c40ad8be53d",
@@ -38,6 +38,13 @@
       "motivo": "pregunta sustituida tras el 3.er descarte del tema: ahora LFPC art. 61, respuesta literal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": [\"La obligación del proveedor de registrar los contratos de adhesión ante la Procuraduría Federal del Consumidor una vez obtenida la autorización de la Secretaría.\"]}, \"conclusiones\": [{\"conclusion\": \"Los sistemas de autofinanciamiento pueden usarse para la adqui"
+    },
+    {
+      "fecha": "2026-12-08",
+      "por": "Claude (operación diaria 8-12)",
+      "motivo": "1.er descarte de LFPC 61: el análisis no tenía el art. 92 TER al que remite el 61 (causa de la solicitud, no del tema) → fuentes_sugeridas con LFPC 92 Ter (registro/textos/LFPC_92_Ter.json) y «OJO» con el mínimo literal",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos proporcionados no detallan en qué consiste la bonificación (monto o forma), ya que remiten al artículo 92 TER, el cual no está disponible en la fuente."
     }
   ]
 }

@@ -39,6 +39,28 @@
       "cita": "Código Civil Federal, artículo 311",
       "jurisdiccion": "federal (cada estado tiene su código civil)",
       "consultado": "2026-12-08"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "311",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "Determinados por convenio o sentencia, los alimentos tendrán un incremento automático mínimo equivalente al aumento porcentual del salario mínimo diario",
+      "cita": "Código Civil Federal, artículo 311",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-08"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "311",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "En este caso, el incremento en los alimentos se ajustará al que realmente hubiese obtenido el deudor.",
+      "cita": "Código Civil Federal, artículo 311",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-08"
     }
   },
   "escenas": [
@@ -53,12 +75,19 @@
     },
     {
       "tipo": "titular",
-      "texto": "Depende de posibilidades de uno y necesidades del otro.",
+      "texto": "Depende de lo que puede dar quien paga y lo que necesita quien recibe.",
       "titulo": [
         "POSIBILIDADES",
         "Y NECESIDADES"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Los alimentos se proporcionan conforme a las posibilidades del deudor y las necesidades del receptor.",
+          "fuente": "F1"
+        }
+      ]
     },
     {
       "tipo": "cita",
@@ -70,44 +99,44 @@
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "Sube automático «salvo que el deudor alimentario demuestre que sus ingresos no aumentaron en igual proporción».",
-      "encabezado": "INCREMENTO AUTOMÁTICO",
-      "detalle": "Salvo que ingresos no aumenten",
+      "texto": "Si la fijó un convenio o sentencia, tiene aumento automático: al menos el porcentaje que suba el salario mínimo diario, salvo que quien paga demuestre que sus ingresos no subieron en igual proporción; entonces sube lo que en realidad subieron.",
+      "encabezado": "AUMENTO AUTOMÁTICO",
+      "detalle": "Si la fijó un convenio o sentencia",
       "fuente_corta": "CCF, art. 311",
       "afirmaciones": [
         {
-          "id": "A1",
+          "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "Los alimentos se proporcionan conforme a las posibilidades del deudor y las necesidades del receptor.",
-          "fuente": "F1"
+          "texto": "Los alimentos determinados por convenio o sentencia tienen un incremento automático mínimo equivalente al aumento porcentual del salario mínimo diario.",
+          "fuente": "F4"
+        },
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Si el deudor demuestra que sus ingresos no aumentaron en igual proporción, el incremento se ajusta al que realmente obtuvo.",
+          "fuente": "F5"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "«Estas prevenciones deberán expresarse siempre en la sentencia o convenio correspondiente.»",
+      "texto": "Y eso debe quedar escrito en la sentencia o el convenio.",
       "titulo": [
-        "SENTENCIA",
-        "O CONVENIO"
+        "DEBE QUEDAR",
+        "POR ESCRITO"
       ],
       "afirmaciones": [
         {
-          "id": "A2",
+          "id": "A4",
           "tipo": "hecho_normativo",
-          "texto": "El incremento no aplica si el deudor demuestra que sus ingresos no subieron igual.",
-          "fuente": "F2"
-        },
-        {
-          "id": "A3",
-          "tipo": "hecho_normativo",
-          "texto": "Las reglas de ajuste deben quedar por escrito en el documento oficial.",
+          "texto": "Las prevenciones sobre el incremento deben expresarse siempre en la sentencia o convenio correspondiente.",
           "fuente": "F3"
         }
       ]
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Las leyes penales y civiles pueden variar según tu estado. Síguenos para entender tus derechos.",
+      "texto": "Es información general, no asesoría legal. Las leyes civiles pueden variar según tu estado.",
       "aviso": "Información general, no asesoría legal. Las leyes varían por estado.",
       "afirmaciones": []
     }
@@ -143,6 +172,20 @@
           "documento": "Código Civil Federal",
           "articulo": "311"
         }
+      },
+      {
+        "conclusion": "Si el deudor demuestra que sus ingresos no aumentaron en igual proporción, el incremento se ajusta al que realmente obtuvo.",
+        "fuente": "F5",
+        "cita_literal": "En este caso, el incremento en los alimentos se ajustará al que realmente hubiese obtenido el deudor.",
+        "condiciones": [
+          "Que los alimentos se hayan determinado por convenio o sentencia",
+          "Que el deudor alimentario demuestre que sus ingresos no aumentaron en igual proporción"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "311"
+        }
       }
     ],
     "elementos": [
@@ -156,9 +199,9 @@
       {
         "elemento": "condiciones",
         "estado": "cubierto",
-        "respuesta": "Las prevenciones sobre el incremento automático o su ajuste deben expresarse siempre en la sentencia o convenio.",
-        "fuente": "F1",
-        "cita_literal": "Estas prevenciones deberán expresarse siempre en la sentencia o convenio correspondiente."
+        "respuesta": "Si los alimentos se determinaron por convenio o sentencia, tienen un incremento automático mínimo equivalente al aumento porcentual del salario mínimo diario, salvo que el deudor demuestre que sus ingresos no aumentaron en igual proporción.",
+        "fuente": "F4",
+        "cita_literal": "Determinados por convenio o sentencia, los alimentos tendrán un incremento automático mínimo equivalente al aumento porcentual del salario mínimo diario"
       }
     ],
     "interpretaciones": [],
@@ -195,7 +238,7 @@
   "pregunta_original": "¿De qué depende cuánto se paga de pensión alimenticia?",
   "tipo_pregunta": "obligacion",
   "revision_razonamiento": [],
-  "copy": "¿De qué depende cuánto se paga de pensión alimenticia?\n\nDepende de las posibilidades de quien debe darlos y de las necesidades de quien debe recibirlos.\n\nFuente: Código Civil Federal, artículo 311.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿De qué depende cuánto se paga de pensión alimenticia?\n\nDepende de las posibilidades de quien debe darlos y de las necesidades de quien debe recibirlos (Código Civil Federal, artículo 311). Si la pensión se fijó por convenio o sentencia, tiene un incremento automático mínimo equivalente al aumento porcentual del salario mínimo diario, salvo que quien paga demuestre que sus ingresos no aumentaron en igual proporción; en ese caso, se ajusta a lo que realmente aumentaron.\n\nEs la regla del Código Civil Federal; puede variar según tu estado, porque cada uno tiene su propio código civil.\n\nFuente: Código Civil Federal, artículo 311.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -256,5 +299,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-08",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v29f5d850 cuadro por cuadro contra CCF 311 (registro/textos): el cuadro «INCREMENTO AUTOMÁTICO / Salvo que ingresos no aumenten» omitía «en igual proporción», no decía a qué equivale el incremento ni que solo aplica a los alimentos fijados por convenio o sentencia, y daba a entender que sin aumento de ingresos no hay incremento (el texto dice que se ajusta al que realmente obtuvo el deudor); «Sube automático» sin sujeto; «SENTENCIA O CONVENIO» con «Estas prevenciones» fuera de contexto; A1 en una escena que no la decía; cierre con «leyes penales» → escena 1 en lenguaje claro con A1; escena de excepción con condición (convenio o sentencia), medida (aumento porcentual del salario mínimo diario) y ajuste, con fichas F4 y F5 literales del art. 311 cotejadas con verificador.contiene; escena 4 «DEBE QUEDAR POR ESCRITO» con F3; cierre «leyes civiles»; publicación con condición y ajuste completos y leyenda de jurisdicción. Cita destacada y respuesta corta sin cambios. Análisis: el elemento «condiciones» ahora cita F4 (convenio o sentencia) y se agrega la regla del ajuste (F5), ambas literales del art. 311."
+    }
+  ]
 }
