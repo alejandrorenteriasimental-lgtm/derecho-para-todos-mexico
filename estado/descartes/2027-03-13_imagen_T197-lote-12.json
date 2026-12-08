@@ -1,63 +1,50 @@
 {
  "solicitud": "2027-03-13_imagen_T197-lote-12.json",
- "fecha": "2026-12-07T20:16:33+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[respuesta] La respuesta corta no aparece en el contenido visible: «No, no se pueden difundir datos que permitan identificarlos y atenten contra su honra, ima».\"], \"visible\": \"  \\n   \\n No. La ley lo prohíbe si permite identificarlos y atenta contra su honra, imagen o reputación. \\n que permita identificarlos y que atenten contra su honra, ",
+ "fecha": "2026-12-08T19:57:47+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (73 palabras visibles; máximo 60; sobran 13, quita al menos 18): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. Es una conducta ilegal que daña la integridad de la mujer y atenta contra la igualdad, ya sea en un solo evento o en varios. \\n Puede consistir",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «No, no se pueden difundir datos que permitan identificarlos y atenten contra su honra, ima»."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n No. La ley lo prohíbe si permite identificarlos y atenta contra su honra, imagen o reputación. \n Aplica aunque sea información de noticia."
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño \n También incluye el acoso o el hostigamiento sexual."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Se prohíbe la difusión de datos personales o información que permita identificar a niñas, niños y adolescentes cuando atente contra su honra, imagen o reputación.",
-      "sostenida": "si",
-      "motivo": "La conclusión refleja fielmente la prohibición establecida en el artículo 76 de la LGDNNA."
-     },
-     {
-      "conclusion": "Esta restricción se mantiene aun si la información posee carácter informativo a la opinión pública o forma parte de una noticia.",
-      "sostenida": "si",
-      "motivo": "El texto legal incluye explícitamente la mención a 'carácter informativo a la opinión pública o de noticia'."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Copy: 'La norma establece que no se pueden realizar divulgaciones o difusiones ilícitas de información personal. Esta prohibición opera cuando concurren las condiciones de permitir su identificación y atentar contra su honra, imagen o reputación.'",
-      "problema": "La redacción sugiere que la prohibición solo opera cuando se cumplen ambas condiciones simultáneamente (identificación Y daño a la honra), lo cual podría interpretarse como una restricción excesiva de la norma.",
-      "correccion": "Aclarar que la norma protege contra la divulgación ilícita de datos personales en general, y enfatiza la prohibición cuando se trata de información que permite identificarlos y atenta contra su honra, imagen o reputación."
-     },
-     {
-      "donde": "Copy: 'Esto es información general, no es asesoría legal.'",
-      "problema": "Aunque es una cláusula de estilo común, el manual de instrucciones prohíbe explícitamente frases como 'asesoría gratuita' o 'contáctanos', pero no prohíbe explícitamente el descargo de responsabilidad. Sin embargo, el tono debe ser cercano y exacto. La frase es aceptable, pero debe asegurarse de no sonar como una advertencia de 'no nos hacemos responsables' que contradiga la naturaleza divulgativa.",
-      "correccion": "Mantener la neutralidad sin usar lenguaje que parezca un deslinde de responsabilidad legal, enfocándose en que es divulgación informativa."
-     }
-    ]
-   }
+   "errores_esquema": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ],
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño \n También incluye el acoso o el hostigamiento sexual."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «No, no se pueden difundir datos que permitan identificarlos y atenten contra su honra, ima»."
+    "imagen: contenido demasiado largo (73 palabras visibles; máximo 60; sobran 13, quita al menos 18): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
    ],
-   "visible": "  \n   \n No. La ley lo prohíbe si permite identificarlos y atenta contra su honra, imagen o reputación. \n que permita identificarlos y que atenten contra su honra, imagen o reputación. \n Aplica aunque sea información de noticia."
+   "visible": "  \n   \n No. Es una conducta ilegal que daña la integridad de la mujer y atenta contra la igualdad, ya sea en un solo evento o en varios. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño \n También incluye el acoso o el hostigamiento sexual."
   }
  ]
 }

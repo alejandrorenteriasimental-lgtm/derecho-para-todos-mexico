@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "64.1 s"
+      "detalle": "67.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "64.1 s"
+      "detalle": "67.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.1 LUFS"
+      "detalle": "-14.0 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.6 dBTP"
+      "detalle": "-1.7 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "48 bloques"
+      "detalle": "50 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "646e0b3b53f3a1aa"
+      "detalle": "f5dd7d7da0f09d95"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 10 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -120,27 +120,27 @@
   "registro": {
     "id": "R20270121-T146-TT",
     "titulo": "¿Qué es la violencia económica según la ley en México?",
-    "fecha": "2026-12-08T04:05:37+00:00",
-    "sha256": "646e0b3b53f3a1aa3c8288ee204bb4f75452e9c7b49956153a66a7678d87109c",
-    "duracion_s": 64.1,
+    "fecha": "2026-12-08T20:03:29+00:00",
+    "sha256": "f5dd7d7da0f09d9502b2a73441df3e2a949eaad3dc3fd5e26a72b16e15c370c8",
+    "duracion_s": 67.5,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "2833ea34d46ea86369e33ad3d408973c222cc0ac539deb331ae6be10a220947f",
+    "huella_guion": "dbb106eb718bf3c46ded2d1d2556943a2a7096c8b9909022a31c555334cf74dd",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 10.9,
-      "musica": 1.6,
-      "render_video": 32.5,
-      "mezcla_audio": 1.5,
-      "auditoria_tecnica": 6.4
+      "narracion": 20.8,
+      "musica": 2.9,
+      "render_video": 47.1,
+      "mezcla_audio": 2.3,
+      "auditoria_tecnica": 8.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.88,
-      "computo_equivalente_runner_usd": 0.0053,
+      "computo_minutos": 1.36,
+      "computo_equivalente_runner_usd": 0.0081,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1920,
-    "caracteres_narrados": 971
+    "frames": 2022,
+    "caracteres_narrados": 1020
   }
 }
