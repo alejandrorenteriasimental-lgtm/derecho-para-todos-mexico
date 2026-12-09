@@ -1,55 +1,39 @@
 {
  "solicitud": "2027-03-14_imagen_T198-lote-12.json",
- "fecha": "2026-12-08T20:27:55+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\"], \"visible\": \"  \\n   \\n Significa que una persona es detenida sin orden judicial al estar cometiendo un delito o inmediatamente después por persecución o señalamiento con indicios. \\n “Inmedi",
+ "fecha": "2026-12-09T12:01:59+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Significa ser detenido sin orden judicial en el momento de estar cometiendo un delito o inmediatamente después de cometerlo bajo los supuestos previstos por la »), pero la pieza no lo dice: agrégalo al texto visible.\"], \"visible\": \"  \\n   \\n Que te detienen al estar c",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
-   "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Significa ser detenido sin orden judicial al momento de cometer un delito o inmediatamente».",
-    "[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Es el supuesto jurídico donde una persona es capturada en el acto o tras un señalamiento directo con objetos del delito, sin que se interrumpa su búsqueda.»), pero la pieza no lo dice: agrégalo al texto visible."
-   ],
-   "visible": "  \n   \n Que te detienen al estar cometiendo un delito o inmediatamente después \n “Inmediatamente después” tiene requisitos, como que te persigan sin interrupción."
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 1,
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
-     "faltantes": [
-      "La posibilidad de detención por señalamiento cuando existen indicios o información que presuman la intervención, no solo cuando se tienen objetos del delito."
-     ]
+     "faltantes": []
     },
     "conclusiones": [
      {
-      "conclusion": "La flagrancia es una situación legal que permite detener a alguien sin necesidad de una orden judicial previa.",
+      "conclusion": "Se entiende que hay flagrancia cuando una persona es detenida al momento de cometer un delito o inmediatamente después de cometerlo.",
       "sostenida": "si",
-      "motivo": "El artículo 146 establece explícitamente que se puede detener sin orden judicial en caso de flagrancia."
+      "motivo": "La conclusión sintetiza correctamente los supuestos de la fracción I y la fracción II del artículo 146."
      },
      {
-      "conclusion": "También se considera flagrancia la detención posterior al delito si existe una persecución física que no se haya interrumpido.",
-      "sostenida": "si",
-      "motivo": "El artículo 146, fracción II, inciso a), contempla la persecución material e ininterrumpida como supuesto de flagrancia."
-     },
-     {
-      "conclusion": "Es el supuesto jurídico donde una persona es capturada en el acto o tras un señalamiento directo con objetos del delito.",
+      "conclusion": "Se considera flagrancia por señalamiento inmediatamente después de cometer el delito si la búsqueda o localización no ha sido interrumpida.",
       "sostenida": "parcial",
-      "motivo": "La pieza omite que el señalamiento también es válido cuando se cuenta con información o indicios que hagan presumir la intervención, no solo cuando se tienen objetos."
+      "motivo": "La conclusión omite un requisito indispensable del inciso b) de la fracción II: que la persona tenga en su poder instrumentos, objetos, productos del delito o que se cuente con información o indicios que hagan presumir fundadamente su intervención."
      }
     ],
     "objeciones": [
      {
-      "donde": "Es el supuesto jurídico donde una persona es capturada en el acto o tras un señalamiento directo con objetos del delito",
-      "problema": "La pieza limita el supuesto de señalamiento únicamente a cuando la persona tiene 'objetos del delito', omitiendo que la ley también contempla cuando se cuenta con 'información o indicios que hagan presumir fundadamente que intervino en el mismo'.",
-      "correccion": "Añadir que la detención por señalamiento también procede cuando existen indicios o información que presuman la intervención en el delito, conforme al artículo 146, fracción II, inciso b)."
+      "donde": "Segundo párrafo del copy",
+      "problema": "La pieza presenta la continuidad de la búsqueda como el único requisito para la flagrancia por señalamiento, omitiendo la condición de que el señalado posea objetos, instrumentos o indicios del delito.",
+      "correccion": "Debe precisarse que la flagrancia por señalamiento requiere que, además de no interrumpirse la búsqueda, la persona tenga en su poder instrumentos, objetos o productos del delito, o que existan indicios que permitan presumir su participación."
      }
     ]
    }
@@ -63,27 +47,64 @@
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Significa que una persona es detenida sin orden judicial al momento de cometer un delito o».",
-    "[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Significa la detención de una persona sin orden judicial al estar cometiendo un delito o inmediatamente después por persecución o señalamiento con objetos, inst»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Significa ser detenido sin orden judicial en el momento de estar cometiendo un delito o inmediatamente después de cometerlo bajo los supuestos previstos por la »), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Que te detienen al estar cometiendo un delito o inmediatamente después. \n “Inmediatamente después” requiere persecución sin interrupción."
+   "visible": "  \n   \n Que te detienen al estar cometiendo un delito o inmediatamente después. \n «Inmediatamente después» exige persecución ininterrumpida."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Significa ser detenido sin orden judicial en el momento de estar cometiendo un delito o inmediatamente después de cometerlo bajo los supuestos previstos por la »), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "errores_esquema": [
-    "[respuesta] La respuesta corta no aparece en el contenido visible: «Significa que una persona es detenida sin orden judicial al momento de cometer un delito o».",
-    "[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Significa la detención de una persona sin orden judicial al estar cometiendo un delito o inmediatamente después por persecución o señalamiento con objetos, inst»), pero la pieza no lo dice: agrégalo al texto visible."
-   ],
-   "visible": "  \n   \n Que te detienen al estar cometiendo un delito o inmediatamente después. \n “Inmediatamente después” exige persecución sin interrupción."
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Existe flagrancia cuando una persona es detenida en el momento de estar cometiendo un delito o inmediatamente después de haberlo cometido.",
+      "sostenida": "si",
+      "motivo": "La conclusión es una síntesis exacta de las fracciones I y II del artículo 146."
+     },
+     {
+      "conclusion": "Se considera flagrancia inmediatamente después de cometer el delito si la persona es sorprendida y perseguida de forma material e ininterrumpida.",
+      "sostenida": "si",
+      "motivo": "Se ajusta al inciso a) de la fracción II del artículo 146."
+     },
+     {
+      "conclusion": "En la flagrancia por señalamiento, se requiere que la persona sea señalada por la víctima, ofendido, testigo o cointerviniente, que tenga objetos/indicios del delito y que no se haya interrumpido su búsqueda o localización.",
+      "sostenida": "parcial",
+      "motivo": "La conclusión omite un requisito de la cita literal: la posesión de instrumentos, objetos o productos del delito debe ir acompañada de información o indicios que hagan presumir fundadamente la intervención."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "conclusión sobre flagrancia por señalamiento",
+      "problema": "La conclusión simplifica el supuesto del inciso b) al no mencionar que la posesión de objetos o la información deben permitir 'presumir fundadamente' la intervención del señalado.",
+      "correccion": "En la flagrancia por señalamiento, se requiere que la persona sea señalada por la víctima, ofendido, testigo o cointerviniente, y que tenga en su poder instrumentos, objetos, productos del delito o se cuente con información o indicios que hagan presumir fundadamente que intervino en el mismo, siempre que no se haya interrumpido su búsqueda o localización."
+     },
+     {
+      "donde": "bajada",
+      "problema": "La frase está incompleta ('...bajo los supuestos previstos por la '), lo que afecta la calidad editorial y la claridad del mensaje.",
+      "correccion": "Significa ser detenido sin orden judicial en el momento de estar cometiendo un delito o inmediatamente después de cometerlo bajo los supuestos previstos por la ley."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse"
+    "[cobertura] El análisis responde qué es y qué alcance tiene el concepto («Significa ser detenido sin orden judicial en el momento de estar cometiendo un delito o inmediatamente después de cometerlo bajo los supuestos previstos por la »), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Significa que una persona es detenida sin orden judicial al estar cometiendo un delito o inmediatamente después por persecución o señalamiento con indicios. \n “Inmediatamente después” requiere persecución ininterrumpida o señalamiento."
+   "visible": "  \n   \n Que te detienen al estar cometiendo un delito o inmediatamente después. \n “Inmediatamente después” exige persecución sin interrupción."
   }
  ]
 }

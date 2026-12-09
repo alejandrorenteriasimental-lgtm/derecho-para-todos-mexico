@@ -1,52 +1,125 @@
 {
  "solicitud": "2027-03-13_imagen_T197-lote-12.json",
- "fecha": "2026-12-08T20:25:46+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (75 palabras visibles; máximo 60; sobran 15, quita al menos 20): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. Basta un evento dañino o una serie de ellos. Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atent",
+ "fecha": "2026-12-09T11:58:59+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (72 palabras visibles; máximo 60; sobran 12, quita al menos 17): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. Puede ser un solo evento dañino o una serie de eventos. Daña la autoestima, salud, integridad, libertad y seguridad de la víctima, además de im",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La conducta produce un daño en la integridad, libertad y seguridad de la mujer, además de obstaculizar su desarrollo profesional y vulnerar el principio de igua»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño. \n También incluye el acoso o el hostigamiento sexual."
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n También incluye el acoso o el hostigamiento sexual."
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 1,
    "errores": [
-    "imagen: contenido demasiado largo (61 palabras visibles; máximo 60; sobran 1, quita al menos 6): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La conducta produce un daño en la integridad, libertad y seguridad de la mujer, además de obstaculizar su desarrollo profesional y vulnerar el principio de igua»), pero la pieza no lo dice: agrégalo al texto visible."
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La conducta produce un daño en la integridad, libertad y seguridad de la mujer, además de obstaculizar su desarrollo profesional y vulnerar el principio de igua»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n No. Basta un evento dañino o una serie de ellos. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño. \n Incluye acoso u hostigamiento sexual."
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n También incluye el acoso o el hostigamiento sexual."
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 2,
    "errores": [
-    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el principio de igualdad.»), pero la pieza no lo dice: agrégalo al texto visible."
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La conducta produce un daño en la integridad, libertad y seguridad de la mujer, además de obstaculizar su desarrollo profesional y vulnerar el principio de igua»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La normativa establece que la violencia laboral no requiere de una frecuencia específica, ya que puede acreditarse con un único suceso o mediante la acumulación de varios.",
+      "sostenida": "si",
+      "motivo": "El texto oficial indica que la violencia puede consistir en un solo evento dañino o en una serie de eventos."
+     },
+     {
+      "conclusion": "La conducta produce un daño en la integridad, libertad y seguridad de la mujer, además de obstaculizar su desarrollo profesional y vulnerar el principio de igualdad.",
+      "sostenida": "parcial",
+      "motivo": "La norma establece que la violencia 'impide su desarrollo' de forma general, pero no especifica que este sea 'desarrollo profesional'."
+     },
+     {
+      "conclusion": "La gravedad de la violencia laboral no se mide por la cantidad de veces que ocurre, sino por el impacto negativo que genera en la vida o salud de la mujer.",
+      "sostenida": "no",
+      "motivo": "El artículo 10 define la naturaleza y la frecuencia posible de la violencia, pero no establece criterios ni métodos para medir la 'gravedad' de la misma."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "copy",
+      "problema": "Se utiliza el término 'desarrollo profesional', lo cual es una especificación que no aparece en el texto oficial, el cual solo menciona 'desarrollo'.",
+      "correccion": "Cambiar 'obstaculizar su desarrollo profesional' por 'impedir su desarrollo'."
+     },
+     {
+      "donde": "razonamiento (interpretaciones)",
+      "problema": "Se introduce el concepto de 'gravedad' y su forma de medición, información que no está contenida en el artículo 10.",
+      "correccion": "Eliminar la interpretación sobre la medición de la gravedad y limitarse a la descripción de la conducta y su frecuencia."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia o resultado del acto u omisión es que daña la autoestima, salud, integridad, libertad y seguridad de la víctima, además de impedir su desarrollo»), pero la pieza no lo dice: agrégalo al texto visible."
+   ],
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño \n También incluye el acoso o el hostigamiento sexual."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia o resultado del acto u omisión es que daña la autoestima, salud, integridad, libertad y seguridad de la víctima, además de impedir su desarrollo»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "errores_esquema": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia o resultado del acto u omisión es que daña la autoestima, salud, integridad, libertad y seguridad de la víctima, además de impedir su desarrollo»), pero la pieza no lo dice: agrégalo al texto visible."
+   ],
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño \n También incluye el acoso o el hostigamiento sexual."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La consecuencia o resultado del acto u omisión es que daña la autoestima, salud, integridad, libertad y seguridad de la víctima, además de impedir su desarrollo»), pero la pieza no lo dice: agrégalo al texto visible."
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (75 palabras visibles; máximo 60; sobran 15, quita al menos 20): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+    "imagen: contenido demasiado largo (72 palabras visibles; máximo 60; sobran 12, quita al menos 17): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
    ],
-   "visible": "  \n   \n No. Basta un evento dañino o una serie de ellos. Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atenta contra el p \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño. \n Incluye acoso u hostigamiento sexual."
+   "visible": "  \n   \n No. Puede ser un solo evento dañino o una serie de eventos. Daña la autoestima, salud, integridad, libertad y seguridad de la víctima, además de impedir su desa \n Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño \n También incluye el acoso o el hostigamiento sexual."
   }
  ]
 }
