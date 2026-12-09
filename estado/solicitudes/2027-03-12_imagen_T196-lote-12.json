@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "LFPC art. 61 y art. 92 TER. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Sí, deben bonificarte si por deficiencia del servicio tu bien se pierde o queda inservible.» Cita destacada (literal y corta, art. 61): «si por deficiencia del servicio el bien se pierde o sufre tal deterioro». «OJO» (distinto de la respuesta): «Aplica a servicios de mantenimiento o reparación; la bonificación se fija en términos del artículo 92 TER.» El art. 92 TER solo sirve para explicar la remisión; no des porcentajes ni montos en lo visible (el 92 TER habla de la bonificación de los arts. 92 y 92 Bis). Sin bajada. Máximo 40 palabras visibles.",
-  "estado": "DESCARTADA",
+  "angulo": "LFPC art. 61 y art. 92 TER. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Sí, deben bonificarte si por deficiencia del servicio tu bien se pierde o queda total o parcialmente inapropiado para su uso.» Cita destacada (literal y corta, art. 61): «si por deficiencia del servicio el bien se pierde o sufre tal deterioro». «OJO» (distinto de la respuesta): «Aplica a servicios de mantenimiento o reparación; la bonificación se fija en términos del artículo 92 TER.» El art. 92 TER solo sirve para explicar la remisión; no des porcentajes ni montos en lo visible (el 92 TER habla de la bonificación de los arts. 92 y 92 Bis). Sin bajada. Máximo 40 palabras visibles.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "I20270312-T196",
   "archivo": "2027-03-12_imagen_T196-lote-12.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos no especifican el tiempo límite para presentar la queja, el procedimiento exacto ante la Procuraduría, ni qué sucede si el taller no cuenta con piezas para la reparación.",
   "ultima_categoria": "juridico",
   "huella_entrada": "fa6577e921f3c098",
@@ -45,6 +45,13 @@
       "motivo": "1.er descarte de LFPC 61: el análisis no tenía el art. 92 TER al que remite el 61 (causa de la solicitud, no del tema) → fuentes_sugeridas con LFPC 92 Ter (registro/textos/LFPC_92_Ter.json) y «OJO» con el mínimo literal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos proporcionados no detallan en qué consiste la bonificación (monto o forma), ya que remiten al artículo 92 TER, el cual no está disponible en la fuente."
+    },
+    {
+      "fecha": "2026-12-09",
+      "por": "Claude (operación diaria 9-12)",
+      "motivo": "causa del sistema, no del tema: la «Respuesta corta FIJA» del ángulo no llegaba al análisis (que no recibe el ángulo) y el análisis en caché se reutilizaba entre reaperturas; la revisión exigía la respuesta del modelo, no la fijada. Corregido en redactor.respuesta_fija/_fijar_respuesta (prueba de regresión en pruebas/test_redactor.py) → reabierta sin cambiar la pregunta ni las fuentes; además, la respuesta fija decía «queda inservible» y el art. 61 LFPC dice «total o parcialmente inapropiado para el uso» → corregida para no estrechar la regla",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos no especifican el tiempo límite para presentar la queja, el procedimiento exacto ante la Procuraduría, ni qué sucede si el taller no cuenta con piezas para la reparación."
     }
   ]
 }

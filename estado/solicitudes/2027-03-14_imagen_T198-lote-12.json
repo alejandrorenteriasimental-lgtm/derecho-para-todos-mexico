@@ -15,12 +15,12 @@
   "relacion": "independiente",
   "plantilla": "concepto",
   "angulo": "CNPP art. 146. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible, sin agregar nada): «Que te detienen al estar cometiendo un delito o inmediatamente después.» Cita destacada (literal): «Se podrá detener a una persona sin orden judicial en caso de flagrancia». «OJO» (distinto de la respuesta): «“Inmediatamente después” tiene requisitos, como que te persigan sin interrupción.» (fr. II, inciso a: «es perseguida material e ininterrumpidamente»). No hablar de caso urgente, plazos ni Ministerio Público. Sin bajada ni puntos. Máximo 40 palabras visibles en total (titular + respuesta + cita + «OJO» + fuente).",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "I20270314-T198",
   "archivo": "2027-03-14_imagen_T198-lote-12.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\"], \"visible\": \"  \\n   \\n Significa que una persona es detenida sin orden judicial al estar cometiendo un delito o inmediatamente después por persecución o señalamiento con indicios. \\n “Inmedi",
   "ultima_categoria": "redaccion",
   "huella_entrada": "fda2fdc3822e86cf",
@@ -45,6 +45,13 @@
       "motivo": "1.er descarte de CNPP 146: 65 palabras visibles (máx. 60) y respuesta reescrita («supuesto jurídico… capturada en el acto») → reabierta con «OJO» más corto y tope de 40 palabras",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (65 palabras visibles; máximo 60; sobran 5, quita al menos 10): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n Es el supuesto jurídico donde una persona es capturada en el acto o tras un señalamiento directo con objetos del delito, sin que se interrumpa su bú"
+    },
+    {
+      "fecha": "2026-12-09",
+      "por": "Claude (operación diaria 9-12)",
+      "motivo": "causa del sistema, no del tema: la «Respuesta corta FIJA» del ángulo no llegaba al análisis (que no recibe el ángulo) y el análisis en caché se reutilizaba entre reaperturas; la revisión exigía la respuesta del modelo, no la fijada. Corregido en redactor.respuesta_fija/_fijar_respuesta (prueba de regresión en pruebas/test_redactor.py) → reabierta sin cambiar la pregunta ni las fuentes",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\"], \"visible\": \"  \\n   \\n Significa que una persona es detenida sin orden judicial al estar cometiendo un delito o in"
     }
   ]
 }

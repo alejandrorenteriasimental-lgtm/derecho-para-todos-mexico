@@ -588,6 +588,26 @@ def pregunta_plan(sol):
     return sol.get("pregunta") or sol.get("gancho") or sol.get("angulo") or sol["titulo"]
 
 
+def respuesta_fija(sol):
+    """La respuesta corta que el plan editorial fija al reabrir una solicitud («respuesta_fija», o «Respuesta corta FIJA
+    … «texto»» en el ángulo). Antes solo la veía el redactor: el análisis —que no recibe el ángulo— escribía su propia
+    respuesta, la caché la conservaba entre reaperturas y la revisión exigía en lo visible la del análisis, no la fijada
+    (lote 12, 7 y 8-12: T196, T197 y T198 descartadas otra vez por lo mismo). Devuelve None si no hay respuesta fijada."""
+    if isinstance(sol.get("respuesta_fija"), str) and sol["respuesta_fija"].strip():
+        return sol["respuesta_fija"].strip()
+    m = re.search(r"Respuesta corta FIJA[^«]*«([^»]+)»", str(sol.get("angulo") or ""))
+    return m.group(1).strip() if m else None
+
+
+def _fijar_respuesta(mapa, sol):
+    """Pone la respuesta fijada por el plan en el análisis. No relaja nada: después pasa por validar_mapa contra el texto
+    oficial completo, igual que cualquier respuesta del análisis."""
+    fija = respuesta_fija(sol)
+    if fija and isinstance(mapa, dict) and mapa.get("suficiente") is not False and mapa.get("respuesta_corta") != fija:
+        mapa = {**mapa, "respuesta_corta": fija}
+    return mapa
+
+
 def analizar(sol, fuentes, red, glosario, simulador=None, extra=""):
     """Etapa 1: la regla, sus condiciones, excepciones y fuentes ANTES de escribir una sola línea de la pieza."""
     tipo, req = razonamiento.tipo_pregunta(pregunta_plan(sol), sol.get("tipo_pregunta"))
@@ -596,6 +616,10 @@ def analizar(sol, fuentes, red, glosario, simulador=None, extra=""):
         nota = ("\n\nNOTA DE INVESTIGACIÓN EDITORIAL (no es texto oficial: úsala para entender el problema y los errores a evitar; "
                 "toda afirmación normativa debe salir de los textos oficiales de arriba, y lo que la nota marca como interpretación solo "
                 "puede ir en «interpretaciones» con su condición):\n" + (RAIZ / sol["investigacion"]).read_text()[:5000])
+    if respuesta_fija(sol):
+        nota += ("\n\nRESPUESTA CORTA FIJADA POR EL PLAN EDITORIAL (cópiala tal cual en «respuesta_corta»; tus reglas, elementos "
+                 "y citas deben sostenerla con el texto oficial, y «suficiente» se decide según si los textos la sostienen): «"
+                 + respuesta_fija(sol) + "»")
     t0 = getattr(red, "temperatura", None)
     if t0 is not None: red.temperatura = min(t0, 0.15)     # el análisis jurídico no debe ser creativo; la redacción sí conserva su temperatura
     try:
@@ -667,6 +691,8 @@ def _clave_analisis(sol, fuentes):
     import hashlib
     base = {"pregunta": pregunta_plan(sol), "tipo": sol.get("tipo_pregunta"),
             "fuentes": sorted((f["sigla"], str(f["articulo"]), hashlib.sha256(f["texto_oficial"].encode()).hexdigest()[:12]) for f in fuentes.values())}
+    if respuesta_fija(sol):                      # solo si hay respuesta fijada: las claves existentes no cambian
+        base["respuesta_fija"] = respuesta_fija(sol)
     return hashlib.sha256(json.dumps(base, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
@@ -675,7 +701,7 @@ def analisis_guardado(sol, fuentes):
     try: d = json.loads(f.read_text())
     except (OSError, ValueError): return None
     if d.get("objetado"): return None
-    m = d.get("mapa")
+    m = _fijar_respuesta(d.get("mapa"), sol)
     return m if isinstance(m, dict) and not validar_mapa(m, sol, fuentes) else None    # se vuelve a revisar (sin IA)
 
 
@@ -850,7 +876,7 @@ def generar(sol, transporte=verificador.transporte_http, simulador=None, env=Non
                 historial.append({"etapa": "analisis", "reutilizado": True, "errores": []})
             for intento in range(0 if mapa is not None else 2):
                 n_analisis += 1
-                m = _citas_exactas(analizar(sol, fuentes, red, glosario, simulador, extra_a), fuentes)
+                m = _fijar_respuesta(_citas_exactas(analizar(sol, fuentes, red, glosario, simulador, extra_a), fuentes), sol)
                 errores = validar_mapa(m, sol, fuentes)
                 if errores and errores[0].startswith("INSUFICIENTE"):
                     raise Descartada("el análisis concluyó que los textos oficiales no bastan para responder la pregunta: " + errores[0][14:300])

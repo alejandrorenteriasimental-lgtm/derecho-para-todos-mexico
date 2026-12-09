@@ -15,12 +15,12 @@
   "relacion": "independiente",
   "plantilla": "concepto",
   "angulo": "LGAMVLV art. 10. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible, sin agregar nada): «No. Puede ser un solo evento dañino o una serie de eventos.» Cita destacada (literal): «Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño». «OJO» (distinto de la respuesta, literal): «También incluye el acoso o el hostigamiento sexual.» No calificar la conducta (no escribir «ilegal», «delito» ni «atenta contra la igualdad»), no hablar de sanciones, denuncias ni autoridades. Sin bajada ni puntos. Máximo 40 palabras visibles en total (titular + respuesta + cita + «OJO» + fuente).",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "I20270313-T197",
   "archivo": "2027-03-13_imagen_T197-lote-12.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (75 palabras visibles; máximo 60; sobran 15, quita al menos 20): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. Basta un evento dañino o una serie de ellos. Esta conducta daña la integridad y seguridad de la mujer, impide su desarrollo profesional y atent",
   "ultima_categoria": "redaccion",
   "huella_entrada": "37f5b5653f5d79a1",
@@ -45,6 +45,13 @@
       "motivo": "1.er descarte de LGAMVLV 10: 73 palabras visibles (máx. 60) y respuesta reescrita con «conducta ilegal… atenta contra la igualdad» → reabierta con «OJO» más corto y tope de 40 palabras",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (73 palabras visibles; máximo 60; sobran 13, quita al menos 18): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. Es una conducta ilegal que daña la integridad de la mujer y atenta contra la igualdad, ya sea en un solo evento o en varios. \\n Puede consistir"
+    },
+    {
+      "fecha": "2026-12-09",
+      "por": "Claude (operación diaria 9-12)",
+      "motivo": "causa del sistema, no del tema: la «Respuesta corta FIJA» del ángulo no llegaba al análisis (que no recibe el ángulo) y el análisis en caché se reutilizaba entre reaperturas; la revisión exigía la respuesta del modelo, no la fijada. Corregido en redactor.respuesta_fija/_fijar_respuesta (prueba de regresión en pruebas/test_redactor.py) → reabierta sin cambiar la pregunta ni las fuentes",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (75 palabras visibles; máximo 60; sobran 15, quita al menos 20): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n No. Basta un evento dañino o una serie de ellos. Esta conducta daña la "
     }
   ]
 }

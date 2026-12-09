@@ -312,3 +312,44 @@ def test_objecion_a_una_distincion_del_analisis_obliga_a_rehacerlo():
     assert redactor._objeta_mapa(a, mapa)
     assert not redactor._objeta_mapa(a, {**mapa, "distinciones": []})
     assert not redactor._objeta_mapa({**a, "objeciones": [{"donde": "escena 3", "problema": "texto largo"}]}, mapa)
+
+
+# --- regresión 9-12-2026: la «Respuesta corta FIJA» de una solicitud reabierta debe llegar al análisis ---
+def test_respuesta_fija_se_lee_del_angulo_o_del_campo():
+    assert redactor.respuesta_fija({"angulo": "CNPP art. 146. Respuesta corta FIJA (cópiala tal cual): «Que te detienen así.» Cita…"}) == "Que te detienen así."
+    assert redactor.respuesta_fija({"respuesta_fija": " Sí. ", "angulo": "Respuesta corta FIJA: «No.»"}) == "Sí."
+    assert redactor.respuesta_fija({"angulo": "sin respuesta fijada"}) is None and redactor.respuesta_fija({}) is None
+
+
+def test_respuesta_fija_sustituye_la_del_analisis_y_cambia_la_clave_de_cache(tmp_path, monkeypatch):
+    fija = "No, una deuda civil por sí sola no te lleva a prisión."
+    sol = {**SOL, "angulo": f"CPEUM art. 17. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «{fija}» Sin bajada."}
+    m = redactor._fijar_respuesta(copy.deepcopy(ANALISIS), sol)
+    assert m["respuesta_corta"] == fija and ANALISIS["respuesta_corta"] != fija
+    # un análisis insuficiente no se «rellena» con la respuesta fijada
+    assert redactor._fijar_respuesta({"suficiente": False, "respuesta_corta": ""}, sol)["respuesta_corta"] == ""
+    # sin respuesta fijada nada cambia (las claves de caché ya guardadas siguen valiendo)
+    assert redactor._fijar_respuesta(copy.deepcopy(ANALISIS), SOL) == ANALISIS
+    fuentes = {"F1": {"sigla": "CPEUM", "articulo": "17", "texto_oficial": "Nadie puede ser aprisionado por deudas de carácter puramente civil."}}
+    assert redactor._clave_analisis(sol, fuentes) != redactor._clave_analisis(SOL, fuentes)
+    # el análisis guardado se reutiliza con la respuesta fijada (y vuelve a pasar validar_mapa)
+    monkeypatch.setattr(redactor, "ANALISIS", tmp_path)
+    monkeypatch.setattr(redactor, "validar_mapa", lambda mapa, s, f: [])
+    redactor.guardar_analisis(sol, fuentes, copy.deepcopy(ANALISIS))
+    assert redactor.analisis_guardado(sol, fuentes)["respuesta_corta"] == fija
+
+
+def test_el_prompt_del_analisis_recibe_la_respuesta_fija():
+    fija = "No, una deuda civil por sí sola no te lleva a prisión."
+    sol = {**SOL, "angulo": f"Respuesta corta FIJA: «{fija}»"}
+    vistos = []
+    class Red:
+        temperatura = 0.3
+        def completar(self, sistema, usuario, simulador=None):
+            vistos.append(usuario); return {}
+    fuentes = {"F1": {"sigla": "CPEUM", "articulo": "17", "documento": "Constitución", "texto_oficial": "Nadie puede ser aprisionado por deudas de carácter puramente civil."}}
+    try:
+        redactor.analizar(sol, fuentes, Red(), "")
+    except Exception:
+        pass
+    assert vistos and fija in vistos[0]
