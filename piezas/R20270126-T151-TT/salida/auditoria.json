@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "65.9 s"
+      "detalle": "61.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "65.9 s"
+      "detalle": "61.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,7 +38,7 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.0 LUFS"
+      "detalle": "-14.1 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "48 bloques"
+      "detalle": "46 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "926dcd716b9b209a"
+      "detalle": "ffbad07ff90366fc"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 36 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 8 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -120,27 +120,27 @@
   "registro": {
     "id": "R20270126-T151-TT",
     "titulo": "¿Quién investiga los delitos en México?",
-    "fecha": "2026-12-09T01:38:33+00:00",
-    "sha256": "926dcd716b9b209a01bcd8543125ce16ee3d3b5f8845fa2d9e3bb828a2b4cde7",
-    "duracion_s": 65.9,
+    "fecha": "2026-12-10T00:20:03+00:00",
+    "sha256": "ffbad07ff90366fce7f4603124841df5140b77c18d0abc1d306f6c3fa7c764cd",
+    "duracion_s": 61.5,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "40c2b19202382fc162e4381a9583b1b9d768c8575d6a0608cf2303ba0e78ef61",
+    "huella_guion": "d39c3871d2bb5f7dd160b4d32e5a27e0da0c143c279f17128f2bb001610a151a",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 21.7,
-      "musica": 2.9,
-      "render_video": 40.9,
-      "mezcla_audio": 2.3,
-      "auditoria_tecnica": 8.3
+      "narracion": 16.0,
+      "musica": 2.5,
+      "render_video": 34.3,
+      "mezcla_audio": 1.7,
+      "auditoria_tecnica": 5.7
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.27,
-      "computo_equivalente_runner_usd": 0.0076,
+      "computo_minutos": 1.0,
+      "computo_equivalente_runner_usd": 0.006,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1976,
-    "caracteres_narrados": 1000
+    "frames": 1844,
+    "caracteres_narrados": 932
   }
 }
