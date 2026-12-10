@@ -1,0 +1,251 @@
+{
+  "id": "R20270129-T154-TT",
+  "formato": "reel",
+  "titulo": "¿Puedes elegir libremente tu religión según la ley?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T154",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "24",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Toda persona tiene derecho a la libertad de convicciones éticas, de conciencia y de religión, y a tener o adoptar, en su caso, la de su agrado.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 24",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-10"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "24",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "siempre que no constituyan un delito o falta penados por la ley. Nadie podrá utilizar los actos públicos de expresión de esta libertad con fines políticos, de proselitismo o de propaganda política.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 24",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-10"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "24",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Los actos religiosos de culto público se celebrarán ordinariamente en los templos. Los que extraordinariamente se celebren fuera de éstos se sujetarán a la ley reglamentaria.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 24",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-10"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Puedes elegir tu religión?",
+      "titulo": [
+        "¿PUEDES",
+        "ELEGIR TU",
+        "RELIGIÓN?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí: es un derecho de toda persona.",
+      "titulo": [
+        "DERECHO A",
+        "ELEGIR"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La Constitución dice: «Toda persona tiene derecho a la libertad de convicciones éticas, de conciencia y de religión, y a tener o adoptar, en su caso, la de su agrado».",
+      "etiqueta": "Constitución, artículo 24",
+      "cita": "Toda persona tiene derecho a la libertad de convicciones éticas, de conciencia y de religión, y a tener o adoptar, en su caso, la de su agrado.",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Derecho a elegir la religión de su agrado",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Eso sí, los actos de culto no deben constituir un delito o falta, y los actos públicos de esta libertad no pueden usarse con fines políticos, de proselitismo o de propaganda política.",
+      "items": [
+        "Culto: sin delito ni falta",
+        "Actos públicos: no políticos",
+        "Ni proselitismo ni propaganda"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Límites a los actos de culto y propaganda política",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "encabezado": "Lugar de los actos de culto",
+      "detalle": "Ordinariamente en los templos",
+      "texto": "Además, la ley establece que los actos religiosos de culto público se celebrarán ordinariamente en los templos. Si se realizan fuera de ellos, deben sujetarse a la ley reglamentaria. También es importante saber que el Congreso no puede dictar leyes que establezcan o prohíban religión alguna en el país.",
+      "fuente_corta": "Constitución, art. 24",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Los actos de culto público se realizan ordinariamente en templos",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Así que sí: puedes tener o adoptar la religión de tu agrado; los límites son para el culto y sus actos públicos. Recuerda que esta libertad protege tanto tus creencias privadas como tu derecho a participar en ceremonias colectivas.",
+      "titulo": [
+        "CONCLUSIÓN",
+        "LEGAL"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Puedes elegir tu religión?",
+    "concepto_central": "libertad de religión",
+    "respuesta_corta": "Sí, toda persona tiene derecho a tener o adoptar la religión de su agrado.",
+    "reglas": [
+      {
+        "conclusion": "Toda persona tiene derecho a elegir y adoptar la religión de su agrado.",
+        "fuente": "F1",
+        "cita_literal": "Toda persona tiene derecho a la libertad de convicciones éticas, de conciencia y de religión, y a tener o adoptar, en su caso, la de su agrado.",
+        "condiciones": [
+          "siempre que no constituyan un delito o falta penados por la ley",
+          "nadie podrá utilizar los actos públicos de expresión de esta libertad con fines políticos, de proselitismo o de propaganda política"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "24"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "Sí, tienes derecho a tener o adoptar la religión de tu agrado.",
+        "fuente": "F1",
+        "cita_literal": "Toda persona tiene derecho a la libertad de convicciones éticas, de conciencia y de religión, y a tener o adoptar, en su caso, la de su agrado."
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Los actos de culto no deben constituir un delito o falta, ni usarse con fines políticos o de propaganda.",
+        "fuente": "F1",
+        "cita_literal": "siempre que no constituyan un delito o falta penados por la ley. Nadie podrá utilizar los actos públicos de expresión de esta libertad con fines políticos, de proselitismo o de propaganda política."
+      },
+      {
+        "elemento": "excepcion",
+        "estado": "no_aplica",
+        "respuesta": "",
+        "fuente": "F1",
+        "cita_literal": "",
+        "motivo": "el texto oficial no prevé excepciones a la libertad de adoptar una religión, sino límites en la práctica de cultos y actos públicos"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto no detalla procedimientos administrativos ni sanciones específicas para quienes violen las restricciones de culto público."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-10T05:54:35+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 2,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Puedes elegir tu religión?",
+  "variante": "tiktok",
+  "tipo_pregunta": "derecho",
+  "revision_razonamiento": [],
+  "copy": "¿Puedes elegir tu religión?\n\nSí. El artículo 24 de la Constitución dice: «Toda persona tiene derecho a la libertad de convicciones éticas, de conciencia y de religión, y a tener o adoptar, en su caso, la de su agrado».\n\nLos límites están en la práctica: participar en ceremonias y actos de culto es libre «siempre que no constituyan un delito o falta penados por la ley», y «nadie podrá utilizar los actos públicos de expresión de esta libertad con fines políticos, de proselitismo o de propaganda política».\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 24.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Toda persona tiene derecho a elegir y adoptar la religión de su agrado.",
+              "sostenida": "si",
+              "motivo": "El texto constitucional establece explícitamente el derecho a tener o adoptar la religión de su agrado."
+            },
+            {
+              "conclusion": "Los actos de culto no deben constituir un delito o falta, y los actos públicos de esta libertad no pueden usarse con fines políticos, de proselitismo o de propaganda política.",
+              "sostenida": "si",
+              "motivo": "La norma impone estas restricciones específicas para el ejercicio de la libertad de culto en actos públicos."
+            },
+            {
+              "conclusion": "Los actos religiosos de culto público se celebrarán ordinariamente en los templos. Si se realizan fuera de ellos, deben sujetarse a la ley reglamentaria. También es importante saber que el Congreso no puede dictar leyes que establezcan o prohíban religión alguna en el país.",
+              "sostenida": "si",
+              "motivo": "La conclusión transcribe fielmente las disposiciones sobre la sede de los actos de culto y la limitación de facultades del Congreso."
+            },
+            {
+              "conclusion": "Puedes tener o adoptar la religión de tu agrado; los límites son para el culto y sus actos públicos. Esta libertad protege tanto tus creencias privadas como tu derecho a participar en ceremonias colectivas.",
+              "sostenida": "si",
+              "motivo": "Sintetiza correctamente la distinción entre el derecho de creencia (libertad de tener/adoptar) y las condiciones para la manifestación del culto (público/privado y límites legales)."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  },
+  "version_tiktok": {
+    "de": "R20270129-T154",
+    "huella_guion_base": "321b28ef4043b9ce40e7c490334b970af2cb8344de263a45ca68a2ea800fa05b",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se añadió la condición constitucional sobre el lugar donde deben celebrarse ordinariamente los actos de culto público, citando el artículo 24."
+    },
+    "version_base": "f93731d911502ec2",
+    "fecha_calendario": "2027-01-18"
+  }
+}
