@@ -1,0 +1,270 @@
+{
+  "id": "R20270127-T152-TT",
+  "formato": "reel",
+  "titulo": "¿Pueden ponerle piezas usadas a tu producto al repararlo?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T152",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "60",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Las personas dedicadas a la reparación de toda clase de productos deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 60",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-11"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "60",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 60",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-11"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "60",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "da al consumidor el derecho a exigir los gastos necesarios que pruebe haber efectuado y, en su caso, a la bonificación a que se refiere el artículo 92 TER de esta ley.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 60",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-11"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Pueden ponerle piezas usadas a tu producto cuando lo reparan?",
+      "titulo": [
+        "¿PIEZAS USADAS?",
+        "EN TU PRODUCTO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "La respuesta es: depende. La regla es que deben ser nuevas, a menos que tú autorices expresamente el uso de piezas distintas.",
+      "titulo": [
+        "DEPENDE DE",
+        "TU AUTORIZACIÓN"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley dice: «deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras».",
+      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 60",
+      "cita": "deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Quienes reparan productos deben usar piezas nuevas salvo autorización expresa del cliente.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, si el técnico sugiere una pieza usada para ahorrar, no puede instalarla por su cuenta. Tú debes autorizarlo de forma expresa para que el uso de refacciones distintas a las nuevas sea legal.",
+      "titulo": [
+        "POR EJEMPLO",
+        "CASO PRÁCTICO"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "interpretacion",
+          "texto": "El técnico no puede instalar piezas usadas por iniciativa propia sin la autorización clara del cliente.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Si las piezas no cumplen normas obligatorias, puedes exigir los gastos necesarios que pruebes y, en su caso, una bonificación.",
+      "items": [
+        "Gastos necesarios probados",
+        "En su caso, bonificación"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Si las refacciones no cumplen normas obligatorias, el consumidor puede exigir gastos y bonificación.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Si decides aceptar piezas usadas, autorízalo de forma expresa. La ley exige que el consentimiento sea claro para que el prestador del servicio use componentes que no sean nuevos y apropiados.",
+      "encabezado": "Autorización expresa",
+      "detalle": "La ley exige que sea expresa",
+      "fuente_corta": "LFPC, art. 60",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Pueden ponerle piezas usadas a tu producto cuando lo reparan?",
+    "concepto_central": "empleo de partes y refacciones nuevas o usadas en la reparación",
+    "respuesta_corta": "Depende: quienes reparan productos deben usar piezas nuevas, salvo que el solicitante del servicio autorice expresamente que se utilicen otras.",
+    "reglas": [
+      {
+        "conclusion": "Quienes reparan productos deben utilizar refacciones nuevas y apropiadas, a menos que la persona que solicita el servicio autorice expresamente el uso de otras.",
+        "fuente": "F1",
+        "cita_literal": "Las personas dedicadas a la reparación de toda clase de productos deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras.",
+        "condiciones": [
+          "que se trate de personas dedicadas a la reparación de toda clase de productos"
+        ],
+        "excepciones": [
+          "autorización expresa del solicitante del servicio para utilizar otras partes o refacciones"
+        ],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "60"
+        }
+      },
+      {
+        "conclusion": "Si se usan refacciones sujetas a normas obligatorias que no cumplan con los requisitos, el consumidor puede exigir los gastos necesarios probados y la bonificación legal.",
+        "fuente": "F1",
+        "cita_literal": "da al consumidor el derecho a exigir los gastos necesarios que pruebe haber efectuado y, en su caso, a la bonificación a que se refiere el artículo 92 TER de esta ley.",
+        "condiciones": [
+          "que las refacciones o partes estén sujetas a normas de cumplimiento obligatorio",
+          "que el consumidor pruebe haber efectuado los gastos necesarios"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "60"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La regla exige emplear piezas nuevas salvo autorización expresa; si las refacciones no cumplen normas obligatorias, surge el derecho a exigir gastos probados y la bonificación legal.",
+        "fuente": "F1",
+        "cita_literal": "da al consumidor el derecho a exigir los gastos necesarios que pruebe haber efectuado y, en su caso, a la bonificación a que se refiere el artículo 92 TER de esta ley."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no precisa autoridades, procedimiento de reclamación ni plazos para exigir los gastos o la bonificación."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-11T20:08:47+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 3,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 3,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Pueden ponerle piezas usadas a tu producto cuando lo reparan?",
+  "variante": "tiktok",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Pueden ponerle piezas usadas a tu producto cuando lo reparan?\n\nDepende. El artículo 60 de la Ley Federal de Protección al Consumidor dice que quienes reparan productos «deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras».\n\nY si las refacciones están sujetas a normas de cumplimiento obligatorio y se usan otras que no las cumplen, tienes «derecho a exigir los gastos necesarios que pruebe haber efectuado y, en su caso, a la bonificación» que prevé la ley.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 60.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 868 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 62: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+        ],
+        "visible": "  \n ¿Pueden ponerle piezas usadas a tu producto cuando lo reparan? \n ¿PIEZAS USADAS? \n EN TU PRODUCTO \n La respuesta es: depende. La regla es que deben ser nuevas, a menos que tú autorices expresamente el uso de piezas distintas. \n DEPENDE DE \n TU AUTORIZACIÓN \n La ley dice: «deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras». \n deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras \n Por ejemplo, si el técnico sugiere una pieza usada, no puede instalarla por su cuenta. Tú debes autorizarlo de forma clara para que sea legal. \n POR EJEMPLO \n CASO PRÁCTICO \n Si las piezas no cumplen normas obligatorias, puedes exigir los gastos necesarios que pruebes y,"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 868 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 62: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "errores_esquema": [
+          "narración de 1054 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 14: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Pueden ponerle piezas usadas a tu producto cuando lo reparan? \n ¿PIEZAS USADAS? \n EN TU PRODUCTO \n La respuesta es: depende. La regla es que deben ser nuevas, a menos que tú autorices expresamente el uso de piezas distintas. \n DEPENDE DE \n TU AUTORIZACIÓN \n La ley dice: «deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras». \n deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras \n Por ejemplo, si el técnico sugiere una pieza usada para ahorrar, no puede instalarla por su cuenta. Tú, como solicitante del servicio, debes autorizarlo de forma expresa para que el uso de refacciones distintas a las nuevas sea legal. \n POR EJEMPLO \n CASO PRÁCTICO \n Si l"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 2,
+        "errores": [
+          "narración de 1054 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 14: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 2,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Quienes reparan productos deben utilizar refacciones nuevas y apropiadas, a menos que la persona que solicita el servicio autorice expresamente el uso de otras.",
+              "sostenida": "si",
+              "motivo": "La conclusión refleja fielmente la obligación principal y la excepción (autorización expresa) establecida en el artículo 60."
+            },
+            {
+              "conclusion": "Si se usan refacciones sujetas a normas obligatorias que no cumplan con los requisitos, el consumidor puede exigir los gastos necesarios probados y la bonificación legal.",
+              "sostenida": "si",
+              "motivo": "La conclusión identifica correctamente la condición (sujeción a normas obligatorias) y las consecuencias jurídicas (gastos probados y bonificación) que dicta la norma."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  },
+  "version_tiktok": {
+    "de": "R20270127-T152",
+    "huella_guion_base": "e996cb33b32392ba0ad198e85cfe15c08cb1e0d00de23e0bec021798a35cb7ba",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agrega un ejemplo práctico sobre la necesidad de autorización para piezas usadas basado en el artículo 60 de la LFPC.",
+      "cita_literal": "deberán emplear partes y refacciones nuevas y apropiadas para el producto de que se trate, salvo que el solicitante del servicio autorice expresamente que se utilicen otras"
+    },
+    "version_base": "a58e67b379edbeaf",
+    "fecha_calendario": "2027-01-22"
+  }
+}

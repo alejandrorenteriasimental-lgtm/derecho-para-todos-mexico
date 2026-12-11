@@ -1,0 +1,126 @@
+{
+  "tecnica": [
+    {
+      "control": "Formato 1080×1350 PNG (4:5)",
+      "resultado": "APROBADO",
+      "detalle": "(1080, 1350) PNG"
+    },
+    {
+      "control": "Peso menor a 8 MB",
+      "resultado": "APROBADO",
+      "detalle": "1170 KB"
+    },
+    {
+      "control": "Tamaño mínimo de texto ≥ 24 px (cuerpo ≥ 32)",
+      "resultado": "APROBADO",
+      "detalle": "mínimo 26 px"
+    },
+    {
+      "control": "Contraste WCAG AA ≥ 4.5:1 en todos los textos",
+      "resultado": "APROBADO",
+      "detalle": "peor 5.85:1 («Fuente: Ley de Migración»)"
+    },
+    {
+      "control": "Todo el texto dentro de márgenes seguros",
+      "resultado": "APROBADO",
+      "detalle": "margen 72 px"
+    },
+    {
+      "control": "Contenido sin invadir el pie",
+      "resultado": "APROBADO",
+      "detalle": "fin del contenido en y=1052"
+    },
+    {
+      "control": "Contenido ≤ 60 palabras (una idea central; el resto va en el copy)",
+      "resultado": "APROBADO",
+      "detalle": "48 palabras sin cabecera ni pie"
+    },
+    {
+      "control": "OCR: el texto renderizado es legible y completo (≥ 90 %)",
+      "resultado": "APROBADO",
+      "detalle": "100% de 39 palabras reconocidas"
+    },
+    {
+      "control": "Firma de marca y aviso presentes",
+      "resultado": "APROBADO",
+      "detalle": ""
+    },
+    {
+      "control": "Fuente visible en la pieza",
+      "resultado": "APROBADO",
+      "detalle": ""
+    },
+    {
+      "control": "No es casi idéntica a una imagen anterior",
+      "resultado": "APROBADO",
+      "detalle": "distancia mínima 256/256"
+    }
+  ],
+  "juridica": {
+    "decision": "APTO",
+    "tipo_retencion": null,
+    "motivos": [],
+    "verificacion": "APTA",
+    "carril": "A",
+    "reglas": [
+      {
+        "control": "Aviso de información general",
+        "resultado": "APROBADO",
+        "detalle": "Debe decir que no es asesoría legal"
+      },
+      {
+        "control": "Leyenda de jurisdicción en temas penales o locales",
+        "resultado": "APROBADO",
+        "detalle": "Requerida si se cita derecho penal"
+      },
+      {
+        "control": "Sin frases de asesoría o adjetivos de culpabilidad",
+        "resultado": "APROBADO",
+        "detalle": "ninguna"
+      },
+      {
+        "control": "Sin personas reales identificables",
+        "resultado": "APROBADO",
+        "detalle": "ninguna"
+      },
+      {
+        "control": "La fuente al pie de cada cita es el artículo citado",
+        "resultado": "APROBADO",
+        "detalle": "coinciden"
+      }
+    ]
+  },
+  "metadatos": {
+    "id": "I20270313-T197",
+    "formato": "imagen",
+    "titulo": "¿Tienen derechos?",
+    "plantilla": "concepto",
+    "archivo": "I20270313-T197.png",
+    "sha256": "a55fb9cc05d26cb98693298e010690221feac89f5590881ce99f20000e8151dc",
+    "ahash": "1000011111111111111111111111111111111111111111111111111111111111100000000000011111111111111111111111111111111111100011111111111110000000000000011000000000000001100000000000000111100101111111111111111111111111111111111111111111111111111111111111111111111101",
+    "huella_guion": "ad207a716fbb397f6c3d548107cf77d8f6ecc62b7e55a8204ad421aa5ffd7514",
+    "texto_alternativo": "Imagen informativa sobre los derechos de migrantes en situación irregular en México. El titular pregunta ¿Tienen derechos? La respuesta indica que sí, con igualdad y sin discriminación. Incluye una cita de la Ley de Migración sobre el trato igualitario y una nota sobre la protección reforzada para mujeres y menores.",
+    "copy": "En México, el estatus migratorio no elimina la dignidad de las personas. Según el artículo 67 de la Ley de Migración, quienes se encuentran en situación irregular conservan derechos fundamentales.\n\nLa ley es clara: todos tienen derecho a un trato igualitario y sin discriminación. Además, las autoridades migratorias tienen la obligación de brindar protección reforzada a mujeres, niñas, niños y adolescentes.\n\nEs importante conocer lo que dice la norma para promover el respeto a los derechos humanos. Guarda esta información o compártela con quien la necesite.\n\nEsto es información general, no es asesoría legal.",
+    "fuentes": [
+      {
+        "id": "F1",
+        "documento": "Ley de Migración",
+        "articulo": "67",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+      },
+      {
+        "id": "F2",
+        "documento": "Ley de Migración",
+        "articulo": "67",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf"
+      }
+    ],
+    "relacion_reel": "independiente",
+    "estado": "APTO",
+    "fecha": "2026-12-11T20:04:44+00:00",
+    "costo": {
+      "apis_de_pago_usd": 0.0,
+      "nota": "Pillow + tesseract, locales y gratuitos"
+    }
+  }
+}
