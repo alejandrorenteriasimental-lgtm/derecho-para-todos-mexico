@@ -1,280 +1,287 @@
 {
-  "id": "R20270125-T150-TT",
-  "formato": "reel",
-  "titulo": "¿Te pueden pedir quedarte más tiempo por una emergencia laboral?",
-  "version_esquema": "0.3",
-  "riesgo": "bajo",
-  "carril_inicial": "A",
-  "tema_id": "T150",
-  "fuentes": {
-    "F1": {
-      "tipo": "ley",
-      "nivel": "oficial",
-      "documento": "Ley Federal del Trabajo",
-      "articulo": "65",
-      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
-      "texto_literal": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-      "cita": "Ley Federal del Trabajo, artículo 65",
-      "jurisdiccion": "federal (aplica en todo el país)",
-      "consultado": "2026-12-11"
-    },
-    "F2": {
-      "tipo": "ley",
-      "nivel": "oficial",
-      "documento": "Ley Federal del Trabajo",
-      "articulo": "65",
-      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
-      "texto_literal": "En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa, la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-      "cita": "Ley Federal del Trabajo, artículo 65",
-      "jurisdiccion": "federal (aplica en todo el país)",
-      "consultado": "2026-12-11"
-    },
-    "F3": {
-      "tipo": "ley",
-      "nivel": "oficial",
-      "documento": "Ley Federal del Trabajo",
-      "articulo": "67",
-      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
-      "texto_literal": "Las horas de trabajo a que se refiere el artículo 65, se retribuirán con una cantidad igual a la que corresponda a cada una de las horas de la jornada.",
-      "cita": "Ley Federal del Trabajo, artículo 67",
-      "jurisdiccion": "federal (aplica en todo el país)",
-      "consultado": "2026-12-11"
-    },
-    "F4": {
-      "tipo": "ley",
-      "nivel": "oficial",
-      "documento": "Ley Federal del Trabajo",
-      "articulo": "65",
-      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
-      "texto_literal": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-      "cita": "Ley Federal del Trabajo, artículo 65",
-      "jurisdiccion": "federal (aplica en todo el país)",
-      "consultado": "2026-12-11"
-    }
+ "id": "R20270125-T150-TT",
+ "formato": "reel",
+ "titulo": "¿Te pueden pedir quedarte más tiempo por una emergencia laboral?",
+ "version_esquema": "0.3",
+ "riesgo": "bajo",
+ "carril_inicial": "A",
+ "tema_id": "T150",
+ "fuentes": {
+  "F1": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "65",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+   "cita": "Ley Federal del Trabajo, artículo 65",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-11"
   },
-  "escenas": [
-    {
-      "tipo": "gancho",
-      "texto": "¿Te pueden pedir quedarte más tiempo por una emergencia?",
-      "titulo": [
-        "¿TE QUEDAS MÁS",
-        "TIEMPO POR UNA",
-        "EMERGENCIA?"
-      ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "titular",
-      "texto": "La respuesta es sí, pero solo ante un siniestro o riesgo inminente en que peligre la vida de las personas o la existencia de la empresa.",
-      "titulo": [
-        "SÍ, ANTE SINIESTRO",
-        "O RIESGO INMINENTE"
-      ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "cita",
-      "texto": "La ley dice: «la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.».",
-      "etiqueta": "Ley Federal del Trabajo, art. 65",
-      "cita": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-      "afirmaciones": [
-        {
-          "id": "A4",
-          "tipo": "hecho_normativo",
-          "texto": "Ante ese riesgo, la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-          "fuente": "F4",
-          "comparar_literal": true
-        }
-      ]
-    },
-    {
-      "tipo": "lista",
-      "texto": "Esta prórroga extraordinaria solo procede ante un peligro inminente, para evitar esos males y por el tiempo estrictamente indispensable.",
-      "items": [
-        "Siniestro o riesgo inminente",
-        "Para evitar esos males",
-        "Solo tiempo indispensable"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A1",
-          "tipo": "hecho_normativo",
-          "texto": "La jornada laboral puede prolongarse únicamente por el tiempo estrictamente necesario en situaciones de siniestro o peligro inminente para las personas o la empresa.",
-          "fuente": "F1"
-        }
-      ]
-    },
-    {
-      "tipo": "titular",
-      "texto": "Por ejemplo, una sobrecarga habitual de trabajo o una urgencia comercial común no constituyen un riesgo inminente para la vida o la empresa.",
-      "titulo": [
-        "POR EJEMPLO: NO",
-        "APLICA A CARGA",
-        "HABITUAL DE TRABAJO"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A2",
-          "tipo": "interpretacion",
-          "texto": "Una sobrecarga habitual de trabajo o una emergencia comercial que no comprometa la vida o la subsistencia de la empresa no entra en este supuesto legal.",
-          "fuente": "F2"
-        }
-      ]
-    },
-    {
-      "tipo": "excepcion",
-      "numero": 1,
-      "texto": "Respecto al pago, la norma laboral dispone que las horas trabajadas en estos casos se pagarán igual que cada hora de la jornada ordinaria.",
-      "encabezado": "Pago igual a la jornada ordinaria",
-      "detalle": "Misma cantidad por cada hora",
-      "fuente_corta": "Ley Federal del Trabajo, art. 67",
-      "afirmaciones": [
-        {
-          "id": "A3",
-          "tipo": "hecho_normativo",
-          "texto": "El tiempo trabajado en emergencias o siniestros se retribuirá con un pago igual al de las horas ordinarias.",
-          "fuente": "F3"
-        }
-      ]
-    },
-    {
-      "tipo": "titular",
-      "texto": "En resumen: únicamente ante siniestro o riesgo inminente es legal extender la jornada, retribuyendo el tiempo como jornada ordinaria.",
-      "titulo": [
-        "SOLO ANTE SINIESTRO",
-        "O RIESGO INMINENTE"
-      ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
-      "aviso": "Información general, no asesoría legal.",
-      "afirmaciones": []
-    }
-  ],
-  "razonamiento": {
-    "suficiente": true,
-    "pregunta": "¿Te pueden pedir quedarte más tiempo si hay una emergencia en tu trabajo?",
-    "concepto_central": "prolongación de la jornada de trabajo por siniestro o riesgo inminente",
-    "respuesta_corta": "Sí, la jornada de trabajo podrá prolongarse si hay un siniestro o riesgo inminente que ponga en peligro vidas o la existencia de la empresa.",
-    "reglas": [
-      {
-        "conclusion": "La jornada laboral puede prolongarse únicamente por el tiempo estrictamente necesario en situaciones de siniestro o peligro inminente para las personas o la empresa.",
-        "fuente": "F1",
-        "cita_literal": "En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa, la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-        "condiciones": [
-          "Que exista un siniestro o riesgo inminente",
-          "Que peligre la vida del trabajador, de sus compañeros, del patrón o la existencia misma de la empresa",
-          "Que la prolongación sea por el tiempo estrictamente indispensable para evitar esos males"
-        ],
-        "excepciones": [],
-        "ref": {
-          "documento": "Ley Federal del Trabajo",
-          "articulo": "65"
-        }
-      },
-      {
-        "conclusion": "El tiempo trabajado en emergencias o siniestros se retribuye con un pago igual al de las horas ordinarias.",
-        "fuente": "F2",
-        "cita_literal": "Las horas de trabajo a que se refiere el artículo 65, se retribuirán con una cantidad igual a la que corresponda a cada una de las horas de la jornada.",
-        "condiciones": [
-          "Que corresponda a las horas laboradas conforme al supuesto del artículo 65"
-        ],
-        "excepciones": [],
-        "ref": {
-          "documento": "Ley Federal del Trabajo",
-          "articulo": "67"
-        }
-      }
-    ],
-    "elementos": [
-      {
-        "elemento": "efecto",
-        "estado": "cubierto",
-        "respuesta": "Es legal prolongar la jornada únicamente durante el tiempo indispensable para evitar el mal y dichas horas se pagarán de manera equivalente a las horas ordinarias.",
-        "fuente": "F1",
-        "cita_literal": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
-        "motivo": null
-      }
-    ],
-    "interpretaciones": [
-      {
-        "afirmacion": "Una sobrecarga habitual de trabajo o una emergencia comercial que no comprometa la vida o la subsistencia de la empresa no entra en este supuesto legal.",
-        "condicion": "Cuando no se configure un siniestro o riesgo inminente para la vida o la existencia de la empresa",
-        "base": "Texto taxativo del artículo 65 de la Ley Federal del Trabajo"
-      }
-    ],
-    "distinciones": [],
-    "limites": "Los textos proporcionados no detallan consecuencias por incumplimiento en el pago, sanciones administrativas ni procedimientos de impugnación."
+  "F2": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "65",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa, la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+   "cita": "Ley Federal del Trabajo, artículo 65",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-11"
   },
-  "generacion": {
-    "afirmaciones_eliminadas_sin_ancla": [],
-    "fecha": "2026-12-11T02:50:59+00:00",
-    "metodo": "ampliacion_tiktok_v1",
-    "metricas": {
-      "llamadas_ia": {
-        "redactor": 2,
-        "auditor": 1
-      },
-      "llamadas_ia_total": 3,
-      "intentos_analisis": 0,
-      "intentos_redaccion": 1,
-      "investigacion_complementaria": false
-    },
-    "modelos": {
-      "redactor": "gemini-3.6-flash"
-    }
+  "F3": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "67",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "Las horas de trabajo a que se refiere el artículo 65, se retribuirán con una cantidad igual a la que corresponda a cada una de las horas de la jornada.",
+   "cita": "Ley Federal del Trabajo, artículo 67",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-11"
   },
-  "pregunta_original": "¿Te pueden pedir quedarte más tiempo si hay una emergencia en tu trabajo?",
-  "variante": "tiktok",
-  "tipo_pregunta": "legalidad",
-  "revision_razonamiento": [],
-  "copy": "¿Te pueden pedir quedarte más tiempo si hay una emergencia en tu trabajo?\n\nSí, pero solo «En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa», y «por el tiempo estrictamente indispensable para evitar esos males» (art. 65).\n\nEsas horas «se retribuirán con una cantidad igual a la que corresponda a cada una de las horas de la jornada» (art. 67).\n\nFuente: Ley Federal del Trabajo, artículos 65 y 67.\n\nEsto es información general, no es asesoría legal.",
-  "auditoria_ia": {
-    "veredicto": "sin_objeciones",
-    "modelo_auditor": "gemini-3.1-flash-lite",
-    "historial": [
-      {
-        "etapa": "redaccion",
-        "intento": 0,
-        "auditoria_ia": {
-          "veredicto": "sin_objeciones",
-          "cobertura": {
-            "responde_nucleo": true,
-            "faltantes": []
-          },
-          "conclusiones": [
-            {
-              "conclusion": "La jornada laboral puede prolongarse únicamente por el tiempo estrictamente necesario en situaciones de siniestro o peligro inminente para las personas o la empresa.",
-              "sostenida": "si",
-              "motivo": "El texto del artículo 65 establece taxativamente las condiciones de siniestro o riesgo inminente y el límite temporal de lo estrictamente indispensable."
-            },
-            {
-              "conclusion": "El tiempo trabajado en emergencias o siniestros se retribuye con un pago igual al de las horas ordinarias.",
-              "sostenida": "si",
-              "motivo": "El artículo 67 especifica que la retribución debe ser una cantidad igual a la que corresponde a cada hora de la jornada ordinaria."
-            },
-            {
-              "conclusion": "Una sobrecarga habitual de trabajo o una emergencia comercial que no comprometa la vida o la subsistencia de la empresa no entra en este supuesto legal.",
-              "sostenida": "si",
-              "motivo": "Es una interpretación válida por exclusión, basada en la delimitación estricta de los supuestos previstos en el artículo 65."
-            }
-          ],
-          "objeciones": []
-        }
-      }
-    ],
-    "familia_distinta": false
-  },
-  "version_tiktok": {
-    "de": "R20270125-T150",
-    "huella_guion_base": "e5be503325bfce5fa9521b150ac8c87445c8fd816bcb1ffa17161da23a1a2af5",
-    "ampliacion": {
-      "tipo": "ejemplo",
-      "resumen": "Se agregó un ejemplo práctico aclarando que la sobrecarga ordinaria no es un riesgo inminente con cita del art. 65 de la LFT: 'En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa, la jornada de trabajo podrá prolongarse por el tiempo strictly indispensable para evitar esos males.'"
-    },
-    "version_base": "6c109840a431bc3f",
-    "fecha_calendario": "2027-01-21"
+  "F4": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "65",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+   "cita": "Ley Federal del Trabajo, artículo 65",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-11"
   }
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Te pueden pedir quedarte más tiempo por una emergencia?",
+   "titulo": [
+    "¿TE QUEDAS MÁS",
+    "TIEMPO POR UNA",
+    "EMERGENCIA?"
+   ],
+   "afirmaciones": []
+  },
+  {
+   "tipo": "titular",
+   "texto": "La respuesta es sí, pero solo si por un siniestro o riesgo inminente peligra tu vida, la de tus compañeros o la del patrón, o la existencia misma de la empresa.",
+   "titulo": [
+    "SÍ, ANTE SINIESTRO",
+    "O RIESGO INMINENTE"
+   ],
+   "afirmaciones": []
+  },
+  {
+   "tipo": "cita",
+   "texto": "La ley dice que, ante ese riesgo, «la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.»",
+   "etiqueta": "Ley Federal del Trabajo, art. 65",
+   "cita": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+   "afirmaciones": [
+    {
+     "id": "A4",
+     "tipo": "hecho_normativo",
+     "texto": "Ante ese riesgo, la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+     "fuente": "F4",
+     "comparar_literal": true
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "texto": "Esta prolongación solo procede ante ese siniestro o riesgo inminente, para evitar esos males y por el tiempo estrictamente indispensable.",
+   "items": [
+    "Siniestro o riesgo inminente",
+    "Para evitar esos males",
+    "Solo tiempo indispensable"
+   ],
+   "afirmaciones": [
+    {
+     "id": "A1",
+     "tipo": "hecho_normativo",
+     "texto": "La jornada laboral puede prolongarse únicamente por el tiempo estrictamente necesario en situaciones de siniestro o peligro inminente para las personas o la empresa.",
+     "fuente": "F1"
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "texto": "Por ejemplo, una sobrecarga habitual de trabajo o una urgencia comercial común no ponen en peligro la vida de nadie ni la existencia misma de la empresa.",
+   "titulo": [
+    "POR EJEMPLO: NO",
+    "APLICA A CARGA",
+    "HABITUAL DE TRABAJO"
+   ],
+   "afirmaciones": [
+    {
+     "id": "A2",
+     "tipo": "interpretacion",
+     "texto": "Una sobrecarga habitual de trabajo o una emergencia comercial que no comprometa la vida o la subsistencia de la empresa no entra en este supuesto legal.",
+     "fuente": "F2"
+    }
+   ]
+  },
+  {
+   "tipo": "excepcion",
+   "numero": 1,
+   "texto": "Respecto al pago, la norma laboral dispone que las horas trabajadas en estos casos se pagarán igual que cada hora de la jornada ordinaria.",
+   "encabezado": "Pago igual a la jornada ordinaria",
+   "detalle": "Misma cantidad por cada hora",
+   "fuente_corta": "Ley Federal del Trabajo, art. 67",
+   "afirmaciones": [
+    {
+     "id": "A3",
+     "tipo": "hecho_normativo",
+     "texto": "El tiempo trabajado en emergencias o siniestros se retribuirá con un pago igual al de las horas ordinarias.",
+     "fuente": "F3"
+    }
+   ]
+  },
+  {
+   "tipo": "titular",
+   "texto": "En resumen: por una emergencia, solo ante siniestro o riesgo inminente se puede prolongar así la jornada, y esas horas se pagan igual que las de la jornada.",
+   "titulo": [
+    "SOLO ANTE SINIESTRO",
+    "O RIESGO INMINENTE"
+   ],
+   "afirmaciones": []
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+   "aviso": "Información general, no asesoría legal.",
+   "afirmaciones": []
+  }
+ ],
+ "razonamiento": {
+  "suficiente": true,
+  "pregunta": "¿Te pueden pedir quedarte más tiempo si hay una emergencia en tu trabajo?",
+  "concepto_central": "prolongación de la jornada de trabajo por siniestro o riesgo inminente",
+  "respuesta_corta": "Sí, la jornada de trabajo podrá prolongarse si hay un siniestro o riesgo inminente que ponga en peligro vidas o la existencia de la empresa.",
+  "reglas": [
+   {
+    "conclusion": "La jornada laboral puede prolongarse únicamente por el tiempo estrictamente necesario en situaciones de siniestro o peligro inminente para las personas o la empresa.",
+    "fuente": "F1",
+    "cita_literal": "En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa, la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+    "condiciones": [
+     "Que exista un siniestro o riesgo inminente",
+     "Que peligre la vida del trabajador, de sus compañeros, del patrón o la existencia misma de la empresa",
+     "Que la prolongación sea por el tiempo estrictamente indispensable para evitar esos males"
+    ],
+    "excepciones": [],
+    "ref": {
+     "documento": "Ley Federal del Trabajo",
+     "articulo": "65"
+    }
+   },
+   {
+    "conclusion": "El tiempo trabajado en emergencias o siniestros se retribuye con un pago igual al de las horas ordinarias.",
+    "fuente": "F2",
+    "cita_literal": "Las horas de trabajo a que se refiere el artículo 65, se retribuirán con una cantidad igual a la que corresponda a cada una de las horas de la jornada.",
+    "condiciones": [
+     "Que corresponda a las horas laboradas conforme al supuesto del artículo 65"
+    ],
+    "excepciones": [],
+    "ref": {
+     "documento": "Ley Federal del Trabajo",
+     "articulo": "67"
+    }
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "efecto",
+    "estado": "cubierto",
+    "respuesta": "Es legal prolongar la jornada únicamente durante el tiempo indispensable para evitar el mal y dichas horas se pagarán de manera equivalente a las horas ordinarias.",
+    "fuente": "F1",
+    "cita_literal": "la jornada de trabajo podrá prolongarse por el tiempo estrictamente indispensable para evitar esos males.",
+    "motivo": null
+   }
+  ],
+  "interpretaciones": [
+   {
+    "afirmacion": "Una sobrecarga habitual de trabajo o una emergencia comercial que no comprometa la vida o la subsistencia de la empresa no entra en este supuesto legal.",
+    "condicion": "Cuando no se configure un siniestro o riesgo inminente para la vida o la existencia de la empresa",
+    "base": "Texto taxativo del artículo 65 de la Ley Federal del Trabajo"
+   }
+  ],
+  "distinciones": [],
+  "limites": "Los textos proporcionados no detallan consecuencias por incumplimiento en el pago, sanciones administrativas ni procedimientos de impugnación."
+ },
+ "generacion": {
+  "afirmaciones_eliminadas_sin_ancla": [],
+  "fecha": "2026-12-11T02:50:59+00:00",
+  "metodo": "ampliacion_tiktok_v1",
+  "metricas": {
+   "llamadas_ia": {
+    "redactor": 2,
+    "auditor": 1
+   },
+   "llamadas_ia_total": 3,
+   "intentos_analisis": 0,
+   "intentos_redaccion": 1,
+   "investigacion_complementaria": false
+  },
+  "modelos": {
+   "redactor": "gemini-3.6-flash"
+  }
+ },
+ "pregunta_original": "¿Te pueden pedir quedarte más tiempo si hay una emergencia en tu trabajo?",
+ "variante": "tiktok",
+ "tipo_pregunta": "legalidad",
+ "revision_razonamiento": [],
+ "copy": "¿Te pueden pedir quedarte más tiempo si hay una emergencia en tu trabajo?\n\nSí, pero solo «En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa», y «por el tiempo estrictamente indispensable para evitar esos males» (art. 65).\n\nEsas horas «se retribuirán con una cantidad igual a la que corresponda a cada una de las horas de la jornada» (art. 67).\n\nFuente: Ley Federal del Trabajo, artículos 65 y 67.\n\nEsto es información general, no es asesoría legal.",
+ "auditoria_ia": {
+  "veredicto": "sin_objeciones",
+  "modelo_auditor": "gemini-3.1-flash-lite",
+  "historial": [
+   {
+    "etapa": "redaccion",
+    "intento": 0,
+    "auditoria_ia": {
+     "veredicto": "sin_objeciones",
+     "cobertura": {
+      "responde_nucleo": true,
+      "faltantes": []
+     },
+     "conclusiones": [
+      {
+       "conclusion": "La jornada laboral puede prolongarse únicamente por el tiempo estrictamente necesario en situaciones de siniestro o peligro inminente para las personas o la empresa.",
+       "sostenida": "si",
+       "motivo": "El texto del artículo 65 establece taxativamente las condiciones de siniestro o riesgo inminente y el límite temporal de lo estrictamente indispensable."
+      },
+      {
+       "conclusion": "El tiempo trabajado en emergencias o siniestros se retribuye con un pago igual al de las horas ordinarias.",
+       "sostenida": "si",
+       "motivo": "El artículo 67 especifica que la retribución debe ser una cantidad igual a la que corresponde a cada hora de la jornada ordinaria."
+      },
+      {
+       "conclusion": "Una sobrecarga habitual de trabajo o una emergencia comercial que no comprometa la vida o la subsistencia de la empresa no entra en este supuesto legal.",
+       "sostenida": "si",
+       "motivo": "Es una interpretación válida por exclusión, basada en la delimitación estricta de los supuestos previstos en el artículo 65."
+      }
+     ],
+     "objeciones": []
+    }
+   }
+  ],
+  "familia_distinta": false
+ },
+ "version_tiktok": {
+  "de": "R20270125-T150",
+  "huella_guion_base": "e5be503325bfce5fa9521b150ac8c87445c8fd816bcb1ffa17161da23a1a2af5",
+  "ampliacion": {
+   "tipo": "ejemplo",
+   "resumen": "Se agregó un ejemplo práctico aclarando que la sobrecarga ordinaria no es un riesgo inminente con cita del art. 65 de la LFT: 'En los casos de siniestro o riesgo inminente en que peligre la vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa, la jornada de trabajo podrá prolongarse por el tiempo strictly indispensable para evitar esos males.'"
+  },
+  "version_base": "6c109840a431bc3f",
+  "fecha_calendario": "2027-01-21"
+ },
+ "ediciones": [
+  {
+   "fecha": "2026-12-10",
+   "por": "Claude (revisión editorial delegada)",
+   "que": "Revisión de la v8ca0799f cuadro por cuadro contra LFT 65, 66 y 67 (registro/textos): la respuesta generalizaba «la vida de las personas» y omitía «misma» → redacción del art. 65 (vida del trabajador, de sus compañeros o del patrón, o la existencia misma de la empresa); la cita narrada y subtitulada terminaba en «males.».» y «esos males» quedaba sin antecedente → «La ley dice que, ante ese riesgo, «…males.»»; la lista hablaba de «prórroga extraordinaria» y «peligro inminente», lo que confunde con las horas extraordinarias del art. 66 (pagadas al doble) → «Esta prolongación solo procede ante ese siniestro o riesgo inminente…»; el ejemplo decía «riesgo inminente para la vida o la empresa» → «no ponen en peligro la vida de nadie ni la existencia misma de la empresa»; la conclusión afirmaba que «únicamente ante siniestro o riesgo inminente es legal extender la jornada», falso frente al art. 66 (circunstancias extraordinarias) → «por una emergencia, solo ante siniestro o riesgo inminente se puede prolongar así la jornada, y esas horas se pagan igual que las de la jornada». Cuadros visibles, cita, fuentes y afirmaciones sin cambios."
+  }
+ ]
 }
