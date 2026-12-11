@@ -7,15 +7,15 @@
   "pregunta": "¿Cualquier persona puede detener a alguien que está cometiendo un delito?",
   "tipo_pregunta": "legalidad",
   "carril": "A",
-  "fuentes_sugeridas": "CNPP art. 147",
+  "fuentes_sugeridas": "CNPP arts. 146 y 147",
   "riesgo_exactitud": "",
   "lote": "lote-12",
-  "motivo_seleccion": "CNPP art. 147 (texto oficial cotejado el 11-12-2026 con verificador.contiene, registro/textos/CNPP_147.json, descargado el 06-12; última reforma del código 2025-11-28): «Cualquier persona podrá detener a otra en la comisión de un delito flagrante, debiendo entregar inmediatamente al detenido a la autoridad más próxima y ésta con la misma prontitud al Ministerio Público.» Respuesta: sí, en flagrancia, y debe entregarlo de inmediato a la autoridad más próxima. Código nacional (aplica en todo el país). Fundamento nunca usado en guiones ni en el lote 13; ningún Reel o imagen penal parecido en las 3 semanas previas (CPF 15, legítima defensa, 23-02, es otro tema). Distinto de los Reels de los días libres (LGDNNA 78, LFPDPPP 23, CCF 311). Sustituye a LFPC 61 (descartes del 8 y 9-12: el análisis pedía plazo y forma de reclamar, que el artículo no da).",
+  "motivo_seleccion": "CNPP arts. 147 y 146 (texto oficial cotejado el 11-12-2026 con verificador.contiene, registro/textos/CNPP_147.json y CNPP_146.json, descargado el 06-12; última reforma del código 2025-11-28): «Cualquier persona podrá detener a otra en la comisión de un delito flagrante, debiendo entregar inmediatamente al detenido a la autoridad más próxima y ésta con la misma prontitud al Ministerio Público.» Respuesta: sí, en flagrancia, y debe entregarlo de inmediato a la autoridad más próxima. Código nacional (aplica en todo el país). Fundamento nunca usado en guiones ni en el lote 13; ningún Reel o imagen penal parecido en las 3 semanas previas (CPF 15, legítima defensa, 23-02, es otro tema). Distinto de los Reels de los días libres (LGDNNA 78, LFPDPPP 23, CCF 311). Sustituye a LFPC 61 (descartes del 8 y 9-12: el análisis pedía plazo y forma de reclamar, que el artículo no da). 11-12: se agrega el art. 146 porque la verificación exigió la definición de flagrancia.",
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "CNPP art. 147. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Sí, si comete un delito flagrante, pero debe entregarlo de inmediato a la autoridad más próxima.» Cita destacada (literal): «Cualquier persona podrá detener a otra en la comisión de un delito flagrante». «OJO» (distinto de la respuesta, literal): «La autoridad debe llevarlo con la misma prontitud al Ministerio Público.» No hablar de uso de la fuerza, caso urgente, plazos ni sanciones. Sin bajada ni puntos. Máximo 40 palabras visibles en total.",
-  "estado": "GUION_LISTO",
+  "angulo": "CNPP arts. 146 y 147. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Sí, en flagrancia, pero debe entregarlo de inmediato a la autoridad más próxima.» Cita destacada (literal, art. 147): «Cualquier persona podrá detener a otra en la comisión de un delito flagrante». «OJO» (distinto de la respuesta, art. 146): «Hay flagrancia al cometer el delito o inmediatamente después, en los supuestos de la ley.» El art. 146 solo sirve para definir la flagrancia («Se entiende que hay flagrancia cuando: I. La persona es detenida en el momento de estar cometiendo un delito, o II. Inmediatamente después de cometerlo es detenida»); no detalles los incisos. No hablar de uso de la fuerza, caso urgente, plazos ni sanciones. Sin bajada ni puntos. Máximo 40 palabras visibles en total.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-06T13:53:53Z",
   "pieza_id": "I20270312-T196",
@@ -59,6 +59,13 @@
       "motivo": "pregunta sustituida tras el 2.º descarte del tema (LFPC arts. 61, 92 Ter): ahora CNPP art. 147, respuesta literal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: Los textos no especifican el tiempo límite para presentar la reclamación ni el formato exacto para solicitar la bonificación directamente al taller."
+    },
+    {
+      "fecha": "2026-12-11",
+      "por": "Claude (operación diaria 11-12, 2.ª ronda)",
+      "estado_anterior": "GUION_LISTO",
+      "pieza_anterior_estado": "RETENIDO",
+      "motivo": "1.ª falla de CNPP 147: la verificación jurídica retuvo A1 porque el art. 147 no define la flagrancia (y la regla la redujo a «en el momento de cometer»). Causa de la solicitud: faltaba el art. 146, que la define → reabierta con CNPP arts. 146 y 147, misma pregunta"
     }
   ],
   "pieza": "I20270312-T196"
