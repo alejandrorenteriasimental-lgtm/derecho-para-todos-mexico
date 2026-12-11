@@ -1,0 +1,59 @@
+{
+ "pieza": "R20270128-T153-TT",
+ "fecha": "2026-12-11T02:49:36+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 894 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 36: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial\"], \"visible\": \"  \\n ¿Hasta qué edad eres niña o niño según la ley? \\n ¿HASTA QUÉ \\n EDAD? \\n Eres niña o niño hasta antes de cumpl",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "narración de 926 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 4: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial",
+    "[sustento] «Por ejemplo, si una persona tiene once años y no hay documentos claros, la ley o» menciona un plazo (11 ano) que no aparece en los artículos citados."
+   ],
+   "visible": "  \n ¿Hasta qué edad eres niña o niño según la ley? \n ¿HASTA QUÉ \n EDAD? \n En México, la respuesta es precisa. Eres niña o niño hasta antes de cumplir los doce años. Desde los doce y hasta antes de los dieciocho, la ley te define como adolescente. \n HASTA \n LOS 12 \n La ley dice: «Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad». \n Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad. \n Si existe incertidumbre sobre la edad, la norma protege al menor. Si hay duda de si tiene doce años, se presume niña o niño; si la duda es si ya cumplió dieciocho, se presume adolescente. \n Duda sobre los 12: niño \n Duda sobre los 18: adolescente \n Por ejemplo, si una persona tiene once años y no hay documentos claros, la ley ordena que se l"
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La regla general establece que son niñas y niños los menores de doce años.",
+      "sostenida": "si",
+      "motivo": "El texto oficial define explícitamente que son niñas y niños los menores de doce años."
+     },
+     {
+      "conclusion": "Para efectos de tratados internacionales y la mayoría de edad, son considerados niños los menores de dieciocho años.",
+      "sostenida": "si",
+      "motivo": "El artículo 5 establece esta excepción específica para dichos efectos."
+     },
+     {
+      "conclusion": "Cuando exista la duda sobre la edad de doce años, la ley establece que se presumirá que se trata de una niña o un niño.",
+      "sostenida": "si",
+      "motivo": "El texto oficial contempla la presunción ante la duda de si se trata de una persona mayor o menor de doce años."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "En la sección titulada 'POR EJEMPLO: EN CASO DE DUDA', se menciona: 'cuando exista duda sobre si una persona es menor o mayor de doce años por falta de documentos oficiales...'",
+      "problema": "El texto oficial no menciona que la duda deba originarse por 'falta de documentos oficiales'. Al añadir este supuesto, se introduce una condición que la ley no establece.",
+      "correccion": "Eliminar la frase 'por falta de documentos oficiales' y ceñirse estrictamente a lo que dice la ley: 'Cuando exista la duda de si se trata de una persona mayor o menor de doce años'."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "narración de 894 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 36: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ],
+   "visible": "  \n ¿Hasta qué edad eres niña o niño según la ley? \n ¿HASTA QUÉ \n EDAD? \n Eres niña o niño hasta antes de cumplir doce años. De los doce a antes de los dieciocho, eres adolescente. Esta distinción define cómo se aplican tus derechos. \n HASTA \n LOS 12 \n La ley dice: «Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad». \n Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad. \n Si hay duda de si tiene doce años, se presume niña o niño; si la duda es si ya cumplió dieciocho, se presume adolescente. La ley protege la minoría de edad. \n Duda sobre los 12: niña o niño \n Duda sobre los 18: adolescente \n Por ejemplo, cuando exista la duda de si se trata de una persona mayor o menor de doce años, se presumirá que es niña o niño para t"
+  }
+ ]
+}
