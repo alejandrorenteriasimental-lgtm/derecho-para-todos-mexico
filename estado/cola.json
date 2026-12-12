@@ -18226,8 +18226,8 @@
     "I20270312-T196": {
       "id": "I20270312-T196",
       "formato": "imagen",
-      "huella": "aed8b2b7010b7de6c4ee2dd0ddd578ed0969da321106dba2d0d94517539a3738",
-      "estado": "RETENIDO",
+      "huella": "569482b48f649bb7cff6a0c4f7c841b6443c5c47f66ca67b4a306a249f415df8",
+      "estado": "REVISION_HUMANA",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-11T20:04:16+00:00",
@@ -18237,6 +18237,24 @@
           "a": "RETENIDO",
           "ts": "2026-12-11T20:04:34+00:00",
           "motivo": "verificación jurídica: RETENER"
+        },
+        {
+          "de": "RETENIDO",
+          "a": "PENDIENTE",
+          "ts": "2026-12-12T02:52:16+00:00",
+          "motivo": "el guion cambió; se vuelve a verificar"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-12T02:52:43+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-12T02:52:48+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
         }
       ],
       "error": null,
@@ -18246,13 +18264,20 @@
         "tipo": "sustantivo",
         "desde": "2026-12-11T20:04:34+00:00",
         "verificador": "0.5.7"
+      },
+      "revision": {
+        "version": "796450148353fb85",
+        "huella_guion": "edbf02ab66998e60ecf10a386ddbfdc35d212da88acc54c11565bcb8ded5b627",
+        "huella_archivo": "0ec47083b18da06befddfe3ad0e2567528696344bedde91c925d03cff58a1978",
+        "preparada": "2026-12-12T02:52:48+00:00",
+        "canal": "chat"
       }
     },
     "I20270313-T197": {
       "id": "I20270313-T197",
       "formato": "imagen",
       "huella": "ad207a716fbb397f6c3d548107cf77d8f6ecc62b7e55a8204ad421aa5ffd7514",
-      "estado": "PENDIENTE",
+      "estado": "REVISION_HUMANA",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-11T20:04:16+00:00",
@@ -18274,6 +18299,18 @@
           "a": "PENDIENTE",
           "ts": "2026-12-11T20:14:41+00:00",
           "motivo": "revisión editorial delegada (11-12): titular sin sujeto, «OJO» y copy corregidos; a re-producción"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-12T02:52:57+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-12T02:53:02+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
         }
       ],
       "error": null,
@@ -18281,10 +18318,44 @@
       "proximo_intento": null,
       "retencion": null,
       "revision": {
-        "version": "cf8350d7566ae228",
-        "huella_guion": "8a4c1705760afb78006c356143a8ac4097280fc39b201b02fb0fff0261fe398b",
-        "huella_archivo": "a55fb9cc05d26cb98693298e010690221feac89f5590881ce99f20000e8151dc",
-        "preparada": "2026-12-11T20:04:49+00:00",
+        "version": "f876d36fbbdf05af",
+        "huella_guion": "96204f8eeb89abdd5a5d70af39de40caf7e5b2632bbc46d4d11454f470534e3b",
+        "huella_archivo": "9cf4305a2edc483415c843590bddb5fe0caaceb404c40b4221ba90451034c436",
+        "preparada": "2026-12-12T02:53:02+00:00",
+        "canal": "chat"
+      }
+    },
+    "I20270314-T198": {
+      "id": "I20270314-T198",
+      "formato": "imagen",
+      "huella": "47c79cd1d29cfe8262df8ffc05b7c8530e67d0b5cdec4abfa63c9d93ffe78abc",
+      "estado": "REVISION_HUMANA",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-12T02:52:16+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-12T02:53:16+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-12T02:53:20+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": null,
+      "revision": {
+        "version": "cb2f08ebd60703c2",
+        "huella_guion": "b5b39cfe21aa8d4f12010c85094b2579e9b96feb8a779758f6a1fa5128cd2512",
+        "huella_archivo": "f680012d986bebab90d2fb0486ffa3b60998d2a08687204b72d4c0eca0ee3150",
+        "preparada": "2026-12-12T02:53:20+00:00",
         "canal": "chat"
       }
     }
