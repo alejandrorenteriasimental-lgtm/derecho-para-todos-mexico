@@ -1,0 +1,343 @@
+{
+  "id": "R20270316-T200",
+  "formato": "reel",
+  "titulo": "¿Le toca al municipio la recolección de basura?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T200",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 115",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los municipios observarán lo dispuesto por las leyes federales y estatales.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 115",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "115",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos de ellos",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 115",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Le toca al municipio la recolección de basura?",
+      "titulo": [
+        "¿LE TOCA",
+        "AL MUNICIPIO",
+        "LA BASURA?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí: la limpia, recolección, traslado y disposición final de residuos está a cargo de los municipios.",
+      "titulo": [
+        "SÍ ES",
+        "MUNICIPAL"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "Los municipios tienen a su cargo: c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;",
+      "etiqueta": "Constitución, art. 115",
+      "cita": "c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "lista",
+      "texto": "Los municipios observarán lo dispuesto por las leyes.",
+      "items": [
+        "Limpia y recolección",
+        "Traslado y tratamiento",
+        "Disposición final"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "La función y servicio público de limpia, recolección, traslado, tratamiento y disposición final de residuos está a cargo de los municipios.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "El municipio puede celebrar convenios con el Estado para que éste se haga cargo en forma temporal de algunos de ellos",
+      "encabezado": "Convenio temporal",
+      "detalle": "Asunción por el Estado",
+      "fuente_corta": "Constitución, art. 115",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Los municipios observarán lo dispuesto por las leyes en el desempeño de las funciones a su cargo.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Servicio municipal, salvo convenio temporal.",
+      "titulo": [
+        "SERVICIO",
+        "MUNICIPAL"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "El municipio puede celebrar convenios con el Estado para que se haga cargo en forma temporal.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Le toca al municipio la recolección de basura?",
+    "concepto_central": "recolección y gestión integral de residuos municipales",
+    "respuesta_corta": "Sí: la Constitución establece que la limpia, recolección, traslado, tratamiento y disposición final de residuos es una función y servicio público a cargo de los municipios.",
+    "reglas": [
+      {
+        "conclusion": "La función y servicio público de limpia, recolección, traslado, tratamiento y disposición final de residuos está constitucionalmente a cargo de los municipios.",
+        "fuente": "F1",
+        "cita_literal": "c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;",
+        "condiciones": [
+          "Aplica a la prestación de servicios públicos en el ámbito territorial municipal"
+        ],
+        "excepciones": [
+          "El municipio puede convenir con el Estado la prestación temporal o coordinada de la función o servicio público"
+        ],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "115"
+        }
+      },
+      {
+        "conclusion": "En la prestación del servicio de recolección y manejo de residuos a su cargo, los municipios deben sujetarse a lo dispuesto por las leyes federales y estatales aplicables.",
+        "fuente": "F1",
+        "cita_literal": "Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los municipios observarán lo dispuesto por las leyes federales y estatales.",
+        "condiciones": [
+          "Aplica en el desempeño de las funciones o la prestación de los servicios públicos municipales"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "115"
+        }
+      },
+      {
+        "conclusion": "El municipio puede celebrar convenios con el gobierno del estado para que este asuma de manera directa y temporal la prestación del servicio público o lo ejerzan coordinadamente.",
+        "fuente": "F1",
+        "cita_literal": "podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos de ellos",
+        "condiciones": [
+          "Se determine necesario a juicio del ayuntamiento respectivo"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "115"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "El efecto jurídico es que la recolección de basura y las etapas de limpia, traslado, tratamiento y disposición final corresponden constitucionalmente al municipio como un servicio público a su cargo.",
+        "fuente": "F1",
+        "cita_literal": "c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "La recolección de basura abarca de forma integral desde la limpia y recolección inicial hasta su traslado, tratamiento y disposición final.",
+        "condicion": "Siempre que se preste dentro de las atribuciones constitucionales del municipio y conforme a la regulación legal aplicable",
+        "base": "Artículo 115, fracción III, inciso c) de la Constitución Política de los Estados Unidos Mexicanos"
+      }
+    ],
+    "distinciones": [],
+    "limites": "La Constitución no establece las sanciones aplicables por fallas en la prestación del servicio ni el procedimiento administrativo directo para reportar fallas en la recolección."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-12T04:06:08+00:00",
+    "solicitud": "2027-03-16_reel_T200-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 6,
+        "auditor": 3
+      },
+      "llamadas_ia_total": 9,
+      "intentos_analisis": 2,
+      "intentos_redaccion": 4,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Le toca al municipio la recolección de basura?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Le toca al municipio la recolección de basura?\n\nSí: la Constitución establece que la limpia, recolección, traslado, tratamiento y disposición final de residuos es una función y servicio público a cargo de los municipios.\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 115.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 642 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 22: recorta al menos 82 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Le toca al municipio la recolección de basura? \n ¿LE TOCA AL \n MUNICIPIO RECOGER \n LA BASURA? \n Sí. A los municipios les corresponde la limpia, recolección, traslado, tratamiento y disposición final de residuos como servicio a su cargo. \n SERVICIO PÚBLICO \n MUNICIPAL \n La Constitución señala que tienen a su cargo: \"c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;\". \n c) Limpia, recolección, traslado, tratamiento y disposición final de residuos; \n Esta responsabilidad constitucional abarca: \n Limpia y recolección \n Traslado y tratamiento \n Disposición final \n Como excepción, los municipios pueden convenir con el Estado para que asuma el servicio o asociarse "
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 642 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 22: recorta al menos 82 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "No se menciona que la prestación de estos servicios debe observar lo dispuesto por las leyes federales y estatales."
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La Constitución asigna a los municipios la responsabilidad de las funciones y servicios públicos de limpia, recolección, traslado, tratamiento y disposición final de residuos.",
+              "sostenida": "si",
+              "motivo": "La cita literal del inciso c) de la fracción III del artículo 115 respalda directamente la asignación de estas funciones."
+            },
+            {
+              "conclusion": "La Constitución dispone que los municipios tienen a su cargo el servicio público de limpia y recolección de residuos.",
+              "sostenida": "parcial",
+              "motivo": "La conclusión es incompleta respecto al alcance de la norma, ya que el texto oficial no solo menciona limpia y recolección, sino también el traslado, tratamiento y disposición final."
+            },
+            {
+              "conclusion": "Los municipios pueden celebrar convenios con el Estado para que este se haga cargo del servicio en forma temporal.",
+              "sostenida": "si",
+              "motivo": "El texto oficial permite celebrar convenios con el Estado para que este se haga cargo de forma temporal de algunos servicios."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "Afirmación A2 (lista)",
+              "problema": "Reducción del alcance de la norma. Al decir que el servicio abarca 'Limpia y recolección', 'Traslado y tratamiento' y 'Disposición final' como ítems separados, pero en la afirmación jurídica A2 solo menciona 'limpia y recolección', se está omitiendo parte de la obligación constitucional.",
+              "correccion": "La afirmación debe incluir la totalidad de las etapas mencionadas en el inciso c): 'limpia, recolección, traslado, tratamiento y disposición final de residuos'."
+            },
+            {
+              "donde": "Interpretación de la prestación del servicio",
+              "problema": "Omisión de un límite normativo. La pieza no menciona que, en el desempeño de estas funciones, los municipios deben observar lo dispuesto por las leyes federales y estatales.",
+              "correccion": "Agregar que la prestación de estos servicios debe sujetarse a las leyes federales y estatales aplicables, según lo establece el párrafo siguiente a la fracción III."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 669 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 49: recorta al menos 109 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Le toca al municipio la recolección de basura? \n ¿LE TOCA \n AL MUNICIPIO \n LA BASURA? \n Sí: la Constitución señala que la limpia, recolección, traslado y disposición final de residuos está a cargo de los municipios. \n SÍ ES \n MUNICIPAL \n La norma dispone que los municipios tienen a su cargo el servicio público de c) Limpia, recolección, traslado, tratamiento y disposición final de residuos; \n c) Limpia, recolección, traslado, tratamiento y disposición final de residuos; \n En su desempeño, los municipios observarán lo dispuesto por las leyes. \n Limpia y recolección \n Traslado y tratamiento \n Disposición final \n El municipio puede celebrar convenios con el Estado para que éste se haga car"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 669 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 49: recorta al menos 109 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La función y servicio público de limpia, recolección, traslado, tratamiento y disposición final de residuos está a cargo de los municipios.",
+              "sostenida": "si",
+              "motivo": "El artículo 115, fracción III, inciso c) establece explícitamente esta competencia municipal."
+            },
+            {
+              "conclusion": "En la prestación del servicio de recolección y manejo de residuos a su cargo, los municipios deben sujetarse a lo dispuesto por las leyes federales y estatales aplicables.",
+              "sostenida": "si",
+              "motivo": "El artículo 115, fracción III, párrafo segundo, establece la obligación de observar las leyes federales y estatales en el desempeño de sus funciones."
+            },
+            {
+              "conclusion": "El municipio puede celebrar convenios con el gobierno del estado para que este asuma de manera directa y temporal la prestación del servicio público o lo ejerzan coordinadamente.",
+              "sostenida": "si",
+              "motivo": "El artículo 115, fracción III, párrafo cuarto, permite expresamente la celebración de convenios con el Estado para la prestación temporal o coordinada de servicios."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

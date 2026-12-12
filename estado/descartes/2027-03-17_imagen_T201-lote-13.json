@@ -1,0 +1,97 @@
+{
+ "solicitud": "2027-03-17_imagen_T201-lote-13.json",
+ "fecha": "2026-12-12T04:12:49+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\"], \"visible\": \"  \\n   \\n No, la venta no puede condicionarse a la adquisición o renta de otro producto o servicio. \\n Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición",
+ "historial": [
+  {
+   "etapa": "analisis",
+   "intento": 0,
+   "errores": [
+    "[condiciones] Ley Federal de Protección al Consumidor, art. 43 condiciona la regla («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…») y la conclusión «No se puede condicionar la venta, adquisición o renta de un » no declara condiciones."
+   ]
+  },
+  {
+   "etapa": "analisis",
+   "intento": 1,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza no menciona qué puede hacer el consumidor si se enfrenta a esta práctica (por ejemplo, ante qué autoridad acudir), lo cual es esencial para la utilidad práctica de la información."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "No se puede condicionar la venta, adquisición o renta de un producto o servicio a la adquisición de otro.",
+      "sostenida": "si",
+      "motivo": "El artículo 43 de la LFPC establece explícitamente esta prohibición."
+     },
+     {
+      "conclusion": "La prohibición aplica salvo cuando medie mandato judicial, disposición jurídica o cuando exista un mayor número de solicitantes que bienes disponibles.",
+      "sostenida": "si",
+      "motivo": "El artículo 43 contempla estas excepciones de forma clara."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Cita en la pieza: \"Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto.\"",
+      "problema": "La cita está incompleta y altera el sentido original al omitir \"o prestación de un servicio\".",
+      "correccion": "La cita debe ser exacta: \"Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio.\""
+     },
+     {
+      "donde": "Copy: \"Esto aplica salvo cuando medie mandato judicial, disposición jurídica o cuando exista un mayor número de solicitantes que bienes disponibles.\"",
+      "problema": "La redacción sugiere que la excepción de \"mayor número de solicitantes\" aplica al condicionamiento de venta, cuando el artículo 43 vincula esa excepción específicamente a la negativa de venta (existencia de bienes), no al condicionamiento.",
+      "correccion": "Aclarar que la excepción de \"mayor número de solicitantes\" se refiere a la disponibilidad de bienes, no al condicionamiento de venta."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "la autoridad competente para presentar una queja (PROFECO)",
+      "el procedimiento o pasos a seguir para ejercer este derecho"
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La venta, adquisición o renta de un producto o servicio no puede condicionarse a la adquisición o renta de otro.",
+      "sostenida": "si",
+      "motivo": "El artículo 43 de la Ley Federal de Protección al Consumidor prohíbe explícitamente que la venta, adquisición o renta se condicione a la adquisición o renta de otro producto o servicio."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "pieza.cita",
+      "problema": "La cita seleccionada ('ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro') se refiere a la prohibición de negar la venta, pero el tema central de la pieza (título y bajada) es el condicionamiento de la venta. Aunque son conceptos relacionados, la cita no sustenta directamente la respuesta sobre el condicionamiento.",
+      "correccion": "Sustituir la cita por: 'tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio'."
+     },
+     {
+      "donde": "pieza.ojo",
+      "problema": "La excepción mencionada ('Salvo mandato judicial o disposición jurídica') aplica gramaticalmente en el texto oficial a la prohibición de negar la venta, no a la prohibición de condicionar la venta.",
+      "correccion": "Eliminar la mención de la excepción en la pieza para evitar que el lector entienda que el condicionamiento de ventas sí está permitido bajo mandato judicial, ya que el texto no establece esa excepción para el condicionamiento."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse"
+   ],
+   "visible": "  \n   \n No, la venta no puede condicionarse a la adquisición o renta de otro producto o servicio. \n Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio. \n No hay excepciones para condicionar la venta."
+  }
+ ]
+}

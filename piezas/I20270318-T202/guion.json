@@ -1,0 +1,136 @@
+{
+  "id": "I20270318-T202",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Puedes usar la casa rentada para otro fin?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T202",
+  "pieza": {
+    "titular": "¿Puedes usar la casa rentada para otro fin?",
+    "bajada": "No, la ley establece la obligación de usar la casa solamente para el fin convenido o conforme a su naturaleza.",
+    "cita": "A servirse de la cosa solamente para el uso convenido o conforme a la naturaleza y destino de ella.",
+    "etiqueta_cita": "Código Civil Federal, artículo 2425",
+    "ojo": "La ley exige respetar el uso pactado.",
+    "fuente_visible": "Código Civil Federal, art. 2425"
+  },
+  "copy": "Cuando rentas un inmueble, existen obligaciones claras que debes cumplir conforme a la normativa vigente en el país.\n\nEl Código Civil Federal, en su artículo 2425, señala de forma específica que el arrendatario tiene el deber de utilizar el bien de manera adecuada.\n\nEn ese sentido, la disposición indica que se debe cumplir con la regla de servirse de la cosa solamente para el uso convenido o conforme a su naturaleza.\n\nGuarda y comparte esta información para conocer más sobre tus obligaciones al rentar.\n\nEsto es información general, no es asesoría legal. Las leyes penales y civiles pueden variar según tu estado.",
+  "alt": "Gráfica editorial que responde si puedes usar la casa que rentas para algo distinto de lo acordado, basada en el Código Civil Federal.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "2425",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "A servirse de la cosa solamente para el uso convenido o conforme a la naturaleza y destino de ella.",
+      "cita": "Código Civil Federal, artículo 2425",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-12"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "El arrendatario está obligado a utilizar la cosa arrendada exclusivamente para el fin convenido o según su naturaleza.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Puedes usar la casa que rentas para algo distinto de lo acordado?",
+    "concepto_central": "uso convenido de la cosa arrendada",
+    "respuesta_corta": "No, la ley establece la obligación de usar la casa solamente para el fin convenido o conforme a su naturaleza.",
+    "reglas": [
+      {
+        "conclusion": "El arrendatario debe utilizar la cosa arrendada exclusivamente para el fin que se acordó o el que corresponda a su naturaleza y destino.",
+        "fuente": "F1",
+        "cita_literal": "A servirse de la cosa solamente para el uso convenido o conforme a la naturaleza y destino de ella.",
+        "condiciones": [
+          "que se trate de una cosa dada en arrendamiento",
+          "que exista un uso convenido o una naturaleza y destino específicos de la cosa"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "2425"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "El efecto jurídico es la imposición de la obligación legal de utilizar el bien únicamente para el uso pactado o su naturaleza.",
+        "fuente": "F1",
+        "cita_literal": "A servirse de la cosa solamente para el uso convenido o conforme a la naturaleza y destino de ella."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial únicamente establece la obligación de uso, pero no detalla consecuencias adicionales, sanciones o multas específicas por incumplirla."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-12T04:14:56+00:00",
+    "solicitud": "2027-03-18_imagen_T202-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 2,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Puedes usar la casa que rentas para algo distinto de lo acordado?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El arrendatario debe utilizar la cosa arrendada exclusivamente para el fin que se acordó o el que corresponda a su naturaleza y destino.",
+              "sostenida": "si",
+              "motivo": "El artículo 2425, fracción III, del Código Civil Federal establece explícitamente esta obligación al señalar que el arrendatario está obligado a servirse de la cosa solamente para el uso convenido o conforme a su naturaleza."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
