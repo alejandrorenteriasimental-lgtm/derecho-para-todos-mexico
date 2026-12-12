@@ -1,184 +1,191 @@
 {
-  "id": "I20270315-T199",
-  "formato": "imagen",
-  "plantilla": "concepto",
-  "titulo": "¿Cómo se reparten las utilidades?",
-  "version_esquema": "0.3",
-  "riesgo": "bajo",
-  "tema_id": "T199",
-  "pieza": {
-    "titular": "¿Cómo se reparten las utilidades?",
-    "bajada": "Se dividen en dos partes iguales: una por los días trabajados y otra por los salarios devengados.",
-    "cita": "La utilidad repartible se dividirá en dos partes iguales",
-    "etiqueta_cita": "Ley Federal del Trabajo, artículo 123",
-    "ojo": "Se usan dos criterios distintos.",
-    "fuente_visible": "Ley Federal del Trabajo, art. 123"
+ "id": "I20270315-T199",
+ "formato": "imagen",
+ "plantilla": "concepto",
+ "titulo": "¿Cómo se reparten las utilidades?",
+ "version_esquema": "0.3",
+ "riesgo": "bajo",
+ "tema_id": "T199",
+ "pieza": {
+  "titular": "¿Cómo se reparten las utilidades?",
+  "bajada": "Se dividen en dos partes iguales: una por los días trabajados y otra por los salarios devengados.",
+  "cita": "La utilidad repartible se dividirá en dos partes iguales",
+  "etiqueta_cita": "Ley Federal del Trabajo, artículo 123",
+  "ojo": "La primera parte se reparte sin importar el monto del salario.",
+  "fuente_visible": "Ley Federal del Trabajo, art. 123"
+ },
+ "copy": "¿Cómo se reparten las utilidades entre los trabajadores?\n\nEl artículo 123 de la Ley Federal del Trabajo dice: «La utilidad repartible se dividirá en dos partes iguales: la primera se repartirá por igual entre todos los trabajadores, tomando en consideración el número de días trabajados por cada uno en el año, independientemente del monto de los salarios. La segunda se repartirá en proporción al monto de los salarios devengados por el trabajo prestado durante el año».\n\nEsto es información general, no es asesoría legal.",
+ "alt": "Imagen informativa. Titular: ¿Cómo se reparten las utilidades? Respuesta: se dividen en dos partes iguales, una por los días trabajados y otra por los salarios devengados. Cita del artículo 123 de la Ley Federal del Trabajo y nota: la primera parte se reparte sin importar el monto del salario.",
+ "relacion_reel": "independiente",
+ "fuentes": {
+  "F1": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "123",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "la primera se repartirá por igual entre todos los trabajadores, tomando en consideración el número de días trabajados por cada uno en el año",
+   "cita": "Ley Federal del Trabajo, artículo 123",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-12"
   },
-  "copy": "De acuerdo con la Ley Federal del Trabajo, artículo 123, las utilidades se distribuyen aplicando una fórmula específica.\n\nLa utilidad repartible se divide en dos partes iguales. La primera se asigna según los días trabajados en el año, sin importar el salario.\n\nLa segunda parte se entrega en proporción a los salarios devengados por el trabajo prestado durante el año.\n\nGuarda esta publicación y compártela con más trabajadores.\n\nEsto es información general, no es asesoría legal.",
-  "alt": "Imagen fija que explica cómo se reparten las utilidades entre los trabajadores según la ley.",
-  "relacion_reel": "independiente",
-  "fuentes": {
-    "F1": {
-      "tipo": "ley",
-      "nivel": "oficial",
-      "documento": "Ley Federal del Trabajo",
-      "articulo": "123",
-      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
-      "texto_literal": "la primera se repartirá por igual entre todos los trabajadores, tomando en consideración el número de días trabajados por cada uno en el año",
-      "cita": "Ley Federal del Trabajo, artículo 123",
-      "jurisdiccion": "federal (aplica en todo el país)",
-      "consultado": "2026-12-12"
-    },
-    "F2": {
-      "tipo": "ley",
-      "nivel": "oficial",
-      "documento": "Ley Federal del Trabajo",
-      "articulo": "123",
-      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
-      "texto_literal": "La segunda se repartirá en proporción al monto de los salarios devengados por el trabajo prestado durante el año.",
-      "cita": "Ley Federal del Trabajo, artículo 123",
-      "jurisdiccion": "federal (aplica en todo el país)",
-      "consultado": "2026-12-12"
-    }
-  },
-  "afirmaciones": [
-    {
-      "id": "A1",
-      "tipo": "hecho_normativo",
-      "texto": "La primera mitad de la utilidad se reparte considerando el número de días trabajados en el año, sin importar el salario.",
-      "fuente": "F1"
-    },
-    {
-      "id": "A2",
-      "tipo": "hecho_normativo",
-      "texto": "La segunda mitad se reparte en proporción a los salarios devengados por el trabajo prestado durante el año.",
-      "fuente": "F2"
-    }
-  ],
-  "razonamiento": {
-    "suficiente": true,
-    "pregunta": "¿Cómo se reparten las utilidades entre los trabajadores?",
-    "concepto_central": "reparto de utilidades",
-    "respuesta_corta": "Se dividen en dos partes iguales: una por los días trabajados y otra por los salarios devengados.",
-    "reglas": [
-      {
-        "conclusion": "La primera mitad de la utilidad se reparte considerando el número de días trabajados en el año, sin importar el salario.",
-        "fuente": "F1",
-        "cita_literal": "la primera se repartirá por igual entre todos los trabajadores, tomando en consideración el número de días trabajados por cada uno en el año",
-        "condiciones": [
-          "tomar en consideración el número de días trabajados por cada uno en el año"
-        ],
-        "excepciones": [],
-        "ref": {
-          "documento": "Ley Federal del Trabajo",
-          "articulo": "123"
-        }
-      },
-      {
-        "conclusion": "La segunda mitad se reparte en proporción a los salarios devengados por el trabajo prestado durante el año.",
-        "fuente": "F1",
-        "cita_literal": "La segunda se repartirá en proporción al monto de los salarios devengados por el trabajo prestado durante el año.",
-        "condiciones": [
-          "en proporción al monto de los salarios devengados"
-        ],
-        "excepciones": [],
-        "ref": {
-          "documento": "Ley Federal del Trabajo",
-          "articulo": "123"
-        }
-      }
-    ],
-    "elementos": [
-      {
-        "elemento": "contenido",
-        "estado": "cubierto",
-        "respuesta": "La utilidad repartible se divide en dos partes iguales para su distribución.",
-        "fuente": "F1",
-        "cita_literal": "La utilidad repartible se dividirá en dos partes iguales",
-        "motivo": ""
-      },
-      {
-        "elemento": "condiciones",
-        "estado": "cubierto",
-        "respuesta": "Se aplican dos criterios distintos: los días trabajados para la primera parte y los salarios para la segunda.",
-        "fuente": "F1",
-        "cita_literal": "tomando en consideración el número de días trabajados por cada uno en el año, independientemente del monto de los salarios",
-        "motivo": ""
-      }
-    ],
-    "interpretaciones": [],
-    "distinciones": [],
-    "limites": "El texto oficial no menciona fechas de pago, porcentajes aplicables ni procedimientos para reclamarlas, únicamente la fórmula de división."
-  },
-  "generacion": {
-    "afirmaciones_eliminadas_sin_ancla": [],
-    "fuentes_descartadas": [],
-    "fecha": "2026-12-12T04:08:21+00:00",
-    "solicitud": "2027-03-15_imagen_T199-lote-13.json",
-    "metodo": "analisis_previo_v2_cobertura",
-    "metricas": {
-      "llamadas_ia": {
-        "investigador": 0,
-        "redactor": 2,
-        "auditor": 2
-      },
-      "llamadas_ia_total": 4,
-      "intentos_analisis": 1,
-      "intentos_redaccion": 1,
-      "investigacion_complementaria": false
-    },
-    "modelos": {
-      "investigador": [
-        "gemini:gemini-3.5-flash-lite",
-        "gemini:gemini-3-flash-preview",
-        "gemini:gemini-3.1-flash-lite",
-        "gemini:gemini-3.6-flash"
-      ],
-      "redactor": "gemini-3.5-flash-lite"
-    }
-  },
-  "pregunta_original": "¿Cómo se reparten las utilidades entre los trabajadores?",
-  "tipo_pregunta": "obligacion",
-  "revision_razonamiento": [],
-  "auditoria_ia": {
-    "veredicto": "sin_objeciones",
-    "modelo_auditor": "gemini-3.1-flash-lite",
-    "historial": [
-      {
-        "etapa": "analisis",
-        "intento": 0,
-        "errores": []
-      },
-      {
-        "etapa": "redaccion",
-        "intento": 0,
-        "auditoria_ia": {
-          "veredicto": "sin_objeciones",
-          "cobertura": {
-            "responde_nucleo": true,
-            "faltantes": []
-          },
-          "conclusiones": [
-            {
-              "conclusion": "La utilidad repartible se divide en dos partes iguales.",
-              "sostenida": "si",
-              "motivo": "El texto del artículo 123 de la Ley Federal del Trabajo establece explícitamente que la utilidad se dividirá en dos partes iguales."
-            },
-            {
-              "conclusion": "La primera mitad se reparte considerando los días trabajados en el año, sin importar el salario.",
-              "sostenida": "si",
-              "motivo": "El artículo 123 indica que la primera parte se reparte por igual tomando en cuenta los días trabajados, independientemente del monto de los salarios."
-            },
-            {
-              "conclusion": "La segunda mitad se reparte en proporción a los salarios devengados.",
-              "sostenida": "si",
-              "motivo": "El artículo 123 establece que la segunda parte se reparte en proporción al monto de los salarios devengados por el trabajo prestado durante el año."
-            }
-          ],
-          "objeciones": []
-        }
-      }
-    ],
-    "familia_distinta": false
+  "F2": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "123",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "La segunda se repartirá en proporción al monto de los salarios devengados por el trabajo prestado durante el año.",
+   "cita": "Ley Federal del Trabajo, artículo 123",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-12"
   }
+ },
+ "afirmaciones": [
+  {
+   "id": "A1",
+   "tipo": "hecho_normativo",
+   "texto": "La primera mitad de la utilidad se reparte considerando el número de días trabajados en el año, sin importar el salario.",
+   "fuente": "F1"
+  },
+  {
+   "id": "A2",
+   "tipo": "hecho_normativo",
+   "texto": "La segunda mitad se reparte en proporción a los salarios devengados por el trabajo prestado durante el año.",
+   "fuente": "F2"
+  }
+ ],
+ "razonamiento": {
+  "suficiente": true,
+  "pregunta": "¿Cómo se reparten las utilidades entre los trabajadores?",
+  "concepto_central": "reparto de utilidades",
+  "respuesta_corta": "Se dividen en dos partes iguales: una por los días trabajados y otra por los salarios devengados.",
+  "reglas": [
+   {
+    "conclusion": "La primera mitad de la utilidad se reparte considerando el número de días trabajados en el año, sin importar el salario.",
+    "fuente": "F1",
+    "cita_literal": "la primera se repartirá por igual entre todos los trabajadores, tomando en consideración el número de días trabajados por cada uno en el año",
+    "condiciones": [
+     "tomar en consideración el número de días trabajados por cada uno en el año"
+    ],
+    "excepciones": [],
+    "ref": {
+     "documento": "Ley Federal del Trabajo",
+     "articulo": "123"
+    }
+   },
+   {
+    "conclusion": "La segunda mitad se reparte en proporción a los salarios devengados por el trabajo prestado durante el año.",
+    "fuente": "F1",
+    "cita_literal": "La segunda se repartirá en proporción al monto de los salarios devengados por el trabajo prestado durante el año.",
+    "condiciones": [
+     "en proporción al monto de los salarios devengados"
+    ],
+    "excepciones": [],
+    "ref": {
+     "documento": "Ley Federal del Trabajo",
+     "articulo": "123"
+    }
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "contenido",
+    "estado": "cubierto",
+    "respuesta": "La utilidad repartible se divide en dos partes iguales para su distribución.",
+    "fuente": "F1",
+    "cita_literal": "La utilidad repartible se dividirá en dos partes iguales",
+    "motivo": ""
+   },
+   {
+    "elemento": "condiciones",
+    "estado": "cubierto",
+    "respuesta": "Se aplican dos criterios distintos: los días trabajados para la primera parte y los salarios para la segunda.",
+    "fuente": "F1",
+    "cita_literal": "tomando en consideración el número de días trabajados por cada uno en el año, independientemente del monto de los salarios",
+    "motivo": ""
+   }
+  ],
+  "interpretaciones": [],
+  "distinciones": [],
+  "limites": "El texto oficial no menciona fechas de pago, porcentajes aplicables ni procedimientos para reclamarlas, únicamente la fórmula de división."
+ },
+ "generacion": {
+  "afirmaciones_eliminadas_sin_ancla": [],
+  "fuentes_descartadas": [],
+  "fecha": "2026-12-12T04:08:21+00:00",
+  "solicitud": "2027-03-15_imagen_T199-lote-13.json",
+  "metodo": "analisis_previo_v2_cobertura",
+  "metricas": {
+   "llamadas_ia": {
+    "investigador": 0,
+    "redactor": 2,
+    "auditor": 2
+   },
+   "llamadas_ia_total": 4,
+   "intentos_analisis": 1,
+   "intentos_redaccion": 1,
+   "investigacion_complementaria": false
+  },
+  "modelos": {
+   "investigador": [
+    "gemini:gemini-3.5-flash-lite",
+    "gemini:gemini-3-flash-preview",
+    "gemini:gemini-3.1-flash-lite",
+    "gemini:gemini-3.6-flash"
+   ],
+   "redactor": "gemini-3.5-flash-lite"
+  }
+ },
+ "pregunta_original": "¿Cómo se reparten las utilidades entre los trabajadores?",
+ "tipo_pregunta": "obligacion",
+ "revision_razonamiento": [],
+ "auditoria_ia": {
+  "veredicto": "sin_objeciones",
+  "modelo_auditor": "gemini-3.1-flash-lite",
+  "historial": [
+   {
+    "etapa": "analisis",
+    "intento": 0,
+    "errores": []
+   },
+   {
+    "etapa": "redaccion",
+    "intento": 0,
+    "auditoria_ia": {
+     "veredicto": "sin_objeciones",
+     "cobertura": {
+      "responde_nucleo": true,
+      "faltantes": []
+     },
+     "conclusiones": [
+      {
+       "conclusion": "La utilidad repartible se divide en dos partes iguales.",
+       "sostenida": "si",
+       "motivo": "El texto del artículo 123 de la Ley Federal del Trabajo establece explícitamente que la utilidad se dividirá en dos partes iguales."
+      },
+      {
+       "conclusion": "La primera mitad se reparte considerando los días trabajados en el año, sin importar el salario.",
+       "sostenida": "si",
+       "motivo": "El artículo 123 indica que la primera parte se reparte por igual tomando en cuenta los días trabajados, independientemente del monto de los salarios."
+      },
+      {
+       "conclusion": "La segunda mitad se reparte en proporción a los salarios devengados.",
+       "sostenida": "si",
+       "motivo": "El artículo 123 establece que la segunda parte se reparte en proporción al monto de los salarios devengados por el trabajo prestado durante el año."
+      }
+     ],
+     "objeciones": []
+    }
+   }
+  ],
+  "familia_distinta": false
+ },
+ "ediciones": [
+  {
+   "fecha": "2026-12-11",
+   "por": "Claude (revisión editorial delegada)",
+   "que": "«OJO» vacío («Se usan dos criterios distintos») → «La primera parte se reparte sin importar el monto del salario» (art. 123: «independientemente del monto de los salarios»); copy con la cita literal completa del art. 123, sin «fórmula específica» ni relleno; alt descriptivo"
+  }
+ ]
 }
