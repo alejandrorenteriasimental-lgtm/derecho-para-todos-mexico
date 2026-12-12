@@ -1,0 +1,228 @@
+{
+  "id": "R20270318-T202",
+  "formato": "reel",
+  "titulo": "¿Tu casero debe hacer las reparaciones necesarias?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T202",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "2412",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+      "cita": "Código Civil Federal, artículo 2412",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-12"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "2412",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+      "cita": "Código Civil Federal, artículo 2412",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-12"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Tu casero debe hacer las reparaciones?",
+      "titulo": [
+        "¿PAGAS TÚ",
+        "O TU CASERO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, el arrendador debe conservar el inmueble y hacer las reparaciones necesarias.",
+      "titulo": [
+        "LO QUE",
+        "DICE LA LEY"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El arrendador debe conservar el inmueble en el mismo estado durante el arrendamiento.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley obliga al arrendador: \"A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;\".",
+      "etiqueta": "Código Civil Federal, artículo 2412",
+      "cita": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La ley obliga al arrendador a realizar todas las reparaciones necesarias.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Esta obligación implica:",
+      "items": [
+        "Conservar el inmueble",
+        "Reparaciones necesarias",
+        "Durante el contrato"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Así, el casero debe realizar las reparaciones para mantener la propiedad.",
+      "titulo": [
+        "REPARACIONES",
+        "OBLIGATORIAS"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Las leyes penales y civiles pueden variar según tu estado. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal. Las leyes varían por estado.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Tu casero tiene que hacer las reparaciones necesarias?",
+    "concepto_central": "reparaciones necesarias",
+    "respuesta_corta": "Sí, el arrendador está obligado a conservar el inmueble en el mismo estado durante el arrendamiento, haciendo todas las reparaciones necesarias.",
+    "reglas": [
+      {
+        "conclusion": "El arrendador tiene la obligación legal de realizar todas las reparaciones necesarias para conservar la cosa arrendada en el mismo estado durante el arrendamiento, aun sin pacto expreso.",
+        "fuente": "F1",
+        "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+        "condiciones": [
+          "Durante el arrendamiento"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "2412"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La consecuencia jurídica es que el arrendador tiene la obligación legal de realizar las reparaciones necesarias para conservar el inmueble en el mismo estado.",
+        "fuente": "F1",
+        "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no señala sanciones específicas, plazos de ejecución ni el procedimiento legal para exigir el cumplimiento de las reparaciones."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-12T11:59:52+00:00",
+    "solicitud": "2027-03-18_reel_T202-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 5,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 6,
+      "intentos_analisis": 2,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Tu casero tiene que hacer las reparaciones necesarias?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Tu casero tiene que hacer las reparaciones necesarias?\n\nSí, el arrendador está obligado a conservar el inmueble en el mismo estado durante el arrendamiento, haciendo todas las reparaciones necesarias.\n\nFuente: Código Civil Federal, artículo 2412.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": [
+          "[sustento] La cita de la conclusión «El arrendador está obligado por ley a realizar las reparacio» no está en Código Civil Federal, art. 2412.",
+          "[cobertura] El elemento «efecto» («El arrendador debe garantizar que el inmueble se mantenga en») no trae una cita literal que esté en el texto oficial de su fuente."
+        ]
+      },
+      {
+        "etapa": "analisis",
+        "intento": 1,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 653 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 33: recorta al menos 93 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Tu casero tiene que hacer las reparaciones necesarias? \n ¿PAGAS TÚ \n O TU CASERO? \n Sí, el arrendador debe conservar el inmueble en el mismo estado durante la renta, haciendo las reparaciones necesarias. \n LO QUE \n DICE LA LEY \n El Código Civil Federal establece que el arrendador está obligado: \"A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;\". \n A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias; \n Esta obligación implica: \n Conservar el inmueble \n Reparaciones necesarias \n Durante el contrato \n Por ley, el casero debe mantener "
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 653 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 33: recorta al menos 93 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El arrendador tiene la obligación legal de realizar todas las reparaciones necesarias para conservar la cosa arrendada en el mismo estado durante el arrendamiento, aun sin pacto expreso.",
+              "sostenida": "si",
+              "motivo": "La conclusión sintetiza correctamente el preámbulo del artículo 2412 (obligación aun sin pacto expreso) y la fracción II (conservar la cosa mediante reparaciones necesarias)."
+            },
+            {
+              "conclusion": "El arrendador debe conservar el inmueble en el mismo estado durante el arrendamiento.",
+              "sostenida": "si",
+              "motivo": "Se desprende directamente de la fracción II del artículo 2412."
+            },
+            {
+              "conclusion": "La ley obliga al arrendador a realizar todas las reparaciones necesarias.",
+              "sostenida": "si",
+              "motivo": "Es una transcripción fiel de la obligación contenida en la fracción II del artículo 2412."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  }
+}

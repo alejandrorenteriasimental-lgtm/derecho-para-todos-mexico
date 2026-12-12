@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "38.7 s"
+      "detalle": "39.1 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "38.7 s"
+      "detalle": "39.1 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -43,7 +43,7 @@
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.8 dBTP"
+      "detalle": "-1.7 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "28 bloques"
+      "detalle": "30 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "a20e7e6865237f33"
+      "detalle": "a2c01b516b3b3235"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270315-T199",
     "titulo": "¿Los trabajadores tienen derecho a participar en utilidades?",
-    "fecha": "2026-12-12T04:17:59+00:00",
-    "sha256": "a20e7e6865237f3364bcd58767e0298d721a38c9f1fe2e0bcb2320db7ab0c451",
-    "duracion_s": 38.7,
+    "fecha": "2026-12-12T12:10:07+00:00",
+    "sha256": "a2c01b516b3b3235cb4c984d5008fa4e15b24e7548dc4076e8cbbc80fcb4b0ea",
+    "duracion_s": 39.1,
     "estado": "APTO",
-    "huella_guion": "da7fd464f8eb1a898ca1eeae259cabc9fd09901be256962f584d7c109c376131",
+    "huella_guion": "132b770aeb15917644bacf00032480a6d61e1354d6ce0659dd6256f02040dd4b",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 14.3,
-      "musica": 1.9,
-      "render_video": 34.5,
-      "mezcla_audio": 1.6,
-      "auditoria_tecnica": 5.8
+      "narracion": 13.0,
+      "musica": 1.8,
+      "render_video": 35.6,
+      "mezcla_audio": 1.4,
+      "auditoria_tecnica": 5.0
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.97,
-      "computo_equivalente_runner_usd": 0.0058,
+      "computo_minutos": 0.95,
+      "computo_equivalente_runner_usd": 0.0057,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1159,
-    "caracteres_narrados": 547
+    "frames": 1172,
+    "caracteres_narrados": 555
   }
 }

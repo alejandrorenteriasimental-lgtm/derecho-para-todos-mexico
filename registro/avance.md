@@ -2,7 +2,7 @@
 
 **Terminadas: 180/180** · imágenes 90/90 · Reels 90/90
 Calendario completo y sin huecos hasta: 2027-02-20
-Reserva para lanzar el 2026-11-16: 109/45 días consecutivos
+Reserva para lanzar el 2026-11-16: 110/45 días consecutivos
 
 | Quincena | Imágenes | Reels |
 |---|---|---|
@@ -15,6 +15,6 @@ Reserva para lanzar el 2026-11-16: 109/45 días consecutivos
 
 Próximos huecos: ninguno
 
-Cola: PENDIENTE 1, RETENIDO 7, REVISION_HUMANA 5, SIMULADO 221
+Cola: RETENIDO 7, REVISION_HUMANA 7, SIMULADO 222
 
-_Generado 2026-12-12T04:40:17+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
+_Generado 2026-12-12T12:29:08+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._

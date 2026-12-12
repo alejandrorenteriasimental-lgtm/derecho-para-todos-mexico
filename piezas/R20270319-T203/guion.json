@@ -1,0 +1,247 @@
+{
+  "id": "R20270319-T203",
+  "formato": "reel",
+  "titulo": "¿Las niñas y los niños tienen derecho a atención médica gratuita?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T203",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+      "articulo": "50",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf",
+      "texto_literal": "recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud.",
+      "cita": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 50",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-12"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+      "articulo": "50",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf",
+      "texto_literal": "recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud.",
+      "cita": "Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 50",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-12"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Salud gratuita para la niñez?",
+      "titulo": [
+        "¿SALUD INFANTIL",
+        "GRATUITA?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, tienen derecho a servicios gratuitos para prevenir y restaurar su salud.",
+      "titulo": [
+        "DERECHO A",
+        "LA SALUD"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Tienen derecho a servicios gratuitos para prevenir y restaurar su salud.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "Deben recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud.",
+      "etiqueta": "Ley General, artículo 50",
+      "cita": "recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud.",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La atención médica debe ser gratuita y de calidad para proteger la salud de los menores.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "El sistema de salud debe:",
+      "items": [
+        "Priorizar a la niñez",
+        "Coordinar autoridades"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "El acceso gratuito depende de lo que dicten otras leyes de salud específicas.",
+      "encabezado": "Alcance de la gratuidad",
+      "detalle": "Depende de leyes de salud",
+      "fuente_corta": "Ley General, art. 50",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "El Estado garantiza este derecho por el interés superior de la niñez.",
+      "titulo": [
+        "INTERÉS",
+        "SUPERIOR"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Las niñas y los niños tienen derecho a atención médica gratuita?",
+    "concepto_central": "derecho a la prestación de servicios de atención médica gratuita",
+    "respuesta_corta": "Sí, tienen derecho a recibir servicios de atención médica gratuita y de calidad para prevenir, proteger y restaurar su salud, conforme a las leyes aplicables.",
+    "reglas": [
+      {
+        "conclusion": "Niñas, niños y adolescentes tienen el derecho legal de recibir atención médica sin costo, con el objetivo de cuidar y recuperar su salud.",
+        "fuente": "F1",
+        "cita_literal": "recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud.",
+        "condiciones": [
+          "De conformidad con la legislación aplicable"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley General de los Derechos de Niñas, Niños y Adolescentes",
+          "articulo": "50"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "Los sistemas de salud en México tienen la obligación de asegurar que este derecho se cumpla priorizando siempre el bienestar de la niñez.",
+        "fuente": "F1",
+        "cita_literal": "Los Sistemas Nacional y estatales de Salud deberán garantizar el pleno cumplimiento del derecho a la salud atendiendo al derecho de prioridad"
+      },
+      {
+        "elemento": "autoridad",
+        "estado": "cubierto",
+        "respuesta": "La responsabilidad de coordinar estos servicios recae en las autoridades federales, estatales, municipales y de las demarcaciones de la Ciudad de México.",
+        "fuente": "F1",
+        "cita_literal": "Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México",
+        "cita_literal_original": "Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México... se coordinarán"
+      },
+      {
+        "elemento": "vía",
+        "estado": "no_cubierto",
+        "motivo": "El texto no especifica el procedimiento, oficina o recurso legal para reclamar el servicio en caso de negativa."
+      },
+      {
+        "elemento": "plazo",
+        "estado": "no_cubierto",
+        "motivo": "El artículo no establece tiempos de respuesta ni plazos para la prestación del servicio médico."
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "El alcance y la forma de acceder a la gratuidad dependen de lo que establezcan otras leyes de salud específicas.",
+        "condicion": "Debido a la frase 'de conformidad con la legislación aplicable'",
+        "base": "F1"
+      }
+    ],
+    "distinciones": [],
+    "limites": "El texto no detalla qué documentos se requieren para la atención, si aplica para extranjeros, ni qué servicios específicos están excluidos de la gratuidad."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-12T12:02:25+00:00",
+    "solicitud": "2027-03-19_reel_T203-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 3,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 5,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Las niñas y los niños tienen derecho a atención médica gratuita?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Las niñas y los niños tienen derecho a atención médica gratuita?\n\nSí, tienen derecho a recibir servicios de atención médica gratuita y de calidad para prevenir, proteger y restaurar su salud, conforme a las leyes aplicables.\n\nFuente: Ley General de los Derechos de Niñas, Niños y Adolescentes, artículo 50.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 627 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 7: recorta al menos 67 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Los niños tienen derecho a salud gratuita? \n ¿SALUD INFANTIL \n GRATUITA? \n Sí, tienen derecho a servicios gratuitos para prevenir y restaurar su salud, según la ley. \n DERECHO A \n LA SALUD \n La ley dice que deben recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud. \n recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud. \n El sistema de salud debe cumplir estas obligaciones: \n Priorizar a la niñez \n Coordinar autoridades \n El acceso gratuito depen"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 627 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 7: recorta al menos 67 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Niñas, niños y adolescentes tienen el derecho legal de recibir atención médica sin costo, con el objetivo de cuidar y recuperar su salud.",
+              "sostenida": "si",
+              "motivo": "El artículo 50 establece explícitamente el derecho a la prestación de servicios de atención médica gratuita con el fin de prevenir, proteger y restaurar la salud."
+            },
+            {
+              "conclusion": "El alcance y la forma de acceder a la gratuidad dependen de lo que establezcan otras leyes de salud específicas.",
+              "sostenida": "si",
+              "motivo": "La pieza reconoce correctamente la limitante establecida en el artículo 50 al mencionar 'de conformidad con la legislación aplicable'."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}
