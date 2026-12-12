@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "37.6 s"
+      "detalle": "39.8 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "37.6 s"
+      "detalle": "39.8 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "28 bloques"
+      "detalle": "30 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "446f4535cfd380c0"
+      "detalle": "64acc3c8d2874445"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 7 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -82,9 +82,11 @@
     }
   ],
   "juridica": {
-    "decision": "APTO",
-    "tipo_retencion": null,
-    "motivos": [],
+    "decision": "RETENIDO",
+    "tipo_retencion": "sustantivo",
+    "motivos": [
+      "Regla: Leyenda de jurisdicción en temas penales o locales"
+    ],
     "verificacion": "APTA",
     "carril": "A",
     "reglas": [
@@ -95,7 +97,7 @@
       },
       {
         "control": "Leyenda de jurisdicción en temas penales o locales",
-        "resultado": "APROBADO",
+        "resultado": "FALLA",
         "detalle": "Requerida si se cita derecho penal"
       },
       {
@@ -118,27 +120,27 @@
   "registro": {
     "id": "R20270318-T202",
     "titulo": "¿Tu casero debe hacer las reparaciones necesarias?",
-    "fecha": "2026-12-12T12:13:59+00:00",
-    "sha256": "446f4535cfd380c062abeb14ee82eae82ae6ad48136f0b1902027b3f2525974e",
-    "duracion_s": 37.6,
-    "estado": "APTO",
-    "huella_guion": "4ee48754be8567584862c0ea8dc5a637b221df45992ba8d475c946dba04d43c1",
+    "fecha": "2026-12-12T19:59:40+00:00",
+    "sha256": "64acc3c8d28744454a0177af64552ca3be12946bcc548d49aa19e7061537a6ef",
+    "duracion_s": 39.8,
+    "estado": "RETENIDO",
+    "huella_guion": "cf47e9fe38fad6c9dadce551b60c2e235c800d891de08a5ef33f8d46cfc4c49f",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 11.1,
-      "musica": 2.1,
-      "render_video": 28.0,
-      "mezcla_audio": 1.4,
-      "auditoria_tecnica": 4.8
+      "narracion": 6.6,
+      "musica": 1.1,
+      "render_video": 20.6,
+      "mezcla_audio": 1.1,
+      "auditoria_tecnica": 4.2
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.79,
-      "computo_equivalente_runner_usd": 0.0047,
+      "computo_minutos": 0.56,
+      "computo_equivalente_runner_usd": 0.0034,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1126,
-    "caracteres_narrados": 521
+    "frames": 1193,
+    "caracteres_narrados": 565
   }
 }

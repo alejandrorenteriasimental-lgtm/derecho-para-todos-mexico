@@ -1,0 +1,282 @@
+{
+  "id": "R20270201-T157-TT",
+  "formato": "reel",
+  "titulo": "¿Te deben decir el precio de contado si compras a crédito?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T157",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "66",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 66",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "66",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "el derecho que tiene a liquidar anticipadamente el crédito con la consiguiente reducción de intereses",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 66",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "66",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "En caso de existir descuentos, bonificaciones o cualquier otro motivo por el cual sean diferentes los pagos a crédito y de contado, dicha diferencia deberá señalarse al consumidor",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 66",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "66",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 66",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Te deben decir el precio de contado si compras a crédito?",
+      "titulo": [
+        "¿PRECIO DE",
+        "CONTADO EN",
+        "COMPRAS A CRÉDITO?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí. En toda operación a crédito con el consumidor, el proveedor tiene la obligación de informarlo de forma previa.",
+      "titulo": [
+        "SÍ, DEBEN",
+        "INFORMARTE"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley exige textualmente «Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate» antes de realizar la transacción.",
+      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 66",
+      "cita": "Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "La ley exige «Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate».",
+          "fuente": "F4",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Además de eso, deben detallar con claridad los siguientes puntos indispensables antes de firmar cualquier contrato:",
+      "items": [
+        "Cargos adicionales",
+        "Número de pagos",
+        "Periodicidad"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El proveedor debe informar el precio de contado antes de la operación.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Asimismo, la norma protege tu derecho a «liquidar anticipadamente el crédito con la consiguiente reducción de intereses», impidiendo cargos indebidos.",
+      "encabezado": "Liquidación anticipada",
+      "detalle": "Con reducción de intereses",
+      "fuente_corta": "Ley Federal de Protección al Consumidor, art. 66",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "El consumidor puede pagar antes su crédito para reducir intereses.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "También se establece una condición importante: «En caso de existir descuentos, bonificaciones o cualquier otro motivo por el cual sean diferentes los pagos a crédito y de contado, dicha diferencia deberá señalarse al consumidor».",
+      "encabezado": "Diferencia de pagos",
+      "detalle": "Señalar descuentos o bonificaciones",
+      "fuente_corta": "Ley Federal de Protección al Consumidor, art. 66",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Si existen diferencias entre pagos a crédito y de contado por descuentos, estas deben señalarse.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "En resumen: conoce el precio de contado, los cargos, el número de pagos y las diferencias antes de aceptar la operación.",
+      "titulo": [
+        "DECIDE CON",
+        "INFORMACIÓN"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te deben decir el precio de contado si compras a crédito?",
+    "concepto_central": "operación a crédito al consumidor",
+    "respuesta_corta": "Sí. En toda operación a crédito te deben informar previamente el precio de contado del bien o servicio.",
+    "reglas": [
+      {
+        "conclusion": "En las ventas a crédito, es obligatorio que el proveedor informe al consumidor el precio de contado de forma previa a la transacción.",
+        "fuente": "F1",
+        "cita_literal": "En toda operación a crédito al consumidor, se deberá: I. Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate",
+        "condiciones": [
+          "Aplica en operaciones a crédito al consumidor",
+          "La información debe entregarse de forma previa"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "66"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El proveedor debe informar el precio de contado, el detalle de cualquier cargo, el número y periodicidad de pagos, y el monto total a pagar incluyendo intereses.",
+        "fuente": "F1",
+        "cita_literal": "Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate, el monto y detalle de cualquier cargo si lo hubiera"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Si el precio a crédito es distinto al de contado por descuentos o bonificaciones, el proveedor debe señalar específicamente esa diferencia.",
+        "fuente": "F1",
+        "cita_literal": "En caso de existir descuentos, bonificaciones o cualquier otro motivo por el cual sean diferentes los pagos a crédito y de contado, dicha diferencia deberá señalarse"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "El consumidor tiene derecho a conocer el ahorro potencial de pagar en una sola exhibición frente al esquema de plazos.",
+        "condicion": "Cuando existan descuentos o motivos que generen una diferencia entre ambos tipos de pago.",
+        "base": "F1, fracción II del artículo 66."
+      }
+    ],
+    "distinciones": [
+      {
+        "a": "precio de contado",
+        "b": "monto total a pagar",
+        "diferencia": "El precio de contado es el valor base del bien, mientras que el monto total incluye intereses, comisiones y cargos por el financiamiento."
+      },
+      {
+        "a": "bonificación",
+        "b": "descuento",
+        "diferencia": "Ambos son motivos legales que pueden generar una diferencia entre el precio de contado y el de crédito, y deben ser informados al consumidor."
+      }
+    ],
+    "limites": "Los textos no especifican el medio físico o digital obligatorio para entregar esta información, solo que debe ser previa a la operación."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-12T20:05:48+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Te deben decir el precio de contado si compras a crédito?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Te deben decir el precio de contado si compras a crédito?\n\nSí. El artículo 66 de la Ley Federal de Protección al Consumidor dice que en toda operación a crédito al consumidor se deberá «Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate, el monto y detalle de cualquier cargo si lo hubiera, el número de pagos a realizar, su periodicidad, el derecho que tiene a liquidar anticipadamente el crédito con la consiguiente reducción de intereses».\n\nFuente: Ley Federal de Protección al Consumidor, artículo 66.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "En las ventas a crédito, es obligatorio que el proveedor informe al consumidor el precio de contado de forma previa a la transacción.",
+              "sostenida": "si",
+              "motivo": "El artículo 66, fracción I, establece explícitamente la obligación de informar previamente el precio de contado en toda operación a crédito."
+            },
+            {
+              "conclusion": "El consumidor tiene derecho a conocer el ahorro potencial de pagar en una sola exhibición frente al esquema de plazos.",
+              "sostenida": "si",
+              "motivo": "La fracción II del artículo 66 obliga a señalar la diferencia cuando los pagos a crédito y de contado son distintos por descuentos o bonificaciones."
+            },
+            {
+              "conclusion": "El consumidor puede pagar antes su crédito para reducir intereses.",
+              "sostenida": "si",
+              "motivo": "La fracción I del artículo 66 reconoce el derecho a liquidar anticipadamente el crédito con la consiguiente reducción de intereses."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270201-T157",
+    "huella_guion_base": "a7f5a91adaa5a4e053623e0475a9e58fc1aedb52bfc4249cc133c52255bcb12f",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se agregó la condición sobre señalar la diferencia si existen descuentos o bonificaciones entre los pagos a crédito y de contado."
+    },
+    "version_base": "3cc72ef6873db269",
+    "fecha_calendario": "2027-01-26"
+  }
+}

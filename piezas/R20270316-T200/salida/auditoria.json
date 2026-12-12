@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "39.5 s"
+      "detalle": "40.9 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "39.5 s"
+      "detalle": "40.9 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "28 bloques"
+      "detalle": "30 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "a19dd563c6c69815"
+      "detalle": "a80dfe8032614952"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270316-T200",
     "titulo": "¿Le toca al municipio la recolección de basura?",
-    "fecha": "2026-12-12T12:12:21+00:00",
-    "sha256": "a19dd563c6c69815af02085923504849216611222052cf8832bd234ae702efbd",
-    "duracion_s": 39.5,
+    "fecha": "2026-12-12T19:58:07+00:00",
+    "sha256": "a80dfe8032614952e80ea45f21845832921fa867c66e720d829bc4f7cbf7be55",
+    "duracion_s": 40.9,
     "estado": "APTO",
-    "huella_guion": "da849887576fcfaef323826657819e7852a6b857a3863c901c7a1c56ee7b41ad",
+    "huella_guion": "90012a79664d82495b73761e17f1a7bcfd273a39a3df47c6f8265558c5986ae6",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 11.9,
-      "musica": 2.2,
-      "render_video": 27.5,
-      "mezcla_audio": 1.5,
-      "auditoria_tecnica": 4.9
+      "narracion": 6.5,
+      "musica": 1.1,
+      "render_video": 19.0,
+      "mezcla_audio": 1.1,
+      "auditoria_tecnica": 4.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.8,
-      "computo_equivalente_runner_usd": 0.0048,
+      "computo_minutos": 0.53,
+      "computo_equivalente_runner_usd": 0.0032,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1182,
-    "caracteres_narrados": 556
+    "frames": 1224,
+    "caracteres_narrados": 581
   }
 }
