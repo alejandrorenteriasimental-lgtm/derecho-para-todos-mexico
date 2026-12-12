@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Imagen (plantilla concepto). Solo LFPC art. 43. Respuesta corta (empieza con «No»): no; la venta, adquisición o renta no puede condicionarse a que compres o rentes otro producto o contrates un servicio. Cita literal COMPLETA (copiar exacto, sin recortarla): «Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio». «OJO» (precisión distinta, no repetir la respuesta): si el proveedor solo ofrece un plan específico de servicios, como paquetes o sistemas todo incluido, debe informarlo; cita literal: «deberán informar a los consumidores con oportunidad y en su publicidad, lo que incluyen tales planes y que no disponen de otros». NO mencionar el mandato judicial, la disposición jurídica, la investigación de crédito ni el «mayor número de solicitantes» (esas salvedades son de la negativa de venta, no de esta prohibición). No hablar de Profeco ni de multas. Sin jurisprudencia.",
-  "estado": "DESCARTADA",
+  "angulo": "Imagen (plantilla concepto), 55 palabras visibles como máximo. Solo LFPC art. 43. Respuesta corta FIJA: «No: la venta, adquisición o renta no puede condicionarse a que compres o rentes otro producto o contrates un servicio.» Cita literal COMPLETA (copiar exacto): «Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio». «OJO» con la condición de toda la disposición, en palabras del artículo: no se considera violación cuando hay más solicitantes que bienes o servicios disponibles (cita literal: «no se considerará que se viola esta disposición cuando haya un mayor número de solicitantes que el de bienes o servicios disponibles»). No atribuir a esta prohibición la salvedad de «mandato judicial o disposición jurídica» (es de la negativa de venta). Sin Profeco, multas ni jurisprudencia.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "I20270317-T201",
   "archivo": "2027-03-17_imagen_T201-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"[sustento] «cuando hay un mandato judicial, una disposición jurídica con requisitos específi» habla de demanda, pero ninguno de los artículos que cita la pieza lo establec",
   "ultima_categoria": "juridico",
   "huella_entrada": "455b971b66abd328",
@@ -31,6 +31,14 @@
       "motivo": "primer descarte (redacción): el «OJO» repetía la respuesta y la cita se recortó omitiendo «o prestación de un servicio»; el copy atribuía las excepciones de la primera oración (mandato judicial, más solicitantes que bienes) a la prohibición de condicionar. Causa de redacción, no del tema; se reabre con la cita completa y un «OJO» distinto",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse\"], \"visible\": \"  \\n   \\n No, la venta no puede condicionarse a la adquisición o renta de otro producto o servicio. \\n Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición"
+    },
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (operación diaria)",
+      "motivo": "segundo descarte (redacción/sustento): 62 palabras visibles (máx. 60) y la salvedad de «mandato judicial» atribuida a la prohibición de condicionar; el ángulo del 12-12 no llegaba al análisis, que exigía declarar condiciones. Se reabre con la nota de investigación (llega al análisis), la condición correcta de toda la disposición («mayor número de solicitantes») como «OJO» y tope de palabras; si vuelve a descartarse, se sustituye la pregunta",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"[sustento] «cuando hay un mandato judicial, una disposición jurídica con requisitos específi» habla de demanda, pero ninguno de los artículos que cita la pieza lo establec"
     }
-  ]
+  ],
+  "investigacion": "docs/investigacion/T200_T201_T203_lote13_citas_literales.md"
 }

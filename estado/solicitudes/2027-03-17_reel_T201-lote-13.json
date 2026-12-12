@@ -12,13 +12,24 @@
   "lote": "lote-13",
   "motivo_seleccion": "LFPC art. 43 (texto oficial en registro/textos/LFPC_43.json; última reforma 2025-12-12; fragmentos cotejados con verificador.contiene el 06-12-2026): «Salvo cuando medie mandato judicial o disposición jurídica que exija el cumplimiento de algún requisito, ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia» «Se presume la existencia de productos o servicios cuando éstos se anuncien como disponibles» Respuesta: no, salvo mandato judicial o disposición jurídica que exija algún requisito. Jurisdicción: ley federal (todo el país).",
   "hora_publicacion_mx": "19:00",
-  "estado": "DESCARTADA",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "R20270317-T201",
   "archivo": "2027-03-17_reel_T201-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: No se pueden determinar las sanciones por incumplimiento, el proceso de denuncia ni los plazos legales, ya que el texto oficial no los contiene.",
   "ultima_categoria": "juridico",
-  "huella_entrada": "5dd6d220760998db"
+  "huella_entrada": "5dd6d220760998db",
+  "historial_reaperturas": [
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (operación diaria)",
+      "motivo": "primer descarte (jurídico): el análisis declaró insuficiente el texto porque no trae sanciones, queja ni plazos, que no son parte de la pregunta. Se reabre con la nota de investigación (lo que no está en el texto va en «limites») y la respuesta corta fija",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis concluyó que los textos oficiales no bastan para responder la pregunta: No se pueden determinar las sanciones por incumplimiento, el proceso de denuncia ni los plazos legales, ya que el texto oficial no los contiene."
+    }
+  ],
+  "angulo": "Reel sobre: ¿Una tienda puede negarse a venderte algo que tiene en existencia? Respuesta corta FIJA: «No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito.»",
+  "investigacion": "docs/investigacion/T200_T201_T203_lote13_citas_literales.md"
 }

@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Imagen (plantilla concepto). Solo CPEUM art. 115 fracción III. Respuesta corta (empieza con «Sí»): sí; la Constitución pone a cargo de los municipios el agua potable, el drenaje, el alcantarillado y el tratamiento y disposición de sus aguas residuales. En el análisis, TODA cita debe ser copia exacta del texto oficial, nunca paráfrasis; usar solo estas citas literales: (1) para la conclusión y el efecto: «Los Municipios tendrán a su cargo las funciones y servicios públicos siguientes»; (2) para el objeto: «Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales»; (3) condición para el «OJO» (con palabras del artículo, sin agregar otra cosa): «los municipios observarán lo dispuesto por las leyes federales y estatales». No decir que el servicio es gratuito ni hablar de tarifas, cobros, cortes de agua ni de la Ley de Aguas Nacionales. Sin jurisprudencia. Todo texto visible debe estar sustentado en estas citas.",
-  "estado": "DESCARTADA",
+  "angulo": "Imagen (plantilla concepto). Solo CPEUM art. 115 fracción III. Respuesta corta (empieza con «Sí»): sí; la Constitución pone a cargo de los municipios el agua potable, el drenaje, el alcantarillado y el tratamiento y disposición de sus aguas residuales. En el análisis, TODA cita debe ser copia exacta del texto oficial, nunca paráfrasis; usar solo estas citas literales: (1) para la conclusión y el efecto: «Los Municipios tendrán a su cargo las funciones y servicios públicos siguientes»; (2) para el objeto: «Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales»; (3) condición para el «OJO» (con palabras del artículo, sin agregar otra cosa): «los municipios observarán lo dispuesto por las leyes federales y estatales». No decir que el servicio es gratuito ni hablar de tarifas, cobros, cortes de agua ni de la Ley de Aguas Nacionales. Sin jurisprudencia. Todo texto visible debe estar sustentado en estas citas. Respuesta corta FIJA: «Sí: la Constitución pone a cargo de los municipios el agua potable, el drenaje, el alcantarillado y el tratamiento y disposición de sus aguas residuales.»",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "I20270316-T200",
   "archivo": "2027-03-16_imagen_T200-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «El municipio tiene la responsabilidad directa de brindar los» no está en Constitución Política de los Estados Unidos Mexicanos, art. 115.\"]}",
   "ultima_categoria": "juridico",
   "huella_entrada": "7f5104766a37efa3",
@@ -31,6 +31,14 @@
       "motivo": "primer descarte (jurídico): en el análisis la cita de la conclusión y la del elemento «efecto» eran paráfrasis («Los municipios tienen la responsabilidad de encargarse de lo…», «El municipio asume la competencia…»), no texto literal del art. 115. Causa de redacción del análisis, no del tema; se reabre fijando las citas literales exactas",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «Los municipios tienen la responsabilidad de encargarse de lo» no está en Constitución Política de los Estados Unidos Mexicanos, art. 115.\", \"[cobertura] El elemento «efecto» («El municipio asume la competencia jurídica de tener a su car») no trae una cita literal que esté en el texto oficial de su fuente.\"]}"
+    },
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (operación diaria)",
+      "motivo": "segundo descarte (jurídico): el análisis volvió a parafrasear la cita de la conclusión. Causa del sistema: el ángulo no llega a la etapa de análisis (redactor.analizar solo recibe la pregunta, la investigación y la respuesta fija), así que las citas fijadas el 12-12 no las vio. Se corrige con la nota de investigación (sí llega al análisis) y la respuesta corta fija; si vuelve a descartarse, se sustituye la pregunta",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «El municipio tiene la responsabilidad directa de brindar los» no está en Constitución Política de los Estados Unidos Mexicanos, art. 115.\"]}"
     }
-  ]
+  ],
+  "investigacion": "docs/investigacion/T200_T201_T203_lote13_citas_literales.md"
 }

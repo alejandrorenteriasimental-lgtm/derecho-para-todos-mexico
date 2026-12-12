@@ -13,7 +13,7 @@
       "documento": "Código Civil Federal",
       "articulo": "2412",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
-      "texto_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+      "texto_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias",
       "cita": "Código Civil Federal, artículo 2412",
       "jurisdiccion": "federal (cada estado tiene su código civil)",
       "consultado": "2026-12-12"
@@ -24,8 +24,19 @@
       "documento": "Código Civil Federal",
       "articulo": "2412",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
-      "texto_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+      "texto_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias",
       "cita": "Código Civil Federal, artículo 2412",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-12"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "2425",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "A responder de los perjuicios que la cosa arrendada sufra por su culpa o negligencia",
+      "cita": "Código Civil Federal, artículo 2425",
       "jurisdiccion": "federal (cada estado tiene su código civil)",
       "consultado": "2026-12-12"
     }
@@ -42,25 +53,25 @@
     },
     {
       "tipo": "titular",
-      "texto": "Sí, el arrendador debe conservar el inmueble y hacer las reparaciones necesarias.",
+      "texto": "Sí: el arrendador debe conservar el inmueble y hacer las reparaciones necesarias.",
       "titulo": [
-        "LO QUE",
-        "DICE LA LEY"
+        "SÍ, LE TOCA",
+        "AL ARRENDADOR"
       ],
       "afirmaciones": [
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "El arrendador debe conservar el inmueble en el mismo estado durante el arrendamiento.",
+          "texto": "El arrendador debe conservar el inmueble en el mismo estado durante el arrendamiento, haciendo las reparaciones necesarias.",
           "fuente": "F1"
         }
       ]
     },
     {
       "tipo": "cita",
-      "texto": "La ley obliga al arrendador: \"A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;\".",
-      "etiqueta": "Código Civil Federal, artículo 2412",
-      "cita": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+      "texto": "El Código Civil Federal lo obliga, aunque no haya pacto expreso: «A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias».",
+      "etiqueta": "Código Civil Federal, art. 2412",
+      "cita": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias",
       "afirmaciones": [
         {
           "id": "A2",
@@ -72,28 +83,34 @@
       ]
     },
     {
-      "tipo": "lista",
-      "texto": "Esta obligación implica:",
-      "items": [
-        "Conservar el inmueble",
-        "Reparaciones necesarias",
-        "Durante el contrato"
-      ],
-      "afirmaciones": []
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Pero tú respondes de los perjuicios que sufra la casa por tu culpa o negligencia.",
+      "encabezado": "Daños por tu culpa",
+      "detalle": "Respondes tú",
+      "fuente_corta": "Código Civil Federal, art. 2425",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "El arrendatario responde de los perjuicios que la cosa arrendada sufra por su culpa o negligencia.",
+          "fuente": "F3"
+        }
+      ]
     },
     {
       "tipo": "titular",
-      "texto": "Así, el casero debe realizar las reparaciones para mantener la propiedad.",
+      "texto": "En resumen: las reparaciones, al arrendador; los daños por tu culpa, a ti.",
       "titulo": [
-        "REPARACIONES",
-        "OBLIGATORIAS"
+        "REPARACIONES:",
+        "EL ARRENDADOR"
       ],
       "afirmaciones": []
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Las leyes penales y civiles pueden variar según tu estado. Síguenos para entender tus derechos.",
-      "aviso": "Información general, no asesoría legal. Las leyes varían por estado.",
+      "texto": "Es el Código Civil Federal; cada estado tiene el suyo. Información general, no asesoría legal.",
+      "aviso": "Información general, no asesoría legal. Cada estado tiene su código civil.",
       "afirmaciones": []
     }
   ],
@@ -106,14 +123,30 @@
       {
         "conclusion": "El arrendador tiene la obligación legal de realizar todas las reparaciones necesarias para conservar la cosa arrendada en el mismo estado durante el arrendamiento, aun sin pacto expreso.",
         "fuente": "F1",
-        "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;",
+        "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias",
         "condiciones": [
-          "Durante el arrendamiento"
+          "Durante el arrendamiento",
+          "Aunque no haya pacto expreso"
+        ],
+        "excepciones": [
+          "El arrendatario responde de los perjuicios que la cosa arrendada sufra por su culpa o negligencia (CCF art. 2425 fr. II)"
+        ],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "2412"
+        }
+      },
+      {
+        "conclusion": "El arrendatario responde de los perjuicios que la cosa arrendada sufra por su culpa o negligencia.",
+        "fuente": "F3",
+        "cita_literal": "A responder de los perjuicios que la cosa arrendada sufra por su culpa o negligencia",
+        "condiciones": [
+          "Por su culpa o negligencia"
         ],
         "excepciones": [],
         "ref": {
           "documento": "Código Civil Federal",
-          "articulo": "2412"
+          "articulo": "2425"
         }
       }
     ],
@@ -123,7 +156,7 @@
         "estado": "cubierto",
         "respuesta": "La consecuencia jurídica es que el arrendador tiene la obligación legal de realizar las reparaciones necesarias para conservar el inmueble en el mismo estado.",
         "fuente": "F1",
-        "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias;"
+        "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias"
       }
     ],
     "interpretaciones": [],
@@ -160,7 +193,7 @@
   "pregunta_original": "¿Tu casero tiene que hacer las reparaciones necesarias?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Tu casero tiene que hacer las reparaciones necesarias?\n\nSí, el arrendador está obligado a conservar el inmueble en el mismo estado durante el arrendamiento, haciendo todas las reparaciones necesarias.\n\nFuente: Código Civil Federal, artículo 2412.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Tu casero tiene que hacer las reparaciones necesarias?\n\nSí. El artículo 2412 del Código Civil Federal obliga al arrendador, aunque no haya pacto expreso: «A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias».\n\nOjo: según el artículo 2425, el arrendatario está obligado «A responder de los perjuicios que la cosa arrendada sufra por su culpa o negligencia».\n\nEs la regla del Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemma-4-26b-a4b-it",
@@ -224,5 +257,12 @@
       }
     ],
     "familia_distinta": true
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v4d4a417f cuadro por cuadro contra CCF arts. 2412 y 2425: título genérico («LO QUE DICE LA LEY»); lista narrada solo como «Esta obligación implica:» (sus elementos no se narraban); cierre con «leyes penales» y sin decir que es el Código Civil Federal → título con la respuesta, cita con «aunque no haya pacto expreso» (encabezado del art. 2412) y sin el punto y coma final, lista sustituida por la condición del art. 2425 fr. II (el arrendatario responde de los perjuicios por su culpa o negligencia), conclusión con ambas reglas, cierre con la leyenda de jurisdicción del CCF; copy con las dos citas literales."
+    }
+  ]
 }

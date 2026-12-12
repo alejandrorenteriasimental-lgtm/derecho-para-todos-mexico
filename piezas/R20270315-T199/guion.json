@@ -39,6 +39,28 @@
    "cita": "Ley Federal del Trabajo, artículo 117",
    "jurisdiccion": "federal (aplica en todo el país)",
    "consultado": "2026-12-12"
+  },
+  "F4": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "127",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "Los directores, administradores y gerentes generales de las empresas no participarán en las utilidades",
+   "cita": "Ley Federal del Trabajo, artículo 127",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-12"
+  },
+  "F5": {
+   "tipo": "ley",
+   "nivel": "oficial",
+   "documento": "Ley Federal del Trabajo",
+   "articulo": "127",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+   "texto_literal": "Los trabajadores del hogar no participarán en el reparto de utilidades",
+   "cita": "Ley Federal del Trabajo, artículo 127",
+   "jurisdiccion": "federal (aplica en todo el país)",
+   "consultado": "2026-12-12"
   }
  },
  "escenas": [
@@ -53,7 +75,7 @@
   },
   {
    "tipo": "titular",
-   "texto": "Sí, conforme al porcentaje que determine la Comisión Nacional.",
+   "texto": "Sí, según el porcentaje que determine la Comisión Nacional, con excepciones.",
    "titulo": [
     "SÍ, SEGÚN",
     "UN PORCENTAJE"
@@ -76,28 +98,33 @@
    ]
   },
   {
-   "tipo": "lista",
-   "texto": "Ese porcentaje lo determina esa Comisión Nacional.",
-   "items": [
-    "Participas en utilidades",
-    "Según un porcentaje",
-    "Lo determina la Comisión"
-   ],
+   "tipo": "excepcion",
+   "numero": 1,
+   "texto": "Ojo: no participan directores, administradores y gerentes generales, ni trabajadores del hogar.",
+   "encabezado": "No participan",
+   "detalle": "Directores, gerentes y hogar",
+   "fuente_corta": "Ley Federal del Trabajo, art. 127",
    "afirmaciones": [
     {
      "id": "A2",
      "tipo": "hecho_normativo",
-     "texto": "Los trabajadores participan en las utilidades según el porcentaje fijado por la Comisión Nacional para la Participación de los Trabajadores en las Utilidades de las Empresas.",
-     "fuente": "F2"
+     "texto": "Los directores, administradores y gerentes generales de las empresas no participan en las utilidades.",
+     "fuente": "F4"
+    },
+    {
+     "id": "A4",
+     "tipo": "hecho_normativo",
+     "texto": "Los trabajadores del hogar no participan en el reparto de utilidades.",
+     "fuente": "F5"
     }
    ]
   },
   {
    "tipo": "titular",
-   "texto": "En resumen: sí participas, según el porcentaje que determine esa Comisión.",
+   "texto": "En resumen: sí participas, salvo las excepciones de la ley.",
    "titulo": [
-    "PARTICIPAS EN",
-    "LAS UTILIDADES"
+    "SÍ, CON",
+    "EXCEPCIONES"
    ],
    "afirmaciones": [
     {
@@ -110,7 +137,7 @@
   },
   {
    "tipo": "cierre",
-   "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+   "texto": "Información general, no asesoría legal. Síguenos para entender tus derechos.",
    "aviso": "Información general, no asesoría legal.",
    "afirmaciones": []
   }
@@ -119,7 +146,7 @@
   "suficiente": true,
   "pregunta": "¿Los trabajadores tienen derecho a participar en las utilidades de la empresa?",
   "concepto_central": "participación en las utilidades de las empresas",
-  "respuesta_corta": "Sí: los trabajadores tienen derecho a participar en las utilidades conforme al porcentaje que determine la Comisión Nacional correspondiente.",
+  "respuesta_corta": "Sí, conforme al porcentaje que determine la Comisión Nacional, con las excepciones del artículo 127 de la Ley Federal del Trabajo.",
   "reglas": [
    {
     "conclusion": "Los trabajadores tienen derecho a participar en las utilidades de las empresas según el porcentaje que determine la autoridad competente.",
@@ -128,10 +155,35 @@
     "condiciones": [
      "De conformidad con el porcentaje que determine la Comisión Nacional para la Participación de los Trabajadores en las Utilidades de las Empresas"
     ],
-    "excepciones": [],
+    "excepciones": [
+     "No participan los directores, administradores y gerentes generales (LFT art. 127 fr. I)",
+     "No participan los trabajadores del hogar (LFT art. 127 fr. VI)"
+    ],
     "ref": {
      "documento": "Ley Federal del Trabajo",
      "articulo": "117"
+    }
+   },
+   {
+    "conclusion": "Los directores, administradores y gerentes generales de las empresas no participan en las utilidades.",
+    "fuente": "F4",
+    "cita_literal": "Los directores, administradores y gerentes generales de las empresas no participarán en las utilidades",
+    "condiciones": [],
+    "excepciones": [],
+    "ref": {
+     "documento": "Ley Federal del Trabajo",
+     "articulo": "127"
+    }
+   },
+   {
+    "conclusion": "Los trabajadores del hogar no participan en el reparto de utilidades.",
+    "fuente": "F5",
+    "cita_literal": "Los trabajadores del hogar no participarán en el reparto de utilidades",
+    "condiciones": [],
+    "excepciones": [],
+    "ref": {
+     "documento": "Ley Federal del Trabajo",
+     "articulo": "127"
     }
    }
   ],
@@ -178,7 +230,7 @@
  "pregunta_original": "¿Los trabajadores tienen derecho a participar en las utilidades de la empresa?",
  "tipo_pregunta": "legalidad",
  "revision_razonamiento": [],
- "copy": "¿Los trabajadores tienen derecho a participar en las utilidades de la empresa?\n\nSí: los trabajadores tienen derecho a participar en las utilidades conforme al porcentaje que determine la Comisión Nacional correspondiente.\n\nFuente: Ley Federal del Trabajo, artículo 117.\n\nEsto es información general, no es asesoría legal.",
+ "copy": "¿Los trabajadores tienen derecho a participar en las utilidades de la empresa?\n\nSí. El artículo 117 de la Ley Federal del Trabajo dice: «Los trabajadores participarán en las utilidades de las empresas, de conformidad con el porcentaje que determine la Comisión Nacional para la Participación de los Trabajadores en las Utilidades de las Empresas».\n\nHay excepciones. El artículo 127 dice: «Los directores, administradores y gerentes generales de las empresas no participarán en las utilidades» y «Los trabajadores del hogar no participarán en el reparto de utilidades».\n\nEsto es información general, no es asesoría legal.",
  "auditoria_ia": {
   "veredicto": "sin_objeciones",
   "modelo_auditor": "gemma-4-26b-a4b-it",
@@ -245,6 +297,11 @@
    "fecha": "2026-12-11",
    "por": "Claude (revisión editorial delegada)",
    "que": "Revisión de la vf12bc597 cuadro por cuadro contra LFT art. 117: la lista se narraba solo como «Puntos clave:» y sus elementos no llegaban a verse; títulos genéricos («RESPUESTA OFICIAL», «CONCLUSIÓN LEGAL») → lista narrada con quién determina el porcentaje (texto del art. 117), títulos con la respuesta («SÍ, SEGÚN UN PORCENTAJE», «PARTICIPAS EN LAS UTILIDADES»). Cita, fuentes y afirmaciones sin cambios."
+  },
+  {
+   "fecha": "2026-12-12",
+   "por": "Claude (revisión editorial delegada)",
+   "que": "Revisión de la v9594b12d cuadro por cuadro contra LFT arts. 117 y 127: el «Sí» se presentaba sin excepciones, aunque el art. 127 excluye del reparto a directores, administradores y gerentes generales (fr. I) y a los trabajadores del hogar (fr. VI); la lista repetía la respuesta → lista sustituida por una escena de excepción con las fracciones I y VI (citas literales cotejadas), respuesta y conclusión «con excepciones», copy con las citas literales de los arts. 117 y 127."
   }
  ]
 }
