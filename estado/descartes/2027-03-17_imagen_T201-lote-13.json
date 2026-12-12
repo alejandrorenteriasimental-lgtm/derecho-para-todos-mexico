@@ -1,63 +1,23 @@
 {
  "solicitud": "2027-03-17_imagen_T201-lote-13.json",
- "fecha": "2026-12-12T12:06:35+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\", \"[sustento] «cuando hay un mandato judicial, una disposición jurídica con requisitos específi» habla de demanda, pero ninguno de los artículos que cita la pieza lo establec",
+ "fecha": "2026-12-12T20:33:37+00:00",
+ "motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[condiciones] Ley Federal de Protección al Consumidor, art. 43 condiciona la regla («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…») y la conclusión «Se prohíbe condicionar la venta, adquisición o renta de un b» no declara condiciones.\", \"[condiciones] Generalización: «No: la venta, adquisición o ",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
-   "errores": []
-  },
-  {
-   "etapa": "redaccion",
    "intento": 0,
-   "errores_esquema": [
-    "imagen: contenido demasiado largo (66 palabras visibles; máximo 60; sobran 6, quita al menos 11): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
-   ],
-   "visible": "  \n   \n No; la venta, adquisición o renta no puede condicionarse a que compres o rentes otro producto o contrates un servicio. \n Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio \n Si hay paquetes, deben informar que no tienen otros."
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
    "errores": [
-    "imagen: contenido demasiado largo (66 palabras visibles; máximo 60; sobran 6, quita al menos 11): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+    "[condiciones] Ley Federal de Protección al Consumidor, art. 43 condiciona la regla («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…») y la conclusión «Se prohíbe condicionar la venta, adquisición o renta de un b» no declara condiciones.",
+    "[condiciones] Generalización: «No: la venta, adquisición o renta no puede condicionarse a que compres o rentes otro produ» se presenta sin la condición que impone Ley Federal de Protección al Consumidor, art. 43 («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…»)."
    ]
   },
   {
-   "etapa": "redaccion",
+   "etapa": "analisis",
    "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": [
-      "La pieza no menciona las excepciones explícitas que la ley contempla para la negativa de venta o condicionamiento, como el mandato judicial o la falta de disponibilidad de bienes (cuando hay más solicitantes que productos)."
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Ningún comercio puede obligarte a comprar un artículo extra para venderte el que quieres.",
-      "sostenida": "parcial",
-      "motivo": "La afirmación es demasiado absoluta. El artículo 43 establece excepciones explícitas (mandato judicial, disposición jurídica, o cuando hay más solicitantes que bienes disponibles) que la pieza omite, presentando la prohibición como una regla sin excepciones."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "En el párrafo: 'En México, la ley protege tu libertad de elegir solo lo que necesitas. Ningún comercio puede obligarte a comprar un artículo extra para venderte el que quieres.'",
-      "problema": "Se presenta la prohibición como absoluta, omitiendo las excepciones legales contenidas en el mismo artículo 43 (mandato judicial, disposición jurídica, o falta de disponibilidad).",
-      "correccion": "Añadir que la prohibición aplica salvo que exista un mandato judicial, una disposición jurídica que exija un requisito, o cuando la demanda supere la existencia de los bienes."
-     }
-    ]
-   }
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 2,
-   "errores_esquema": [
-    "imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "[sustento] «cuando hay un mandato judicial, una disposición jurídica con requisitos específi» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
-   ],
-   "visible": "  \n   \n No; la venta no se condiciona a comprar otro bien, salvo mandato o falta de abasto. \n Tampoco podrá condicionarse la venta, adquisición o renta a la adquisición o renta de otro producto o prestación de un servicio \n En paquetes deben informar «que no disponen de otros»."
+   "errores": [
+    "[condiciones] Ley Federal de Protección al Consumidor, art. 43 condiciona la regla («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…») y la conclusión «Se prohíbe condicionar la venta, adquisición o renta de un b» no declara condiciones.",
+    "[condiciones] Generalización: «No: la venta, adquisición o renta no puede condicionarse a que compres o rentes otro produ» se presenta sin la condición que impone Ley Federal de Protección al Consumidor, art. 43 («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…»)."
+   ]
   }
  ]
 }

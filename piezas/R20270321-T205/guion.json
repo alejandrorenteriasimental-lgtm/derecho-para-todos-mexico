@@ -1,0 +1,297 @@
+{
+  "id": "R20270321-T205",
+  "formato": "reel",
+  "titulo": "¿Una tienda tiene que respetar lo que anunció en su publicidad?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T205",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "42",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 42",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "42",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 42",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "42",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 42",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Respetan su publicidad?",
+      "titulo": [
+        "¿RESPETAN TU",
+        "PUBLICIDAD?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, el proveedor debe entregar el bien conforme a lo ofrecido, salvo excepciones.",
+      "titulo": [
+        "SÍ, ES",
+        "OBLIGATORIO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley indica: El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor.",
+      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 42",
+      "cita": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o …",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El proveedor está obligado a cumplir lo ofrecido en su publicidad.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Salvo excepciones:",
+      "items": [
+        "Convenio en contrario",
+        "Consentimiento escrito"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Obligación general de entrega según la publicidad.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Se requiere convenio en contrario o consentimiento escrito.",
+      "encabezado": "Excepción por escrito",
+      "detalle": "Requiere consentimiento del consumidor",
+      "fuente_corta": "Ley, art. 42",
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Revisa tus compras.",
+      "titulo": [
+        "REVISA",
+        "TUS COMPRAS"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Excepciones a la obligación publicitaria.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Una tienda tiene que respetar lo que anunció en su publicidad?",
+    "concepto_central": "términos y condiciones ofrecidos en la publicidad",
+    "respuesta_corta": "Sí, el proveedor debe entregar el bien o servicio conforme a lo ofrecido en la publicidad, salvo excepciones.",
+    "reglas": [
+      {
+        "conclusion": "El proveedor está obligado a entregar el bien o suministrar el servicio conforme a los términos de su publicidad, con excepciones específicas.",
+        "fuente": "F1",
+        "cita_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor.",
+        "condiciones": [],
+        "excepciones": [
+          "salvo convenio en contrario",
+          "consentimiento escrito del consumidor"
+        ],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "42"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "El proveedor queda obligado jurídicamente a cumplir con los términos y condiciones ofrecidos en su publicidad.",
+        "fuente": "F1",
+        "cita_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto únicamente establece la obligación del proveedor y las excepciones de convenio o consentimiento, sin mencionar sanciones, autoridades ni procedimientos específicos."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-12T20:33:02+00:00",
+    "solicitud": "2027-03-21_reel_T205-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 5,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 7,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 4,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Una tienda tiene que respetar lo que anunció en su publicidad?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Una tienda tiene que respetar lo que anunció en su publicidad?\n\nSí, el proveedor debe entregar el bien o servicio conforme a lo ofrecido en la publicidad, salvo excepciones.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 42.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "reutilizado": true,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 688 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 68: recorta al menos 128 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Una tienda tiene que respetar lo que anunció en su publicidad? \n ¿RESPETAR \n ANUNCIOS? \n ¡DUDAS! \n Sí, la tienda está obligada a entregar el bien o servicio según lo anunciado, salvo convenio en contrario o consentimiento escrito del consumidor. \n REGLA \n GENERAL \n La ley señala que el proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos. \n El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos \n Se debe cumplir lo ofrecido en la publicidad salvo estas dos excepciones: \n Convenio en contrario \n Consentimiento escrito \n No aplica si hay consentimiento e"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 688 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 68: recorta al menos 128 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El proveedor tiene la obligación de entregar el bien o suministrar el servicio conforme a los términos y condiciones ofrecidos o implícitos en su publicidad o información desplegada.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una reproducción exacta de la obligación principal establecida en el artículo 42 de la Ley Federal de Protección al Consumidor."
+            },
+            {
+              "conclusion": "Se debe cumplir lo ofrecido: Convenio en contrario, Consentimiento escrito",
+              "sostenida": "no",
+              "motivo": "El texto presenta las excepciones (convenio en contrario y consentimiento escrito) como si fueran los elementos que el proveedor debe cumplir, cuando en realidad son las causales que liberan al proveedor de la obligación de cumplir con la publicidad."
+            },
+            {
+              "conclusion": "Sí, debe cumplirse, salvo convenio o escrito.",
+              "sostenida": "si",
+              "motivo": "La conclusión final sintetiza correctamente la regla y sus excepciones conforme al texto oficial."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "Escena tipo 'lista'",
+              "problema": "Error de lógica jurídica y de categorización: el encabezado 'Se debe cumplir lo ofrecido' clasifica erróneamente las excepciones como parte de la obligación de cumplimiento.",
+              "correccion": "Cambiar el encabezado de la lista por uno que indique que se trata de excepciones, por ejemplo: 'Excepciones a la regla:' o 'Salvo que exista:'."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 643 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 23: recorta al menos 83 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Una tienda debe respetar su publicidad? \n ¿RESPETAN TU \n PUBLICIDAD? \n Sí, el proveedor debe entregar el bien conforme a lo ofrecido, salvo excepciones. \n SÍ, ES \n OBLIGATORIO \n La ley indica: El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor. \n El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o … \n Se aplica salvo estas excepciones: "
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 643 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 23: recorta al menos 83 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El proveedor está obligado a entregar el bien o suministrar el servicio conforme a los términos de su publicidad, con excepciones específicas.",
+              "sostenida": "si",
+              "motivo": "La conclusión refleja fielmente el mandato del artículo 42 y reconoce las excepciones (convenio en contrario o consentimiento escrito) mencionadas en el texto."
+            },
+            {
+              "conclusion": "El proveedor queda obligado jurídicamente a cumplir con los términos y condiciones ofrecidos en su publicidad.",
+              "sostenida": "si",
+              "motivo": "Es una derivación directa de la obligación establecida en el texto oficial."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  }
+}

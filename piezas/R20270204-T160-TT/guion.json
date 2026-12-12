@@ -1,0 +1,289 @@
+{
+  "id": "R20270204-T160-TT",
+  "formato": "reel",
+  "titulo": "¿Pueden impedirte trabajar en lo que quieras?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T160",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "5",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "A ninguna persona podrá impedirse que se dedique a la profesión, industria, comercio o trabajo que le acomode, siendo lícitos.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 5",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "5",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "El ejercicio de esta libertad sólo podrá vedarse por determinación judicial, cuando se ataquen los derechos de tercero, o por resolución gubernativa, dictada en los términos que marque la ley, cuando se ofendan los derechos de la sociedad.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 5",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "5",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "El ejercicio de esta libertad sólo podrá vedarse por determinación judicial, cuando se ataquen los derechos de tercero, o por resolución gubernativa, dictada en los términos que marque la ley, cuando se ofendan los derechos de la sociedad.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 5",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "5",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "tampoco puede admitirse convenio en que la persona pacte su proscripción o destierro, o en que renuncie temporal o permanentemente a ejercer determinada profesión, industria o comercio.",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 5",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Pueden impedirte trabajar en lo que quieras?",
+      "titulo": [
+        "¿PUEDEN IMPEDIRTE",
+        "TRABAJAR EN LO",
+        "QUE QUIERAS?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "No, si la actividad es totalmente lícita. Solo puede vedarse en dos supuestos específicos.",
+      "titulo": [
+        "NO, SI ES",
+        "LÍCITO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La Constitución establece claramente: «A ninguna persona podrá impedirse que se dedique a la profesión, industria, comercio o trabajo que le acomode, siendo lícitos».",
+      "etiqueta": "Constitución, artículo 5",
+      "cita": "A ninguna persona podrá impedirse que se dedique a la profesión, industria, comercio o trabajo que le acomode, siendo lícitos.",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Se garantiza que nadie puede ser impedido de realizar la actividad que elija si es lícita.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Por determinación de un juez o por resolución gubernativa oficial.",
+      "items": [
+        "Determinación judicial",
+        "Resolución gubernativa"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La libertad de trabajo solo puede vedarse por determinación judicial o por resolución gubernativa.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "El texto precisa que es «por determinación judicial, cuando se ataquen los derechos de tercero, o por resolución gubernativa, dictada en los términos que marque la ley, cuando se ofendan los derechos de la sociedad».",
+      "encabezado": "Solo en dos casos",
+      "detalle": "Derechos de tercero o de la sociedad",
+      "fuente_corta": "Constitución, art. 5",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Por determinación judicial cuando se ataquen derechos de tercero, o por resolución gubernativa dictada conforme a la ley cuando se ofendan derechos de la sociedad.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "Además, la ley prohíbe pactos de renuncia: «tampoco puede admitirse convenio en que la persona pacte su proscripción o destierro, o en que renuncie temporal o permanentemente a ejercer determinada profesión, industria o comercio».",
+      "encabezado": "Prohibidos los convenios",
+      "detalle": "Renuncia a ejercer profesión",
+      "fuente_corta": "Constitución, art. 5",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "No se admite ningún convenio en que una persona renuncie temporal o permanentemente a ejercer determinada profesión, industria o comercio.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Fuera de estos supuestos, nadie puede impedírtelo.",
+      "titulo": [
+        "LIBERTAD",
+        "DE TRABAJO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Pueden impedirte trabajar en lo que quieras?",
+    "concepto_central": "libertad de trabajo",
+    "respuesta_corta": "No, si la actividad es lícita; solo puede vedarse por determinación judicial cuando se ataquen derechos de tercero, o por resolución gubernativa, dictada en los términos que marque la ley, cuando se ofendan los derechos de la sociedad.",
+    "reglas": [
+      {
+        "conclusion": "Existe libertad para elegir cualquier profesión, industria o comercio siempre que no sean contrarios a la ley.",
+        "fuente": "F1",
+        "cita_literal": "A ninguna persona podrá impedirse que se dedique a la profesión, industria, comercio o trabajo que le acomode, siendo lícitos.",
+        "condiciones": [
+          "Que la actividad sea lícita"
+        ],
+        "excepciones": [
+          "Determinación judicial cuando se ataquen derechos de tercero",
+          "Resolución gubernativa cuando se ofendan los derechos de la sociedad"
+        ],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "5"
+        }
+      },
+      {
+        "conclusion": "No es válido ningún acuerdo donde una persona acepte dejar de trabajar en una actividad específica.",
+        "fuente": "F1",
+        "cita_literal": "Tampoco puede admitirse convenio en que la persona pacte su proscripción o destierro, o en que renuncie temporal o permanentemente a ejercer determinada profesión, industria o comercio.",
+        "condiciones": [
+          "Aplica incluso si hay un convenio o pacto firmado"
+        ],
+        "excepciones": [
+          "no_aplica"
+        ],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "5"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "Se garantiza que nadie puede ser privado del producto de su trabajo ni impedido de realizar la actividad que elija.",
+        "fuente": "F1",
+        "cita_literal": "A ninguna persona podrá impedirse que se dedique a la profesión, industria, comercio o trabajo que le acomode"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Para ciertas actividades, es necesario cumplir con los requisitos de titulación que establezcan las leyes de cada estado.",
+        "fuente": "F1",
+        "cita_literal": "La ley determinará en cada entidad federativa, cuáles son las profesiones que necesitan título para su ejercicio"
+      },
+      {
+        "elemento": "excepcion",
+        "estado": "cubierto",
+        "respuesta": "La libertad de trabajo puede limitarse por orden de un juez o por una resolución del gobierno bajo términos legales específicos.",
+        "fuente": "F1",
+        "cita_literal": "sólo podrá vedarse por determinación judicial, cuando se ataquen los derechos de tercero, o por resolución gubernativa"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "El derecho a trabajar no es absoluto y está sujeto al respeto de los derechos de los demás y de la colectividad.",
+        "condicion": "Cuando el ejercicio de la profesión afecte a terceros o a la sociedad.",
+        "base": "El ejercicio de esta libertad sólo podrá vedarse por determinación judicial, cuando se ataquen los derechos de tercero, o por resolución gubernativa, dictada en los términos que marque la ley, cuando se ofendan los derechos de la sociedad."
+      }
+    ],
+    "distinciones": [],
+    "limites": "El texto no define qué actividades específicas se consideran ilícitas ni enumera cuáles son las profesiones que requieren título, ya que delega esa facultad a las leyes estatales."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-12T20:44:27+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Pueden impedirte trabajar en lo que quieras?",
+  "variante": "tiktok",
+  "tipo_pregunta": "derecho",
+  "revision_razonamiento": [],
+  "copy": "¿Pueden impedirte trabajar en lo que quieras?\n\nNo, si la actividad es lícita. El artículo 5 de la Constitución dice: «A ninguna persona podrá impedirse que se dedique a la profesión, industria, comercio o trabajo que le acomode, siendo lícitos. El ejercicio de esta libertad sólo podrá vedarse por determinación judicial, cuando se ataquen los derechos de tercero, o por resolución gubernativa, dictada en los términos que marque la ley, cuando se ofendan los derechos de la sociedad.».\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 5.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Existe libertad para elegir cualquier profesión, industria o comercio siempre que no sean contrarios a la ley.",
+              "sostenida": "si",
+              "motivo": "El artículo 5 constitucional establece la libertad de trabajo como regla general, condicionada a que la actividad sea lícita."
+            },
+            {
+              "conclusion": "No es válido ningún acuerdo donde una persona acepte dejar de trabajar en una actividad específica.",
+              "sostenida": "si",
+              "motivo": "El texto constitucional prohíbe expresamente los convenios donde se renuncie temporal o permanentemente a ejercer determinada profesión, industria o comercio."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270204-T160",
+    "huella_guion_base": "92115d7a22e29bbc8379a1468cb9a0c87f0698cde34cc16ad60bd12b9295a0c0",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se agregó una excepción sobre la prohibición de convenios en los que se renuncie a ejercer una profesión, industria o comercio."
+    },
+    "version_base": "c4bb08a66ef7d699",
+    "fecha_calendario": "2027-01-27"
+  }
+}

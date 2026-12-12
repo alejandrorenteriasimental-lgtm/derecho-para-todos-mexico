@@ -1,8 +1,69 @@
 {
  "solicitud": "2027-03-17_reel_T201-lote-13.json",
- "fecha": "2026-12-12T19:51:26+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 670 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 50: recorta al menos 110 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[coherencia] Escena 5: el encabezado visible «Excepciones permitidas» no corresponde a lo q",
+ "fecha": "2026-12-12T20:26:47+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 647 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 27: recorta al menos 87 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[sustento] «Hay excepciones cuando la demanda supera los productos disponibles.» habla de de",
  "historial": [
+  {
+   "etapa": "analisis",
+   "reutilizado": true,
+   "errores": []
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "narración de 653 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 33: recorta al menos 93 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[coherencia] Escena 5: el encabezado visible «Mandato judicial o disposición jurídica» no corresponde a lo que se narra («Existen excepciones donde sí es posible.»)."
+   ],
+   "visible": "  \n ¿Una tienda puede negarse a venderte algo que tiene en existencia? \n ¿TIENEN ALGO \n EN LA TIENDA \n Y NO TE LO VENDEN? \n No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito. \n RESPUESTA \n CLARA \n La ley dice: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia». \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia \n Considera estas reglas sobre la existencia: \n Bienes en existencia \n Anunciados disponibles \n Sin "
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "errores_esquema": [
+    "narración de 672 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 52: recorta al menos 112 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Una tienda puede negarse a vender algo en existencia? \n ¿UNA TIENDA \n PUEDE NEGAR \n LA VENTA? \n No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito. \n RESPUESTA \n DIRECTA \n La ley dice: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia». \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia \n Supuestos: \n Bienes en existencia \n Anunciados disponibles \n Salvo cuando medie mandato judicial o disposición jurídica"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "narración de 672 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 52: recorta al menos 112 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La pieza omite mencionar la excepción legal relativa a cuando existe un mayor número de solicitantes que el de bienes o servicios disponibles."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "No si está en existencia.",
+      "sostenida": "parcial",
+      "motivo": "La afirmación es correcta en esencia, pero la pieza omite mencionar todas las excepciones previstas en el artículo 43 de la LFPC, lo que limita la precisión de la respuesta."
+     },
+     {
+      "conclusion": "Excepto mandato judicial.",
+      "sostenida": "parcial",
+      "motivo": "La pieza reduce las excepciones a una sola, omitiendo la disposición jurídica que exija requisitos y la situación de mayor número de solicitantes que bienes disponibles, lo cual es una excepción explícita en la ley."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena de tipo 'excepcion' y 'titular' final.",
+      "problema": "La pieza omite la excepción legal sobre la escasez de bienes ('no se considerará que se viola esta disposición cuando haya un mayor número de solicitantes que el de bienes o servicios disponibles').",
+      "correccion": "Incluir en la lista de excepciones que la negativa no se considera violación cuando la demanda supera la existencia de bienes o servicios."
+     }
+    ]
+   }
+  },
   {
    "etapa": "analisis",
    "intento": 0,
@@ -12,16 +73,11 @@
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "narración de 666 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 46: recorta al menos 106 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 676 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 56: recorta al menos 116 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[coherencia] Escena 5: el encabezado visible «Excepción por alta demanda» no corresponde a lo que se narra («No se considera que se viola esta disposición en ciertos supuestos.»).",
+    "[sustento] «Excepción por alta demanda» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
    ],
-   "visible": "  \n ¿Una tienda puede negarse a venderte algo en existencia? \n ¿PUEDEN NEGARTE \n UN PRODUCTO? \n No, si lo tiene en existencia, salvo mandato judicial o norma con requisitos. \n RESPUESTA \n OFICIAL \n La ley señala: Salvo cuando medie mandato judicial o disposición jurídica que exija el cumplimiento de algún requisito, ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n Salvo cuando medie mandato judicial o disposición jurídica que exija el cumplimiento de algún requisito, ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de … \n Ten en "
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 1,
-   "errores": [
-    "narración de 666 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 46: recorta al menos 106 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ]
+   "visible": "  \n ¿Una tienda puede negarse a venderte algo que tiene en existencia? \n ¿TIENDA PUEDE \n NEGAR VENTA \n DE LO QUE HAY? \n No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito. \n RESPUESTA \n CLARA \n La ley señala que ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n Considera las excepciones previstas. \n Mandato judicial \n Disposición jurídica \n Más solicitantes "
   },
   {
    "etapa": "redaccion",
@@ -31,32 +87,26 @@
     "cobertura": {
      "responde_nucleo": true,
      "faltantes": [
-      "La excepción sobre la investigación de crédito en contratos de tracto sucesivo.",
-      "La explicación sobre la prohibición de condicionar la venta a la adquisición de otro producto."
+      "la excepción de cuando existe un mayor número de solicitantes que bienes o servicios disponibles en la respuesta principal (titular/respuesta corta)"
      ]
     },
     "conclusiones": [
      {
-      "conclusion": "El proveedor o sus dependientes no pueden negar al consumidor la venta de bienes o servicios que se tengan en existencia.",
+      "conclusion": "El proveedor y sus dependientes tienen prohibido negar la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia.",
       "sostenida": "si",
-      "motivo": "El artículo 43 establece explícitamente esta prohibición."
+      "motivo": "La conclusión es una paráfrasis exacta de la prohibición establecida en el primer párrafo del artículo 43."
      },
      {
-      "conclusion": "No se viola la disposición si el número de solicitantes supera los bienes disponibles.",
+      "conclusion": "No se considera que se infringe la prohibición de negativa de venta cuando la cantidad de solicitantes rebasa los bienes o servicios disponibles.",
       "sostenida": "si",
-      "motivo": "El artículo 43 contempla esta excepción expresamente."
+      "motivo": "La conclusión se desprende directamente de la última frase del artículo 43."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena 4 (Lista)",
-      "problema": "Menciona 'Sin condicionar venta' como un punto aislado, pero no explica que condicionar la venta es una forma de negativa prohibida por el mismo artículo.",
-      "correccion": "Explicar que el artículo 43 prohíbe condicionar la venta, adquisición o renta de un producto a la adquisición o renta de otro."
-     },
-     {
-      "donde": "Contenido general",
-      "problema": "Omite la excepción relativa a la investigación de crédito en contratos de tracto sucesivo.",
-      "correccion": "Añadir que, en contratos de tracto sucesivo, el proveedor puede realizar una investigación de crédito sin que esto se considere una negativa ilegal de venta."
+      "donde": "titular / respuesta corta",
+      "problema": "La respuesta que el usuario lee directamente es incompleta. Aunque el razonamiento interno del redactor sí contempla la excepción de la demanda, el titular y la respuesta corta omiten que la negativa también es válida cuando hay más solicitantes que productos disponibles.",
+      "correccion": "Ajustar el titular para que incluya todas las excepciones legales: 'No, si lo tiene en existencia, salvo mandato judicial, disposición jurídica o cuando haya más solicitantes que productos disponibles'."
      }
     ]
    }
@@ -65,10 +115,11 @@
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "narración de 670 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 50: recorta al menos 110 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 5: el encabezado visible «Excepciones permitidas» no corresponde a lo que se narra («No hay violación si se investiga crédito o hay más solicitantes que bi»)."
+    "narración de 647 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 27: recorta al menos 87 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[sustento] «Hay excepciones cuando la demanda supera los productos disponibles.» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece.",
+    "[sustento] «Excepción por alta demanda» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
    ],
-   "visible": "  \n ¿Una tienda puede negarse a venderte algo en existencia? \n ¿PUEDEN NEGARTE \n UNA COMPRA? \n No, salvo mandato judicial o norma legal con algún requisito. \n RESPUESTA \n DIRECTA \n La ley señala: salvo cuando medie mandato judicial o disposición jurídica que exija el cumplimiento de algún requisito, ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n Salvo cuando medie mandato judicial o disposición jurídica que exija el cumplimiento de algún requisito, ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de … \n Además, no pueden condic"
+   "visible": "  \n ¿Una tienda puede negarse a venderte un producto? \n ¿TIENDA PUEDE \n NEGAR VENTA? \n No, si lo tiene en existencia, salvo mandato judicial, disposición jurídica o cuando haya más solicitantes que productos disponibles. \n REGLA \n GENERAL \n La ley dice: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia.». \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n Hay excepciones cuando la demanda supera los productos disponibles. \n Excepción por alta demanda \n Más solicitantes que bienes "
   }
  ]
 }
