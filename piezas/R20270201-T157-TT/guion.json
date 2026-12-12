@@ -50,6 +50,28 @@
       "cita": "Ley Federal de Protección al Consumidor, artículo 66",
       "jurisdiccion": "federal",
       "consultado": "2026-12-12"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "66",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "el monto y detalle de cualquier cargo si lo hubiera, el número de pagos a realizar, su periodicidad",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 66",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
+    },
+    "F6": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "66",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "en cuyo caso no se le podrán hacer más cargos que los de renegociación del crédito, si la hubiere",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 66",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-12"
     }
   },
   "escenas": [
@@ -74,7 +96,7 @@
     },
     {
       "tipo": "cita",
-      "texto": "La ley exige textualmente «Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate» antes de realizar la transacción.",
+      "texto": "La ley exige textualmente «Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate».",
       "etiqueta": "Ley Federal de Protección al Consumidor, artículo 66",
       "cita": "Informar al consumidor previamente sobre el precio de contado del bien o servicio de que se trate",
       "afirmaciones": [
@@ -89,7 +111,7 @@
     },
     {
       "tipo": "lista",
-      "texto": "Además de eso, deben detallar con claridad los siguientes puntos indispensables antes de firmar cualquier contrato:",
+      "texto": "Además, deben informarte previamente el monto y detalle de cualquier cargo, el número de pagos a realizar y su periodicidad.",
       "items": [
         "Cargos adicionales",
         "Número de pagos",
@@ -99,15 +121,15 @@
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "El proveedor debe informar el precio de contado antes de la operación.",
-          "fuente": "F1"
+          "texto": "El proveedor debe informar previamente el monto y detalle de cualquier cargo si lo hubiera, el número de pagos a realizar y su periodicidad.",
+          "fuente": "F5"
         }
       ]
     },
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "Asimismo, la norma protege tu derecho a «liquidar anticipadamente el crédito con la consiguiente reducción de intereses», impidiendo cargos indebidos.",
+      "texto": "Y deben informarte tu derecho a «liquidar anticipadamente el crédito con la consiguiente reducción de intereses»; en ese caso, «no se le podrán hacer más cargos que los de renegociación del crédito, si la hubiere».",
       "encabezado": "Liquidación anticipada",
       "detalle": "Con reducción de intereses",
       "fuente_corta": "Ley Federal de Protección al Consumidor, art. 66",
@@ -115,15 +137,22 @@
         {
           "id": "A2",
           "tipo": "hecho_normativo",
-          "texto": "El consumidor puede pagar antes su crédito para reducir intereses.",
+          "texto": "Se debe informar al consumidor su derecho a liquidar anticipadamente el crédito con reducción de intereses, y en ese caso no se le podrán hacer más cargos que los de renegociación del crédito.",
           "fuente": "F2"
+        },
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "Si se liquida anticipadamente, no se le podrán hacer más cargos que los de renegociación del crédito, si la hubiere.",
+          "fuente": "F6",
+          "comparar_literal": true
         }
       ]
     },
     {
       "tipo": "excepcion",
       "numero": 2,
-      "texto": "También se establece una condición importante: «En caso de existir descuentos, bonificaciones o cualquier otro motivo por el cual sean diferentes los pagos a crédito y de contado, dicha diferencia deberá señalarse al consumidor».",
+      "texto": "Y una condición más: «En caso de existir descuentos, bonificaciones o cualquier otro motivo por el cual sean diferentes los pagos a crédito y de contado, dicha diferencia deberá señalarse al consumidor».",
       "encabezado": "Diferencia de pagos",
       "detalle": "Señalar descuentos o bonificaciones",
       "fuente_corta": "Ley Federal de Protección al Consumidor, art. 66",
@@ -138,7 +167,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "En resumen: conoce el precio de contado, los cargos, el número de pagos y las diferencias antes de aceptar la operación.",
+      "texto": "En resumen: conoce el precio de contado, los cargos, el número de pagos y las diferencias antes de aceptar.",
       "titulo": [
         "DECIDE CON",
         "INFORMACIÓN"
@@ -278,5 +307,12 @@
     },
     "version_base": "3cc72ef6873db269",
     "fecha_calendario": "2027-01-26"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la vf8d2ebf9 cuadro por cuadro contra LFPC art. 66: la escena de lista terminaba en «los siguientes puntos indispensables antes de firmar cualquier contrato:» sin narrar los elementos (y «firmar contrato» no está en el artículo; dice «previamente»); la escena de liquidación anticipada agregaba «impidiendo cargos indebidos», que no está en el texto → lista narrada con el texto del art. 66 fr. I (monto y detalle de cualquier cargo, número de pagos, periodicidad) y liquidación anticipada con la cita literal «no se le podrán hacer más cargos que los de renegociación del crédito, si la hubiere»; se quita «antes de realizar la transacción» (redundante con «previamente»)."
+    }
+  ]
 }
