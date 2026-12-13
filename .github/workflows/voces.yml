@@ -40,7 +40,10 @@ jobs:
         run: python sistema/voces_v2.py sintetizar ${{ matrix.motor }} salida_voces/${{ matrix.motor }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: voces-${{ matrix.motor }}, path: salida_voces, if-no-files-found: ignore }
+        with:
+          name: voces-${{ matrix.motor }}
+          path: salida_voces
+          if-no-files-found: ignore
   evaluar:
     needs: sintetizar
     if: always()
