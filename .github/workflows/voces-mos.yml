@@ -1,0 +1,20 @@
+# Naturalidad estimada (UTMOS) de la comparativa de voces. Solo lectura de audios del repositorio. Costo: 0 MXN.
+name: voces-mos
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  mos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile numpy librosa
+          python sistema/voces_mos.py pilotos/voces_v2
+      - run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add pilotos/voces_v2/resultados.json && git commit -qm "voces v2: naturalidad estimada (UTMOS)" && git pull --rebase -q && git push
