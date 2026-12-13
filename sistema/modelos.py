@@ -85,6 +85,29 @@ def agotado_hoy(modelo, archivo=None, proveedor="gemini", ahora=None):
     return False
 
 
+def caido_reciente(modelo, archivo=None, minutos=45, n=3, ahora=None):
+    """13-12: cortacircuitos entre ciclos. Si las últimas n llamadas a este modelo (en los últimos 45 min) fueron 5xx o
+    respuestas vacías, se salta el modelo hasta que pase la ventana: evita llamadas inútiles (en diciembre, 31 % de las
+    llamadas terminó en error, sobre todo 503 por saturación del proveedor)."""
+    from datetime import datetime, timezone, timedelta
+    ruta = Path(archivo) if archivo else USO
+    if not ruta.exists(): return False
+    ahora = ahora or datetime.now(timezone.utc); lim = ahora - timedelta(minutes=minutos)
+    try: lineas = ruta.read_text().splitlines()[-400:]
+    except OSError: return False
+    ult = []
+    for l in reversed(lineas):
+        try: e = json.loads(l)
+        except ValueError: continue
+        if e.get("modelo") != modelo: continue
+        try: ts = datetime.fromisoformat(e["ts"])
+        except (KeyError, ValueError): continue
+        if ts < lim: break
+        ult.append(e)
+        if len(ult) >= n: break
+    return len(ult) >= n and all(x.get("resultado") == "error" and ("HTTP 5" in (x.get("error") or "") or "vacía" in (x.get("error") or "")) for x in ult)
+
+
 def _registrar(ev, archivo=None):
     f = Path(archivo or USO); f.parent.mkdir(parents=True, exist_ok=True)
     with open(f, "a") as h: h.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"), **ev}, ensure_ascii=False) + "\n")
@@ -241,6 +264,8 @@ class Modelo:
                 ultimo = CuotaAgotada(f"tope propio diario alcanzado para {modelo}"); continue
             if prov == "gemini" and agotado_hoy(modelo, self.archivo_uso, prov):
                 ultimo = CuotaAgotada(f"cuota diaria gratuita agotada para {modelo} (no se vuelve a llamar hasta el reinicio)"); continue
+            if prov == "gemini" and caido_reciente(modelo, self.archivo_uso):
+                ultimo = FallaModelo(f"{modelo}: saturado en los últimos minutos (cortacircuitos entre ciclos)"); continue
             if modelo in Modelo.caidos_ciclo:
                 ultimo = FallaModelo(f"{modelo}: falló repetidamente en este ciclo (no se vuelve a llamar)"); continue
             if prov != "simulado" and Modelo.llamadas_ciclo >= Modelo.tope_ciclo:
