@@ -25,7 +25,11 @@ jobs:
         run: |
           for s in A_despido B_cateo C_prima D_cassez; do python pilotos/motor2/producir2.py pilotos/specs2/$s.json --audio; done
           mkdir -p out && cp acento.json out/ && for d in pilotos/salida2/*/; do n=$(basename $d); mkdir -p out/$n; cp $d/voz.wav $d/spec_resuelto.json out/$n/; done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: narraciones-${{ inputs.etiqueta }}
-          path: out
+      - name: Publicar en la rama «narraciones» (FLAC; los artefactos no son accesibles desde el entorno de trabajo)
+        run: |
+          for f in out/*/voz.wav; do ffmpeg -loglevel error -y -i "$f" -c:a flac "${f%.wav}.flac" && rm "$f"; done
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git fetch -q origin narraciones || true
+          mkdir -p /tmp/n && cp -r out /tmp/n/${{ inputs.etiqueta }}
+          if git rev-parse -q --verify origin/narraciones >/dev/null; then git checkout -q -B narraciones origin/narraciones; else git checkout -q --orphan narraciones && git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +; fi
+          rm -rf ${{ inputs.etiqueta }} && cp -r /tmp/n/${{ inputs.etiqueta }} . && git add ${{ inputs.etiqueta }} && git commit -qm "narraciones ${{ inputs.etiqueta }} (${{ github.run_id }})" && git push -q origin narraciones
