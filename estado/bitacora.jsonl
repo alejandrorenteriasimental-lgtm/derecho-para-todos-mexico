@@ -3772,3 +3772,15 @@
 {"ts": "2026-12-12T20:39:42+00:00", "evento": "fin_ciclo", "redactadas": 1, "descartadas": 5, "producidas": 2, "retenidas": 0, "simuladas": 2, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 3, "en_revision": 2}
 {"ts": "2026-12-12T20:42:20+00:00", "evento": "tiktok_largo", "pieza": "R20270201-T157-TT", "resultado": "revision_humana", "version": "d0c3eaddf326bd45", "duracion_s": 67.5}
 {"ts": "2026-12-12T20:47:58+00:00", "evento": "tiktok_largo", "pieza": "R20270204-T160-TT", "resultado": "revision_humana", "version": "c4e135f257864168", "duracion_s": 62.8}
+{"ts": "2026-12-13T01:23:02+00:00", "evento": "inicio_ciclo", "modo": "simulacion", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)", "tope_mxn": 0.0}
+{"ts": "2026-12-13T01:24:29+00:00", "evento": "redaccion_descartada", "solicitud": "2027-03-20_imagen_T204-lote-13.json", "categoria": "redaccion", "transitoria": false, "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[ojo] El «OJO» parece cortado (no termina en punto): redáctalo como frase completa y breve, o quítalo\"], \"visible\": \"  \\n   \\n El cónyuge, concubina o concubinario y "}
+{"ts": "2026-12-13T01:25:30+00:00", "evento": "redactada", "pieza": "I20270321-T205", "solicitud": "2027-03-21_imagen_T205-lote-13.json"}
+{"ts": "2026-12-13T01:25:30+00:00", "pieza": "I20270321-T205", "evento": "encolado"}
+{"ts": "2026-12-13T01:25:41+00:00", "pieza": "I20270321-T205", "evento": "transicion", "a": "PRODUCIDO", "motivo": "imagen"}
+{"ts": "2026-12-13T01:25:44+00:00", "pieza": "I20270321-T205", "evento": "transicion", "a": "REVISION_HUMANA", "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"}
+{"ts": "2026-12-13T01:25:44+00:00", "evento": "revision_preparada", "pieza": "I20270321-T205", "version": "79e2421ee1eb2c3a", "canal": "chat"}
+{"ts": "2026-12-13T01:25:44+00:00", "pieza": "R20270316-T200", "evento": "transicion", "a": "SIMULADO", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"}
+{"ts": "2026-12-13T01:25:44+00:00", "pieza": "R20270319-T203", "evento": "transicion", "a": "SIMULADO", "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"}
+{"ts": "2026-12-13T01:25:44+00:00", "evento": "fin_ciclo", "redactadas": 1, "descartadas": 1, "producidas": 1, "retenidas": 0, "simuladas": 2, "publicando": 0, "confirmadas": 0, "errores": 0, "decisiones": 0, "en_revision": 1}
+{"ts": "2026-12-13T01:29:47+00:00", "evento": "tiktok_largo", "pieza": "R20270206-T162-TT", "resultado": "revision_humana", "version": "4bca488ffadd6fe4", "duracion_s": 67.4}
+{"ts": "2026-12-13T01:34:56+00:00", "evento": "tiktok_largo", "pieza": "R20270205-T161-TT", "resultado": "revision_humana", "version": "c5c01d5bed950324", "duracion_s": 63.6}

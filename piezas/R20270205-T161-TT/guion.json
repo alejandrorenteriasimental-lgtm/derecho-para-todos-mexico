@@ -1,0 +1,272 @@
+{
+  "id": "R20270205-T161-TT",
+  "formato": "reel",
+  "titulo": "¿Te pueden investigar por expresar tus ideas?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T161",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "6",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 6",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "6",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 6",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "6",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros, provoque algún delito, o perturbe el orden público",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 6",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Constitución Política de los Estados Unidos Mexicanos",
+      "articulo": "6",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "texto_literal": "Toda persona tiene derecho al libre acceso a información plural y oportuna, así como a buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión",
+      "cita": "Constitución Política de los Estados Unidos Mexicanos, artículo 6",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Pueden investigarte por expresar tus ideas?",
+      "titulo": [
+        "¿PUEDEN INVESTIGARTE",
+        "POR EXPRESAR",
+        "TUS IDEAS?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Depende. No por regla general, pero la Constitución establece límites específicos para proteger a la sociedad.",
+      "titulo": [
+        "DEPENDE",
+        "DE LOS LÍMITES"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La Constitución dispone textualmente: «La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros».",
+      "etiqueta": "Constitución Política de los Estados Unidos Mexicanos, artículo 6",
+      "cita": "La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "No se puede iniciar una investigación oficial por expresar ideas, a menos que se incurra en las excepciones legales.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "No se permite realizar ninguna investigación oficial salvo en los supuestos legales previstos:",
+      "items": [
+        "Ataque a la moral",
+        "Ataque a la vida privada",
+        "Derechos de terceros"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "La manifestación de ideas no será objeto de inquisición judicial salvo ataques a la moral, vida privada o derechos de terceros.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "La investigación también procede si la expresión «provoque algún delito, o perturbe el orden público» en perjuicio de la colectividad.",
+      "encabezado": "Delitos y orden público",
+      "detalle": "Provocar delito o perturbar el orden",
+      "fuente_corta": "Constitución Política de los Estados Unidos Mexicanos, art. 6",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "La investigación judicial o administrativa procede si la manifestación de ideas provoca un delito o perturba el orden público.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, difundir información e ideas de toda índole está protegido por la ley, siempre que no se actualice ninguna excepción constitucional.",
+      "titulo": [
+        "POR EJEMPLO",
+        "IDEAS PROTEGIDAS"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "interpretacion",
+          "texto": "Difundir información e ideas de toda índole está protegido por la ley mientras no se actualicen excepciones.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "En resumen: la manifestación de pensamientos está protegida, salvo en los casos fijados por el artículo 6 de la Constitución.",
+      "titulo": [
+        "LIBERTAD",
+        "CON LÍMITES"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te pueden investigar por expresar tus ideas?",
+    "concepto_central": "manifestación de las ideas",
+    "respuesta_corta": "Depende: por regla general no, salvo que tus expresiones ataquen la vida privada, derechos de terceros, la moral, provoquen un delito o alteren el orden público.",
+    "reglas": [
+      {
+        "conclusion": "La expresión de pensamientos y opiniones está protegida contra investigaciones de autoridades judiciales o administrativas, siempre que no se vulneren límites específicos.",
+        "fuente": "F1",
+        "cita_literal": "La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros",
+        "condiciones": [],
+        "excepciones": [
+          "ataque a la moral",
+          "ataque a la vida privada",
+          "ataque a los derechos de terceros",
+          "provocación de algún delito",
+          "perturbación del orden público"
+        ],
+        "ref": {
+          "documento": "Constitución Política de los Estados Unidos Mexicanos",
+          "articulo": "6"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "No se puede iniciar una investigación oficial por expresar ideas, a menos que se incurra en las excepciones legales que protegen a terceros y al orden público.",
+        "fuente": "F1",
+        "cita_literal": "La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "El Estado tiene la obligación de no interferir en la difusión de pensamientos a través de cualquier medio de comunicación o expresión.",
+        "condicion": "Mientras no se actualicen los supuestos de excepción previstos en la Constitución.",
+        "base": "Toda persona tiene derecho al libre acceso a información plural y oportuna, así como a buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión."
+      }
+    ],
+    "distinciones": [],
+    "limites": "El texto oficial no define qué conductas específicas integran un «ataque a la moral» o «perturbación del orden público», ni detalla las sanciones o penas aplicables en esos casos."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-13T01:31:52+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿Te pueden investigar por expresar tus ideas?",
+  "variante": "tiktok",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "copy": "¿Te pueden investigar por expresar tus ideas?\n\nPor regla general, no. El artículo 6 de la Constitución dice: «La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada o los derechos de terceros, provoque algún delito, o perturbe el orden público».\n\nFuente: Constitución Política de los Estados Unidos Mexicanos, artículo 6.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La expresión de pensamientos y opiniones está protegida contra investigaciones de autoridades judiciales o administrativas, siempre que no se vulneren límites específicos.",
+              "sostenida": "si",
+              "motivo": "El artículo 6 establece la prohibición de inquisición judicial o administrativa como regla general, condicionada a las excepciones expresamente listadas."
+            },
+            {
+              "conclusion": "No se puede iniciar una investigación oficial por expresar ideas, a menos que se incurra en las excepciones legales.",
+              "sostenida": "si",
+              "motivo": "La redacción refleja fielmente la estructura de la norma: prohibición general con excepciones taxativas."
+            },
+            {
+              "conclusion": "La investigación judicial o administrativa procede si la manifestación de ideas provoca un delito o perturba el orden público.",
+              "sostenida": "si",
+              "motivo": "El texto constitucional incluye explícitamente 'provoque algún delito, o perturbe el orden público' como supuestos de excepción."
+            },
+            {
+              "conclusion": "Difundir información e ideas de toda índole está protegido por la ley mientras no se actualicen excepciones.",
+              "sostenida": "si",
+              "motivo": "El artículo 6 garantiza el derecho a buscar, recibir y difundir información, sujeto a los límites mencionados."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270205-T161",
+    "huella_guion_base": "1321ef68b41bbf168302f03fee2c5166751e82434760c7a6991e84d89c15fbea",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se agregó un ejemplo práctico sobre la difusión de ideas e información y su protección general, con base en el artículo 6."
+    },
+    "version_base": "7bf8d285f05eb620",
+    "fecha_calendario": "2027-01-29"
+  }
+}

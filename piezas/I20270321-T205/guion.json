@@ -1,0 +1,159 @@
+{
+  "id": "I20270321-T205",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿La tienda puede cambiarte las condiciones que anunció?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T205",
+  "pieza": {
+    "titular": "¿La tienda puede cambiarte las condiciones que anunció?",
+    "bajada": "Depende: debe cumplir lo anunciado, salvo convenio o consentimiento.",
+    "cita": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos",
+    "etiqueta_cita": "Ley Federal de Protección al Consumidor, artículo 42",
+    "ojo": "Aplica a lo implícito en su información.",
+    "fuente_visible": "Ley Federal de Protección al Consumidor, art. 42"
+  },
+  "copy": "La Ley Federal de Protección al Consumidor establece reglas claras sobre la publicidad y la información que despliegan los comercios para las personas compradoras.\n\nEl artículo 42 de la Ley Federal de Protección al Consumidor señala que «el proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados».\n\nEsto se cumple «salvo convenio en contrario o consentimiento escrito del consumidor». Guarda y comparte esta información para conocer tus derechos.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Gráfica editorial que explica si una tienda puede cambiar las condiciones anunciadas según la ley.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "42",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 42",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "El proveedor tiene la obligación de cumplir con los términos y condiciones ofrecidos en su publicidad.",
+      "fuente": "F1"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿La tienda puede cambiarte las condiciones que anunció?",
+    "concepto_central": "condiciones ofrecidas en la publicidad",
+    "respuesta_corta": "Depende: el proveedor debe cumplir los términos anunciados, salvo que exista un convenio en contrario o tu consentimiento escrito.",
+    "reglas": [
+      {
+        "conclusion": "El proveedor está obligado a cumplir con los términos y condiciones que ofreció o indicó en su publicidad o información.",
+        "fuente": "F1",
+        "cita_literal": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados",
+        "condiciones": [
+          "se aplica sobre los términos y condiciones ofrecidos o implícitos en la publicidad o información"
+        ],
+        "excepciones": [
+          "salvo convenio en contrario o consentimiento escrito del consumidor"
+        ],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "42"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "efecto",
+        "estado": "cubierto",
+        "respuesta": "La tienda tiene la obligación de cumplir con lo anunciado, a menos que exista un acuerdo contrario o lo consientas por escrito.",
+        "fuente": "F1",
+        "cita_literal": "salvo convenio en contrario o consentimiento escrito del consumidor"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no detalla sanciones específicas, autoridades competentes ni plazos de reclamación para este supuesto."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-13T01:25:30+00:00",
+    "solicitud": "2027-03-21_imagen_T205-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 3,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 1,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3.5-flash-lite"
+    }
+  },
+  "pregunta_original": "¿La tienda puede cambiarte las condiciones que anunció?",
+  "tipo_pregunta": "legalidad",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+          "imagen: contenido demasiado largo (64 palabras visibles; máximo 60; sobran 4, quita al menos 9): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+        ],
+        "visible": "  \n   \n Depende: el proveedor debe cumplir los términos anunciados, salvo que exista un convenio en contrario o tu consentimiento escrito. \n El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos \n Se requiere tu consentimiento escrito o un convenio."
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "[ojo] El «OJO» repite la respuesta: debe agregar una precisión distinta tomada del análisis (condición, excepción u otro dato de la cita), o quitarse",
+          "imagen: contenido demasiado largo (64 palabras visibles; máximo 60; sobran 4, quita al menos 9): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El proveedor está obligado a cumplir con los términos y condiciones que ofreció o indicó en su publicidad o información.",
+              "sostenida": "si",
+              "motivo": "La conclusión se deriva directamente de la obligación establecida en el artículo 42 respecto a los términos ofrecidos o implícitos en la publicidad."
+            },
+            {
+              "conclusion": "La tienda tiene la obligación de cumplir con lo anunciado, a menos que exista un acuerdo contrario o lo consientas por escrito.",
+              "sostenida": "si",
+              "motivo": "La conclusión integra correctamente la regla general y la excepción ('salvo convenio en contrario o consentimiento escrito') contenida en el texto oficial."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  }
+}
