@@ -85,7 +85,20 @@ def plazo_de_veto(d, ahora):
     return None
 
 
+RETENIDAS_REFORMA = RAIZ / "estado" / "retenidas_reforma.json"
+
+
+def retenida_por_reforma(pieza):
+    """13-12: protocolo de reformas. Si la vigilancia detectó que el texto oficial citado cambió, la pieza no se
+    programa ni se publica hasta que la revisión editorial la corrija o la libere (estado/retenidas_reforma.json)."""
+    try: r = json.loads(RETENIDAS_REFORMA.read_text())
+    except (OSError, ValueError): return None
+    return (r.get("piezas") or {}).get(pieza)
+
+
 def comprobar_decision(entrada, ahora=None):
+    rr = retenida_por_reforma(entrada["pieza"])
+    if rr: raise NoAprobada(f'{entrada["pieza"]}: retenida por posible reforma ({rr.get("motivo", "")[:160]}); requiere revisión editorial')
     """La parte de comprobar() que no necesita el archivo: última decisión APROBADA de esa versión y huella, fuera de veto."""
     d = ultima_decision(entrada["pieza"])
     if not d or d.get("decision") != "APROBADA": raise NoAprobada(f'{entrada["pieza"]}: sin aprobación vigente')
