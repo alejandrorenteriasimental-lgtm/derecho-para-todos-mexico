@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(../../fuentes/Inter-Regular.otf)}
+@font-face{font-family:Inter;font-weight:600;src:url(../../fuentes/Inter-SemiBold.otf)}
+@font-face{font-family:Inter;font-weight:700;src:url(../../fuentes/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:800;src:url(../../fuentes/Inter-Bold.otf)}
+@font-face{font-family:InterD;font-weight:900;src:url(../../fuentes/InterDisplay-Black.otf)}
+@font-face{font-family:Lora;src:url(../../fuentes/Lora-Variable.ttf)}
+@font-face{font-family:Lora;font-style:italic;src:url(../../fuentes/Lora-Italic-Variable.ttf)}
+html,body{margin:0;background:#000}
+</style></head>
+<body><canvas id="c" width="1080" height="1350"></canvas>
+<script src="base.js"></script><script src="escenarios.js"></script><script src="escenas.js"></script>
+<script>
+'use strict';
+// Carruseles editoriales 1080×1350 (guardables). Misma identidad que los Reels: personajes, colores y tipografía.
+W = 1080; H = 1350;
+async function cargar(spec) { SPEC = spec; for (const [k, url] of Object.entries(spec.imagenes || {})) IMGS[k] = await new Promise(r => { const im = new Image(); im.onload = () => r(im); im.src = url; });
+  await document.fonts.load('900 80px InterD'); await document.fonts.load('700 40px Inter'); await document.fonts.load('600 40px Inter'); await document.fonts.load('800 40px Inter'); await document.fonts.load('400 40px Inter'); await document.fonts.load('italic 40px Lora'); await document.fonts.ready; prepararGrano(); }
+function pie(n, total, claro) {
+  const col = claro ? C.tinta2 : '#fff';
+  g.fillStyle = C.cem; rr(60, H - 92, 10, 40, 5); g.fill(); txt('AQUÍ DICE LA LEY', 84, H - 60, { size: 24, w: 800, ls: 3, color: col });
+  txt(`${n}/${total}`, W - 60, H - 60, { size: 24, w: 700, color: claro ? C.tinta : C.bruma, align: 'right' });
+  for (let i = 0; i < total; i++) { g.fillStyle = i === n - 1 ? C.cem : (claro ? 'rgba(26,36,51,.2)' : 'rgba(255,255,255,.25)'); circ(W / 2 - (total - 1) * 11 + i * 22, H - 68, 5); g.fill(); }
+}
+function numero(nm, x, y, color = C.cem) { txt(nm, x, y, { f: 'InterD', w: 900, size: 150, color, alpha: .95 }); }
+function fuenteNota(s, y, claro) { textoBloque(s, 60, y, 960, 24, { w: 600, color: claro ? C.tinta : C.bruma }); }
+function recorteDoc(img, meta, cita, x, y, w, h, k = 1) {
+  const L = lineasDeCita(meta, cita); if (!L.length) return; const x0 = Math.min(...L.map(l => l.x0)) - 30, x1 = Math.max(...L.map(l => l.x1)) + 30, y0 = L[0].top - 60, y1 = L[L.length - 1].bottom + 60;
+  const s = Math.min(w / (x1 - x0), h / (y1 - y0)); g.save(); rr(x, y, w, h, 18); g.clip(); g.fillStyle = '#fff'; g.fillRect(x, y, w, h);
+  g.translate(x + (w - (x1 - x0) * s) / 2 - x0 * s, y + (h - (y1 - y0) * s) / 2 - y0 * s); g.drawImage(img, 0, 0, meta.ancho_pt * s, meta.alto_pt * s);
+  g.globalCompositeOperation = 'multiply'; g.fillStyle = 'rgba(242,181,68,.8)'; for (const l of L) { g.beginPath(); g.roundRect((l.x0 - 2) * s, (l.top - 2) * s, (l.x1 - l.x0 + 4) * s * k, (l.bottom - l.top + 4) * s, 4 * s); g.fill(); } g.restore();
+  g.strokeStyle = 'rgba(0,0,0,.12)'; g.lineWidth = 2; rr(x, y, w, h, 18); g.stroke();
+}
+const CAR = {
+ despido: [
+  () => { oficinaFondo(); g.save(); g.translate(0, -320); persona({ ...MARTA, x: 330, y: 1262, s: 1.02, t: 2, pose: 'lee', emo: 'preocupada', papel: true }); persona({ ...JEFE, x: 760, y: 1250, s: 1.05, dir: -1, t: 2, pose: 'habla', emo: 'firme' }); g.restore();
+    g.fillStyle = C.noche; g.fillRect(0, 900, W, H - 900); etiqueta('GUÍA PARA GUARDAR', 60, 950, 1, { size: 26 });
+    txt('Te despidieron', 60, 1060, { f: 'InterD', w: 900, size: 92 }); txt('sin causa:', 60, 1150, { f: 'InterD', w: 900, size: 92 }); txt('esto puedes pedir', 60, 1215, { f: 'InterD', w: 900, size: 52, color: C.cem }); pie(1, 6); },
+  () => { fondoClaro(); numero('2', 60, 230); txt('opciones que puedes pedir', 230, 200, { f: 'InterD', w: 900, size: 58, color: C.tinta2 });
+    [['REINSTALACIÓN', 'Que te reinstalen en el trabajo que desempeñabas.', 'casa'], ['INDEMNIZACIÓN', 'Que te indemnicen con el importe de tres meses de salario.', 'dinero']].forEach(([t1, d, ic], i) => { const y = 320 + i * 380; tarjeta(60, y, 960, 330, { fondo: '#fff' }); g.fillStyle = i ? C.cem : C.jade; circ(170, y + 165, 70); g.fill(); icono(ic, 170, y + 165, 1.3, i ? '#1E6E46' : C.noche); txt(t1, 280, y + 130, { f: 'InterD', w: 900, size: 52, color: C.tinta2 }); textoBloque(d, 280, y + 190, 680, 36, { w: 600, color: C.tinta }); });
+    fuenteNota('LFT, art. 48. Ojo: con menos de un año de antigüedad (y otros casos) el patrón puede no reinstalar pagando las indemnizaciones del art. 50 (art. 49). La LFT rige el apartado A del art. 123 constitucional (art. 1).', 1100, true); pie(2, 6, true); },
+  () => { fondoClaro(); numero('1', 60, 230); txt('Primero, la conciliación', 190, 200, { f: 'InterD', w: 900, size: 58, color: C.tinta2 });
+    edificio(140, 820, 300, 340, 'Autoridad Conciliadora', '#D7E2E6'); edificio(640, 820, 320, 420, 'Tribunal', '#E7D7BE');
+    flecha(470, 700, 620, 700, 1, C.coralT, 9); etiqueta('¿Sin arreglo?', 420, 600, 1, { size: 28, fondo: C.coral, color: '#fff' });
+    textoBloque('Lo pides primero ante la Autoridad Conciliadora y, si no hay arreglo, ante el Tribunal.', 60, 960, 960, 40, { w: 700, color: C.tinta2 }); pie(3, 6, true); },
+  () => { fondoOscuro(); numero('12', 60, 260); txt('meses, como máximo', 330, 230, { f: 'InterD', w: 900, size: 58 });
+    textoBloque('Si en el juicio el patrón no comprueba la causa del despido, además te deben pagar los salarios vencidos desde la fecha del despido.', 60, 360, 960, 40, { w: 600 });
+    calendario(120, 560, 840, 12, 12.3, { cols: 6 }); fuenteNota('Ley Federal del Trabajo, artículo 48. La indemnización se calcula con el salario que corresponda a la fecha en que se realice el pago.', 1090); pie(4, 6); },
+  () => { fondoClaro(); etiqueta('TEXTO LITERAL', 60, 120, 1, { size: 26 }); txt('Así lo dice la ley', 60, 270, { f: 'InterD', w: 900, size: 72, color: C.tinta2 });
+    recorteDoc(IMGS.pagina, SPEC.doc, SPEC.cita, 60, 330, 960, 420);
+    txt('«…que se le reinstale en el trabajo que desempeñaba, o', 60, 840, { f: 'Lora', italic: true, size: 38, color: C.tinta2, w: 400 }); txt('que se le indemnice con el importe de tres meses', 60, 890, { f: 'Lora', italic: true, size: 38, color: C.tinta2, w: 400 }); txt('de salario…»', 60, 940, { f: 'Lora', italic: true, size: 38, color: C.tinta2, w: 400 });
+    fuenteNota('Ley Federal del Trabajo, art. 48. Texto oficial de la Cámara de Diputados (' + ((SPEC.doc.portada || '').match(/Última Reforma DOF \d{2}-\d{2}-\d{4}/) || ['versión vigente'])[0] + ').', 1030, true); pie(5, 6, true); },
+  () => { fondoOscuro(); txt('Guárdalo', W / 2, 420, { f: 'InterD', w: 900, size: 120, align: 'center' }); txt('y compártelo', W / 2, 540, { f: 'InterD', w: 900, size: 90, align: 'center', color: C.cem });
+    textoBloque('con quien lo necesite.', W / 2, 640, 900, 44, { align: 'center', w: 600 });
+    textoBloque('El plazo para reclamar un despido es de dos meses (LFT, art. 518). Información general, no asesoría legal: para tu caso, acude a la Procuraduría de la Defensa del Trabajo o a un abogado.', W / 2, 860, 860, 30, { align: 'center', w: 600, color: C.bruma }); pie(6, 6); },
+ ],
+ prima: [
+  () => { const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#2C8C99'); gr.addColorStop(.55, '#F1D9A7'); gr.addColorStop(1, '#E7C58B'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+    g.fillStyle = 'rgba(255,245,210,.9)'; circ(820, 380, 110); g.fill(); g.fillStyle = '#2A7480'; g.fillRect(0, 700, W, 110); icono('sombrilla', 280, 840, 2.6, C.coral);
+    etiqueta('HAZ LA CUENTA', 60, 120, 1, { size: 26, fondo: C.noche, color: '#fff' }); txt('Prima', 60, 1010, { f: 'InterD', w: 900, size: 130, color: C.noche }); txt('vacacional', 60, 1130, { f: 'InterD', w: 900, size: 130, color: C.noche }); txt('lo que te deben además de tu salario', 60, 1200, { size: 34, w: 700, color: C.coralT }); pie(1, 6, true); },
+  () => { fondoOscuro(); txt('25 %', 60, 330, { f: 'InterD', w: 900, size: 220, color: C.cem }); txt('como mínimo', 60, 420, { f: 'InterD', w: 900, size: 64 });
+    textoBloque('Sobre el salario que te corresponde durante tu periodo de vacaciones, si trabajas bajo la Ley Federal del Trabajo. Puede ser más; nunca menos.', 60, 540, 960, 44, { w: 600 });
+    const y = 860, x0 = 100, x1 = 980, xm = (x0 + x1) / 2; g.fillStyle = 'rgba(229,100,90,.85)'; rr(x0, y - 26, xm - x0, 52, 26); g.fill(); g.fillStyle = 'rgba(91,192,138,.85)'; rr(xm, y - 26, x1 - xm, 52, 26); g.fill();
+    g.fillStyle = C.cem; g.beginPath(); g.moveTo(xm, y - 40); g.lineTo(xm - 20, y - 76); g.lineTo(xm + 20, y - 76); g.closePath(); g.fill(); txt('MÍNIMO', xm, y - 92, { f: 'InterD', w: 900, size: 34, color: C.cem, align: 'center' });
+    txt('nunca menos', (x0 + xm) / 2, y + 90, { size: 34, w: 800, color: C.coral, align: 'center' }); txt('puede ser más', (xm + x1) / 2, y + 90, { size: 34, w: 800, color: C.jade, align: 'center' }); pie(2, 6); },
+  () => { fondoClaro(); etiqueta('TEXTO LITERAL', 60, 120, 1, { size: 26 }); txt('Así lo dice la ley', 60, 270, { f: 'InterD', w: 900, size: 72, color: C.tinta2 });
+    recorteDoc(IMGS.pagina, SPEC.doc, SPEC.cita, 60, 330, 960, 380);
+    textoBloque('«Los trabajadores tendrán derecho a una prima no menor de veinticinco por ciento sobre los salarios que les correspondan durante el período de vacaciones.»', 60, 800, 880, 38, { f: 'Lora', italic: true, w: 400, color: C.tinta2 });
+    fuenteNota('Ley Federal del Trabajo, art. 80. Texto oficial de la Cámara de Diputados (' + ((SPEC.doc.portada || '').match(/Última Reforma DOF \d{2}-\d{2}-\d{4}/) || ['versión vigente'])[0] + ').', 1080, true); pie(3, 6, true); },
+  () => { fondoOscuro(); etiqueta('EJEMPLO', 60, 120, 1, { size: 26, fondo: C.coral, color: '#fff' }); txt('Haz la cuenta', 60, 280, { f: 'InterD', w: 900, size: 84 });
+    tarjeta(60, 340, 960, 720, { fondo: C.papel, r: 24 }); g.fillStyle = C.tinta2; g.fillRect(60, 340, 960, 86); txt('RECIBO · VACACIONES', 100, 397, { size: 30, w: 800, color: C.papel, ls: 2 });
+    txt('Salario de tus días de vacaciones', 100, 500, { size: 32, w: 600, color: C.tinta }); txt('$4,000', 980, 580, { f: 'InterD', size: 84, w: 900, color: C.tinta2, align: 'right' });
+    txt('Prima vacacional (25 %)', 100, 670, { size: 32, w: 600, color: C.tinta }); txt('× 0.25', 100, 750, { f: 'InterD', size: 60, w: 900, color: C.coralT }); txt('$1,000', 980, 750, { f: 'InterD', size: 84, w: 900, color: C.jadeT, align: 'right' });
+    g.fillStyle = C.tinta2; g.fillRect(100, 800, 880, 6); txt('Total', 100, 900, { size: 44, w: 800, color: C.tinta2 }); txt('$5,000', 980, 910, { f: 'InterD', size: 96, w: 900, color: C.tinta2, align: 'right' });
+    textoBloque('Cifras de ejemplo. La prima se calcula sobre el salario de tus días de vacaciones.', 100, 990, 880, 26, { w: 600, color: C.tinta }); pie(4, 6); },
+  () => { fondoClaro(); txt('Revisa tu pago', 60, 250, { f: 'InterD', w: 900, size: 84, color: C.tinta2 });
+    ['¿Te pagaron el salario de tus días de vacaciones?', '¿Te pagaron la prima vacacional?', '¿Es al menos el 25 % de ese salario?'].forEach((s, i) => { const y = 340 + i * 230; tarjeta(60, y, 960, 190, { fondo: '#fff' }); g.fillStyle = C.jade; circ(160, y + 95, 50); g.fill(); icono('check', 160, y + 95, 1.1, '#fff'); textoBloque(s, 240, y + 85, 740, 38, { w: 700, color: C.tinta2 }); });
+    fuenteNota('Si algo no cuadra, pregunta a tu área de nómina o acude a la Procuraduría de la Defensa del Trabajo.', 1080, true); pie(5, 6, true); },
+  () => { fondoOscuro(); txt('Guárdalo', W / 2, 420, { f: 'InterD', w: 900, size: 120, align: 'center' }); txt('para tus vacaciones', W / 2, 540, { f: 'InterD', w: 900, size: 76, align: 'center', color: C.cem });
+    textoBloque('Información general, no asesoría legal.', W / 2, 860, 860, 30, { align: 'center', w: 600, color: C.bruma }); pie(6, 6); },
+ ],
+};
+function fondoClaro() { g.fillStyle = C.crema; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(26,36,51,.035)'; for (let x = 0; x < W; x += 40) for (let y = 0; y < H; y += 40) g.fillRect(x, y, 2, 2); }
+function fondoOscuro() { estudio(0, { c1: '#1E3A5C' }); }
+function oficinaFondo() { g.save(); g.translate(0, -320); oficina(2); g.restore(); }
+function dibujar(nombre, i) { g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); CAR[nombre][i](); grano(1, .035); return cv.toDataURL('image/png'); }
+</script></body></html>

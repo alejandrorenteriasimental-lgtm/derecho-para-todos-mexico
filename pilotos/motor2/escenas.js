@@ -55,7 +55,7 @@ ESC.a_caminos = (e, p, lt, t) => {
   g.save(); g.translate(250, 600); g.scale(back(ka), back(ka)); tarjeta(-210, -220, 420, 360, { fondo: C.papel });
   g.save(); g.translate(0, -80); g.fillStyle = '#6E4E37'; rr(-110, 10, 220, 22, 6); g.fill(); g.fillStyle = '#2A3140'; rr(-60, -80, 120, 80, 8); g.fill(); g.fillStyle = '#3E7C9B'; rr(-52, -72, 104, 64, 4); g.fill(); g.restore();
   txt('REINSTALACIÓN', 0, 40, { f: 'InterD', w: 900, size: 44, color: C.tinta2, align: 'center' });
-  textoBloque('volver al trabajo que desempeñabas', 0, 90, 360, 28, { align: 'center', w: 600, color: C.tinta });
+  textoBloque('volver al trabajo que desempeñaba', 0, 90, 360, 28, { align: 'center', w: 600, color: C.tinta });
   g.restore();
   // tarjeta derecha: indemnización
   g.save(); g.translate(830, 600); g.scale(back(kb), back(kb)); tarjeta(-210, -220, 420, 360, { fondo: C.papel });
@@ -83,7 +83,7 @@ ESC.a_ruta = (e, p, lt, t) => {
   persona({ ...MARTA, x, y: 1340, s: .7, t, pose: 'parado', camina, emo: 'firme' });
   if (lt > TA - .3) { g.save(); g.translate(470, 950); const k = back(cl((lt - TA + .3) / .5)); g.scale(k, k); tarjeta(-130, -50, 260, 90, { fondo: C.coral, r: 45 }); txt('¿Sin arreglo?', 0, 12, { size: 34, w: 800, align: 'center' }); g.restore(); flecha(450, 1030, 640, 1100, cl((lt - TA) / .6), C.coralT, 9); }
   g.restore(); vineta(.3);
-  titular(['PRIMERO, *CONCILIAR*'], W / 2, 280, .1, lt, { size: 84, color: C.tinta2 });
+  titular(['PRIMERO, *CONCILIACIÓN*'], W / 2, 280, .1, lt, { size: 78, color: C.tinta2 });
   rotulo('CASO HIPOTÉTICO', 1, { y: 150, fondo: C.coral });
   conAlfa(eo((lt - T(e, 'Y la indemnización')) / .5), () => { tarjeta(90, 420, 900, 150, { fondo: 'rgba(11,22,38,.9)' }); textoBloque('La indemnización se calcula con el salario de la fecha en que se paga', W / 2, 478, 820, 36, { align: 'center', w: 700 }); });
 };
@@ -106,9 +106,20 @@ ESC.a_vencidos = (e, p, lt, t) => {
     estudio(t); const k = cl((lt - F2) / Math.max(1, (e.dur - F2) * .7));
     titular(['SALARIOS', '*VENCIDOS*'], W / 2, 330, F2, lt, { size: 100 });
     calendario(120, 560, 840, 12, k * 12.3, { cols: 4 });
-    const ky = eo((lt - T(e, 'hasta por un')) / .6); conAlfa(ky, () => { g.strokeStyle = C.coral; g.lineWidth = 8; g.setLineDash([18, 12]); g.beginPath(); g.moveTo(90, 1150); g.lineTo(990, 1150); g.stroke(); g.setLineDash([]); etiqueta('MÁXIMO 12 MESES', W / 2, 1180, 1, { align: 'center', fondo: C.coral, color: '#fff', size: 30 }); });
+    const ky = eo((lt - T(e, 'hasta por un')) / .6); conAlfa(eo((lt - T(e, 'Y si después')) / .5), () => etiqueta('Después: intereses (art. 48)', W / 2, 1270, 1, { align: 'center', size: 28, fondo: 'rgba(255,255,255,.15)', color: '#fff' })); conAlfa(ky, () => { g.strokeStyle = C.coral; g.lineWidth = 8; g.setLineDash([18, 12]); g.beginPath(); g.moveTo(90, 1150); g.lineTo(990, 1150); g.stroke(); g.setLineDash([]); etiqueta('MÁXIMO 12 MESES', W / 2, 1180, 1, { align: 'center', fondo: C.coral, color: '#fff', size: 30 }); });
     txt('desde la fecha del despido', W / 2, 520, { size: 36, w: 600, color: C.bruma, align: 'center', alpha: eo((lt - T(e, 'desde la fecha')) / .5) });
   }
+};
+ESC.a_ojo = (e, p, lt, t) => {
+  estudio(t, { c1: '#4A2A2E', c2: '#140B0D' });
+  titular(['*OJO* CON ESTO'], W / 2, 290, .05, lt, { size: 96, acento: C.coral });
+  const T1 = T(e, 'En algunos casos', .8), T2 = T(e, 'Y el plazo', 6);
+  [[T1, 'alerta', 'No siempre hay reinstalación', 'Con menos de un año de antigüedad (y otros casos), el patrón puede no reinstalar pagando las indemnizaciones del art. 50 (LFT, art. 49).'],
+   [T2, 'reloj', 'El plazo es corto', 'Dos meses desde el despido; se suspende al presentar la solicitud de conciliación (LFT, art. 518).']].forEach(([tt, ic, t1, t2], i) => {
+    const k = cl((lt - tt) / .5); if (k <= 0) return; const y = 420 + i * 430;
+    g.save(); g.translate((1 - eo(k)) * -200, 0); g.globalAlpha *= eo(k); tarjeta(70, y, 940, 380, { fondo: 'rgba(255,255,255,.07)', borde: i ? C.cem : C.coral });
+    icono(ic, 160, y + 90, 1.1, i ? C.cem : C.coral); txt(t1, 230, y + 104, { f: 'InterD', w: 900, size: 48, color: i ? C.cem : C.coral });
+    textoBloque(t2, 110, y + 190, 860, 36, { w: 600 }); g.restore(); });
 };
 ESC.a_resumen = (e, p, lt, t) => {
   estudio(t, { c1: '#203E60' });
@@ -176,7 +187,7 @@ ESC.b_orden = (e, p, lt, t) => {
   txt('LA ORDEN DEBE DECIR', 100, 1030, { f: 'InterD', w: 900, size: 44, color: C.cem });
   ['El lugar que se inspeccionará', 'Las personas a aprehender', 'Los objetos que se buscan'].forEach((s, i) => { const kk = cl((lt - T(e, ['el lugar', 'las personas', 'los objetos'][i], 1 + i * 1.3)) / .35); g.fillStyle = kk > 0 ? C.cem : 'rgba(255,255,255,.2)'; circ(126, 1094 + i * 64, 22); g.fill(); if (kk > 0) icono('check', 126, 1094 + i * 64, .55 * back(kk), C.noche); txt(s, 168, 1106 + i * 64, { size: 36, w: 700, alpha: .5 + .5 * kk }); });
   g.restore();
-  selloAnim('Y NADA MÁS', 800, 1250, cl((lt - T(e, 'La diligencia')) / .5), C.coral, -.08);
+  selloAnim('Y NADA MÁS', 800, 1250, cl((lt - T(e, 'la diligencia')) / .5), C.coral, -.08);
   tarjeta(60, 190, 960, 110, { fondo: 'rgba(11,22,38,.9)' }); txt('CONSTITUCIÓN · ARTÍCULO 16', 100, 264, { f: 'InterD', w: 900, size: 46, color: C.cem });
 };
 ESC.b_visitas = (e, p, lt, t) => {
@@ -186,7 +197,7 @@ ESC.b_visitas = (e, p, lt, t) => {
   persona({ ...INSPECTOR, x: 300, y: 1260, s: .92, t, pose: 'lee', emo: 'neutral', papel: true });
   ['Reglamentos sanitarios', 'Reglamentos de policía', 'Libros y papeles fiscales'].forEach((s, i) => { const k = cl((lt - T(e, ['reglamentos sanitarios', 'de policía', 'libros y papeles'][i], .6 + i * .5)) / .4); g.save(); g.translate(740, 560 + i * 170); g.scale(back(k), back(k)); tarjeta(-230, -60, 460, 120, { fondo: 'rgba(255,255,255,.1)' }); txt(s, 0, 12, { size: 34, w: 800, align: 'center' }); g.restore(); });
   g.restore();
-  conAlfa(eo((lt - T(e, 'Y deben seguir')) / .5), () => { tarjeta(80, 1150, 920, 140, { fondo: C.papel }); textoBloque('Con las formalidades que la Constitución exige para los cateos', W / 2, 1210, 840, 34, { align: 'center', color: C.tinta2, w: 700 }); });
+  conAlfa(eo((lt - T(e, 'Y deben sujetarse')) / .5), () => { tarjeta(80, 1150, 920, 140, { fondo: C.papel }); textoBloque('Sujetas a sus leyes y a las formalidades de los cateos', W / 2, 1210, 840, 34, { align: 'center', color: C.tinta2, w: 700 }); });
 };
 ESC.b_flagrancia = (e, p, lt, t) => {
   estudio(t, { c1: '#4A2A2E', c2: '#140B0D' });
@@ -210,7 +221,7 @@ ESC.c_si = (e, p, lt, t) => {
   const k = spring(lt * 1.4, 9, 6); g.save(); g.translate(W / 2, 760); g.scale(k, k); txt('SÍ', 0, 0, { f: 'InterD', w: 900, size: 420, color: C.cem, align: 'center' }); g.restore();
   const k2 = cl((lt - .7) / .6); txt('PRIMA VACACIONAL', W / 2, 960, { f: 'InterD', w: 900, size: 84, align: 'center', alpha: eo(k2) });
   g.fillStyle = C.cem; g.fillRect(W / 2 - 360 * eo(k2), 995, 720 * eo(k2), 10);
-  conAlfa(eo((lt - T(e, 'y es de')) / .5), () => textoBloque('de al menos 25 % sobre tu salario de vacaciones', W / 2, 1110, 860, 46, { align: 'center', w: 600, color: C.arena }));
+  conAlfa(eo((lt - T(e, 'tienes una prima')) / .5), () => textoBloque('de al menos 25 % sobre tu salario de vacaciones (Ley Federal del Trabajo)', W / 2, 1110, 860, 46, { align: 'center', w: 600, color: C.arena }));
 };
 ESC.c_calculo = (e, p, lt, t) => {
   estudio(t, { c1: '#203A5A' });
@@ -224,7 +235,7 @@ ESC.c_calculo = (e, p, lt, t) => {
   conAlfa(k2 > 0 ? 1 : 0, () => { txt('Prima vacacional (25 %)', x + 40, y + 360, { size: 34, w: 600, color: C.tinta });
     txt('× 0.25', x + 40, y + 440, { f: 'InterD', size: 64, w: 900, color: C.coralT, alpha: eo(k2 * 2) });
     txt('$' + contador(0, 1000, k2), x + w - 40, y + 440, { f: 'InterD', size: 84, w: 900, color: C.jadeT, align: 'right' }); });
-  conAlfa(k3, () => { g.fillStyle = C.tinta2; g.fillRect(x + 40, y + 500, w - 80, 6); txt('Total', x + 40, y + 600, { size: 44, w: 800, color: C.tinta2 });
+  conAlfa(k3, () => { g.fillStyle = C.tinta2; g.fillRect(x + 40, y + 500, w - 80, 6); txt('Total (mínimo)', x + 40, y + 600, { size: 44, w: 800, color: C.tinta2 });
     txt('$' + contador(4000, 5000, k3), x + w - 40, y + 610, { f: 'InterD', size: 96, w: 900, color: C.tinta2, align: 'right' }); });
   conAlfa(k3, () => textoBloque('La prima va además del salario de esos días', W / 2, 1280, 880, 38, { align: 'center', w: 700, color: C.cem }));
 };
@@ -283,7 +294,7 @@ ESC.d_tv = (e, p, lt, t) => {
   g.save(); g.beginPath(); g.rect(735, 690, 475, 50); g.clip(); txt('OPERATIVO EN UN RANCHO · PRESENTAN A PRESUNTOS RESPONSABLES · ', 1210 - (t * 90) % 1300, 724, { size: 22, w: 700 }); g.restore();
   g.fillStyle = 'rgba(255,255,255,.06)'; for (let y = 290; y < 740; y += 6) g.fillRect(610, y + (t * 40 % 6), 600, 2);
   g.fillStyle = '#C62828'; rr(630, 310, 150, 44, 8); g.fill(); txt('EN VIVO', 705, 342, { size: 26, w: 900, align: 'center' });
-  const min = 30 + Math.floor(lt / 3) % 10; txt(`06:${String(min).padStart(2, '0')}`, 1180, 345, { size: 30, w: 800, align: 'right' });
+  const min = 47 + Math.floor(lt / 4) % 10; txt(`06:${String(min).padStart(2, '0')}`, 1180, 345, { size: 30, w: 800, align: 'right' });
   g.restore();
   g.fillStyle = '#3A342E'; circ(1280, 420, 22); g.fill(); circ(1280, 500, 22); g.fill();
   g.restore();
@@ -294,13 +305,13 @@ ESC.d_tv = (e, p, lt, t) => {
 };
 ESC.d_reloj = (e, p, lt, t) => {
   estudio(t, { c1: '#1B2A3E', c2: '#06090F' });
-  const R1 = T(e, 'Lo que el público'), R2 = T(e, 'Esa transmisión'); const k1 = cl((lt - .2) / .6), k2 = cl((lt - R1 + .4) / .6);
+  const R1 = T(e, 'Lo que el público'), R2 = T(e, 'Esa transmisión y'); const k1 = cl((lt - .2) / .6), k2 = cl((lt - R1 + .4) / .6);
   g.save(); g.translate(620, 500); g.scale(back(k1), back(k1)); relojAnalogo(0, 0, 170, 4, 30); txt('4:30 a. m.', 0, 250, { f: 'InterD', w: 900, size: 54, align: 'center' }); txt('Detención, según el parte policial', 0, 300, { size: 30, w: 600, color: C.bruma, align: 'center' }); g.restore();
-  g.save(); g.translate(1300, 500); g.scale(back(k2), back(k2)); relojAnalogo(0, 0, 170, 6, 30 + Math.min(lt, 8)); txt('6:30 a. m.', 0, 250, { f: 'InterD', w: 900, size: 54, align: 'center', color: C.cem }); txt('La transmisión «en vivo»', 0, 300, { size: 30, w: 600, color: C.bruma, align: 'center' }); g.restore();
+  g.save(); g.translate(1300, 500); g.scale(back(k2), back(k2)); relojAnalogo(0, 0, 170, 6, 47); txt('6:47 a. m.', 0, 250, { f: 'InterD', w: 900, size: 54, align: 'center', color: C.cem }); txt('La transmisión «en vivo»', 0, 300, { size: 30, w: 600, color: C.bruma, align: 'center' }); g.restore();
   flecha(820, 500, 1100, 500, cl((lt - R1) / .8), C.bruma, 6, true);
-  selloAnim('ESCENIFICACIÓN', 960, 930, cl((lt - T(e, 'una escenificación')) / .6), C.coral, -.06);
-  conAlfa(eo((lt - T(e, 'una escenificación') - .6) / .5) * (1 - cl((lt - R2 + .4) / .4)), () => txt('Reconocida por la propia autoridad meses después', 960, 1010, { size: 30, w: 600, color: C.bruma, align: 'center' }));
-  if (lt > R2) { tinte('#000', .6 * eo((lt - R2) / .5), 'source-over'); titular(['SIETE AÑOS DESPUÉS:', 'LA *SUPREMA CORTE*'], W / 2, 470, T(e, 'siete años') , lt, { size: 92 }); }
+  selloAnim('ESCENIFICACIÓN', 960, 930, cl((lt - T(e, 'una escenificación')) / .6), C.coral, -.06); conAlfa(eo((lt - T(e, 'una escenificación') - .3) / .5) * (1 - cl((lt - R2 + .4) / .4)), () => txt('Así lo calificó la Corte', 960, 1000, { size: 28, w: 600, color: C.bruma, align: 'center' }));
+  conAlfa(eo((lt - T(e, 'la propia autoridad')) / .5) * (1 - cl((lt - R2 + .4) / .4)), () => txt('No era la detención real: lo reconoció la propia autoridad meses después', 960, 160, { size: 30, w: 600, color: C.bruma, align: 'center' }));
+  if (lt > R2) { tinte('#000', .6 * eo((lt - R2) / .5), 'source-over'); titular(['SIETE AÑOS DESPUÉS:', 'LA *SUPREMA CORTE*'], W / 2, 470, R2 + .3, lt, { size: 92 }); }
   vineta(.6); letterbox();
 };
 ESC.d_doc = (e, p, lt, t) => {
@@ -315,7 +326,7 @@ ESC.d_doc = (e, p, lt, t) => {
 ESC.d_demora = (e, p, lt, t) => {
   estudio(t, { c1: '#1C2D44', c2: '#070B12' });
   tituloDoc('«SIN DEMORA»', eo(lt / .6), 190);
-  conAlfa(eo((lt - .6) / .6), () => txt('Constitución, artículo 16', W / 2, 245, { size: 30, w: 600, color: C.bruma, align: 'center' }));
+  conAlfa(eo((lt - .6) / .6), () => txt('Constitución Política de los Estados Unidos Mexicanos', W / 2, 245, { size: 30, w: 600, color: C.bruma, align: 'center' }));
   const x0 = 260, x1 = 1660, y = 600; const hora = h => lerp(x0, x1, (h - 4) / 7);
   g.fillStyle = 'rgba(255,255,255,.12)'; rr(x0, y - 16, x1 - x0, 32, 16); g.fill();
   for (let h = 4; h <= 11; h++) { g.fillStyle = 'rgba(255,255,255,.5)'; g.fillRect(hora(h) - 2, y + 30, 4, 18); txt(`${h}:00`, hora(h), y + 86, { size: 26, w: 600, color: C.bruma, align: 'center' }); }
@@ -323,9 +334,9 @@ ESC.d_demora = (e, p, lt, t) => {
   if (kd > 0) { g.fillStyle = C.coral; rr(hora(4.5), y - 16, hx - hora(4.5), 32, 16); g.fill(); }
   const marca = (h, s, col, k, arriba) => { if (k <= 0) return; g.save(); g.globalAlpha *= eo(k); g.fillStyle = col; circ(hora(h), y, 20); g.fill(); txt(s, hora(h), arriba ? y - 60 : y + 150, { size: 32, w: 800, color: col, align: 'center' }); g.restore(); };
   marca(4.5, '4:30 detención', '#fff', cl((lt - 1) / .5), true);
-  marca(6.5, 'transmisión', C.cem, cl((lt - T(e, 'en medio de esas')) / .5), false);
+  marca(6.78, '6:47 transmisión', C.cem, cl((lt - T(e, 'en medio de esas')) / .5), false);
   marca(10.27, '10:16 ante el Ministerio Público', C.coral, cl(kd * 1.2 - .2), true);
-  if (lt > T(e, 'Casi seis horas')) { const k = back(cl((lt - T(e, 'Casi seis horas')) / .5)); g.save(); g.translate(W / 2, 860); g.scale(k, k); txt('≈ 6 HORAS', 0, 0, { f: 'InterD', w: 900, size: 110, align: 'center', color: C.coral }); g.restore(); }
+  if (lt > T(e, 'Casi seis horas')) { const k = back(cl((lt - T(e, 'Casi seis horas')) / .5)); g.save(); g.translate(W / 2, 860); g.scale(k, k); txt('5 H 45 MIN', 0, 0, { f: 'InterD', w: 900, size: 110, align: 'center', color: C.coral }); txt('según la Corte', 0, 60, { size: 30, w: 600, align: 'center', color: C.bruma }); g.restore(); }
   vineta(.6); letterbox();
 };
 ESC.d_consulado = (e, p, lt, t) => {
@@ -334,8 +345,17 @@ ESC.d_consulado = (e, p, lt, t) => {
   g.fillStyle = C.bruma; circ(...A, 16); g.fill(); txt('Francia', A[0], A[1] - 40, { size: 34, w: 800, align: 'center', color: C.bruma });
   g.fillStyle = C.cem; circ(...B, 16); g.fill(); txt('México', B[0], B[1] - 40, { size: 34, w: 800, align: 'center', color: C.cem });
   g.save(); g.strokeStyle = 'rgba(255,255,255,.5)'; g.lineWidth = 5; g.setLineDash([3, 16]); g.lineCap = 'round'; g.beginPath(); const n = 60; for (let i = 0; i <= n * k; i++) { const u = i / n; const x = lerp(A[0], B[0], u), y = lerp(A[1], B[1], u) - Math.sin(u * Math.PI) * 220; i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
-  conAlfa(eo((lt - .3) / .5), () => txt('Convención de Viena sobre Relaciones Consulares · «sin retraso alguno»', W / 2, 200, { size: 32, w: 600, align: 'center', color: C.bruma }));
-  const kc = cl((lt - T(e, 'el primer contacto')) / 2.2); if (kc > 0) { txt(contador(0, 35, kc) + ' h', W / 2, 820, { f: 'InterD', w: 900, size: 190, align: 'center', color: C.coral }); txt('hasta el primer contacto con su consulado, según la Corte', W / 2, 900, { size: 32, w: 600, align: 'center', color: C.bruma, alpha: eo(kc) }); }
+  conAlfa(eo((lt - .3) / .5), () => txt('Convención de Viena sobre Relaciones Consulares, artículo 36', W / 2, 200, { size: 32, w: 600, align: 'center', color: C.bruma }));
+  const kc = cl((lt - T(e, 'el primer contacto')) / 2.2); if (kc > 0) { txt('≈ ' + contador(0, 35, kc) + ' h', W / 2, 820, { f: 'InterD', w: 900, size: 190, align: 'center', color: C.coral }); txt('hasta el primer contacto con su consulado, según la Corte', W / 2, 900, { size: 32, w: 600, align: 'center', color: C.bruma, alpha: eo(kc) }); }
+  vineta(.6); letterbox();
+};
+ESC.d_cierre = (e, p, lt, t) => {
+  estudio(t, { c1: '#16304F', c2: '#05070B' });
+  const k = spring(lt * 1.3, 8, 6); g.save(); g.translate(W / 2, 430); g.scale(k, k); g.fillStyle = C.cem; rr(-90, -150, 180, 12, 6); g.fill();
+  txt('AQUÍ DICE LA LEY', 0, 0, { f: 'InterD', w: 900, size: 96, align: 'center' }); g.restore();
+  conAlfa(eo((lt - .5) / .5), () => { txt('Información general, no asesoría legal.', W / 2, 560, { size: 34, w: 600, align: 'center', color: C.bruma });
+    txt('Fuentes: SCJN, Primera Sala, Amparo Directo en Revisión 517/2011 (sentencia y resumen oficial);', W / 2, 650, { size: 26, w: 600, align: 'center', color: C.bruma });
+    txt('Constitución, art. 16; Convención de Viena sobre Relaciones Consulares, art. 36. Recreaciones rotuladas.', W / 2, 690, { size: 26, w: 600, align: 'center', color: C.bruma }); });
   vineta(.6); letterbox();
 };
 ESC.d_pregunta = (e, p, lt, t) => {
