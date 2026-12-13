@@ -1,0 +1,64 @@
+# Comparativa de voces v2 (13-12-2026). Solo prueba: no publica nada ni cambia la voz de producción (config_voz.json).
+# Cada motor en su propio trabajo (aislados: si uno falla, los demás siguen). Costo: 0 MXN (repositorio público).
+name: voces
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  sintetizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix: { motor: [kokoro, piper, supertonic, chatterbox, melo, cosyvoice] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Base (Kokoro para la referencia sintética)
+        run: |
+          sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null || true
+          pip install -q kokoro-onnx==0.6.1 onnxruntime soundfile numpy num2words==0.5.14
+          bash sistema/descargar_modelos.sh
+          curl -fsSL --retry 3 -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_MX-ald-medium.tar.bz2 | tar -xj -C models/piper || true
+          python sistema/voces_v2.py referencia
+      - name: Motor
+        run: |
+          case "${{ matrix.motor }}" in
+            supertonic) pip install -q supertonic ;;
+            chatterbox) pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts ;;
+            melo) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q git+https://github.com/myshell-ai/MeloTTS.git && python -m unidic download ;;
+            cosyvoice)
+              git clone -q --recursive https://github.com/FunAudioLLM/CosyVoice.git
+              pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+              pip install -q -r CosyVoice/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu || true
+              pip install -q modelscope && python -c "from modelscope import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='pretrained_models/Fun-CosyVoice3-0.5B')" ;;
+          esac
+      - name: Sintetizar
+        timeout-minutes: 40
+        run: python sistema/voces_v2.py sintetizar ${{ matrix.motor }} salida_voces/${{ matrix.motor }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: voces-${{ matrix.motor }}, path: salida_voces, if-no-files-found: ignore }
+  evaluar:
+    needs: sintetizar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/download-artifact@v4
+        with: { path: crudo, pattern: voces-*, merge-multiple: true }
+      - name: Evaluar (Whisper small, prosodia) y guardar MP3
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q kokoro-onnx==0.6.1 onnxruntime soundfile numpy num2words==0.5.14 sherpa-onnx==2.0.0 praat-parselmouth
+          mkdir -p models/asr && curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar -xj -C models/asr
+          python sistema/voces_v2.py evaluar crudo pilotos/voces_v2
+      - name: Guardar
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add -f pilotos/voces_v2 && git commit -qm "voces v2: comparativa (${{ github.run_id }})" && git pull --rebase -q && git push
