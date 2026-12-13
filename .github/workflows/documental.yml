@@ -2,15 +2,15 @@
 #  · producir (workflow_dispatch, accion=producir, id=D<AAAAMMDD>-<sufijo>): con el guion ya en documentales/<id>/guion.json,
 #    lo valida, narra (voz de la marca), renderiza 1920x1080, audita, respalda en el release y lo deja en REVISION_HUMANA.
 #    No publica nada. Aprobación delegada: python sistema/decidir.py aprobar <id> <versión> --por "…" --delegada (72 h de veto).
-#  · programar (domingo y lunes 11:07 CDMX, o workflow_dispatch accion=programar): sube como video normal (no Short), privado
+#  · programar (diario 11:07 CDMX desde 13-12-2026; antes domingo y lunes, o workflow_dispatch accion=programar): sube como video normal (no Short), privado
 #    con publishAt = fecha del guion a las 12:00 CDMX, y pone la miniatura. Idempotente (libro de operaciones). Sin PUBLICAR=1,
 #    LANZAMIENTO_AUTORIZADO=SI, YOUTUBE=1 y los secretos de YouTube, solo simula. Respeta el paro de emergencia y PUBLICAR_HASTA.
 # Costo: 0 MXN (repositorio público: runners estándar gratuitos).
 name: documental
 on:
   schedule:
-    - cron: "7 17 * * 0"      # domingo 11:07 CDMX: programar para las 12:00
-    - cron: "7 17 * * 1"      # lunes 11:07 CDMX: si el veto terminó después del domingo 11:07
+    - cron: "7 17 * * *"      # diario 11:07 CDMX (13-12-2026: 2 documentales por semana, domingo y miércoles 12:00).
+                              # Idempotente: solo programa lo APROBADO con veto vencido y dentro de 8 días de su fecha.
   workflow_dispatch:
     inputs:
       accion: { description: "producir | programar", required: true, default: "producir" }
