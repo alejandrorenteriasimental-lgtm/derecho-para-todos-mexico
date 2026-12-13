@@ -17,6 +17,39 @@
       "cita": "Ley Agraria, artículo 80",
       "jurisdiccion": "federal",
       "consultado": "2026-12-13"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Agraria",
+      "articulo": "80",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf",
+      "texto_literal": "Para la validez de la enajenación se requiere: a) La manifestación de conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público",
+      "cita": "Ley Agraria, artículo 80",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Agraria",
+      "articulo": "80",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf",
+      "texto_literal": "La notificación por escrito al cónyuge, concubina o concubinario y los hijos del enajenante, quienes, en ese orden, gozarán del derecho del tanto, el cual deberán ejercer dentro del término de treinta días naturales contados a partir de la notificación",
+      "cita": "Ley Agraria, artículo 80",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Agraria",
+      "articulo": "80",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAgra.pdf",
+      "texto_literal": "Dar aviso por escrito al comisariado ejidal",
+      "cita": "Ley Agraria, artículo 80",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
     }
   },
   "escenas": [
@@ -32,23 +65,30 @@
     },
     {
       "tipo": "titular",
-      "texto": "No, los derechos parcelarios solo pueden venderse a otros ejidatarios o avecindados del mismo núcleo de población.",
+      "texto": "No. Solo a otros ejidatarios o avecindados del mismo núcleo.",
       "titulo": [
-        "VENTA DE",
-        "PARCELA"
+        "NO A",
+        "CUALQUIERA"
       ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "cita",
-      "texto": "La ley señala textualmente que los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
-      "etiqueta": "Ley Agraria, artículo 80",
-      "cita": "Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
       "afirmaciones": [
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "Restricción para la venta de derechos parcelarios",
+          "texto": "Los derechos parcelarios solo pueden enajenarse a otros ejidatarios o avecindados del mismo núcleo de población.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "La Ley Agraria dice: «Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población».",
+      "etiqueta": "Ley Agraria, artículo 80",
+      "cita": "Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
           "fuente": "F1",
           "comparar_literal": true
         }
@@ -56,35 +96,46 @@
     },
     {
       "tipo": "lista",
-      "texto": "Para su validez se deben cumplir los requisitos previstos por la norma.",
+      "texto": "Y para que sea válida: conformidad por escrito ante dos testigos, ratificada ante fedatario público; aviso por escrito a tu cónyuge, concubina o concubinario e hijos, y al comisariado ejidal.",
       "items": [
-        "Conformidad por escrito",
-        "Notificar derecho tanto",
-        "Aviso comisariado ejidal"
+        "Conformidad escrita ratificada",
+        "Aviso a cónyuge e hijos",
+        "Aviso al comisariado ejidal"
       ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Para la validez de la enajenación se requiere la conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público.",
+          "fuente": "F2"
+        },
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "También se requiere dar aviso por escrito al comisariado ejidal.",
+          "fuente": "F4"
+        }
+      ]
     },
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "Existe una salvedad respecto al derecho del tanto aplicable en estos casos.",
-      "encabezado": "Renuncia del derecho del tanto",
-      "detalle": "Inscrita en el Registro Agrario",
+      "texto": "Ojo: ellos, en ese orden, tienen derecho del tanto por treinta días naturales.",
+      "encabezado": "Derecho del tanto",
+      "detalle": "30 días naturales",
       "fuente_corta": "Ley Agraria, art. 80",
-      "afirmaciones": []
-    },
-    {
-      "tipo": "titular",
-      "texto": "Recuerda que no, solo a ejidatarios o avecindados.",
-      "titulo": [
-        "LÍMITES",
-        "EJIDALES"
-      ],
-      "afirmaciones": []
+      "afirmaciones": [
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "El cónyuge, concubina o concubinario y los hijos, en ese orden, gozan del derecho del tanto, que deben ejercer dentro de treinta días naturales contados a partir de la notificación.",
+          "fuente": "F3"
+        }
+      ]
     },
     {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "texto": "Es ley federal. Información general, no asesoría legal.",
       "aviso": "Información general, no asesoría legal.",
       "afirmaciones": []
     }
@@ -93,7 +144,7 @@
     "suficiente": true,
     "pregunta": "¿Puedes vender tu parcela ejidal a cualquier persona?",
     "concepto_central": "enajenación de derechos parcelarios",
-    "respuesta_corta": "No, los derechos parcelarios solo pueden venderse a otros ejidatarios o avecindados del mismo núcleo de población.",
+    "respuesta_corta": "No. Solo a otros ejidatarios o avecindados del mismo núcleo de población.",
     "reglas": [
       {
         "conclusion": "Los ejidatarios solo pueden enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
@@ -101,12 +152,10 @@
         "cita_literal": "Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
         "condiciones": [
           "Manifestación de conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público",
-          "Notificación por escrito al cónyuge, concubina o concubinario y los hijos para ejercer el derecho del tanto",
+          "Notificación por escrito al cónyuge, concubina o concubinario y los hijos, quienes en ese orden gozan del derecho del tanto (treinta días naturales desde la notificación)",
           "Aviso por escrito al comisariado ejidal"
         ],
-        "excepciones": [
-          "Renuncia del derecho del tanto expresada por escrito ante dos testigos e inscrita en el Registro Agrario Nacional"
-        ],
+        "excepciones": [],
         "ref": {
           "documento": "Ley Agraria",
           "articulo": "80"
@@ -156,7 +205,7 @@
   "pregunta_original": "¿Puedes vender tu parcela ejidal a cualquier persona?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Puedes vender tu parcela ejidal a cualquier persona?\n\nNo, los derechos parcelarios solo pueden venderse a otros ejidatarios o avecindados del mismo núcleo de población.\n\nFuente: Ley Agraria, artículo 80.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Puedes vender tu parcela ejidal a cualquier persona?\n\nNo. El artículo 80 de la Ley Agraria dice: «Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población».\n\nPara que la venta sea válida, el mismo artículo exige: «a) La manifestación de conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público»; la notificación por escrito al cónyuge, concubina o concubinario y los hijos, «quienes, en ese orden, gozarán del derecho del tanto, el cual deberán ejercer dentro del término de treinta días naturales contados a partir de la notificación»; y «c) Dar aviso por escrito al comisariado ejidal».\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemini-3.1-flash-lite",
@@ -232,5 +281,12 @@
       }
     ],
     "familia_distinta": false
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-13",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la vd8395048 cuadro por cuadro contra LAgra art. 80: titular visible «VENTA DE PARCELA» no repetía la respuesta; lista narrada solo como «los requisitos previstos por la norma» (vaga) con «Notificar derecho tanto» ilegible; escena «excepción» con la renuncia al derecho del tanto, que no es excepción a la respuesta sino forma de cumplir la notificación, y narración vaga («Existe una salvedad…»); resumen redundante; copy sin cita literal → titular «NO A CUALQUIERA», cita con comillas, los tres requisitos narrados y visibles, escena del derecho del tanto con su plazo literal (30 días naturales), cierre con jurisdicción; copy con citas literales del art. 80."
+    }
+  ]
 }

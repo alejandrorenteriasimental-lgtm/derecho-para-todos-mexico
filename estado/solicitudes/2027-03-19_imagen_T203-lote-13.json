@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Imagen sobre: ¿Qué deben hacer las autoridades por la salud de niñas y niños? Respuesta corta FIJA: «Las autoridades, cada una en su competencia, deben coordinarse para reducir la morbilidad y la mortalidad y asegurar la asistencia médica y sanitaria necesaria, con hincapié en la atención primaria.» Máximo 50 palabras visibles en total: sin bajada; la cita destacada corta («Reducir la morbilidad y mortalidad»); «OJO» de una frase.",
-  "estado": "DESCARTADA",
+  "angulo": "Imagen sobre: ¿Qué deben hacer las autoridades por la salud de niñas y niños? Respuesta corta FIJA: «Las autoridades, cada una en su competencia, deben coordinarse para reducir la morbilidad y la mortalidad y asegurar la asistencia médica y sanitaria necesaria, con hincapié en la atención primaria.» Máximo 50 palabras visibles en total: sin bajada; la cita destacada corta («Reducir la morbilidad y mortalidad»); «OJO» de una frase. La condición «en el ámbito de sus respectivas competencias» (o «cada una en su competencia») DEBE quedar escrita en el titular o en el «OJO» visible.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "I20270319-T203",
   "archivo": "2027-03-19_imagen_T203-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible.\"], \"visible\": \"  \\n   \\n Reducir la morbilidad y mortalidad \\n ",
   "ultima_categoria": "juridico",
   "huella_entrada": "cff98386009b05a5",
@@ -38,6 +38,13 @@
       "motivo": "operación diaria 12-12 (4.ª ronda): segundo descarte, técnico (no del tema): 62 palabras visibles (máx. 60); el análisis ya pasó con la respuesta fija. Se reabre con tope de 50 palabras y sin bajada",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n Las autoridades se coordinarán para reducir la morbilidad y la mortalidad, y asegurar la asistencia médica. \\n Las autoridades federales, de las enti"
+    },
+    {
+      "fecha": "2026-12-13",
+      "por": "Claude (operación diaria 13-12)",
+      "motivo": "tercer descarte, técnico (no del tema): la condición «en el ámbito de sus competencias» estaba en el análisis pero no en lo visible. Se reabre con la indicación expresa",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible.\"], \"visible\": \"  \\n   \\n Reducir la morbilidad y mortalidad \\n "
     }
   ],
   "investigacion": "docs/investigacion/T200_T201_T203_lote13_citas_literales.md"

@@ -5,7 +5,7 @@
   "titulo": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
   "gancho": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
   "pregunta": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
-  "tipo_pregunta": "legalidad",
+  "tipo_pregunta": "obligacion",
   "carril": "A",
   "fuentes_sugeridas": "LFPC arts. 51 y 56",
   "riesgo_exactitud": "",
@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Imagen (plantilla concepto). LFPC arts. 56 y 51. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda.» Cita destacada (literal): «el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». «OJO» (frase completa terminada en punto): «No aplica a bienes perecederos que recibiste y pagaste de contado.» «Compra a domicilio» = venta fuera del local o establecimiento del proveedor (art. 51). En el análisis, TODA cita debe ser copia exacta del texto oficial. No hablar de devolución de dinero, gastos de envío ni plazos de reembolso. Sin bajada ni puntos. Máximo 45 palabras visibles en total.",
-  "estado": "DESCARTADA",
+  "angulo": "Imagen (plantilla concepto). LFPC arts. 56 y 51. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda.» Cita destacada (literal): «el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». «OJO» (frase completa terminada en punto): «No aplica a bienes perecederos que recibiste y pagaste de contado.» «Compra a domicilio» = venta fuera del local o establecimiento del proveedor (art. 51). En el análisis, TODA cita debe ser copia exacta del texto oficial. No hablar de devolución de dinero, gastos de envío ni plazos de reembolso. Sin bajada ni puntos. Máximo 45 palabras visibles en total. Excepciones literales que deben estar en el análisis y en el «OJO»: art. 51 (bienes perecederos recibidos y pagados de contado) y art. 56 (servicios cuya fecha de prestación esté a diez días hábiles o menos de la orden de compra).",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "I20270317-T201",
   "archivo": "2027-03-17_imagen_T201-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda».\"]}",
   "ultima_categoria": "juridico",
   "huella_entrada": "dbd852e401016ce7",
@@ -45,6 +45,13 @@
       "motivo": "pregunta sustituida tras el 3.er descarte (LFPC 43): ahora LFPC arts. 56 y 51, respuesta literal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[condiciones] Ley Federal de Protección al Consumidor, art. 43 condiciona la regla («…salvo cuando medie mandato judicial o disposicion juridica que exija el cumplimiento de algun re…») y la conclusión «Se prohíbe condicionar la venta, adquisición o renta de un b» no declara condiciones.\", \"[condiciones] Generalización: «No: la venta, adquisición o "
+    },
+    {
+      "fecha": "2026-12-13",
+      "por": "Claude (operación diaria 13-12)",
+      "motivo": "descarte del sistema (no del tema): tipo_pregunta «legalidad» heredado exigía Sí/No a «¿Cuántos días…?». Se corrige a «obligacion»; se agrega la excepción de servicios del art. 56 LFPC, que la respuesta fija omitía",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda».\"]}"
     }
   ]
 }

@@ -5,7 +5,7 @@
   "titulo": "¿Desde qué edad se puede trabajar en México?",
   "gancho": "¿Desde qué edad se puede trabajar en México?",
   "pregunta": "¿Desde qué edad se puede trabajar en México?",
-  "tipo_pregunta": "legalidad",
+  "tipo_pregunta": "obligacion",
   "carril": "A",
   "fuentes_sugeridas": "LFT art. 22 Bis",
   "riesgo_exactitud": "",
@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Imagen (plantilla concepto). Solo LFT art. 22 Bis. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Desde los quince años: queda prohibido el trabajo de menores de quince años.» Cita destacada (literal): «Queda prohibido el trabajo de menores de quince años». «OJO» (literal en sustancia, frase completa terminada en punto): «De 15 a 17 años, solo si terminaron la educación básica obligatoria, salvo que lo apruebe la autoridad laboral.» En el análisis, TODA cita debe ser copia exacta del texto oficial. No hablar de jornadas, horarios, permisos de padres ni sanciones. Sin bajada ni puntos. Máximo 45 palabras visibles en total.",
-  "estado": "DESCARTADA",
+  "angulo": "Imagen (plantilla concepto). Solo LFT art. 22 Bis. Respuesta corta FIJA (cópiala tal cual en el análisis y en lo visible): «Desde los quince años; de 15 a 17, solo si terminaron la educación básica obligatoria, salvo que la autoridad laboral lo apruebe.» Cita destacada (literal): «Queda prohibido el trabajo de menores de quince años». Sin «OJO» (la condición ya va en la respuesta). En el análisis, TODA cita debe ser copia exacta del texto oficial; la condición de 15 a 17 años y la salvedad de la autoridad laboral van en «condiciones» y «excepciones» de la regla con su cita literal. No hablar de jornadas, horarios, permisos de padres ni sanciones. Sin bajada ni puntos. Máximo 45 palabras visibles en total.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "I20270316-T200",
   "archivo": "2027-03-16_imagen_T200-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «Desde los quince años: queda prohibido el trabajo de menores de quince años.».\", \"[condiciones] Ley Federal del Trabajo, art. 22 Bis condiciona la regla («…anos que no hayan terminado su educacion basica obligatoria salvo los casos que apruebe la autori",
   "ultima_categoria": "juridico",
   "huella_entrada": "5a614466b2ee1e8f",
@@ -45,6 +45,13 @@
       "motivo": "pregunta sustituida tras el 4.º descarte (citas parafraseadas en el análisis de CPEUM 115 fr. III, ya con nota de investigación): ahora LFT art. 22 Bis, respuesta literal",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «Los municipios tienen a su cargo los servicios públicos de a» no está en Constitución Política de los Estados Unidos Mexicanos, art. 115.\", \"[cobertura] El elemento «efecto» («La consecuencia jurídica es que la prestación del agua potab») no trae una cita literal que esté en el texto oficial de su fuente.\"]}"
+    },
+    {
+      "fecha": "2026-12-13",
+      "por": "Claude (operación diaria 13-12)",
+      "motivo": "descarte del sistema (no del tema): la solicitud llevaba tipo_pregunta «legalidad» heredado de la pregunta anterior, que exige empezar con Sí/No una respuesta a «¿Desde qué edad…?»; además la respuesta fija omitía la condición de 15 a 17 años. Se corrige a «obligacion» y la respuesta fija incluye la condición y la salvedad literales del art. 22 Bis",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[respuesta] La respuesta corta no contesta de forma directa (debe empezar con Sí, No, Depende…): «Desde los quince años: queda prohibido el trabajo de menores de quince años.».\", \"[condiciones] Ley Federal del Trabajo, art. 22 Bis condiciona la regla («…anos que no hayan terminado su educacion basica obligatoria salvo los casos que apruebe la autori"
     }
   ]
 }
