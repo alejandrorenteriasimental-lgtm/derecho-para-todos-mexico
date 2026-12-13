@@ -1,0 +1,21 @@
+# Comprobación de visibilidad pública (navegador sin sesión). Solo lectura: no publica ni inicia sesión.
+name: visibilidad-publica
+on:
+  workflow_dispatch:
+    inputs:
+      urls: { description: "URLs separadas por espacio", required: true }
+permissions: { contents: write }
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - run: python sistema/visibilidad_publica.py ${{ inputs.urls }}
+      - name: Guardar resultado
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add registro/visibilidad && git commit -qm "visibilidad pública ${{ github.run_id }}" && git pull --rebase -q && git push || true
