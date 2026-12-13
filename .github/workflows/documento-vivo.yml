@@ -1,0 +1,24 @@
+# Extrae la página auténtica de una ley oficial y la ubicación de una cita (para zoom/subrayado en video). Solo lectura.
+name: documento-vivo
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "URL del PDF oficial", required: true }
+      cita: { description: "texto literal a buscar", required: true }
+      salida: { description: "carpeta de salida en el repo (p. ej. pilotos/doc_cpeum16)", required: true }
+      ancla: { description: "texto adicional que debe estar en la misma página (opcional)", required: false, default: "" }
+permissions: { contents: write }
+jobs:
+  doc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install -q pdfplumber
+      - env: { URL: "${{ inputs.url }}", CITA: "${{ inputs.cita }}", SAL: "${{ inputs.salida }}", ANCLA: "${{ inputs.ancla }}" }
+        run: python sistema/documento_vivo.py "$URL" "$CITA" "$SAL" "$ANCLA"
+      - run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add "${{ inputs.salida }}" && git commit -qm "documento vivo ${{ github.run_id }}" && git pull --rebase -q && git push
