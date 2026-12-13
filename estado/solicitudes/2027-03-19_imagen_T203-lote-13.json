@@ -14,13 +14,13 @@
   "hora_publicacion_mx": "09:00",
   "relacion": "independiente",
   "plantilla": "concepto",
-  "angulo": "Imagen sobre: ¿Qué deben hacer las autoridades por la salud de niñas y niños? Respuesta corta FIJA: «Las autoridades, cada una en su competencia, deben coordinarse para reducir la morbilidad y la mortalidad y asegurar la asistencia médica y sanitaria necesaria, con hincapié en la atención primaria.»",
-  "estado": "DESCARTADA",
+  "angulo": "Imagen sobre: ¿Qué deben hacer las autoridades por la salud de niñas y niños? Respuesta corta FIJA: «Las autoridades, cada una en su competencia, deben coordinarse para reducir la morbilidad y la mortalidad y asegurar la asistencia médica y sanitaria necesaria, con hincapié en la atención primaria.» Máximo 50 palabras visibles en total: sin bajada; la cita destacada corta («Reducir la morbilidad y mortalidad»); «OJO» de una frase.",
+  "estado": "PENDIENTE_GUION",
   "instrucciones": "docs/tarea_guionista.md",
   "creada": "2026-12-12T03:58:40Z",
   "pieza_id": "I20270319-T203",
   "archivo": "2027-03-19_imagen_T203-lote-13.json",
-  "intentos": 1,
+  "intentos": 0,
   "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n Las autoridades se coordinarán para reducir la morbilidad y la mortalidad, y asegurar la asistencia médica. \\n Las autoridades federales, de las enti",
   "ultima_categoria": "redaccion",
   "huella_entrada": "c84c92775283bf9c",
@@ -31,6 +31,13 @@
       "motivo": "primer descarte (jurídico): la cita de la conclusión era una paráfrasis («Las autoridades de todos los niveles de gobierno…») y el elemento «contenido» no traía cita literal. Causa del sistema (el ángulo no llega al análisis); se reabre con la nota de investigación y la respuesta corta fija",
       "estado_anterior": "DESCARTADA",
       "ultimo_motivo": "el análisis jurídico no superó la revisión contra el texto oficial: {\"etapa\": \"analisis\", \"intento\": 1, \"errores\": [\"[sustento] La cita de la conclusión «Las autoridades de todos los niveles de gobierno tienen la o» no está en Ley General de los Derechos de Niñas, Niños y Adolescentes, art. 50.\", \"[cobertura] El elemento «contenido» («Las autoridades deben combatir la desnutrición y obesidad, e») no trae una cita literal que esté en el texto oficial de su fuente.\""
+    },
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (operación diaria 12-12, 4.ª ronda)",
+      "motivo": "operación diaria 12-12 (4.ª ronda): segundo descarte, técnico (no del tema): 62 palabras visibles (máx. 60); el análisis ya pasó con la respuesta fija. Se reabre con tope de 50 palabras y sin bajada",
+      "estado_anterior": "DESCARTADA",
+      "ultimo_motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n Las autoridades se coordinarán para reducir la morbilidad y la mortalidad, y asegurar la asistencia médica. \\n Las autoridades federales, de las enti"
     }
   ],
   "investigacion": "docs/investigacion/T200_T201_T203_lote13_citas_literales.md"

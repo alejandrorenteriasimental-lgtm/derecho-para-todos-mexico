@@ -29,14 +29,25 @@
       "jurisdiccion": "federal (cada estado tiene su código civil)",
       "consultado": "2026-12-12"
     },
-    "F3": {
+    "F4": {
       "tipo": "ley",
       "nivel": "oficial",
       "documento": "Código Civil Federal",
-      "articulo": "2425",
+      "articulo": "2444",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
-      "texto_literal": "A responder de los perjuicios que la cosa arrendada sufra por su culpa o negligencia",
-      "cita": "Código Civil Federal, artículo 2425",
+      "texto_literal": "El arrendatario debe hacer las reparaciones de aquellos deterioros de poca importancia, que regularmente son causados por las personas que habitan el edificio",
+      "cita": "Código Civil Federal, artículo 2444",
+      "jurisdiccion": "federal (cada estado tiene su código civil)",
+      "consultado": "2026-12-12"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Civil Federal",
+      "articulo": "2415",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+      "texto_literal": "El arrendatario está obligado a poner en conocimiento del arrendador, a la brevedad posible, la necesidad de las reparaciones, bajo pena de pagar los daños y perjuicios que su omisión cause",
+      "cita": "Código Civil Federal, artículo 2415",
       "jurisdiccion": "federal (cada estado tiene su código civil)",
       "consultado": "2026-12-12"
     }
@@ -53,7 +64,7 @@
     },
     {
       "tipo": "titular",
-      "texto": "Sí: el arrendador debe conservar el inmueble y hacer las reparaciones necesarias.",
+      "texto": "Sí, le toca al arrendador, con una excepción.",
       "titulo": [
         "SÍ, LE TOCA",
         "AL ARRENDADOR"
@@ -62,7 +73,7 @@
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "El arrendador debe conservar el inmueble en el mismo estado durante el arrendamiento, haciendo las reparaciones necesarias.",
+          "texto": "Las reparaciones necesarias le tocan al arrendador, con la excepción de los deterioros de poca importancia.",
           "fuente": "F1"
         }
       ]
@@ -85,24 +96,24 @@
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "Pero tú respondes de los perjuicios que sufra la casa por tu culpa o negligencia.",
-      "encabezado": "Daños por tu culpa",
-      "detalle": "Respondes tú",
-      "fuente_corta": "Código Civil Federal, art. 2425",
+      "texto": "Pero los deterioros de poca importancia que causan quienes habitan el inmueble los reparas tú.",
+      "encabezado": "Deterioros menores",
+      "detalle": "Los reparas tú",
+      "fuente_corta": "Código Civil Federal, art. 2444",
       "afirmaciones": [
         {
           "id": "A3",
           "tipo": "hecho_normativo",
-          "texto": "El arrendatario responde de los perjuicios que la cosa arrendada sufra por su culpa o negligencia.",
-          "fuente": "F3"
+          "texto": "El arrendatario debe hacer las reparaciones de los deterioros de poca importancia que regularmente causan las personas que habitan el edificio.",
+          "fuente": "F4"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "En resumen: las reparaciones, al arrendador; los daños por tu culpa, a ti.",
+      "texto": "En resumen: lo necesario, al arrendador; los deterioros menores, a ti.",
       "titulo": [
-        "REPARACIONES:",
+        "NECESARIAS:",
         "EL ARRENDADOR"
       ],
       "afirmaciones": []
@@ -126,10 +137,11 @@
         "cita_literal": "A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias",
         "condiciones": [
           "Durante el arrendamiento",
-          "Aunque no haya pacto expreso"
+          "Aunque no haya pacto expreso",
+          "El arrendatario debe avisar a la brevedad posible la necesidad de las reparaciones (CCF art. 2415)"
         ],
         "excepciones": [
-          "El arrendatario responde de los perjuicios que la cosa arrendada sufra por su culpa o negligencia (CCF art. 2425 fr. II)"
+          "El arrendatario debe hacer las reparaciones de los deterioros de poca importancia que regularmente causan quienes habitan el edificio (CCF art. 2444)"
         ],
         "ref": {
           "documento": "Código Civil Federal",
@@ -137,16 +149,30 @@
         }
       },
       {
-        "conclusion": "El arrendatario responde de los perjuicios que la cosa arrendada sufra por su culpa o negligencia.",
-        "fuente": "F3",
-        "cita_literal": "A responder de los perjuicios que la cosa arrendada sufra por su culpa o negligencia",
+        "conclusion": "El arrendatario debe hacer las reparaciones de los deterioros de poca importancia que regularmente causan las personas que habitan el edificio.",
+        "fuente": "F4",
+        "cita_literal": "El arrendatario debe hacer las reparaciones de aquellos deterioros de poca importancia, que regularmente son causados por las personas que habitan el edificio",
         "condiciones": [
-          "Por su culpa o negligencia"
+          "Deterioros de poca importancia",
+          "Causados regularmente por quienes habitan el edificio"
         ],
         "excepciones": [],
         "ref": {
           "documento": "Código Civil Federal",
-          "articulo": "2425"
+          "articulo": "2444"
+        }
+      },
+      {
+        "conclusion": "El arrendatario debe avisar al arrendador, a la brevedad posible, que se necesitan reparaciones; si no, paga los daños y perjuicios que cause su omisión.",
+        "fuente": "F5",
+        "cita_literal": "El arrendatario está obligado a poner en conocimiento del arrendador, a la brevedad posible, la necesidad de las reparaciones, bajo pena de pagar los daños y perjuicios que su omisión cause",
+        "condiciones": [
+          "A la brevedad posible"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Civil Federal",
+          "articulo": "2415"
         }
       }
     ],
@@ -193,7 +219,7 @@
   "pregunta_original": "¿Tu casero tiene que hacer las reparaciones necesarias?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Tu casero tiene que hacer las reparaciones necesarias?\n\nSí. El artículo 2412 del Código Civil Federal obliga al arrendador, aunque no haya pacto expreso: «A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias».\n\nOjo: según el artículo 2425, el arrendatario está obligado «A responder de los perjuicios que la cosa arrendada sufra por su culpa o negligencia».\n\nEs la regla del Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Tu casero tiene que hacer las reparaciones necesarias?\n\nSí. El artículo 2412 del Código Civil Federal obliga al arrendador, aunque no haya pacto expreso: «A conservar la cosa arrendada en el mismo estado, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias».\n\nOjo: según el artículo 2444, «El arrendatario debe hacer las reparaciones de aquellos deterioros de poca importancia, que regularmente son causados por las personas que habitan el edificio». Y el artículo 2415 te obliga a avisar al arrendador, «a la brevedad posible, la necesidad de las reparaciones, bajo pena de pagar los daños y perjuicios que su omisión cause».\n\nEs la regla del Código Civil Federal; cada estado tiene su propio código civil, así que las reglas pueden variar según tu estado.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemma-4-26b-a4b-it",
@@ -268,6 +294,11 @@
       "fecha": "2026-12-12",
       "por": "Claude (revisión editorial delegada)",
       "que": "Retenida por la regla «Leyenda de jurisdicción en temas penales o locales»: el cierre decía «cada estado tiene el suyo», que no deja claro que la regla puede ser distinta → «las reglas pueden variar según tu estado» (como en el copy). Sin otro cambio."
+    },
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v6cb777c5 cuadro por cuadro contra CCF arts. 2412 y 2425 y, por completitud, 2415, 2416 y 2444 (traídos con textos.yml): la pieza decía que las reparaciones le tocan al arrendador sin la excepción del art. 2444 (los deterioros de poca importancia que causan quienes habitan el inmueble los repara el arrendatario) ni el deber de avisar del art. 2415 → la excepción del art. 2425 se sustituye por la del art. 2444 y el deber de avisar del art. 2415 va en el copy (en el video no cabe dentro de 45 s); resumen «las reparaciones necesarias, al arrendador; los deterioros menores, a ti» (título «NECESARIAS: EL ARRENDADOR»); copy con las tres citas literales."
     }
   ]
 }

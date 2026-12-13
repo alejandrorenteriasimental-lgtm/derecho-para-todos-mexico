@@ -44,81 +44,72 @@
   "escenas": [
     {
       "tipo": "gancho",
-      "texto": "¿Respetan su publicidad?",
+      "texto": "¿La tienda debe respetar lo que anunció?",
       "titulo": [
-        "¿RESPETAN TU",
-        "PUBLICIDAD?"
+        "¿TE DEBEN CUMPLIR",
+        "LO ANUNCIADO?"
       ],
       "afirmaciones": []
     },
     {
       "tipo": "titular",
-      "texto": "Sí, el proveedor debe entregar el bien conforme a lo ofrecido, salvo excepciones.",
+      "texto": "Sí: debe entregar el bien o servicio como lo ofreció en su publicidad, salvo dos excepciones.",
       "titulo": [
-        "SÍ, ES",
-        "OBLIGATORIO"
+        "SÍ, DEBE",
+        "CUMPLIRLO"
       ],
-      "afirmaciones": []
-    },
-    {
-      "tipo": "cita",
-      "texto": "La ley indica: El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor.",
-      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 42",
-      "cita": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o …",
       "afirmaciones": [
         {
           "id": "A1",
           "tipo": "hecho_normativo",
-          "texto": "El proveedor está obligado a cumplir lo ofrecido en su publicidad.",
-          "fuente": "F1",
+          "texto": "El proveedor está obligado a cumplir lo ofrecido en su publicidad o información, salvo convenio en contrario o consentimiento escrito del consumidor.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "La Ley Federal de Protección al Consumidor dice: «El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados».",
+      "etiqueta": "Ley Federal de Protección al Consumidor, art. 42",
+      "cita": "El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "El proveedor está obligado a cumplir lo ofrecido o implícito en su publicidad.",
+          "fuente": "F2",
           "comparar_literal": true
         }
       ]
     },
     {
       "tipo": "lista",
-      "texto": "Salvo excepciones:",
+      "texto": "Las excepciones: un convenio en contrario o tu consentimiento por escrito.",
       "items": [
         "Convenio en contrario",
-        "Consentimiento escrito"
-      ],
-      "afirmaciones": [
-        {
-          "id": "A2",
-          "tipo": "hecho_normativo",
-          "texto": "Obligación general de entrega según la publicidad.",
-          "fuente": "F2"
-        }
-      ]
-    },
-    {
-      "tipo": "excepcion",
-      "numero": 1,
-      "texto": "Se requiere convenio en contrario o consentimiento escrito.",
-      "encabezado": "Excepción por escrito",
-      "detalle": "Requiere consentimiento del consumidor",
-      "fuente_corta": "Ley, art. 42",
-      "afirmaciones": []
-    },
-    {
-      "tipo": "titular",
-      "texto": "Revisa tus compras.",
-      "titulo": [
-        "REVISA",
-        "TUS COMPRAS"
+        "Tu consentimiento escrito"
       ],
       "afirmaciones": [
         {
           "id": "A3",
           "tipo": "hecho_normativo",
-          "texto": "Excepciones a la obligación publicitaria.",
+          "texto": "La obligación cede ante un convenio en contrario o el consentimiento escrito del consumidor.",
           "fuente": "F3"
         }
       ]
     },
     {
+      "tipo": "titular",
+      "texto": "En resumen: lo anunciado obliga, salvo esas dos excepciones.",
+      "titulo": [
+        "LO ANUNCIADO",
+        "OBLIGA"
+      ],
+      "afirmaciones": []
+    },
+    {
       "tipo": "cierre",
-      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "texto": "Es ley federal. Información general, no asesoría legal.",
       "aviso": "Información general, no asesoría legal.",
       "afirmaciones": []
     }
@@ -187,7 +178,7 @@
   "pregunta_original": "¿Una tienda tiene que respetar lo que anunció en su publicidad?",
   "tipo_pregunta": "legalidad",
   "revision_razonamiento": [],
-  "copy": "¿Una tienda tiene que respetar lo que anunció en su publicidad?\n\nSí, el proveedor debe entregar el bien o servicio conforme a lo ofrecido en la publicidad, salvo excepciones.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 42.\n\nEsto es información general, no es asesoría legal.",
+  "copy": "¿Una tienda tiene que respetar lo que anunció en su publicidad?\n\nSí. El artículo 42 de la Ley Federal de Protección al Consumidor dice: «El proveedor está obligado a entregar el bien o suministrar el servicio de acuerdo con los términos y condiciones ofrecidos o implícitos en la publicidad o información desplegados, salvo convenio en contrario o consentimiento escrito del consumidor».\n\nEs decir, cuenta lo ofrecido y también lo implícito en la publicidad, salvo esas dos excepciones.\n\nEsto es información general, no es asesoría legal.",
   "auditoria_ia": {
     "veredicto": "sin_objeciones",
     "modelo_auditor": "gemma-4-26b-a4b-it",
@@ -293,5 +284,12 @@
       }
     ],
     "familia_distinta": true
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v589817d1 cuadro por cuadro contra LFPC art. 42: cita en pantalla cortada con «…» y narrada sin comillas; lista «Salvo excepciones:» sin narrar sus elementos; escena «Se requiere convenio en contrario o consentimiento escrito» (decía lo contrario de la regla: parecía requisito y no excepción); cierre de relleno («Revisa tus compras»); copy sin cita literal → gancho y título con la respuesta, cita literal completa hasta «desplegados» (pantalla y voz), lista narrada con las dos excepciones del artículo, resumen, cierre con la ley; copy con la cita literal completa."
+    }
+  ]
 }

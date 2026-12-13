@@ -65,10 +65,10 @@
     },
     {
       "tipo": "titular",
-      "texto": "Depende. No por regla general, pero la Constitución establece límites específicos para proteger a la sociedad.",
+      "texto": "Por regla general, no. Pero la Constitución fija excepciones concretas.",
       "titulo": [
-        "DEPENDE",
-        "DE LOS LÍMITES"
+        "NO, SALVO",
+        "EXCEPCIONES"
       ],
       "afirmaciones": []
     },
@@ -89,7 +89,7 @@
     },
     {
       "tipo": "lista",
-      "texto": "No se permite realizar ninguna investigación oficial salvo en los supuestos legales previstos:",
+      "texto": "Solo cabe una inquisición judicial o administrativa si la expresión ataca a la moral, la vida privada o los derechos de terceros.",
       "items": [
         "Ataque a la moral",
         "Ataque a la vida privada",
@@ -107,7 +107,7 @@
     {
       "tipo": "excepcion",
       "numero": 1,
-      "texto": "La investigación también procede si la expresión «provoque algún delito, o perturbe el orden público» en perjuicio de la colectividad.",
+      "texto": "La Constitución agrega que también procede si la expresión «provoque algún delito, o perturbe el orden público».",
       "encabezado": "Delitos y orden público",
       "detalle": "Provocar delito o perturbar el orden",
       "fuente_corta": "Constitución Política de los Estados Unidos Mexicanos, art. 6",
@@ -122,23 +122,23 @@
     },
     {
       "tipo": "titular",
-      "texto": "Por ejemplo, difundir información e ideas de toda índole está protegido por la ley, siempre que no se actualice ninguna excepción constitucional.",
+      "texto": "Fuera de esas excepciones, la Constitución protege tu derecho a «buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión».",
       "titulo": [
-        "POR EJEMPLO",
-        "IDEAS PROTEGIDAS"
+        "IDEAS",
+        "PROTEGIDAS"
       ],
       "afirmaciones": [
         {
           "id": "A4",
           "tipo": "interpretacion",
-          "texto": "Difundir información e ideas de toda índole está protegido por la ley mientras no se actualicen excepciones.",
+          "texto": "Fuera de las excepciones, la Constitución protege buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión.",
           "fuente": "F4"
         }
       ]
     },
     {
       "tipo": "titular",
-      "texto": "En resumen: la manifestación de pensamientos está protegida, salvo en los casos fijados por el artículo 6 de la Constitución.",
+      "texto": "En resumen: expresar tus ideas está protegido, salvo en los casos que fija expresamente el artículo 6 de la Constitución.",
       "titulo": [
         "LIBERTAD",
         "CON LÍMITES"
@@ -268,5 +268,12 @@
     },
     "version_base": "7bf8d285f05eb620",
     "fecha_calendario": "2027-01-29"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-12",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la vc5c01d5b cuadro por cuadro contra CPEUM art. 6: «límites específicos para proteger a la sociedad» y «en perjuicio de la colectividad» no están en el texto; «investigación oficial» y «supuestos legales» en lugar de «inquisición judicial o administrativa» y de la Constitución; el «ejemplo» decía «protegido por la ley» sin cita → respuesta «Por regla general, no» con título «NO, SALVO EXCEPCIONES», lista narrada con los términos del artículo, excepción con la cita literal sin agregados, agregado con la cita literal del párrafo segundo del art. 6 («buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión»), resumen sin «pensamientos»."
+    }
+  ]
 }
