@@ -108,6 +108,20 @@ def caido_reciente(modelo, archivo=None, minutos=45, n=3, ahora=None):
     return len(ult) >= n and all(x.get("resultado") == "error" and ("HTTP 5" in (x.get("error") or "") or "vacía" in (x.get("error") or "")) for x in ult)
 
 
+# Guardia técnica anti-gasto: solo se llaman modelos de texto del nivel GRATUITO. Generación de imágenes, audio, video o
+# modelos «pro»/«ultra» quedan fuera aunque alguien los agregue a config_ia.json (presupuesto autorizado: 0 MXN).
+PATRONES_DE_PAGO = ("imagen", "image", "veo", "tts", "audio", "live", "ultra", "-pro", "pro-", "computer-use", "embedding-exp")
+
+
+def modelo_gratuito(prov, modelo):
+    m = modelo.lower()
+    if prov == "gemini":
+        return ("flash" in m or m.startswith("gemma")) and not any(p in m for p in PATRONES_DE_PAGO)
+    if prov == "github_models":   # GitHub Models: cuota gratuita incluida en la cuenta, sin método de pago
+        return not any(p in m for p in PATRONES_DE_PAGO)
+    return prov in ("local",)
+
+
 def _registrar(ev, archivo=None):
     f = Path(archivo or USO); f.parent.mkdir(parents=True, exist_ok=True)
     with open(f, "a") as h: h.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"), **ev}, ensure_ascii=False) + "\n")
@@ -260,6 +274,8 @@ class Modelo:
         for entrada in self.modelos:                        # cadena de respaldo, en orden; «proveedor:modelo» o solo «modelo»
             prov, modelo = (entrada.split(":", 1) if ":" in entrada and entrada.split(":", 1)[0] in PROVEEDORES else (self.proveedor, entrada))
             if self.proveedor == "simulado": prov = "simulado"
+            if prov != "simulado" and not modelo_gratuito(prov, modelo):   # guardia anti-gasto (13-12-2026)
+                ultimo = FallaModelo(f"{prov}:{modelo} no está en la lista de modelos gratuitos autorizados; no se llama"); continue
             if usos_hoy(modelo, self.archivo_uso, prov) >= min(self.tope, self.topes.get(modelo, self.tope)):
                 ultimo = CuotaAgotada(f"tope propio diario alcanzado para {modelo}"); continue
             if prov == "gemini" and agotado_hoy(modelo, self.archivo_uso, prov):
