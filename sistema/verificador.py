@@ -129,7 +129,19 @@ def dominio_oficial(url):
     return False, f"dominio no oficial: {h}"
 
 
+_MEMO_TEXTO = {}
+
+
 def texto_de(content_type, datos):
+    """Texto (cabecera, cuerpo) del documento. Memorizado por huella: un PDF grande (CPEUM, LFT) se extrae una sola vez
+    por ejecución aunque lo citen cientos de piezas (13-12-2026: la vigilancia de reformas agotó 40 min sin esto)."""
+    clave = hashlib.sha256(datos).hexdigest()
+    if clave not in _MEMO_TEXTO:
+        _MEMO_TEXTO[clave] = _texto_de(content_type, datos)
+    return _MEMO_TEXTO[clave]
+
+
+def _texto_de(content_type, datos):
     if datos[:5] == b"%PDF-" or "pdf" in content_type.lower():
         from pypdf import PdfReader
         paginas = [(p.extract_text() or "") for p in PdfReader(io.BytesIO(datos)).pages]

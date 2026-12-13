@@ -28,7 +28,7 @@ def piezas_futuras(dias):
 
 
 def main(dias=120):
-    memo = {}
+    memo, memo_ev = {}, {}
     def transp(url, timeout=60):
         if url not in memo:
             try: memo[url] = ("ok", verificador.transporte_resiliente(url))
@@ -42,10 +42,13 @@ def main(dias=120):
         g = RAIZ / "piezas" / pid / "guion.json"
         if not g.exists(): continue
         guion = json.loads(g.read_text()); informe["revisadas"] += 1
+        if informe["revisadas"] % 20 == 0: print("revisadas", informe["revisadas"], flush=True)
         g2 = verificador.adaptar(guion)
         for f in g2.get("fuentes", []):
             if f.get("nivel") != "oficial": continue
-            ev = verificador.verificar_fuente(f, transp)
+            k = (f.get("url"), str(f.get("articulo")), f.get("literal"), f.get("huella_articulo"))
+            if k not in memo_ev: memo_ev[k] = verificador.verificar_fuente(f, transp)
+            ev = memo_ev[k]
             if ev["estado"] in ("CAMBIO_NORMATIVO", "RECHAZADA") and pid not in ret["piezas"]:
                 ret["piezas"][pid] = {"fecha_publicacion": fecha, "fuente": f.get("id"), "documento": f.get("documento"), "articulo": f.get("articulo"),
                                       "estado": ev["estado"], "motivo": ev["motivo"], "detectado": informe["fecha"]}
