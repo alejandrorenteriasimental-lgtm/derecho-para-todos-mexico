@@ -1,0 +1,80 @@
+{
+ "tema_id": "T201",
+ "pregunta": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
+ "fecha": "2026-12-13T12:05:56+00:00",
+ "objetado": false,
+ "mapa": {
+  "suficiente": true,
+  "pregunta": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
+  "concepto_central": "revocación del consentimiento",
+  "respuesta_corta": "Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda.",
+  "reglas": [
+   {
+    "conclusion": "En ventas fuera de un local comercial, el consumidor puede cancelar la compra en un plazo de cinco días hábiles.",
+    "fuente": "F2",
+    "cita_literal": "El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda.",
+    "condiciones": [
+     "Que se trate de una venta a domicilio o fuera del establecimiento mercantil",
+     "Que el aviso se realice dentro del plazo legal"
+    ],
+    "excepciones": [
+     "Bienes perecederos recibidos y pagados de contado",
+     "Servicios cuya prestación sea en diez días hábiles o menos desde la orden de compra"
+    ]
+   },
+   {
+    "conclusion": "La ley define la venta a domicilio como aquella que se realiza fuera del establecimiento físico del vendedor.",
+    "fuente": "F1",
+    "cita_literal": "se entiende la que se proponga o lleve a cabo fuera del local o establecimiento del proveedor, incluidos el arrendamiento de bienes muebles y la prestación de servicios.",
+    "condiciones": [
+     "Que la propuesta o ejecución ocurra fuera del local del proveedor"
+    ],
+    "excepciones": []
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "contenido",
+    "estado": "cubierto",
+    "respuesta": "El consumidor tiene derecho a cancelar la operación sin responsabilidad, y el vendedor debe devolver el dinero pagado.",
+    "fuente": "F2",
+    "cita_literal": "La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado."
+   },
+   {
+    "elemento": "condiciones",
+    "estado": "cubierto",
+    "respuesta": "Este derecho no puede ejercerse si se trata de productos perecederos que ya fueron entregados y liquidados en efectivo.",
+    "fuente": "F1",
+    "cita_literal": "Lo dispuesto en este capítulo no es aplicable a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado."
+   },
+   {
+    "elemento": "condiciones",
+    "estado": "cubierto",
+    "respuesta": "En el caso de servicios, el derecho de revocación se pierde si faltan diez días hábiles o menos para que se realice el servicio.",
+    "fuente": "F2",
+    "cita_literal": "Tratándose de servicios, lo anterior no será aplicable si la fecha de prestación del servicio se encuentra a diez días hábiles o menos de la fecha de la orden de compra."
+   }
+  ],
+  "interpretaciones": [
+   {
+    "afirmacion": "El consumidor debe cubrir los gastos de envío para devolver el producto.",
+    "condicion": "Cuando se ejerce el derecho de revocación",
+    "base": "F2: 'los costos de flete y seguro correrán a cargo del consumidor'"
+   }
+  ],
+  "distinciones": [
+   {
+    "a": "revocacion consentimiento",
+    "b": "garantia",
+    "diferencia": "La revocación es un derecho de arrepentimiento sin causa en ventas a domicilio, mientras que la garantía protege contra fallas o mala calidad del producto."
+   },
+   {
+    "a": "revocacion consentimiento",
+    "b": "rescision",
+    "diferencia": "La revocación permite dejar sin efecto la compra por voluntad del consumidor en plazos breves, mientras que la rescisión ocurre por el incumplimiento de una de las partes."
+   }
+  ],
+  "limites": "Los textos no especifican sanciones para el proveedor que se niegue a reintegrar el pago ni el procedimiento de queja ante la autoridad.",
+  "fuentes_irrelevantes": []
+ }
+}

@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "42.2 s"
+      "detalle": "41.1 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "42.2 s"
+      "detalle": "41.1 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.0 LUFS"
+      "detalle": "-14.1 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.7 dBTP"
+      "detalle": "-1.6 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "32 bloques"
+      "detalle": "31 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "14730334111e5d93"
+      "detalle": "d731be20c30dc587"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 6 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270320-T204",
     "titulo": "¿Puedes vender tu parcela ejidal a cualquier persona?",
-    "fecha": "2026-12-13T06:18:43+00:00",
-    "sha256": "14730334111e5d93ef829c5e733b7b848aa979b2fa7486c04b07d2afb2b15a5a",
-    "duracion_s": 42.2,
+    "fecha": "2026-12-13T12:08:24+00:00",
+    "sha256": "d731be20c30dc587a82c50d5d57b1ff9f08801c82574229572690efcbd607690",
+    "duracion_s": 41.1,
     "estado": "APTO",
-    "huella_guion": "441566dec07d925f822adef2f11b03c90f6e206dddd207323af51532278c395d",
+    "huella_guion": "f877f848a30f20e4a3b764f6532c81888e82d0d0be4cdb5e60ba99f8732a3dc7",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 6.7,
-      "musica": 1.2,
-      "render_video": 19.8,
-      "mezcla_audio": 1.1,
-      "auditoria_tecnica": 4.4
+      "narracion": 15.5,
+      "musica": 2.0,
+      "render_video": 33.1,
+      "mezcla_audio": 1.7,
+      "auditoria_tecnica": 6.2
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.55,
-      "computo_equivalente_runner_usd": 0.0033,
+      "computo_minutos": 0.97,
+      "computo_equivalente_runner_usd": 0.0059,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1265,
-    "caracteres_narrados": 599
+    "frames": 1231,
+    "caracteres_narrados": 581
   }
 }

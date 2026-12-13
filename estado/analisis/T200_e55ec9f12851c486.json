@@ -1,0 +1,52 @@
+{
+ "tema_id": "T200",
+ "pregunta": "¿Desde qué edad se puede trabajar en México?",
+ "fecha": "2026-12-13T12:03:59+00:00",
+ "objetado": false,
+ "mapa": {
+  "suficiente": true,
+  "pregunta": "¿Desde qué edad se puede trabajar en México?",
+  "concepto_central": "edad mínima para trabajar",
+  "respuesta_corta": "Desde los quince años; de 15 a 17, solo si terminaron la educación básica obligatoria, salvo que la autoridad laboral lo apruebe.",
+  "reglas": [
+   {
+    "conclusion": "La edad mínima general para trabajar en México es de quince años, quedando prohibido el empleo de personas menores a esa edad.",
+    "fuente": "F1",
+    "cita_literal": "Queda prohibido el trabajo de menores de quince años; no podrá utilizarse el trabajo de mayores de esta edad y menores de dieciocho años",
+    "condiciones": [
+     "Tener al menos quince años cumplidos",
+     "Haber terminado la educación básica obligatoria (para menores de dieciocho años)"
+    ],
+    "excepciones": [
+     "Casos aprobados por la autoridad laboral cuando exista compatibilidad entre estudios y trabajo"
+    ]
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "contenido",
+    "estado": "cubierto",
+    "respuesta": "Se establece una prohibición absoluta para el trabajo de menores de quince años.",
+    "fuente": "F1",
+    "cita_literal": "Queda prohibido el trabajo de menores de quince años"
+   },
+   {
+    "elemento": "condiciones",
+    "estado": "cubierto",
+    "respuesta": "Para quienes tienen entre 15 y 18 años, es requisito haber concluido la educación básica obligatoria.",
+    "fuente": "F1",
+    "cita_literal": "no podrá utilizarse el trabajo de mayores de esta edad y menores de dieciocho años que no hayan terminado su educación básica obligatoria"
+   }
+  ],
+  "interpretaciones": [
+   {
+    "afirmacion": "La autoridad laboral tiene la facultad de permitir el trabajo de menores de 18 años que no han terminado su educación básica.",
+    "condicion": "Que a juicio de dicha autoridad exista compatibilidad entre las actividades laborales y los estudios del menor.",
+    "base": "F1 (salvo los casos que apruebe la autoridad laboral correspondiente en que a su juicio haya compatibilidad entre los estudios y el trabajo)"
+   }
+  ],
+  "distinciones": [],
+  "limites": "El texto no define qué niveles educativos integran la «educación básica obligatoria» ni establece las sanciones para los patrones que incumplan estas prohibiciones.",
+  "fuentes_irrelevantes": []
+ }
+}

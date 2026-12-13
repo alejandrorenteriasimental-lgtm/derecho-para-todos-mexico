@@ -1,0 +1,267 @@
+{
+  "id": "I20270317-T201",
+  "formato": "imagen",
+  "plantilla": "concepto",
+  "titulo": "¿Arrepentirse de una compra?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "tema_id": "T201",
+  "pieza": {
+    "titular": "¿Arrepentirse de una compra?",
+    "bajada": "Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda.",
+    "cita": "el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna",
+    "etiqueta_cita": "Ley Federal de Protección al Consumidor, artículo 56",
+    "ojo": "No aplica a bienes perecederos que recibiste y pagaste de contado.",
+    "fuente_visible": "Ley Federal de Protección al Consumidor, arts. 56 y 51"
+  },
+  "copy": "Si compraste fuera de un local, la Ley Federal de Protección al Consumidor (LFPC) protege tu derecho a cambiar de opinión. El artículo 56 establece que el contrato se perfecciona a los cinco días hábiles tras la entrega o la firma, permitiendo revocar el consentimiento sin responsabilidad alguna.\n\nPara ejercer este derecho, el artículo 56 señala que se debe dar aviso o entregar el bien personalmente, por correo registrado o certificado, o por otro medio fehaciente. Es importante considerar que, en este supuesto, los costos de flete y seguro correrán a cargo del consumidor.\n\nExisten limitantes: el artículo 51 excluye bienes perecederos recibidos y pagados de contado. Asimismo, el artículo 56 indica que no aplica en servicios si la fecha de prestación está a diez días hábiles o menos de la orden. Este derecho es distinto a una garantía, la cual protege la calidad del producto. Guarda y comparte esta información.\n\nEsto es información general, no es asesoría legal.",
+  "alt": "Infografía sobre el plazo de cinco días para revocar una compra a domicilio en México, detallando el procedimiento de aviso y las excepciones legales para bienes perecederos.",
+  "relacion_reel": "independiente",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "51",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Lo dispuesto en este capítulo no es aplicable a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 51",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "los costos de flete y seguro correrán a cargo del consumidor.",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-13"
+    }
+  },
+  "afirmaciones": [
+    {
+      "id": "A1",
+      "tipo": "hecho_normativo",
+      "texto": "El consumidor tiene un plazo de cinco días hábiles para cancelar la compra sin responsabilidad.",
+      "fuente": "F1"
+    },
+    {
+      "id": "A2",
+      "tipo": "hecho_normativo",
+      "texto": "La revocación no es válida para productos perecederos entregados y pagados en efectivo.",
+      "fuente": "F2"
+    },
+    {
+      "id": "A3",
+      "tipo": "hecho_normativo",
+      "texto": "Al revocar la compra, el consumidor es responsable de pagar el envío y el seguro del producto.",
+      "fuente": "F3"
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
+    "concepto_central": "revocación del consentimiento",
+    "respuesta_corta": "Cinco días hábiles desde la entrega del bien o la firma del contrato, lo último que suceda.",
+    "reglas": [
+      {
+        "conclusion": "En ventas fuera de un local comercial, el consumidor puede cancelar la compra en un plazo de cinco días hábiles.",
+        "fuente": "F2",
+        "cita_literal": "El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda.",
+        "condiciones": [
+          "Que se trate de una venta a domicilio o fuera del establecimiento mercantil",
+          "Que el aviso se realice dentro del plazo legal"
+        ],
+        "excepciones": [
+          "Bienes perecederos recibidos y pagados de contado",
+          "Servicios cuya prestación sea en diez días hábiles o menos desde la orden de compra"
+        ],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "56"
+        }
+      },
+      {
+        "conclusion": "La ley define la venta a domicilio como aquella que se realiza fuera del establecimiento físico del vendedor.",
+        "fuente": "F1",
+        "cita_literal": "se entiende la que se proponga o lleve a cabo fuera del local o establecimiento del proveedor, incluidos el arrendamiento de bienes muebles y la prestación de servicios.",
+        "condiciones": [
+          "Que la propuesta o ejecución ocurra fuera del local del proveedor"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "51"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El consumidor tiene derecho a cancelar la operación sin responsabilidad, y el vendedor debe devolver el dinero pagado.",
+        "fuente": "F2",
+        "cita_literal": "La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado."
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Este derecho no puede ejercerse si se trata de productos perecederos que ya fueron entregados y liquidados en efectivo.",
+        "fuente": "F1",
+        "cita_literal": "Lo dispuesto en este capítulo no es aplicable a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado."
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "En el caso de servicios, el derecho de revocación se pierde si faltan diez días hábiles o menos para que se realice el servicio.",
+        "fuente": "F2",
+        "cita_literal": "Tratándose de servicios, lo anterior no será aplicable si la fecha de prestación del servicio se encuentra a diez días hábiles o menos de la fecha de la orden de compra."
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "El consumidor debe cubrir los gastos de envío para devolver el producto.",
+        "condicion": "Cuando se ejerce el derecho de revocación",
+        "base": "F2: 'los costos de flete y seguro correrán a cargo del consumidor'"
+      }
+    ],
+    "distinciones": [
+      {
+        "a": "revocacion consentimiento",
+        "b": "garantia",
+        "diferencia": "La revocación es un derecho de arrepentimiento sin causa en ventas a domicilio, mientras que la garantía protege contra fallas o mala calidad del producto."
+      },
+      {
+        "a": "revocacion consentimiento",
+        "b": "rescision",
+        "diferencia": "La revocación permite dejar sin efecto la compra por voluntad del consumidor en plazos breves, mientras que la rescisión ocurre por el incumplimiento de una de las partes."
+      }
+    ],
+    "limites": "Los textos no especifican sanciones para el proveedor que se niegue a reintegrar el pago ni el procedimiento de queja ante la autoridad."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fuentes_descartadas": [],
+    "fecha": "2026-12-13T12:07:06+00:00",
+    "solicitud": "2027-03-17_imagen_T201-lote-13.json",
+    "metodo": "analisis_previo_v2_cobertura",
+    "metricas": {
+      "llamadas_ia": {
+        "investigador": 0,
+        "redactor": 5,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 7,
+      "intentos_analisis": 2,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "investigador": [
+        "gemini:gemini-3.5-flash-lite",
+        "gemini:gemini-3-flash-preview",
+        "gemini:gemini-3.1-flash-lite",
+        "gemini:gemini-3.6-flash"
+      ],
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Cuántos días tienes para arrepentirte de una compra a domicilio?",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "analisis",
+        "intento": 0,
+        "errores": [
+          "[cobertura] El elemento «condiciones» («Este derecho no es aplicable a la compraventa de bienes pere») no trae una cita literal que esté en el texto oficial de su fuente."
+        ]
+      },
+      {
+        "etapa": "analisis",
+        "intento": 1,
+        "errores": []
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "con_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": [
+              "El procedimiento formal para ejercer la revocación (aviso personal, correo registrado o certificado, o medio fehaciente)",
+              "La indicación de que los costos de flete y seguro corren a cargo del consumidor"
+            ]
+          },
+          "conclusiones": [
+            {
+              "conclusion": "En ventas fuera de un local comercial, el consumidor puede cancelar la compra en un plazo de cinco días hábiles.",
+              "sostenida": "si",
+              "motivo": "El artículo 56 establece el plazo de cinco días hábiles contados a partir de la entrega del bien o la firma del contrato."
+            },
+            {
+              "conclusion": "La ley define la venta a domicilio como aquella que se realiza fuera del establecimiento físico del vendedor.",
+              "sostenida": "si",
+              "motivo": "El artículo 51 define la venta a domicilio o fuera del establecimiento como aquella que se proponga o lleve a cabo fuera del local del proveedor."
+            }
+          ],
+          "objeciones": [
+            {
+              "donde": "Copy final",
+              "problema": "Se omite el procedimiento legal para ejercer la revocación, lo cual es indispensable para que el consumidor sepa cómo hacer efectivo su derecho.",
+              "correccion": "Incluir que la revocación debe hacerse mediante aviso o entrega del bien en forma personal, por correo registrado o certificado, o por otro medio fehaciente."
+            },
+            {
+              "donde": "Copy final",
+              "problema": "Se omite la carga económica que implica la revocación para el consumidor.",
+              "correccion": "Añadir que, al ejercer la revocación, los costos de flete y seguro correrán a cargo del consumidor, según lo estipulado en el artículo 56."
+            }
+          ]
+        }
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "En ventas fuera de un local comercial, el consumidor puede cancelar la compra en un plazo de cinco días hábiles.",
+              "sostenida": "si",
+              "motivo": "El artículo 56 establece el derecho de revocación y el plazo de cinco días hábiles contados a partir de la entrega o firma."
+            },
+            {
+              "conclusion": "La ley define la venta a domicilio como aquella que se realiza fuera del establecimiento físico del vendedor.",
+              "sostenida": "si",
+              "motivo": "El artículo 51 define la venta a domicilio o fuera del establecimiento mercantil como aquella que se proponga o lleve a cabo fuera del local del proveedor."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  }
+}

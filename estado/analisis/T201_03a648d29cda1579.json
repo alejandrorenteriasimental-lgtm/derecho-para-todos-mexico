@@ -1,0 +1,80 @@
+{
+ "tema_id": "T201",
+ "pregunta": "¿Puedes arrepentirte de una compra que hiciste fuera de la tienda?",
+ "fecha": "2026-12-13T11:58:16+00:00",
+ "objetado": false,
+ "mapa": {
+  "suficiente": true,
+  "pregunta": "¿Puedes arrepentirte de una compra que hiciste fuera de la tienda?",
+  "concepto_central": "revocación del consentimiento",
+  "respuesta_corta": "Sí: tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna, salvo con bienes perecederos que recibiste y pagaste de contado, o con servicios que se prestarán a diez días hábiles o menos de la orden de compra.",
+  "reglas": [
+   {
+    "conclusion": "El consumidor tiene derecho a cancelar la compra sin penalización dentro de un plazo de cinco días hábiles.",
+    "fuente": "F2",
+    "cita_literal": "Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna.",
+    "condiciones": [
+     "Que la compra se haya realizado fuera del establecimiento mercantil",
+     "Que se realice dentro de los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato"
+    ],
+    "excepciones": [
+     "Bienes perecederos recibidos y pagados de contado",
+     "Servicios cuya prestación sea en diez días hábiles o menos de la fecha de la orden de compra"
+    ]
+   },
+   {
+    "conclusion": "Este derecho aplica específicamente a las ventas que se proponen o realizan fuera del local físico del proveedor.",
+    "fuente": "F1",
+    "cita_literal": "Por venta a domicilio o fuera del establecimiento mercantil, mediata o indirecta, se entiende la que se proponga o lleve a cabo fuera del local o establecimiento del proveedor",
+    "condiciones": [
+     "Incluye arrendamiento de bienes muebles y prestación de servicios"
+    ],
+    "excepciones": []
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "efecto",
+    "estado": "cubierto",
+    "respuesta": "La compra queda sin efecto y el proveedor tiene la obligación de devolver el dinero que el consumidor pagó.",
+    "fuente": "F2",
+    "cita_literal": "La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado."
+   },
+   {
+    "elemento": "vía",
+    "estado": "cubierto",
+    "respuesta": "El consumidor debe notificar su decisión mediante aviso, entrega personal del bien o por correo registrado o certificado.",
+    "fuente": "F2",
+    "cita_literal": "La revocación deberá hacerse mediante aviso o mediante entrega del bien en forma personal, por correo registrado o certificado... o por otro medio fehaciente."
+   },
+   {
+    "elemento": "plazo",
+    "estado": "cubierto",
+    "respuesta": "Se cuenta con cinco días hábiles a partir de que se recibe el producto o se firma el contrato, lo que ocurra al último.",
+    "fuente": "F2",
+    "cita_literal": "El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda."
+   }
+  ],
+  "interpretaciones": [
+   {
+    "afirmacion": "El ejercicio de este derecho no es totalmente gratuito para el consumidor en cuanto a logística.",
+    "condicion": "Cuando el bien ya ha sido entregado y debe devolverse.",
+    "base": "F2 establece que «los costos de flete y seguro correrán a cargo del consumidor»."
+   }
+  ],
+  "distinciones": [
+   {
+    "a": "revocación consentimiento",
+    "b": "garantia",
+    "diferencia": "La revocación es un derecho de arrepentimiento por el lugar de compra, mientras que la garantía es un compromiso sobre la calidad o funcionamiento del bien."
+   },
+   {
+    "a": "revocación consentimiento",
+    "b": "devolucion dinero",
+    "diferencia": "La revocación obliga a devolver el dinero por ley en ventas fuera de tienda, mientras que la devolución general suele depender de defectos o políticas del proveedor."
+   }
+  ],
+  "limites": "Los textos no mencionan ante qué autoridad acudir si el proveedor se niega a reintegrar el precio, ni las sanciones por incumplimiento.",
+  "fuentes_irrelevantes": []
+ }
+}

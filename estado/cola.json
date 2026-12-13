@@ -18818,7 +18818,7 @@
       "id": "R20270318-T202",
       "formato": "reel",
       "huella": "4ee48754be8567584862c0ea8dc5a637b221df45992ba8d475c946dba04d43c1",
-      "estado": "REVISION_HUMANA",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-12T12:07:33+00:00",
@@ -18888,6 +18888,18 @@
           "a": "REVISION_HUMANA",
           "ts": "2026-12-13T06:17:07+00:00",
           "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        },
+        {
+          "de": "REVISION_HUMANA",
+          "a": "APROBADO",
+          "ts": "2026-12-13T12:07:06+00:00",
+          "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-13T11:45:04+00:00 versión 3d3e985a1bc40d26 (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-13T12:11:19+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -18903,6 +18915,19 @@
         "huella_archivo": "c417f540218ee785675a6247a846bbf04405156c93dd1e540333b41e3e0b0f97",
         "preparada": "2026-12-13T06:17:07+00:00",
         "canal": "chat"
+      },
+      "decision_humana": {
+        "pieza": "R20270318-T202",
+        "decision": "APROBADA",
+        "version": "3d3e985a1bc40d26",
+        "huella_guion": "e4f2ebc605a6b428e02f3dcb0a8dd6d5c79bba46c83deeef5a6faf1e4c41356c",
+        "huella_archivo": "c417f540218ee785675a6247a846bbf04405156c93dd1e540333b41e3e0b0f97",
+        "por": {
+          "nombre": "Claude (revisión editorial delegada)"
+        },
+        "fecha": "2026-12-13T11:45:04+00:00",
+        "canal": "delegada",
+        "nota": ""
       }
     },
     "R20270319-T203": {
@@ -18986,7 +19011,7 @@
       "id": "R20270321-T205",
       "formato": "reel",
       "huella": "0132b231b5a167261dd488ffc4313f717e8ca2e1707d6c64cb3bec29ba1c24d2",
-      "estado": "REVISION_HUMANA",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-12T20:36:02+00:00",
@@ -19020,6 +19045,18 @@
           "a": "REVISION_HUMANA",
           "ts": "2026-12-13T06:18:07+00:00",
           "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        },
+        {
+          "de": "REVISION_HUMANA",
+          "a": "APROBADO",
+          "ts": "2026-12-13T12:07:06+00:00",
+          "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-13T11:45:04+00:00 versión 1b7674843a3820a7 (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-13T12:11:19+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -19032,13 +19069,26 @@
         "huella_archivo": "a144ed44a696ef3912b7548315575ed3d911dbbaa7d6fd347c7d7ce895c7129d",
         "preparada": "2026-12-13T06:18:07+00:00",
         "canal": "chat"
+      },
+      "decision_humana": {
+        "pieza": "R20270321-T205",
+        "decision": "APROBADA",
+        "version": "1b7674843a3820a7",
+        "huella_guion": "2a58db95f2fc8e7d49e5337766431b896a7e96102a5178a072e8dd37bc3baf96",
+        "huella_archivo": "a144ed44a696ef3912b7548315575ed3d911dbbaa7d6fd347c7d7ce895c7129d",
+        "por": {
+          "nombre": "Claude (revisión editorial delegada)"
+        },
+        "fecha": "2026-12-13T11:45:04+00:00",
+        "canal": "delegada",
+        "nota": ""
       }
     },
     "I20270321-T205": {
       "id": "I20270321-T205",
       "formato": "imagen",
       "huella": "74918984f4e5087a0930a4d6e5193a9a20707345ddd5af14243b2a02f941b321",
-      "estado": "REVISION_HUMANA",
+      "estado": "APROBADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-13T01:25:30+00:00",
@@ -19072,6 +19122,12 @@
           "a": "REVISION_HUMANA",
           "ts": "2026-12-13T06:19:00+00:00",
           "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        },
+        {
+          "de": "REVISION_HUMANA",
+          "a": "APROBADO",
+          "ts": "2026-12-13T12:07:06+00:00",
+          "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-13T11:45:04+00:00 versión a4584793b0fae516 (delegada)"
         }
       ],
       "error": null,
@@ -19084,13 +19140,26 @@
         "huella_archivo": "f76466ed6e0542c1396865c7c36f7f94a31c0d946f9d139db5c3501d8ede74d3",
         "preparada": "2026-12-13T06:19:00+00:00",
         "canal": "chat"
+      },
+      "decision_humana": {
+        "pieza": "I20270321-T205",
+        "decision": "APROBADA",
+        "version": "a4584793b0fae516",
+        "huella_guion": "0f06c75e2629792229d8d98ea8d457571b4fe0bffd558d90127cc7951de27180",
+        "huella_archivo": "f76466ed6e0542c1396865c7c36f7f94a31c0d946f9d139db5c3501d8ede74d3",
+        "por": {
+          "nombre": "Claude (revisión editorial delegada)"
+        },
+        "fecha": "2026-12-13T11:45:04+00:00",
+        "canal": "delegada",
+        "nota": ""
       }
     },
     "R20270320-T204": {
       "id": "R20270320-T204",
       "formato": "reel",
       "huella": "441566dec07d925f822adef2f11b03c90f6e206dddd207323af51532278c395d",
-      "estado": "PENDIENTE",
+      "estado": "REVISION_HUMANA",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-13T06:15:14+00:00",
@@ -19112,6 +19181,18 @@
           "a": "PENDIENTE",
           "ts": "2026-12-13T11:45:13+00:00",
           "motivo": "revisión editorial delegada (13-12): titular visible «VENTA DE PARCELA» sin la respuesta, requisitos narrados como «los previstos por la norma», «Notificar derecho tanto» ilegible, la renuncia al derecho del tanto presentada como excepción y copy sin cita → titular «NO A CUALQUIERA», cita con comillas, los tres requisitos del art. 80 LAgra narrados y visibles, derecho del tanto con su plazo literal; copy con citas literales (ver «ediciones»); esquema, razonamiento.revisar y auditoría editorial sin hallazgos; a re-producción"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-13T12:08:24+00:00",
+          "motivo": "41.1"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-13T12:08:28+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
         }
       ],
       "error": null,
@@ -19119,10 +19200,78 @@
       "proximo_intento": null,
       "retencion": null,
       "revision": {
-        "version": "d83950487e478c14",
-        "huella_guion": "a14f8e764ad6554d3245545d7297624a342073bbc120b0bdab74f23d18f99d11",
-        "huella_archivo": "14730334111e5d93ef829c5e733b7b848aa979b2fa7486c04b07d2afb2b15a5a",
-        "preparada": "2026-12-13T06:18:47+00:00",
+        "version": "7d12d8ffd3b4d4b3",
+        "huella_guion": "49c7a2d6f8d276f90633b727a1f004afa623e71806dc41ca513a1cb6578d9349",
+        "huella_archivo": "d731be20c30dc587a82c50d5d57b1ff9f08801c82574229572690efcbd607690",
+        "preparada": "2026-12-13T12:08:28+00:00",
+        "canal": "chat"
+      }
+    },
+    "I20270316-T200": {
+      "id": "I20270316-T200",
+      "formato": "imagen",
+      "huella": "7ef0105cd507f5e21c29682e9535f31af042bd2d5531dd20354a747ec2bb65da",
+      "estado": "REVISION_HUMANA",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-13T12:07:06+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-13T12:10:38+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-13T12:10:41+00:00",
+          "motivo": "APTO_CON_CRITERIO; pieza redactada por IA: espera la aprobación editorial humana"
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": null,
+      "revision": {
+        "version": "e85b485c5b22d869",
+        "huella_guion": "9e35fa22dc8b1585fc6154870b241fa781e2590436971a4a71d4ba76e34f00a8",
+        "huella_archivo": "9b4c141440fae884adfc2c3a990e2c01484341d652f972b5a30f02ca50c3f3d3",
+        "preparada": "2026-12-13T12:10:41+00:00",
+        "canal": "chat"
+      }
+    },
+    "I20270317-T201": {
+      "id": "I20270317-T201",
+      "formato": "imagen",
+      "huella": "a6a5da803b6b46d70d39431feaa1e3bb6992c23d2578f4643ebccbdc20b99f68",
+      "estado": "REVISION_HUMANA",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-13T12:07:06+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-13T12:11:15+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-13T12:11:19+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": null,
+      "revision": {
+        "version": "388a1313eff077cd",
+        "huella_guion": "7c8ee87fdffc994881df55fa0fb86de9d8bd334d4fe20faf0953cb7acefe04c2",
+        "huella_archivo": "6f0bdda8f42a5d1c67abc43759630d60f90fb237227f5a191bce9e889c699c1f",
+        "preparada": "2026-12-13T12:11:19+00:00",
         "canal": "chat"
       }
     }

@@ -1,7 +1,7 @@
 {
  "solicitud": "2027-03-17_reel_T201-lote-13.json",
- "fecha": "2026-12-13T06:13:25+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 56 establece claramente el plazo de cinco días hábiles y",
+ "fecha": "2026-12-13T12:03:31+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 696 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 76: recorta al menos 136 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, n",
  "historial": [
   {
    "etapa": "analisis",
@@ -11,91 +11,58 @@
   {
    "etapa": "redaccion",
    "intento": 0,
+   "errores_esquema": [
+    "narración de 740 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 120: recorta al menos 180 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Te arrepentiste de una compra que hiciste fuera de una tienda? \n ¿TE ARREPENTISTE \n DE TU COMPRA? \n Sí: tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna, salvo excepciones. \n TIENES 5 DÍAS \n PARA REVOCAR \n La ley establece que en ventas fuera del local: «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna». \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n El plazo de cinco días hábiles se cuenta así: \n Desde la entrega del bien \n Desde la firma del contrato \n Lo que suceda al último \n Esta regla no aplica en la compra de bienes perecede"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 740 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 120: recorta al menos 180 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
    "auditoria_ia": {
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
      "faltantes": [
-      "La excepción legal para servicios cuya fecha de prestación sea de diez días hábiles o menos",
-      "La aclaración de que los costos de flete y seguro corren a cargo del consumidor",
-      "El procedimiento formal para ejercer la revocación (aviso personal, correo registrado o certificado)"
+      "La estructura de las escenas (el contenido final) omite mencionar que, aunque la revocación no genera responsabilidad (penalización), los costos de flete y seguro para la devolución del bien corren a cargo del consumidor, tal como lo establece el artículo 56."
      ]
     },
     "conclusiones": [
      {
-      "conclusion": "Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.",
+      "conclusion": "El consumidor tiene derecho a cancelar la compra sin penalización dentro de un plazo de cinco días hábiles.",
       "sostenida": "si",
-      "motivo": "El artículo 56 establece este derecho y plazo, aunque la pieza omite las excepciones y costos asociados."
+      "motivo": "El artículo 56 establece explícitamente el derecho de revocación y el plazo de cinco días hábiles."
      },
      {
-      "conclusion": "Las disposiciones de venta fuera del establecimiento no aplican a la compraventa de bienes perecederos recibidos y pagados de contado.",
+      "conclusion": "Este derecho aplica específicamente a las ventas que se proponen o realizan fuera del local físico del proveedor.",
       "sostenida": "si",
-      "motivo": "El artículo 51 establece explícitamente esta exclusión."
+      "motivo": "El artículo 51 define el alcance de la venta a domicilio o fuera del establecimiento mercantil."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena de excepción (número 1) y razonamiento",
-      "problema": "Se omite la excepción legal para servicios cuya fecha de prestación sea de diez días hábiles o menos, lo cual es una limitante fundamental del derecho de revocación.",
-      "correccion": "Incluir la excepción: 'Tratándose de servicios, lo anterior no será aplicable si la fecha de prestación del servicio se encuentra a diez días hábiles o menos de la fecha de la orden de compra'."
-     },
-     {
-      "donde": "Cuerpo de la pieza",
-      "problema": "No se menciona que, al ejercer la revocación, los costos de flete y seguro corren a cargo del consumidor, lo cual es una consecuencia económica relevante.",
-      "correccion": "Añadir: 'En este caso, los costos de flete y seguro correrán a cargo del consumidor'."
-     },
-     {
-      "donde": "Cuerpo de la pieza",
-      "problema": "Se omite el procedimiento para realizar la revocación, dejando al usuario sin saber cómo ejercer su derecho.",
-      "correccion": "Mencionar que la revocación debe hacerse mediante aviso o entrega del bien en forma personal, por correo registrado o certificado, o por otro medio fehaciente."
+      "donde": "Escenas (contenido final)",
+      "problema": "La pieza omite informar al consumidor que, si bien la revocación deja sin efecto la operación, los costos de flete y seguro para devolver el bien deben ser cubiertos por él mismo.",
+      "correccion": "Incluir en las escenas una aclaración sobre los costos de flete y seguro, citando el artículo 56: «En este caso, los costos de flete y seguro correrán a cargo del consumidor»."
      }
     ]
    }
   },
   {
    "etapa": "redaccion",
-   "intento": 1,
+   "intento": 2,
    "errores_esquema": [
-    "narración de 865 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 245: recorta al menos 305 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 696 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 76: recorta al menos 136 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
+    "[cobertura] El análisis responde qué consecuencia jurídica tiene la situación (es válida, nula, legal, ilegal…) («La compra queda sin efecto y el proveedor tiene la obligación de devolver el dinero que el consumidor pagó.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n ¿Compraste algo fuera de la tienda y te arrepentiste? \n ¿COMPRA \n FUERA DE \n TIENDA? \n Sí: tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna, salvo con bienes perecederos que recibiste y pagaste de contado. \n SÍ PUEDES \n ARREPENTIRTE \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Para ejercer tu derecho, toma en cuenta las siguientes pautas: \n Aviso o entrega personal \n Por correo certificado \n Flete y seguro a tu costo \n Lo dispuesto en este capítulo no es aplicable a la compravent"
-  },
-  {
-   "etapa": "reparacion_puntual",
-   "intento": 2,
-   "errores": [
-    "narración de 865 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 245: recorta al menos 305 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
-   ]
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 2,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.",
-      "sostenida": "si",
-      "motivo": "El artículo 56 establece claramente el plazo de cinco días hábiles y la ausencia de responsabilidad para el consumidor."
-     },
-     {
-      "conclusion": "Las disposiciones de venta fuera del establecimiento no aplican a la compraventa de bienes perecederos recibidos y pagados de contado.",
-      "sostenida": "si",
-      "motivo": "El artículo 51 excluye explícitamente estos bienes de la aplicación del capítulo."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Escena 7 (Efecto)",
-      "problema": "La escena titulada 'Efecto' contiene una afirmación (A3) que describe una excepción para servicios próximos, lo cual no corresponde al efecto jurídico de la revocación (la devolución del dinero).",
-      "correccion": "La afirmación en la escena de 'Efecto' debe describir que la operación queda sin efecto y el proveedor debe reintegrar el precio pagado, conforme al artículo 56."
-     }
-    ]
-   }
+   "visible": "  \n ¿Puedes arrepentirte de una compra fuera de la tienda? \n ¿COMPRA \n FUERA \n DE TIENDA? \n Sí: tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna. \n SÍ PUEDES \n REVOCAR \n La ley dice: «Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna.». \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Considera los detalles logísticos y plazos al devolver el producto adquirido. \n Cinco días hábiles \n Devolver el precio \n Flete y seguro tuyos \n Lo dispuesto no es aplicable a la compraventa de bienes perecederos recibidos y pagados de contado. \n Bienes perec"
   }
  ]
 }
