@@ -158,6 +158,24 @@ def main(ruta, solo_audio=False, narracion=None):
         for k in ("escenas", "duracion", "palabras", "voz"): spec[k] = previo.get(k, spec.get(k))
         for e in spec["escenas"]: e.pop("_T", None)
         import shutil; shutil.copy(Path(narracion) / "voz.wav", sal / "voz.wav")
+        for tipo, dur in (spec.get("silenciar") or {}).items():   # escena sin voz (p. ej. cierre solo visual)
+            e = next(e for e in spec["escenas"] if e["tipo"] == tipo); a, sr = sf.read(sal / "voz.wav", dtype="float32")
+            i, j = int(e["ini"] * sr), int(e["fin"] * sr); a = np.concatenate([a[:i], np.zeros(int(dur * sr), np.float32), a[j:]])
+            delta = dur - (e["fin"] - e["ini"]); spec["palabras"] = [w for w in spec["palabras"] if not (e["ini"] <= w["ini"] < e["fin"])]
+            for w in spec["palabras"]:
+                if w["ini"] >= e["fin"]: w["ini"] += delta; w["fin"] += delta
+            e["fin"] = e["ini"] + dur; e["marcas"] = [0]
+            for e2 in spec["escenas"][spec["escenas"].index(e) + 1:]: e2["ini"] += delta; e2["fin"] += delta
+            spec["duracion"] = spec["escenas"][-1]["fin"]; sf.write(sal / "voz.wav", a, sr)
+            shutil.copy(sal / "voz.wav", sal / "voz_sin_atempo.wav")
+        x = float(spec.get("atempo", 1.0))
+        if x != 1.0:   # acelera la narración sin cambiar el tono y reescala todos los tiempos
+            fuente_voz = sal / "voz_sin_atempo.wav" if (sal / "voz_sin_atempo.wav").exists() else Path(narracion) / "voz.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(fuente_voz), "-filter:a", f"atempo={x}", str(sal / "voz.wav")], check=True)
+            for e in spec["escenas"]:
+                e["ini"], e["fin"] = round(e["ini"] / x, 3), round(e["fin"] / x, 3); e["marcas"] = [round(m / x, 3) for m in e.get("marcas", [])]
+            for w in spec["palabras"]: w["ini"], w["fin"] = round(w["ini"] / x, 3), round(w["fin"] / x, 3)
+            spec["duracion"] = round(spec["duracion"] / x, 3)
     else:
         spec = narrar(spec, sal)
     t1 = time.time()
