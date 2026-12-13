@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "67.4 s"
+      "detalle": "64.2 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "67.4 s"
+      "detalle": "64.2 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "49 bloques"
+      "detalle": "50 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "f0793327d4fc27e9"
+      "detalle": "5f86787dd5649230"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 9 oraciones"
+      "detalle": "desfase máximo 32 ms en 9 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -120,27 +120,27 @@
   "registro": {
     "id": "R20270206-T162-TT",
     "titulo": "¿Te deben cobrar la primera copia de tu acta de nacimiento?",
-    "fecha": "2026-12-13T01:29:43+00:00",
-    "sha256": "f0793327d4fc27e98637f1a57f2fe16fc0bc4cf9f6fd841d6b40c5710fd87027",
-    "duracion_s": 67.4,
+    "fecha": "2026-12-13T06:23:23+00:00",
+    "sha256": "5f86787dd56492300b956bb2f39f0887a62771020799a1a178570cf6fd73fcce",
+    "duracion_s": 64.2,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "37a7fc3c28963a893dcb17e48eb88184f590d1903591f15db71158b34ccb5f13",
+    "huella_guion": "6ec73530cd47371950757dc7ff489fd594c56e9257793ff7df0b990ac1f01269",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 21.1,
-      "musica": 2.9,
-      "render_video": 43.3,
-      "mezcla_audio": 2.3,
-      "auditoria_tecnica": 8.3
+      "narracion": 10.0,
+      "musica": 1.7,
+      "render_video": 29.7,
+      "mezcla_audio": 1.6,
+      "auditoria_tecnica": 6.6
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.3,
-      "computo_equivalente_runner_usd": 0.0078,
+      "computo_minutos": 0.83,
+      "computo_equivalente_runner_usd": 0.005,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 2019,
-    "caracteres_narrados": 999
+    "frames": 1924,
+    "caracteres_narrados": 950
   }
 }

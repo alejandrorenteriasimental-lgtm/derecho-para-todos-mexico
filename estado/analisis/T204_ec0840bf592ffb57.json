@@ -1,43 +1,25 @@
 {
  "tema_id": "T204",
  "pregunta": "¿Puedes vender tu parcela ejidal a cualquier persona?",
- "fecha": "2026-12-12T20:30:03+00:00",
- "objetado": true,
+ "fecha": "2026-12-13T06:13:48+00:00",
+ "objetado": false,
  "mapa": {
   "suficiente": true,
   "pregunta": "¿Puedes vender tu parcela ejidal a cualquier persona?",
   "concepto_central": "enajenación de derechos parcelarios",
-  "respuesta_corta": "No, solo puedes vender tus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
+  "respuesta_corta": "No, los derechos parcelarios solo pueden venderse a otros ejidatarios o avecindados del mismo núcleo de población.",
   "reglas": [
    {
-    "conclusion": "Los derechos parcelarios solo pueden enajenarse a otros ejidatarios o avecindados del mismo núcleo de población.",
+    "conclusion": "Los ejidatarios solo pueden enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
     "fuente": "F1",
     "cita_literal": "Los ejidatarios podrán enajenar sus derechos parcelarios a otros ejidatarios o avecindados del mismo núcleo de población.",
     "condiciones": [
-     "Ser ejidatario o avecindado del mismo núcleo de población"
-    ],
-    "excepciones": []
-   },
-   {
-    "conclusion": "Para la validez de la enajenación se requiere conformidad por escrito ante testigos ratificada ante fedatario público.",
-    "fuente": "F1",
-    "cita_literal": "Para la validez de la enajenación se requiere: a) La manifestación de conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público;",
-    "condiciones": [
-     "Manifestación de conformidad por escrito de las partes ante dos testigos",
-     "Ratificación ante fedatario público"
-    ],
-    "excepciones": []
-   },
-   {
-    "conclusion": "Los familiares gozan del derecho del tanto, el cual debe ejercerse en treinta días naturales o caducará, salvo renuncia por escrito.",
-    "fuente": "F1",
-    "cita_literal": "el cual deberán ejercer dentro del término de treinta días naturales contados a partir de la notificación a cuyo vencimiento caducará tal derecho.",
-    "condiciones": [
-     "Notificación por escrito al cónyuge, concubina o concubinario y los hijos",
-     "Ejercer el derecho del tanto dentro de treinta días naturales"
+     "Manifestación de conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público",
+     "Notificación por escrito al cónyuge, concubina o concubinario y los hijos para ejercer el derecho del tanto",
+     "Aviso por escrito al comisariado ejidal"
     ],
     "excepciones": [
-     "Renuncia expresada por escrito ante dos testigos e inscrita en el Registro Agrario Nacional"
+     "Renuncia del derecho del tanto expresada por escrito ante dos testigos e inscrita en el Registro Agrario Nacional"
     ]
    }
   ],
@@ -45,20 +27,14 @@
    {
     "elemento": "efecto",
     "estado": "cubierto",
-    "respuesta": "Tras realizar la enajenación cumpliendo los requisitos, el Registro Agrario Nacional inscribe el acto y expide nuevos certificados parcelarios cancelando los anteriores.",
+    "respuesta": "La enajenación es válida si se cumplen los requisitos formales de conformidad, notificación y aviso ante las instancias correspondientes.",
     "fuente": "F1",
-    "cita_literal": "Realizada la enajenación, el Registro Agrario Nacional, procederá a inscribirla y expedirá los nuevos certificados parcelarios, cancelando los anteriores."
+    "cita_literal": "Para la validez de la enajenación se requiere: a) La manifestación de conformidad por escrito de las partes ante dos testigos, ratificada ante fedatario público"
    }
   ],
   "interpretaciones": [],
-  "distinciones": [
-   {
-    "a": "renuncia",
-    "b": "mutuo consentimiento",
-    "diferencia": "La renuncia es la separación decidida por la persona trabajadora, mientras que el mutuo consentimiento es la terminación acordada por ambas partes."
-   }
-  ],
-  "limites": "El texto oficial no establece sanciones específicas por vender a personas distintas ni detalla otros supuestos fuera de los ejidatarios y avecindados.",
+  "distinciones": [],
+  "limites": "El texto oficial no detalla sanciones adicionales ni supuestos fuera de los requisitos de validez, el derecho del tanto y el aviso al comisariado.",
   "fuentes_irrelevantes": []
  }
 }

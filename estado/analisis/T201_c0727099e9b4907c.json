@@ -1,0 +1,53 @@
+{
+ "tema_id": "T201",
+ "pregunta": "¿Puedes arrepentirte de una compra que hiciste fuera de la tienda?",
+ "fecha": "2026-12-13T06:10:33+00:00",
+ "objetado": false,
+ "mapa": {
+  "suficiente": true,
+  "pregunta": "¿Puedes arrepentirte de una compra que hiciste fuera de la tienda?",
+  "concepto_central": "revocacion consentimiento",
+  "respuesta_corta": "Sí: tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna, salvo con bienes perecederos que recibiste y pagaste de contado.",
+  "reglas": [
+   {
+    "conclusion": "Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.",
+    "fuente": "F2",
+    "cita_literal": "El contrato se perfeccionará a los cinco días hábiles contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda. Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna.",
+    "condiciones": [
+     "contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda"
+    ],
+    "excepciones": [
+     "Tratándose de servicios, lo anterior no será aplicable si la fecha de prestación del servicio se encuentra a diez días hábiles o menos de la fecha de la orden de compra."
+    ]
+   },
+   {
+    "conclusion": "Las disposiciones de venta fuera del establecimiento no aplican a la compraventa de bienes perecederos recibidos y pagados de contado.",
+    "fuente": "F1",
+    "cita_literal": "Lo dispuesto en este capítulo no es aplicable a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado.",
+    "condiciones": [
+     "bienes perecederos recibidos por el consumidor y pagados de contado"
+    ],
+    "excepciones": []
+   }
+  ],
+  "elementos": [
+   {
+    "elemento": "efecto",
+    "estado": "cubierto",
+    "respuesta": "La operación queda sin efecto y el proveedor debe devolver el precio pagado al consumidor.",
+    "fuente": "F2",
+    "cita_literal": "La revocación hecha conforme a este artículo deja sin efecto la operación, debiendo el proveedor reintegrar al consumidor el precio pagado."
+   }
+  ],
+  "interpretaciones": [],
+  "distinciones": [
+   {
+    "a": "revocacion consentimiento",
+    "b": "devolucion dinero",
+    "diferencia": "La revocación es la facultad de dejar sin efecto una compra en plazos breves fuera de la tienda; la devolución es la restitución del precio pagado vinculada a supuestos concretos como incumplimientos."
+   }
+  ],
+  "limites": "Los textos oficiales no establecen procedimientos para otros supuestos de compras dentro de establecimientos mercantiles tradicionales.",
+  "fuentes_irrelevantes": []
+ }
+}

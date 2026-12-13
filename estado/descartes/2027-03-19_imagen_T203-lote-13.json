@@ -1,72 +1,50 @@
 {
  "solicitud": "2027-03-19_imagen_T203-lote-13.json",
- "fecha": "2026-12-12T20:36:02+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta\"], \"visible\": \"  \\n   \\n Las autoridades se coordinarán para reducir la morbilidad y la mortalidad, y asegurar la asistencia médica. \\n Las autoridades federales, de las enti",
+ "fecha": "2026-12-13T06:15:14+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible.\"], \"visible\": \"  \\n   \\n Reducir la morbilidad y mortalidad \\n ",
  "historial": [
   {
    "etapa": "analisis",
-   "intento": 0,
+   "reutilizado": true,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "imagen: contenido demasiado largo: invade el pie de la ficha"
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Las autoridades deben coordinarse en su competencia para reducir morbilidad, mortalidad y asegurar asistencia médica con hincapié en la atención primaria. \n I. Reducir la morbilidad y mortalidad; II. Asegurar la prestación de la asistencia médica y sanitaria que sean necesarias \n Cada autoridad actúa en su respectiva competencia."
+   "visible": "  \n   \n Reducir la morbilidad y mortalidad \n Cada autoridad actúa en su competencia."
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 1,
    "errores": [
-    "imagen: contenido demasiado largo (68 palabras visibles; máximo 60; sobran 8, quita al menos 13): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta",
-    "imagen: contenido demasiado largo: invade el pie de la ficha"
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible."
    ]
   },
   {
    "etapa": "redaccion",
    "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": []
-    },
-    "conclusiones": [
-     {
-      "conclusion": "Las autoridades de todos los niveles deben coordinarse, en el ámbito de sus competencias, en relación con los derechos de niñas, niños y adolescentes.",
-      "sostenida": "si",
-      "motivo": "El artículo 50 establece la obligación de coordinación entre autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México en sus respectivas competencias."
-     },
-     {
-      "conclusion": "Las autoridades deben reducir la morbilidad y mortalidad y asegurar la asistencia médica y sanitaria necesaria haciendo hincapié en la atención primaria.",
-      "sostenida": "si",
-      "motivo": "Los incisos I y II del artículo 50 mencionan explícitamente la reducción de la morbilidad y mortalidad, así como la prestación de asistencia médica y sanitaria con énfasis en la atención primaria."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "Título de la pieza",
-      "problema": "El título es jurídicamente impreciso. Al decir '¿Qué deben hacer las autoridades por la salud?', omite el sujeto de la norma (niñas, niños y adolescentes), lo que sugiere que la obligación es general para toda la población y no específica para este grupo.",
-      "correccion": "Cambiar el título a: '¿Qué deben hacer las autoridades por la salud de niñas, niños y adolescentes?'"
-     },
-     {
-      "donde": "Bajada de la pieza",
-      "problema": "La bajada es una conclusión parcial. Al mencionar únicamente la reducción de la 'morbilidad', omite la 'mortalidad', que es un elemento inseparable de la obligación establecida en el inciso I del artículo 50.",
-      "correccion": "Ajustar la bajada a: 'Las autoridades se coordinarán para reducir la morbilidad y la mortalidad, y asegurar la asistencia médica.'"
-     }
-    ]
-   }
+   "errores_esquema": [
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ],
+   "visible": "  \n   \n Reducir la morbilidad y mortalidad \n Cada autoridad actúa en su competencia."
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 2,
+   "errores": [
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible."
+   ]
   },
   {
    "etapa": "redaccion",
    "intento": 2,
    "errores_esquema": [
-    "imagen: contenido demasiado largo (62 palabras visibles; máximo 60; sobran 2, quita al menos 7): acorta la bajada, la cita destacada o el «ojo» sin quitar la respuesta"
+    "[cobertura] El análisis responde bajo qué condiciones o requisitos aplica (o «no_aplica» si la ley no pone ninguna) («Las acciones de coordinación se realizan en el ámbito de las respectivas competencias de cada autoridad.»), pero la pieza no lo dice: agrégalo al texto visible."
    ],
-   "visible": "  \n   \n Las autoridades se coordinarán para reducir la morbilidad y la mortalidad, y asegurar la asistencia médica. \n Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México \n Cada autoridad actúa en su respectiva competencia."
+   "visible": "  \n   \n Reducir la morbilidad y mortalidad \n Cada autoridad actúa en su competencia."
   }
  ]
 }

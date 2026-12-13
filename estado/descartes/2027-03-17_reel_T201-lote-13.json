@@ -1,35 +1,70 @@
 {
  "solicitud": "2027-03-17_reel_T201-lote-13.json",
- "fecha": "2026-12-12T20:26:47+00:00",
- "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 647 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 27: recorta al menos 87 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\", \"[sustento] «Hay excepciones cuando la demanda supera los productos disponibles.» habla de de",
+ "fecha": "2026-12-13T06:13:25+00:00",
+ "motivo": "no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"auditoria_ia\": {\"veredicto\": \"con_objeciones\", \"cobertura\": {\"responde_nucleo\": true, \"faltantes\": []}, \"conclusiones\": [{\"conclusion\": \"Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.\", \"sostenida\": \"si\", \"motivo\": \"El artículo 56 establece claramente el plazo de cinco días hábiles y",
  "historial": [
   {
    "etapa": "analisis",
-   "reutilizado": true,
+   "intento": 0,
    "errores": []
   },
   {
    "etapa": "redaccion",
    "intento": 0,
-   "errores_esquema": [
-    "narración de 653 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 33: recorta al menos 93 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 5: el encabezado visible «Mandato judicial o disposición jurídica» no corresponde a lo que se narra («Existen excepciones donde sí es posible.»)."
-   ],
-   "visible": "  \n ¿Una tienda puede negarse a venderte algo que tiene en existencia? \n ¿TIENEN ALGO \n EN LA TIENDA \n Y NO TE LO VENDEN? \n No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito. \n RESPUESTA \n CLARA \n La ley dice: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia». \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia \n Considera estas reglas sobre la existencia: \n Bienes en existencia \n Anunciados disponibles \n Sin "
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La excepción legal para servicios cuya fecha de prestación sea de diez días hábiles o menos",
+      "La aclaración de que los costos de flete y seguro corren a cargo del consumidor",
+      "El procedimiento formal para ejercer la revocación (aviso personal, correo registrado o certificado)"
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.",
+      "sostenida": "si",
+      "motivo": "El artículo 56 establece este derecho y plazo, aunque la pieza omite las excepciones y costos asociados."
+     },
+     {
+      "conclusion": "Las disposiciones de venta fuera del establecimiento no aplican a la compraventa de bienes perecederos recibidos y pagados de contado.",
+      "sostenida": "si",
+      "motivo": "El artículo 51 establece explícitamente esta exclusión."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena de excepción (número 1) y razonamiento",
+      "problema": "Se omite la excepción legal para servicios cuya fecha de prestación sea de diez días hábiles o menos, lo cual es una limitante fundamental del derecho de revocación.",
+      "correccion": "Incluir la excepción: 'Tratándose de servicios, lo anterior no será aplicable si la fecha de prestación del servicio se encuentra a diez días hábiles o menos de la fecha de la orden de compra'."
+     },
+     {
+      "donde": "Cuerpo de la pieza",
+      "problema": "No se menciona que, al ejercer la revocación, los costos de flete y seguro corren a cargo del consumidor, lo cual es una consecuencia económica relevante.",
+      "correccion": "Añadir: 'En este caso, los costos de flete y seguro correrán a cargo del consumidor'."
+     },
+     {
+      "donde": "Cuerpo de la pieza",
+      "problema": "Se omite el procedimiento para realizar la revocación, dejando al usuario sin saber cómo ejercer su derecho.",
+      "correccion": "Mencionar que la revocación debe hacerse mediante aviso o entrega del bien en forma personal, por correo registrado o certificado, o por otro medio fehaciente."
+     }
+    ]
+   }
   },
   {
    "etapa": "redaccion",
    "intento": 1,
    "errores_esquema": [
-    "narración de 672 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 52: recorta al menos 112 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 865 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 245: recorta al menos 305 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ],
-   "visible": "  \n ¿Una tienda puede negarse a vender algo en existencia? \n ¿UNA TIENDA \n PUEDE NEGAR \n LA VENTA? \n No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito. \n RESPUESTA \n DIRECTA \n La ley dice: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia». \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia \n Supuestos: \n Bienes en existencia \n Anunciados disponibles \n Salvo cuando medie mandato judicial o disposición jurídica"
+   "visible": "  \n ¿Compraste algo fuera de la tienda y te arrepentiste? \n ¿COMPRA \n FUERA DE \n TIENDA? \n Sí: tienes cinco días hábiles para revocar tu consentimiento sin responsabilidad alguna, salvo con bienes perecederos que recibiste y pagaste de contado. \n SÍ PUEDES \n ARREPENTIRTE \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Durante ese lapso, el consumidor tendrá el derecho de revocar su consentimiento sin responsabilidad alguna. \n Para ejercer tu derecho, toma en cuenta las siguientes pautas: \n Aviso o entrega personal \n Por correo certificado \n Flete y seguro a tu costo \n Lo dispuesto en este capítulo no es aplicable a la compravent"
   },
   {
    "etapa": "reparacion_puntual",
    "intento": 2,
    "errores": [
-    "narración de 672 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 52: recorta al menos 112 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+    "narración de 865 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 245: recorta al menos 305 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
    ]
   },
   {
@@ -39,87 +74,28 @@
     "veredicto": "con_objeciones",
     "cobertura": {
      "responde_nucleo": true,
-     "faltantes": [
-      "La pieza omite mencionar la excepción legal relativa a cuando existe un mayor número de solicitantes que el de bienes o servicios disponibles."
-     ]
+     "faltantes": []
     },
     "conclusiones": [
      {
-      "conclusion": "No si está en existencia.",
-      "sostenida": "parcial",
-      "motivo": "La afirmación es correcta en esencia, pero la pieza omite mencionar todas las excepciones previstas en el artículo 43 de la LFPC, lo que limita la precisión de la respuesta."
+      "conclusion": "Puedes revocar tu consentimiento sin responsabilidad dentro de los cinco días hábiles posteriores a la entrega o a la firma.",
+      "sostenida": "si",
+      "motivo": "El artículo 56 establece claramente el plazo de cinco días hábiles y la ausencia de responsabilidad para el consumidor."
      },
      {
-      "conclusion": "Excepto mandato judicial.",
-      "sostenida": "parcial",
-      "motivo": "La pieza reduce las excepciones a una sola, omitiendo la disposición jurídica que exija requisitos y la situación de mayor número de solicitantes que bienes disponibles, lo cual es una excepción explícita en la ley."
+      "conclusion": "Las disposiciones de venta fuera del establecimiento no aplican a la compraventa de bienes perecederos recibidos y pagados de contado.",
+      "sostenida": "si",
+      "motivo": "El artículo 51 excluye explícitamente estos bienes de la aplicación del capítulo."
      }
     ],
     "objeciones": [
      {
-      "donde": "Escena de tipo 'excepcion' y 'titular' final.",
-      "problema": "La pieza omite la excepción legal sobre la escasez de bienes ('no se considerará que se viola esta disposición cuando haya un mayor número de solicitantes que el de bienes o servicios disponibles').",
-      "correccion": "Incluir en la lista de excepciones que la negativa no se considera violación cuando la demanda supera la existencia de bienes o servicios."
+      "donde": "Escena 7 (Efecto)",
+      "problema": "La escena titulada 'Efecto' contiene una afirmación (A3) que describe una excepción para servicios próximos, lo cual no corresponde al efecto jurídico de la revocación (la devolución del dinero).",
+      "correccion": "La afirmación en la escena de 'Efecto' debe describir que la operación queda sin efecto y el proveedor debe reintegrar el precio pagado, conforme al artículo 56."
      }
     ]
    }
-  },
-  {
-   "etapa": "analisis",
-   "intento": 0,
-   "errores": []
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 0,
-   "errores_esquema": [
-    "narración de 676 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 56: recorta al menos 116 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[coherencia] Escena 5: el encabezado visible «Excepción por alta demanda» no corresponde a lo que se narra («No se considera que se viola esta disposición en ciertos supuestos.»).",
-    "[sustento] «Excepción por alta demanda» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
-   ],
-   "visible": "  \n ¿Una tienda puede negarse a venderte algo que tiene en existencia? \n ¿TIENDA PUEDE \n NEGAR VENTA \n DE LO QUE HAY? \n No, si lo tiene en existencia, salvo que medie mandato judicial o una disposición jurídica que exija cumplir algún requisito. \n RESPUESTA \n CLARA \n La ley señala que ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n Considera las excepciones previstas. \n Mandato judicial \n Disposición jurídica \n Más solicitantes "
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 1,
-   "auditoria_ia": {
-    "veredicto": "con_objeciones",
-    "cobertura": {
-     "responde_nucleo": true,
-     "faltantes": [
-      "la excepción de cuando existe un mayor número de solicitantes que bienes o servicios disponibles en la respuesta principal (titular/respuesta corta)"
-     ]
-    },
-    "conclusiones": [
-     {
-      "conclusion": "El proveedor y sus dependientes tienen prohibido negar la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia.",
-      "sostenida": "si",
-      "motivo": "La conclusión es una paráfrasis exacta de la prohibición establecida en el primer párrafo del artículo 43."
-     },
-     {
-      "conclusion": "No se considera que se infringe la prohibición de negativa de venta cuando la cantidad de solicitantes rebasa los bienes o servicios disponibles.",
-      "sostenida": "si",
-      "motivo": "La conclusión se desprende directamente de la última frase del artículo 43."
-     }
-    ],
-    "objeciones": [
-     {
-      "donde": "titular / respuesta corta",
-      "problema": "La respuesta que el usuario lee directamente es incompleta. Aunque el razonamiento interno del redactor sí contempla la excepción de la demanda, el titular y la respuesta corta omiten que la negativa también es válida cuando hay más solicitantes que productos disponibles.",
-      "correccion": "Ajustar el titular para que incluya todas las excepciones legales: 'No, si lo tiene en existencia, salvo mandato judicial, disposición jurídica o cuando haya más solicitantes que productos disponibles'."
-     }
-    ]
-   }
-  },
-  {
-   "etapa": "redaccion",
-   "intento": 2,
-   "errores_esquema": [
-    "narración de 647 caracteres (rango 300–620, ≈20–43 s; los Reels deben durar ≤ 45 s para Instagram); sobran 27: recorta al menos 87 caracteres (meta ≤ 560) quitando frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción",
-    "[sustento] «Hay excepciones cuando la demanda supera los productos disponibles.» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece.",
-    "[sustento] «Excepción por alta demanda» habla de demanda, pero ninguno de los artículos que cita la pieza lo establece."
-   ],
-   "visible": "  \n ¿Una tienda puede negarse a venderte un producto? \n ¿TIENDA PUEDE \n NEGAR VENTA? \n No, si lo tiene en existencia, salvo mandato judicial, disposición jurídica o cuando haya más solicitantes que productos disponibles. \n REGLA \n GENERAL \n La ley dice: «ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia.». \n ni el proveedor ni sus dependientes podrán negar al consumidor la venta, adquisición, renta o suministro de bienes o servicios que se tengan en existencia. \n Hay excepciones cuando la demanda supera los productos disponibles. \n Excepción por alta demanda \n Más solicitantes que bienes "
   }
  ]
 }

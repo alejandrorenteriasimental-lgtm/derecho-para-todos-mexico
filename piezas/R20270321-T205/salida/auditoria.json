@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "39.6 s"
+      "detalle": "38.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "39.6 s"
+      "detalle": "38.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.2 LUFS"
+      "detalle": "-14.1 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.6 dBTP"
+      "detalle": "-1.5 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "28 bloques"
+      "detalle": "30 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "22b28af3cdaea556"
+      "detalle": "a144ed44a696ef39"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 8 oraciones"
+      "detalle": "desfase máximo 30 ms en 6 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270321-T205",
     "titulo": "¿Una tienda tiene que respetar lo que anunció en su publicidad?",
-    "fecha": "2026-12-12T20:39:38+00:00",
-    "sha256": "22b28af3cdaea5565844e07dd4e1ee7db38608eba4096bc2693808152f0aca13",
-    "duracion_s": 39.6,
+    "fecha": "2026-12-13T06:18:03+00:00",
+    "sha256": "a144ed44a696ef3912b7548315575ed3d911dbbaa7d6fd347c7d7ce895c7129d",
+    "duracion_s": 38.5,
     "estado": "APTO",
-    "huella_guion": "0132b231b5a167261dd488ffc4313f717e8ca2e1707d6c64cb3bec29ba1c24d2",
+    "huella_guion": "9d827e980ee177fa1816d6878222808f2a30a603e05b0a20030017730ecfdb2d",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 12.8,
-      "musica": 2.2,
-      "render_video": 39.6,
-      "mezcla_audio": 1.6,
-      "auditoria_tecnica": 5.1
+      "narracion": 6.9,
+      "musica": 1.1,
+      "render_video": 22.4,
+      "mezcla_audio": 1.0,
+      "auditoria_tecnica": 4.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.02,
-      "computo_equivalente_runner_usd": 0.0061,
+      "computo_minutos": 0.59,
+      "computo_equivalente_runner_usd": 0.0036,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1187,
-    "caracteres_narrados": 549
+    "frames": 1153,
+    "caracteres_narrados": 553
   }
 }
