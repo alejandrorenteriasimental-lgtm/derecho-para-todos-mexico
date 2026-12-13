@@ -28,7 +28,7 @@ Costo: 0 MXN.
 Uso: python sistema/tiktok.py [AAAA-MM-DD]     (fecha del calendario a enviar; por omisión, mañana en CDMX)
      TIKTOK_FASE=directo python sistema/tiktok.py   (publicación directa de HOY; solo actúa con TIKTOK_MODO=directo)
 """
-import base64, hashlib, json, os, sys, time, urllib.parse
+import base64, hashlib, json, os, re, sys, time, urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -348,6 +348,39 @@ def _ya_enviado(e, env):
 
 ADELANTO_MAX_DIAS = 3
 
+# 13-12: texto corto para TikTok. Los hashtags no admiten acentos (TikTok borró la «í» de #AquíDiceLaLey → #AquDicelaLey).
+TEMAS_HASHTAG = [("trabaj|despid|salari|patr|vacacion|aguinaldo|jornada|IMSS|utilidades|renuncia|incapacidad", "#derechoslaborales #trabajo"),
+                 ("polic|detenid|Ministerio P|cateo|prisi|juez|delito|abogado|flagrancia|sentencia", "#tusderechos #justicia"),
+                 ("compra|precio|tienda|consumidor|Profeco|garant|proveedor", "#derechosdelconsumidor #profeco"),
+                 ("Constituci", "#constitucion")]
+
+
+def texto_tiktok(pieza_id, copy_completo=None):
+    """Descripción para TikTok (≤ 600 caracteres): pregunta-gancho, respuesta breve con su fuente, aviso y hashtags
+    sin acentos. Solo reordena y recorta el texto ya aprobado (no agrega afirmaciones nuevas)."""
+    import unicodedata
+    c = copy_completo if copy_completo is not None else publicador.texto(pieza_id)
+    try:
+        g = json.loads((publicador.RAIZ / "piezas" / pieza_id / "guion.json").read_text())
+        titulo = g.get("titulo") or ""
+        f1 = next(iter((g.get("fuentes") or {}).values()), {}) if isinstance(g.get("fuentes"), dict) else {}
+        cita_fuente = f1.get("cita", "")
+    except Exception:
+        titulo, cita_fuente = "", ""
+    parrafos = [x.strip() for x in c.split("\n\n") if x.strip()]
+    fuente = next((x for x in parrafos if x.startswith("Fuente")), "") or (f"Fuente: {cita_fuente}." if cita_fuente else "")
+    cuerpo = [x for x in parrafos if not x.startswith(("Fuente", "Esto es información general")) and x != titulo]
+    resp = cuerpo[0] if cuerpo else ""
+    if len(resp) > 300: resp = resp[:297].rsplit(" ", 1)[0] + "…"
+    tags = ["#AquiDiceLaLey"]
+    for patron, t in TEMAS_HASHTAG:
+        if re.search(patron, c): tags.append(t); break
+    tags += ["#leyesmexico", "#mexico"]
+    lim = lambda x: unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode()
+    partes = [titulo, resp, fuente, "Información general, no asesoría legal.", " ".join(lim(t) for t in tags)]
+    return "\n\n".join(x for x in partes if x)[:600]
+
+
 
 def siguiente_sin_enviar(desde, env, cal=None, ver=None):
     """4-12: TikTok lleva su propia secuencia (el responsable publica a mano y puede ir adelantado). Cada noche se manda
@@ -416,6 +449,7 @@ def ejecutar(fecha=None, env=os.environ, http=publicar.http_real, bajar=publicad
         res["estado"] = r["estado"]
         if r.get("via"): res["via"] = r["via"]
         res["copy"] = publicador.texto(e["pieza"])        # el recordatorio lo entrega al responsable para pegarlo (mismo texto del Reel)
+        res["copy_tiktok"] = texto_tiktok(e["pieza"], res["copy"])
     except publicador.EnPlazoDeVeto as x: res["estado"] = "EN_PLAZO_DE_VETO"; res["detalle"] = str(x)
     except publicador.NoAprobada as x: res["estado"] = "NO_APROBADA"; res["error"] = str(x)
     except (ErrorTikTok, TikTokAmbigua, SinRed) as x: res["estado"] = "ERROR"; res["error"] = str(x)
