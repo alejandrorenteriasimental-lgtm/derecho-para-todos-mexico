@@ -1,0 +1,31 @@
+# Narraciones de pilotos con voces que requieren Hugging Face + prueba de acento (seseo/distinción). No publica nada.
+name: narraciones
+on:
+  workflow_dispatch:
+    inputs:
+      voz: { description: "JSON de la voz", required: true, default: '{"motor":"supertonic","id":"M1","velocidad":1.0}' }
+      etiqueta: { description: "nombre corto de la voz", required: true, default: "st_M1" }
+permissions: { contents: write }
+jobs:
+  narrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q kokoro-onnx==0.6.1 onnxruntime soundfile numpy num2words==0.5.14 scipy supertonic
+          bash sistema/descargar_modelos.sh
+      - name: Prueba de acento
+        run: python sistema/voces_acento.py acento.json
+      - name: Narrar los cuatro pilotos
+        env: { VOZ: "${{ inputs.voz }}" }
+        run: |
+          for s in A_despido B_cateo C_prima D_cassez; do python pilotos/motor2/producir2.py pilotos/specs2/$s.json --audio; done
+          mkdir -p out && cp acento.json out/ && for d in pilotos/salida2/*/; do n=$(basename $d); mkdir -p out/$n; cp $d/voz.wav $d/spec_resuelto.json out/$n/; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: narraciones-${{ inputs.etiqueta }}
+          path: out

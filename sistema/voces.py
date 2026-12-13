@@ -47,6 +47,14 @@ def sintetizar_frase(texto, voz):
             estilo = voz["id"]
         a, sr = k.create(t, voice=estilo, speed=voz.get("velocidad", 1.0), lang=voz.get("lang", "es-419"))
         return np.asarray(a, np.float32), sr
+    if voz["motor"] == "supertonic":   # Supertonic 3 (OpenRAIL-M): requiere descarga de Hugging Face (GitHub Actions)
+        if "st" not in _cache:
+            from supertonic import TTS
+            _cache["st"] = TTS(auto_download=True)
+        tts = _cache["st"]; estilo = tts.get_voice_style(voice_name=voz["id"])
+        try: a, _ = tts.synthesize(t, voice_style=estilo, lang="es", speed=voz.get("velocidad", 1.0))
+        except TypeError: a, _ = tts.synthesize(t, voice_style=estilo, lang="es")
+        return np.asarray(a, np.float32).reshape(-1), tts.sample_rate
     sess, conf = _piper(voz["id"])
     mapa = conf["phoneme_id_map"]
     ids = list(mapa["^"]) + list(mapa["_"])
