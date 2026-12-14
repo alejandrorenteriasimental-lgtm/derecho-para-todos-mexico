@@ -1,5 +1,5 @@
 # Tablero de producción · fase 2
-Actualizado: 2026-12-14T04:08+00:00 UTC · gasto: $0.00 MXN
+Actualizado: 2026-12-14T04:34+00:00 UTC · gasto: $0.00 MXN
 
 | Etapa | Hechas | de |
 |---|---|---|
@@ -27,8 +27,8 @@ Errores recientes:
 |---|---|---|---|---|---|
 | Facebook | Sí | Nativa por API (ventana móvil de 28 días) | Miniatura aceptada en prueba sin publicar; falta integrarla al calendario | OK | Ninguna |
 | Instagram | Sí para imágenes y Reels de hasta 45 s | GitHub publica a la hora (la API no programa) | cover_url implementado; sin confirmar por la falla de Reels largos | OK | Ninguna |
-| TikTok | No: requiere que TikTok apruebe la publicación directa | Solo TikTok Studio, 10 días adelante | Primer cuadro del video; elección manual al publicar | Pendiente de reconexión | Publicar desde la bandeja (1 min/día) hasta que aprueben; cuenta de prueba privada para la solicitud |
-| YouTube | Sí (publishAt); Shorts salen públicos (comprobado) | Sin límite de anticipación | OK (thumbnails.set probado) | Pendiente de reautorización | Ninguna |
+| TikTok | No: requiere que TikTok apruebe la publicación directa | Solo TikTok Studio, 10 días adelante | Primer cuadro del video; elección manual al publicar | OK (seguidores, likes y métricas por video) | Publicar desde la bandeja (1 min/día) hasta que aprueben; cuenta de prueba privada para la solicitud |
+| YouTube | Sí (publishAt); Shorts salen públicos (comprobado) | Sin límite de anticipación | OK (thumbnails.set probado) | OK (YouTube Analytics) | Ninguna |
 
 ## Lo que necesito del responsable
 1. **Crear una cuenta de prueba de TikTok en modo privado y entrar con ella una vez mientras grabo la demostración** · 20 min · antes del 20-12 · No bloquea la producción; sin ella TikTok queda manual

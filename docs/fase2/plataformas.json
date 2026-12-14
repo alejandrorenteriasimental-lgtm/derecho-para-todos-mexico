@@ -1,7 +1,47 @@
 {
  "actualizado": "2026-12-14",
- "Facebook": {"conexion": "OK", "permisos": "Publicar y métricas: OK", "publicacion_automatica": "Sí", "programacion": "Nativa por API (ventana móvil de 28 días)", "portadas": "Miniatura aceptada en prueba sin publicar; falta integrarla al calendario", "metricas": "OK", "token": "No caduca", "pendiente": "Publicar carruseles y clips del nuevo calendario", "intervencion": "Ninguna"},
- "Instagram": {"conexion": "OK", "permisos": "Publicar y métricas: OK (desde 13-12)", "publicacion_automatica": "Sí para imágenes y Reels de hasta 45 s", "programacion": "GitHub publica a la hora (la API no programa)", "portadas": "cover_url implementado; sin confirmar por la falla de Reels largos", "metricas": "OK", "token": "No caduca", "pendiente": "Reels de más de 45 s rechazados por la API; prueba alternativa el 14-12", "intervencion": "Ninguna"},
- "TikTok": {"conexion": "Borradores a la bandeja: OK", "permisos": "Nuevos permisos aceptados; falta canjear el código", "publicacion_automatica": "No: requiere que TikTok apruebe la publicación directa", "programacion": "Solo TikTok Studio, 10 días adelante", "portadas": "Primer cuadro del video; elección manual al publicar", "metricas": "Pendiente de reconexión", "token": "Se renueva solo hasta 06-11-2027", "pendiente": "Reconexión segura; solicitud de auditoría", "intervencion": "Publicar desde la bandeja (1 min/día) hasta que aprueben; cuenta de prueba privada para la solicitud"},
- "YouTube": {"conexion": "OK", "permisos": "Solo subir; falta reautorizar (leer, editar, métricas)", "publicacion_automatica": "Sí (publishAt); Shorts salen públicos (comprobado)", "programacion": "Sin límite de anticipación", "portadas": "OK (thumbnails.set probado)", "metricas": "Pendiente de reautorización", "token": "Se renueva solo", "pendiente": "Reconexión segura", "intervencion": "Ninguna"}
+ "Facebook": {
+  "conexion": "OK",
+  "permisos": "Publicar y métricas: OK",
+  "publicacion_automatica": "Sí",
+  "programacion": "Nativa por API (ventana móvil de 28 días)",
+  "portadas": "Miniatura aceptada en prueba sin publicar; falta integrarla al calendario",
+  "metricas": "OK",
+  "token": "No caduca",
+  "pendiente": "Publicar carruseles y clips del nuevo calendario",
+  "intervencion": "Ninguna"
+ },
+ "Instagram": {
+  "conexion": "OK",
+  "permisos": "Publicar y métricas: OK (desde 13-12)",
+  "publicacion_automatica": "Sí para imágenes y Reels de hasta 45 s",
+  "programacion": "GitHub publica a la hora (la API no programa)",
+  "portadas": "cover_url implementado; sin confirmar por la falla de Reels largos",
+  "metricas": "OK",
+  "token": "No caduca",
+  "pendiente": "Reels de más de 45 s rechazados por la API; prueba alternativa el 14-12",
+  "intervencion": "Ninguna"
+ },
+ "TikTok": {
+  "conexion": "OK (reconectado 14-12 por conexión segura cifrada)",
+  "permisos": "user.info.basic, user.info.stats, video.list, video.publish, video.upload: OK",
+  "publicacion_automatica": "No: requiere que TikTok apruebe la publicación directa",
+  "programacion": "Solo TikTok Studio, 10 días adelante",
+  "portadas": "Primer cuadro del video; elección manual al publicar",
+  "metricas": "OK (seguidores, likes y métricas por video)",
+  "token": "Renovación válida hasta 14-12-2027",
+  "pendiente": "Publicación directa pública requiere auditoría de TikTok (solicitud con video demo)",
+  "intervencion": "Publicar desde la bandeja (1 min/día) hasta que aprueben; cuenta de prueba privada para la solicitud"
+ },
+ "YouTube": {
+  "conexion": "OK (reconectado 14-12, canal Aquí Dice la Ley)",
+  "permisos": "youtube.upload, youtube.force-ssl, yt-analytics.readonly: OK",
+  "publicacion_automatica": "Sí (publishAt); Shorts salen públicos (comprobado)",
+  "programacion": "Sin límite de anticipación",
+  "portadas": "OK (thumbnails.set probado)",
+  "metricas": "OK (YouTube Analytics)",
+  "token": "Renovación automática; app en modo prueba",
+  "pendiente": "Reconexión segura",
+  "intervencion": "Ninguna"
+ }
 }
