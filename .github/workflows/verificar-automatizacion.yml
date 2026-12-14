@@ -2,7 +2,7 @@
 name: verificar-automatizacion
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
-concurrency: { group: tokens-tiktok, cancel-in-progress: false }
+concurrency: { group: tiktok, cancel-in-progress: false }
 jobs:
   verificar:
     runs-on: ubuntu-latest
