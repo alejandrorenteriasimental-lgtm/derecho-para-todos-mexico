@@ -119,6 +119,7 @@ def probar(env, imagen, reel, texto_img, texto_reel, http=publicar.http_real, do
 
 if __name__ == "__main__":
     env = os.environ
+    if env.get("PORTADA") and not Path(env["PORTADA"]).is_absolute(): env["PORTADA"] = str(RAIZ / env["PORTADA"])
     if not (env.get("META_PAGE_TOKEN") or env.get("META_SYSTEM_TOKEN")) or not env.get("META_PAGE_ID"):
         print("Faltan META_PAGE_TOKEN o META_PAGE_ID; no se hizo ninguna llamada."); sys.exit(0)
     img, reel = sys.argv[1], sys.argv[2]
