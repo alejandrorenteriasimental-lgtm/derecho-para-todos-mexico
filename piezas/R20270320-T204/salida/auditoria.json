@@ -18,12 +18,12 @@
     {
       "control": "Duración entre 20 y 45 s (límite de Reels de Instagram por API, comprobado el 2-11-2026)",
       "resultado": "APROBADO",
-      "detalle": "41.1 s"
+      "detalle": "42.0 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "FALLA",
-      "detalle": "41.1 s"
+      "detalle": "42.0 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -43,7 +43,7 @@
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.6 dBTP"
+      "detalle": "-1.5 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "31 bloques"
+      "detalle": "32 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "d731be20c30dc587"
+      "detalle": "d080942564eae85a"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270320-T204",
     "titulo": "¿Puedes vender tu parcela ejidal a cualquier persona?",
-    "fecha": "2026-12-13T12:08:24+00:00",
-    "sha256": "d731be20c30dc587a82c50d5d57b1ff9f08801c82574229572690efcbd607690",
-    "duracion_s": 41.1,
+    "fecha": "2026-12-14T06:06:32+00:00",
+    "sha256": "d080942564eae85ab9597357ac1d063d577624303e0e649e842efbb075b8a3cf",
+    "duracion_s": 42.0,
     "estado": "APTO",
-    "huella_guion": "f877f848a30f20e4a3b764f6532c81888e82d0d0be4cdb5e60ba99f8732a3dc7",
+    "huella_guion": "c9051bf5c8e1a0041145b7a667ac3ddf0dd45e6ca0e2ca9c8e13107a85307cf4",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 15.5,
-      "musica": 2.0,
-      "render_video": 33.1,
-      "mezcla_audio": 1.7,
-      "auditoria_tecnica": 6.2
+      "narracion": 9.2,
+      "musica": 1.2,
+      "render_video": 22.0,
+      "mezcla_audio": 1.2,
+      "auditoria_tecnica": 4.8
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.97,
-      "computo_equivalente_runner_usd": 0.0059,
+      "computo_minutos": 0.64,
+      "computo_equivalente_runner_usd": 0.0038,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1231,
-    "caracteres_narrados": 581
+    "frames": 1259,
+    "caracteres_narrados": 610
   }
 }

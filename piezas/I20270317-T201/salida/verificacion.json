@@ -1,10 +1,10 @@
 {
-  "decision": "APTA",
+  "decision": "RETENER",
   "fuentes": {
     "F1": {
       "fuente": "F1",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
-      "consultado": "2026-12-13T12:10:41+00:00",
+      "consultado": "2026-12-14T06:07:23+00:00",
       "http": 200,
       "bytes": 1279976,
       "sha256": "7fea623841fd6e05e8c0d01d2cf09f85b0b8e58ba4d9e4f6711f8bad1f448e55",
@@ -18,7 +18,7 @@
     "F2": {
       "fuente": "F2",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
-      "consultado": "2026-12-13T12:10:47+00:00",
+      "consultado": "2026-12-14T06:07:27+00:00",
       "http": 200,
       "bytes": 1279976,
       "sha256": "7fea623841fd6e05e8c0d01d2cf09f85b0b8e58ba4d9e4f6711f8bad1f448e55",
@@ -32,7 +32,7 @@
     "F3": {
       "fuente": "F3",
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
-      "consultado": "2026-12-13T12:10:52+00:00",
+      "consultado": "2026-12-14T06:07:27+00:00",
       "http": 200,
       "bytes": 1279976,
       "sha256": "7fea623841fd6e05e8c0d01d2cf09f85b0b8e58ba4d9e4f6711f8bad1f448e55",
@@ -40,6 +40,34 @@
       "posicion_articulo": 54464,
       "extracto": "- el contrato se perfeccionara a los cinco dias habiles contados a partir de la entrega del bien o de la firma del contrato, lo ultimo que suceda. durante ese lapso, el consumidor tendra el derecho de revocar su consentimiento sin responsabilidad alguna. la revocacion debera hacerse mediante aviso o mediante entrega del bien en forma personal, por correo registrado o certificado tomando como fecha de revocacion la de recepcion para su envio, o por otro medio fehaciente. la revocacion hecha conforme a este articulo deja sin efecto la operacion, debiendo el proveedor reintegrar al consumidor el ",
       "huella_articulo": "027e663f93cfe5b7ecaa1188883eb892c82bbdfbd86335a9eb8d20bced22dd6d",
+      "estado": "VERIFICADA",
+      "motivo": "identidad, vigencia y literal comprobados en el documento oficial"
+    },
+    "F4": {
+      "fuente": "F4",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "consultado": "2026-12-14T06:07:27+00:00",
+      "http": 200,
+      "bytes": 1279976,
+      "sha256": "7fea623841fd6e05e8c0d01d2cf09f85b0b8e58ba4d9e4f6711f8bad1f448e55",
+      "ultima_reforma_documento": "2025-12-12",
+      "posicion_articulo": 54464,
+      "extracto": "- el contrato se perfeccionara a los cinco dias habiles contados a partir de la entrega del bien o de la firma del contrato, lo ultimo que suceda. durante ese lapso, el consumidor tendra el derecho de revocar su consentimiento sin responsabilidad alguna. la revocacion debera hacerse mediante aviso o mediante entrega del bien en forma personal, por correo registrado o certificado tomando como fecha de revocacion la de recepcion para su envio, o por otro medio fehaciente. la revocacion hecha conforme a este articulo deja sin efecto la operacion, debiendo el proveedor reintegrar al consumidor el ",
+      "huella_articulo": "027e663f93cfe5b7ecaa1188883eb892c82bbdfbd86335a9eb8d20bced22dd6d",
+      "estado": "VERIFICADA",
+      "motivo": "identidad, vigencia y literal comprobados en el documento oficial"
+    },
+    "F5": {
+      "fuente": "F5",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "consultado": "2026-12-14T06:07:27+00:00",
+      "http": 200,
+      "bytes": 1279976,
+      "sha256": "7fea623841fd6e05e8c0d01d2cf09f85b0b8e58ba4d9e4f6711f8bad1f448e55",
+      "ultima_reforma_documento": "2025-12-12",
+      "posicion_articulo": 52052,
+      "extracto": "- por venta a domicilio o fuera del establecimiento mercantil, mediata o indirecta, se entiende la que se proponga o lleve a cabo fuera del local o establecimiento del proveedor, incluidos el arrendamiento de bienes muebles y la prestacion de servicios. lo dispuesto en este capitulo no es aplicable a la compraventa de bienes perecederos recibidos por el consumidor y pagados de contado. articulo reformado dof 11-01-2018",
+      "huella_articulo": "3f3642fe278edeaba35ca0510a266672b361615eb842de618f87091500e808ab",
       "estado": "VERIFICADA",
       "motivo": "identidad, vigencia y literal comprobados en el documento oficial"
     }
@@ -56,7 +84,7 @@
     {
       "id": "A2",
       "fuentes": [
-        "F2"
+        "F5"
       ],
       "dictamen": "VERIFICADA",
       "duda": null
@@ -64,11 +92,33 @@
     {
       "id": "A3",
       "fuentes": [
+        "F2"
+      ],
+      "dictamen": "VERIFICADA",
+      "duda": null
+    },
+    {
+      "id": "A4",
+      "fuentes": [
+        "F4"
+      ],
+      "dictamen": "VERIFICADA",
+      "duda": null
+    },
+    {
+      "id": "A5",
+      "fuentes": [
         "F3"
       ],
       "dictamen": "VERIFICADA",
       "duda": null
     }
   ],
-  "razonamiento": []
+  "razonamiento": [
+    {
+      "regla": "vaguedad",
+      "severidad": "bloqueante",
+      "detalle": "Referencia vaga: «En una compra hecha dentro de la tienda, este plazo no aplica.». Nombra la vía, la autoridad o el derecho concreto (con su fuente) o elimina la frase."
+    }
+  ]
 }

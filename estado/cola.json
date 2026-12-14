@@ -19088,7 +19088,7 @@
       "id": "I20270321-T205",
       "formato": "imagen",
       "huella": "74918984f4e5087a0930a4d6e5193a9a20707345ddd5af14243b2a02f941b321",
-      "estado": "APROBADO",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-13T01:25:30+00:00",
@@ -19128,6 +19128,12 @@
           "a": "APROBADO",
           "ts": "2026-12-13T12:07:06+00:00",
           "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-13T11:45:04+00:00 versión a4584793b0fae516 (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-14T06:07:44+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -19159,7 +19165,7 @@
       "id": "R20270320-T204",
       "formato": "reel",
       "huella": "441566dec07d925f822adef2f11b03c90f6e206dddd207323af51532278c395d",
-      "estado": "PENDIENTE",
+      "estado": "REVISION_HUMANA",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-13T06:15:14+00:00",
@@ -19199,6 +19205,18 @@
           "a": "PENDIENTE",
           "ts": "2026-12-13T19:44:32+00:00",
           "motivo": "revisión editorial delegada (13-12, 2.ª ronda): en la escena del derecho del tanto «ellos, en ese orden…» seguía a «…y al comisariado ejidal», así que el titular del derecho quedaba ambiguo y no se veía → narración con «tu cónyuge o concubino y tus hijos» y detalle visible «Cónyuge e hijos · 30 días» (ver «ediciones»); esquema (615 caracteres), razonamiento.revisar, cobertura y auditoría editorial sin hallazgos; a re-producción"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-14T06:06:32+00:00",
+          "motivo": "42.0"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-14T06:06:37+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
         }
       ],
       "error": null,
@@ -19206,10 +19224,10 @@
       "proximo_intento": null,
       "retencion": null,
       "revision": {
-        "version": "7d12d8ffd3b4d4b3",
-        "huella_guion": "49c7a2d6f8d276f90633b727a1f004afa623e71806dc41ca513a1cb6578d9349",
-        "huella_archivo": "d731be20c30dc587a82c50d5d57b1ff9f08801c82574229572690efcbd607690",
-        "preparada": "2026-12-13T12:08:28+00:00",
+        "version": "2cb7b82a40a43234",
+        "huella_guion": "4067b1306cc6c53d8efda467e7c2e9d4725b65ce13ebf27e890d243d13c1b667",
+        "huella_archivo": "d080942564eae85ab9597357ac1d063d577624303e0e649e842efbb075b8a3cf",
+        "preparada": "2026-12-14T06:06:37+00:00",
         "canal": "chat"
       }
     },
@@ -19217,7 +19235,7 @@
       "id": "I20270316-T200",
       "formato": "imagen",
       "huella": "7ef0105cd507f5e21c29682e9535f31af042bd2d5531dd20354a747ec2bb65da",
-      "estado": "REVISION_HUMANA",
+      "estado": "SIMULADO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-13T12:07:06+00:00",
@@ -19233,6 +19251,18 @@
           "a": "REVISION_HUMANA",
           "ts": "2026-12-13T12:10:41+00:00",
           "motivo": "APTO_CON_CRITERIO; pieza redactada por IA: espera la aprobación editorial humana"
+        },
+        {
+          "de": "REVISION_HUMANA",
+          "a": "APROBADO",
+          "ts": "2026-12-14T06:05:52+00:00",
+          "motivo": "aprobación humana: Claude (revisión editorial delegada) 2026-12-13T19:45:49+00:00 versión e85b485c5b22d869 (delegada)"
+        },
+        {
+          "de": "APROBADO",
+          "a": "SIMULADO",
+          "ts": "2026-12-14T06:07:44+00:00",
+          "motivo": "falta la autorización expresa de lanzamiento (LANZAMIENTO_AUTORIZADO=SI)"
         }
       ],
       "error": null,
@@ -19245,13 +19275,26 @@
         "huella_archivo": "9b4c141440fae884adfc2c3a990e2c01484341d652f972b5a30f02ca50c3f3d3",
         "preparada": "2026-12-13T12:10:41+00:00",
         "canal": "chat"
+      },
+      "decision_humana": {
+        "pieza": "I20270316-T200",
+        "decision": "APROBADA",
+        "version": "e85b485c5b22d869",
+        "huella_guion": "9e35fa22dc8b1585fc6154870b241fa781e2590436971a4a71d4ba76e34f00a8",
+        "huella_archivo": "9b4c141440fae884adfc2c3a990e2c01484341d652f972b5a30f02ca50c3f3d3",
+        "por": {
+          "nombre": "Claude (revisión editorial delegada)"
+        },
+        "fecha": "2026-12-13T19:45:49+00:00",
+        "canal": "delegada",
+        "nota": ""
       }
     },
     "I20270317-T201": {
       "id": "I20270317-T201",
       "formato": "imagen",
       "huella": "a6a5da803b6b46d70d39431feaa1e3bb6992c23d2578f4643ebccbdc20b99f68",
-      "estado": "PENDIENTE",
+      "estado": "RETENIDO",
       "prioridad": 0,
       "intentos": 0,
       "creado": "2026-12-13T12:07:06+00:00",
@@ -19273,6 +19316,50 @@
           "a": "PENDIENTE",
           "ts": "2026-12-13T19:43:57+00:00",
           "motivo": "revisión editorial delegada (13-12, 2.ª ronda): titular y bajada presentaban los cinco días hábiles como regla de cualquier compra, sin la condición de venta a domicilio o fuera del local (solo en el copy); el «ojo» omitía la excepción de servicios; fuentes cruzadas entre arts. 51 y 56 → titular «¿Arrepentirse de una compra a domicilio?», condición visible, «ojo» con ambas excepciones, fuentes F4/F5, copy con citas literales (ver «ediciones»); esquema, razonamiento.revisar, cobertura e imagen.revision_previa sin hallazgos; a re-producción"
+        },
+        {
+          "de": "PENDIENTE",
+          "a": "RETENIDO",
+          "ts": "2026-12-14T06:07:27+00:00",
+          "motivo": "verificación jurídica: RETENER · [vaguedad] Referencia vaga: «En una compra hecha dentro de la tienda, este plazo no aplica.». Nombra la vía, la autoridad o el derecho concreto (con su fuente) o elimina la frase."
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": {
+        "tipo": "sustantivo",
+        "desde": "2026-12-14T06:07:27+00:00",
+        "verificador": "0.5.7"
+      },
+      "revision": {
+        "version": "388a1313eff077cd",
+        "huella_guion": "7c8ee87fdffc994881df55fa0fb86de9d8bd334d4fe20faf0953cb7acefe04c2",
+        "huella_archivo": "6f0bdda8f42a5d1c67abc43759630d60f90fb237227f5a191bce9e889c699c1f",
+        "preparada": "2026-12-13T12:11:19+00:00",
+        "canal": "chat"
+      }
+    },
+    "I20261101-T028": {
+      "id": "I20261101-T028",
+      "formato": "imagen",
+      "huella": "33ef6f5fdc6e1febed03919868407f804371e44a173aa865146da89b3b4007eb",
+      "estado": "REVISION_HUMANA",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-14T06:05:52+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-14T06:07:32+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-14T06:07:37+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
         }
       ],
       "error": null,
@@ -19280,10 +19367,103 @@
       "proximo_intento": null,
       "retencion": null,
       "revision": {
-        "version": "388a1313eff077cd",
-        "huella_guion": "7c8ee87fdffc994881df55fa0fb86de9d8bd334d4fe20faf0953cb7acefe04c2",
-        "huella_archivo": "6f0bdda8f42a5d1c67abc43759630d60f90fb237227f5a191bce9e889c699c1f",
-        "preparada": "2026-12-13T12:11:19+00:00",
+        "version": "98c18a1c100903b7",
+        "huella_guion": "e7dc5ba5d28b0c3c8ccedc6bfe05b668b73ddae8a0646415409923d80aec8c6e",
+        "huella_archivo": "9c1ff9a290d5546a8f9c2fbb6337ec6dabc1e11bf973c918d1f5db7f5aab7f89",
+        "preparada": "2026-12-14T06:07:37+00:00",
+        "canal": "chat"
+      }
+    },
+    "I20270319-T203": {
+      "id": "I20270319-T203",
+      "formato": "imagen",
+      "huella": "210b5189720cb0f100fcbc1c5e86e5aece923512001799c7983e4d6a7e1ef7de",
+      "estado": "REVISION_HUMANA",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-14T06:05:52+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-14T06:07:40+00:00",
+          "motivo": "imagen"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-14T06:07:44+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": null,
+      "revision": {
+        "version": "21693fff56252f6a",
+        "huella_guion": "bb03e170019d41adbfaafe9c3994ea6c685f5372ad3b959ca72f88a3cc4233aa",
+        "huella_archivo": "5805e88ebe9f9c0faca669b9aa152bfdfe3bb89fd5ed8726f1414257014807aa",
+        "preparada": "2026-12-14T06:07:44+00:00",
+        "canal": "chat"
+      }
+    },
+    "R20261030-T028": {
+      "id": "R20261030-T028",
+      "formato": "reel",
+      "huella": "5c3428162e697b82582c6267cebcaa9c66d8eeb8c7806b6bdd5de6a55b2cbc4f",
+      "estado": "RETENIDO",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-14T06:05:52+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "RETENIDO",
+          "ts": "2026-12-14T06:06:39+00:00",
+          "motivo": "verificación jurídica: RETENER · [sustento] La conclusión «Se debe dar trato de inocente a toda persona a lo largo del procedimie» cita Código Nacional de Procedimientos Penales, art. 13, cuyo texto oficial no está disponible. · [cobertura] El elemento «efecto» («La persona conserva la presunción de inocencia y el trato co») no trae una cita literal que esté en el texto oficial de su fuente."
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": {
+        "tipo": "sustantivo",
+        "desde": "2026-12-14T06:06:39+00:00",
+        "verificador": "0.5.7"
+      }
+    },
+    "R20261031-T010": {
+      "id": "R20261031-T010",
+      "formato": "reel",
+      "huella": "c4366d52fd34a3fa6a50c07d4d541e8077a91e2fdc7d30fcee04c4529a0822c7",
+      "estado": "REVISION_HUMANA",
+      "prioridad": 0,
+      "intentos": 0,
+      "creado": "2026-12-14T06:05:52+00:00",
+      "historial": [
+        {
+          "de": "PENDIENTE",
+          "a": "PRODUCIDO",
+          "ts": "2026-12-14T06:07:19+00:00",
+          "motivo": "39.0"
+        },
+        {
+          "de": "PRODUCIDO",
+          "a": "REVISION_HUMANA",
+          "ts": "2026-12-14T06:07:23+00:00",
+          "motivo": "APTO; pieza redactada por IA: espera la aprobación editorial humana"
+        }
+      ],
+      "error": null,
+      "publicaciones": {},
+      "proximo_intento": null,
+      "retencion": null,
+      "revision": {
+        "version": "55d5a8e9e8675f49",
+        "huella_guion": "a8e10ea4b3de78c78c424070c5ba25f213308fb29a34b5b345d22755862294de",
+        "huella_archivo": "07db8f4389795a05c33c109035ac4165898953dad5699b7b3c46dfd30620b98d",
+        "preparada": "2026-12-14T06:07:23+00:00",
         "canal": "chat"
       }
     }
