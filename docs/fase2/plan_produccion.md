@@ -1,0 +1,29 @@
+# Fase 2 · plan de producción (vivo) — actualizado 13-12-2026 20:10 CDMX
+
+Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 documentales y 51 clips). Calendario: `docs/fase2/calendario_fase2.csv`.
+
+**Aprobación:** la da Claude, por decisión del responsable del 13-12 (`data/lanzamiento.json` → `aprobacion.fase2`). Se mantiene su veto de 72 h.
+**Presupuesto:** $0.
+
+## Controles obligatorios por pieza (antes de aprobar)
+1. Cotejo literal de cada cita y cifra con el texto oficial vigente (`registro/textos`, `documento_vivo.py`, prueba `pruebas/test_citas_en_pantalla.py`).
+2. Coherencia entre guion, narración (Whisper), subtítulos e imagen.
+3. Copy: `sistema/copys.py` sin fallas, por plataforma.
+4. Portada: control de `pilotos/motor2/portadas.py` (zona segura, tamaño, brevedad y diferenciación).
+5. Revisión independiente (agente sin contexto) solo en documentales y en temas con jurisprudencia o ley local.
+
+## Etapas
+- [x] Verificación real de la automatización (`registro/automatizacion/`). Avisos de falla en 7 flujos.
+- [x] Calendario de 144 piezas, portadas v1 (25), copys v1 (20) e informe de seguimiento 1.
+- [ ] **Motor de plantillas:** unas 15 escenas parametrizables (caso con personajes, documento oficial, cifra, cálculo, línea de tiempo, comparación, lista, cierre…) y especificación del Reel desde un guion JSON. Render en GitHub Actions (gratuito en repositorio público).
+- [ ] Portadas en el flujo de publicación: Instagram `cover_url`, miniatura de Facebook, portada como primer cuadro en TikTok. Prueba sin publicar.
+- [ ] Primer lote representativo (1 al 7 de enero): 7 Reels, 2 carruseles, 2 documentales y 6 clips. Aprobación de Claude y prueba no pública de un Reel v3 largo en Instagram.
+- [ ] Producción: 1 al 14 de enero antes del 23-12; resto antes del 27-12. Documentales de 6 a 9 min.
+- [ ] Sustitución del formato anterior: el calendario apunta a las piezas nuevas. Cancelar las 19 programadas de Facebook y los 9 Shorts de enero **solo con confirmación del responsable**. `PUBLICAR_HASTA` → 2027-02-28.
+- [ ] TikTok: solicitud de publicación directa (la envía el responsable). Mientras no se apruebe: TikTok Studio cada 10 días o borradores.
+
+## Pendientes del responsable (solo estos)
+1. Token de Meta con `instagram_manage_insights` → secreto `META_SYSTEM_TOKEN`.
+2. Reautorizar YouTube: `youtube.upload`, `youtube.force-ssl` y `yt-analytics.readonly` → secreto `YT_REFRESH_TOKEN`.
+3. Enviar la solicitud de TikTok.
+4. Confirmar la cancelación de las programadas antiguas cuando sus sustitutas estén listas.
