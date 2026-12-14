@@ -13,6 +13,7 @@ on:
       variante: { description: "diagnóstico IG (no público): vacío | recorte:N | desde:N | silencio", required: false, default: "" }
       reel_pieza: { description: "otro Reel aprobado para el diagnóstico (p. ej. R20261129-T084); vacío = R20261123-T031", required: false, default: "" }
       reel_asset: { description: "asset_id del respaldo de ese Reel (data/calendario_lanzamiento.json)", required: false, default: "" }
+      ig_video_url: { description: "URL pública directa de un video para probar video_url en IG (no publica)", required: false, default: "" }
       portada: { description: "ruta en el repo de una portada para probar cover_url de IG y miniatura de FB (no publica)", required: false, default: "" }
 permissions: { contents: write }
 concurrency: { group: meta-prueba, cancel-in-progress: false }
@@ -62,8 +63,9 @@ jobs:
           META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           VARIANTE_IG: ${{ inputs.variante }}
-          SOLO_REEL_IG: ${{ inputs.portada == '' && '1' || '0' }}     # 29-10: solo el Reel a IG; 14-12: con portada se prueban también FB e IG completos
+          SOLO_REEL_IG: ${{ (inputs.portada == '' || inputs.ig_video_url != '') && '1' || '0' }}     # 29-10: solo el Reel a IG; 14-12: con portada se prueban también FB e IG completos
           PORTADA: ${{ inputs.portada }}
+          IG_VIDEO_URL: ${{ inputs.ig_video_url }}
         run: python sistema/prueba_no_publica.py /tmp/p/I20261124-T073.png "/tmp/p/${{ inputs.reel_pieza || 'R20261123-T031' }}_final.mp4"
       - name: Guardar resultado
         if: always()
