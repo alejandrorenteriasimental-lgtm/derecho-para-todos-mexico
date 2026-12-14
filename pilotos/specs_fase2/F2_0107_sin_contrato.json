@@ -1,21 +1,128 @@
 {
- "id": "F2_0107_sin_contrato", "fecha": "2027-01-07", "estilo": "A · caso cotidiano (plantillas)", "serie": "TUS DERECHOS EN EL TRABAJO", "musica": "documental",
- "base": "Fase 2 · LFT arts. 24 y 26 (texto oficial, última reforma DOF 14-05-2026)", "doc_dir": "pilotos/doc_lft26", "pausa": 0.5,
+ "id": "F2_0107_sin_contrato",
+ "fecha": "2027-01-07",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TUS DERECHOS EN EL TRABAJO",
+ "musica": "documental",
+ "base": "Fase 2 · LFT arts. 24 y 26 (texto oficial, última reforma DOF 14-05-2026)",
+ "doc_dir": "pilotos/doc_lft26",
+ "pausa": 0.5,
  "escenas": [
-  {"tipo": "p_caso", "escenario": "tienda", "camara": "paneo", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "2 AÑOS · SIN CONTRATO",
-   "personajes": [{"quien": "VECINO", "x": 380, "pose": "explica", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "nunca firmó"}, {"quien": "VENDEDOR", "x": 790, "dir": -1, "pose": "cruzados", "emo": "firme"}],
-   "texto": "Pedro lleva dos años trabajando en una tienda, pero nunca firmó un contrato. Su jefe le dice: «Como no hay papel, no tienes derechos». ¿Es cierto?", "pausa": 0.5},
-  {"tipo": "p_respuesta", "palabra": "NO", "color": "#E5645A", "sub": "Tus derechos no dependen de un papel", "paleta": "noche",
-   "texto": "No. Tus derechos laborales no dependen de haber firmado un papel."},
-  {"tipo": "p_alerta", "titulo": ["LA LEY *SÍ* PIDE", "UN ESCRITO"], "paleta": "azul", "tarjeta": "Cuando no hay contrato colectivo, las condiciones de trabajo deben constar por escrito.",
-   "texto": "La ley sí dice que, cuando no hay contrato colectivo, las condiciones de trabajo deben hacerse constar por escrito. Pero la pregunta importante es qué pasa si ese escrito no existe."},
-  {"tipo": "doc_cita", "doc": "doc", "cita": "no priva al trabajador de los derechos que deriven de las normas de trabajo", "encabezado": "TEXTO LITERAL · ART. 26", "fuente": "Ley Federal del Trabajo, art. 26",
-   "texto": "El artículo veintiséis de la Ley Federal del Trabajo responde: la falta de ese escrito «no priva al trabajador de los derechos que deriven de las normas de trabajo»."},
-  {"tipo": "p_respuesta", "palabra": "PATRÓN", "sub": "La falta del contrato se le imputa al patrón", "paleta": "jade", "tamCifra": 200,
-   "texto": "Y agrega algo clave: esa falta de formalidad se le imputa al patrón, no al trabajador."},
-  {"tipo": "p_pasos", "titulo": ["¿CÓMO *DEMUESTRAS*", "QUE TRABAJAS?"], "paleta": "tinta",
-   "pasos": [{"titulo": "Recibos y depósitos", "sub": "Transferencias de tu sueldo", "en": "depósitos"}, {"titulo": "Mensajes y horarios", "sub": "Chats, listas de asistencia", "en": "mensajes"}, {"titulo": "Testigos", "sub": "Compañeros o clientes", "en": "testigos"}],
-   "texto": "Para demostrar la relación de trabajo te sirven, por ejemplo, depósitos de tu sueldo, mensajes con instrucciones o horarios, y testigos."},
-  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "paneo",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "2 AÑOS · SIN CONTRATO",
+   "personajes": [
+    {
+     "quien": "VECINO",
+     "x": 380,
+     "pose": "explica",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "nunca firmó"
+    },
+    {
+     "quien": "VENDEDOR",
+     "x": 790,
+     "dir": -1,
+     "pose": "cruzados",
+     "emo": "firme"
+    }
+   ],
+   "texto": "Pedro lleva dos años trabajando en una tienda, pero nunca firmó un contrato. Su jefe le dice: «Como no hay papel, no tienes derechos». ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "color": "#E5645A",
+   "sub": "Tus derechos no dependen de un papel",
+   "paleta": "noche",
+   "texto": "No. Tus derechos laborales no dependen de haber firmado un papel."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "LA LEY *SÍ* PIDE",
+    "UN ESCRITO"
+   ],
+   "paleta": "azul",
+   "tarjeta": "Cuando no hay contrato colectivo, las condiciones de trabajo deben constar por escrito.",
+   "texto": "La ley sí dice que, cuando no hay contrato colectivo, las condiciones de trabajo deben hacerse constar por escrito. Pero la pregunta importante es qué pasa si ese escrito no existe."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "no priva al trabajador de los derechos que deriven de las normas de trabajo",
+   "encabezado": "TEXTO LITERAL · ART. 26",
+   "fuente": "Ley Federal del Trabajo, art. 26",
+   "texto": "El artículo veintiséis de la Ley Federal del Trabajo responde: la falta de ese escrito «no priva al trabajador de los derechos que deriven de las normas de trabajo»."
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "PATRÓN",
+   "sub": "La falta del contrato se le imputa al patrón",
+   "paleta": "jade",
+   "tamCifra": 200,
+   "texto": "Y agrega algo clave: esa falta de formalidad se le imputa al patrón, no al trabajador."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "TUS DERECHOS *SIGUEN*"
+   ],
+   "paleta": "jade",
+   "items": [
+    {
+     "texto": "Aguinaldo",
+     "icono": "check",
+     "en": "aguinaldo"
+    },
+    {
+     "texto": "Vacaciones pagadas",
+     "icono": "check",
+     "en": "vacaciones"
+    },
+    {
+     "texto": "Días de descanso",
+     "icono": "check",
+     "en": "descanso"
+    }
+   ],
+   "texto": "Por ejemplo, siguen contando tu aguinaldo, tus vacaciones pagadas y tus días de descanso, como a cualquier persona trabajadora."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "¿CÓMO *DEMUESTRAS*",
+    "QUE TRABAJAS?"
+   ],
+   "paleta": "tinta",
+   "pasos": [
+    {
+     "titulo": "Recibos y depósitos",
+     "sub": "Transferencias de tu sueldo",
+     "en": "depósitos"
+    },
+    {
+     "titulo": "Mensajes y horarios",
+     "sub": "Chats, listas de asistencia",
+     "en": "mensajes"
+    },
+    {
+     "titulo": "Testigos",
+     "sub": "Compañeros o clientes",
+     "en": "testigos"
+    }
+   ],
+   "texto": "Para demostrar la relación de trabajo te sirven, por ejemplo, depósitos de tu sueldo, mensajes con instrucciones o horarios, y testigos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
  ]
 }
