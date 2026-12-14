@@ -97,12 +97,12 @@ def probar(env, imagen, reel, texto_img, texto_reel, http=publicar.http_real, do
         for fmt, archivo, texto in ((("reel", reel, texto_reel),) if solo_reel_ig else (("imagen", imagen, texto_img), ("reel", reel, texto_reel))):
             libro = Path("/tmp") / f"ops_prueba_{fmt}.jsonl"; libro.unlink(missing_ok=True)
             try:
-              if fmt == "reel" and env.get("IG_VIDEO_URL"):   # 14-12: video_url directo (archivo público en el repositorio), sin carga reanudable
-                extra = {"cover_url": instagram.url_publica_imagen(g, page, env["PORTADA"])} if env.get("PORTADA") else {}
-                cid = g.post(f"{ig}/media", media_type="REELS", video_url=env["IG_VIDEO_URL"], caption=texto, share_to_feed="true", **extra).get("id")
-              else:
-                cid = instagram.crear_contenedor(g, ig, fmt, archivo, texto, page, libro=libro, base={"pieza": "prueba", "red": "instagram"}, dormir=dormir,
-                                                 portada=env.get("PORTADA") if fmt == "reel" else None)
+                if fmt == "reel" and env.get("IG_VIDEO_URL"):   # 14-12: video_url directo (archivo público en el repositorio), sin carga reanudable
+                    extra = {"cover_url": instagram.url_publica_imagen(g, page, env["PORTADA"])} if env.get("PORTADA") else {}
+                    cid = g.post(f"{ig}/media", media_type="REELS", video_url=env["IG_VIDEO_URL"], caption=texto, share_to_feed="true", **extra).get("id")
+                else:
+                    cid = instagram.crear_contenedor(g, ig, fmt, archivo, texto, page, libro=libro, base={"pieza": "prueba", "red": "instagram"}, dormir=dormir,
+                                                     portada=env.get("PORTADA") if fmt == "reel" else None)
                 est = instagram.esperar_contenedor(g, cid, dormir=dormir)
                 ruta = [json.loads(l).get("fase") + (f"({json.loads(l).get('error', '')[:120]})" if json.loads(l).get("error") else "") for l in libro.read_text().splitlines()] if libro.exists() else []
                 paso(f"Instagram: contenedor de {fmt} procesado SIN publicar", est == "FINISHED", f"contenedor {cid}: {est}" + ("" if est == "FINISHED" else f" · {instagram.detalle_contenedor(g, cid)}") + f" · ruta: {' → '.join(ruta)}")
