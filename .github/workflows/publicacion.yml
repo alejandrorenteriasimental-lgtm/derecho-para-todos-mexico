@@ -49,3 +49,17 @@ jobs:
           git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
           git add -A registro estado || true
           git diff --cached --quiet || (git commit -m "publicacion ${{ github.run_id }}" && git pull --rebase -q && git push)
+
+  aviso_falla:   # 13-12-2026: si algo falla, abre (una sola vez por día y flujo) un issue asignado al responsable; GitHub le avisa por correo y en la app
+    needs: [publicar]
+    if: failure()
+    runs-on: ubuntu-latest
+    permissions: { issues: write }
+    steps:
+      - env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          T="Falla en ${{ github.workflow }} ($(TZ=America/Mexico_City date +%F))"
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$T in:title" --json number --jq length | grep -qx 0 || exit 0
+          gh issue create --repo "$GITHUB_REPOSITORY" --assignee "${{ github.repository_owner }}" --label fallo --title "$T" \
+            --body "Corrida: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Lo ya programado en Facebook y YouTube sigue en pie; el sistema reintenta en la siguiente corrida." \
+          || gh issue create --repo "$GITHUB_REPOSITORY" --assignee "${{ github.repository_owner }}" --title "$T" --body "Corrida: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
