@@ -233,3 +233,18 @@ def test_version_larga_tiktok_no_entra_a_la_cola_ni_se_publica(raiz):
     assert "X1-TT" not in trabajos and "X2-TT" not in trabajos and "X1-TT" not in raiz.producidas
     assert not (raiz / "piezas/X1-TT/salida").exists()
     assert ciclo.es_derivada("R20261214-T108-TT") and ciclo.es_derivada("R20261123-T031-IG") and not ciclo.es_derivada("R20261214-T108")
+
+
+def test_lote_en_pausa_no_redacta_solicitudes_antiguas(raiz):
+    """14-12-2026: con data/lote_piloto.json en pausa el ciclo redactó solicitudes de octubre fuera de lote (T010, T028…).
+    Con el lote en pausa no se redacta nada ni se llama al modelo."""
+    (raiz / "data").mkdir(exist_ok=True)
+    (raiz / "data" / "lote_piloto.json").write_text(json.dumps({"id": "lote-13", "activo": False, "temas": []}))
+    sol_dir = raiz / "estado" / "solicitudes"; sol_dir.mkdir(parents=True, exist_ok=True)
+    sol = {"fecha": "2026-10-31", "formato": "reel", "tema_id": "T010", "titulo": "x", "estado": "PENDIENTE_GUION"}
+    (sol_dir / "2026-10-31_reel_T010.json").write_text(json.dumps(sol))
+    def transporte(*a, **k): raise AssertionError("no debe consultarse ninguna fuente")
+    c = {"trabajos": {}}
+    ciclo.redactar_pendientes(c, {}, transporte, {"REDACCIONES_POR_FORMATO": "2"}, simulador=lambda *a, **k: (_ for _ in ()).throw(AssertionError("no debe redactarse")))
+    assert json.loads((sol_dir / "2026-10-31_reel_T010.json").read_text())["estado"] == "PENDIENTE_GUION"
+    assert "redaccion_pausada" in (raiz / "estado" / "bitacora.jsonl").read_text()

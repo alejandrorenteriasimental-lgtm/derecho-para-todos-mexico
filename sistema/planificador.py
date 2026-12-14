@@ -95,6 +95,15 @@ def lote_activo():
     return d if d.get("activo") else None
 
 
+def lote_pausado():
+    """True si existe data/lote_piloto.json y está en pausa ("activo": false). Desde el piloto toda la redacción sale de un
+    lote; con el lote en pausa (13-12-2026, orden del responsable de reducir consumo) no se redacta nada. Antes, con
+    lote_activo() = None, el ciclo redactaba solicitudes antiguas del catálogo (14-12: T010, T028, T068v2… de octubre)."""
+    try: d = json.loads(LOTE.read_text())
+    except (OSError, ValueError): return False
+    return not d.get("activo")
+
+
 def planificar_lote(lote, escribir=True):
     """Crea (una sola vez) las solicitudes del lote piloto: pregunta, tipo y artículos fijados por el plan editorial."""
     cat = {r["id"]: r for r in cargar_catalogo()}

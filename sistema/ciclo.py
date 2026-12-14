@@ -129,6 +129,8 @@ def redactar_pendientes(c, resumen, transporte, env, simulador=None):
     planificador.RAIZ = RAIZ; planificador.SOLICITUDES = RAIZ / "estado" / "solicitudes"; planificador.LOTE = RAIZ / "data" / "lote_piloto.json"
     redactor.ANALISIS = RAIZ / "estado" / "analisis"
     import modelos; modelos.USO = RAIZ / "estado" / "uso_ia.jsonl"; modelos.Modelo.llamadas_ciclo = 0; modelos.Modelo.caidos_ciclo = set()
+    if planificador.lote_pausado():                           # 14-12-2026: lote en pausa = no se redacta nada (ni el catálogo antiguo)
+        cola.log({"evento": "redaccion_pausada", "motivo": "data/lote_piloto.json en pausa (activo=false)"}); return
     planificador.planificar(dias=7, desde=_hoy_mx(), env=env, escribir=True)
     import time as _t; t0 = _t.time(); limite = modelos.config().get("presupuesto_redaccion_s", 1500)
     reabrir_por_cambio()
