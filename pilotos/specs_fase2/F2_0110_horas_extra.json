@@ -1,0 +1,25 @@
+{
+ "id": "F2_0110_horas_extra", "fecha": "2027-01-10", "estilo": "C · explicación (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 66 y 68 (texto oficial, última reforma DOF 14-05-2026) y Decreto DOF 01-05-2026, transitorio Cuarto (límite de 9 horas extra semanales en 2027).",
+ "doc_dir": "pilotos/doc_lft59", "doc2_dir": "pilotos/doc_dof_jornada", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "tienda", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "ESTA SEMANA",
+   "personajes": [{"quien": "ANA", "x": 360, "pose": "parado", "pose2": "preocupada", "emo": "neutral", "emo2": "duda", "en": "dos horas"}, {"quien": "JEFE", "x": 780, "pose": "habla", "emo": "neutral", "en": "Le pidieron"}],
+   "texto": "Le pidieron a Ana quedarse dos horas más, tres días de esta semana. ¿Cómo se le deben pagar esas horas?", "pausa": 0.5},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "La jornada de trabajo podrá prolongarse por circunstancias extraordinarias", "encabezado": "TEXTO LITERAL · ART. 66", "fuente": "Ley Federal del Trabajo, art. 66",
+   "texto": "El artículo sesenta y seis de la Ley Federal del Trabajo dice que «la jornada de trabajo podrá prolongarse por circunstancias extraordinarias»."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "un cien por ciento más de lo fijado para las horas ordinarias", "encabezado": "TEXTO LITERAL · ART. 66", "fuente": "Ley Federal del Trabajo, art. 66",
+   "texto": "Y que ese tiempo se paga con «un cien por ciento más de lo fijado para las horas ordinarias». O sea, al doble."},
+  {"tipo": "p_calculo", "titulo": ["HAGAMOS LA *CUENTA*"], "rotulo": "EJEMPLO", "encabezado": "HORAS EXTRA DE ANA",
+   "filas": [{"etiqueta": "Hora ordinaria", "valor": 60, "en": "sesenta pesos"}, {"etiqueta": "Hora extra (al doble)", "valor": 120, "en": "ciento veinte", "color": "#1E6E46"}],
+   "total": {"etiqueta": "6 horas extra", "valor": 720, "en": "setecientos veinte"}, "nota": "Dentro del límite semanal",
+   "texto": "Si la hora ordinaria de Ana vale sesenta pesos, cada hora extra vale ciento veinte. Por seis horas extra, setecientos veinte pesos.", "extra": 1.0},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "La duración de la jornada extraordinaria", "encabezado": "TEXTO LITERAL · DECRETO, TRANSITORIO CUARTO", "fuente": "DOF 01-05-2026, transitorio Cuarto",
+   "texto": "¿Cuántas horas extra se permiten? El transitorio cuarto del decreto de mayo establece que «la duración de la jornada extraordinaria» también sube de forma gradual: en dos mil veintisiete son nueve a la semana, y llegará a doce en dos mil treinta."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "un doscientos por ciento más", "encabezado": "TEXTO LITERAL · ART. 68", "fuente": "Ley Federal del Trabajo, art. 68",
+   "texto": "Si se rebasa ese límite, el artículo sesenta y ocho obliga a pagar «un doscientos por ciento más», es decir, el triple, y ese exceso no puede pasar de cuatro horas a la semana."},
+  {"tipo": "p_alerta", "titulo": ["*12 HORAS* AL DÍA, MÁXIMO"], "paleta": "vino", "tarjeta": "Jornada ordinaria más extraordinaria: nunca más de doce horas diarias (art. 68).",
+   "texto": "Además, sumando la jornada normal y la extra, en ningún caso puedes trabajar más de doce horas en un día."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

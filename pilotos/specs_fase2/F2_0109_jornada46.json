@@ -1,0 +1,24 @@
+{
+ "id": "F2_0109_jornada46", "fecha": "2027-01-09", "estilo": "C · explicación (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 59 y 66 (texto oficial, última reforma DOF 14-05-2026) y Decreto DOF 01-05-2026, transitorios Segundo y Séptimo (cotejo visual de la página oficial).",
+ "doc_dir": "pilotos/doc_lft59", "doc2_dir": "pilotos/doc_dof_jornada", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "tienda", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "ENERO 2027",
+   "personajes": [{"quien": "LUIS", "x": 540, "pose": "parado", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "cuarenta y ocho"}],
+   "texto": "Luis trabaja cuarenta y ocho horas a la semana, como siempre. Pero escuchó que en enero cambió la ley. ¿Su jornada sigue igual?", "pausa": 0.5},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "cuarenta horas semanales", "encabezado": "TEXTO LITERAL · ART. 59", "fuente": "Ley Federal del Trabajo, art. 59",
+   "texto": "La reforma de mayo de dos mil veintiséis cambió el artículo cincuenta y nueve de la Ley Federal del Trabajo. Ahora la jornada ordinaria máxima será de «cuarenta horas semanales». Pero eso no llega de golpe."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "se alcanzará de manera gradual", "encabezado": "TEXTO LITERAL · DECRETO, TRANSITORIO SEGUNDO", "fuente": "DOF 01-05-2026, transitorio Segundo",
+   "texto": "El transitorio segundo del decreto dice que esa duración «se alcanzará de manera gradual», a partir del primero de enero de cada año."},
+  {"tipo": "p_linea", "titulo": ["*HORAS* POR SEMANA"], "paleta": "azul",
+   "puntos": [{"etiqueta": "48", "sub": "2026", "en": "cuarenta y ocho"}, {"etiqueta": "46", "sub": "2027", "en": "cuarenta y seis"}, {"etiqueta": "44", "sub": "2028", "en": "cuarenta y cuatro"}, {"etiqueta": "42", "sub": "2029", "en": "cuarenta y dos"}, {"etiqueta": "40", "sub": "2030", "en": "cuarenta en"}],
+   "texto": "Cuarenta y ocho horas en dos mil veintiséis, cuarenta y seis en dos mil veintisiete, cuarenta y cuatro en dos mil veintiocho, cuarenta y dos en dos mil veintinueve y cuarenta en dos mil treinta."},
+  {"tipo": "p_respuesta", "palabra": "46 H", "sub": "Máximo de la jornada ordinaria semanal desde el 1 de enero de 2027", "paleta": "jade", "tamCifra": 240,
+   "texto": "Entonces, desde este mes, la jornada ordinaria máxima es de cuarenta y seis horas a la semana. La de Luis ya no puede seguir igual."},
+  {"tipo": "p_alerta", "titulo": ["*SIN* BAJAR EL SUELDO"], "paleta": "vino", "tarjeta": "El transitorio Séptimo prohíbe que la reducción disminuya sueldos, salarios o prestaciones.",
+   "texto": "Y un punto clave: el transitorio séptimo dice que la reducción de la jornada no puede implicar que te bajen el sueldo, el salario ni las prestaciones."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "un cien por ciento más de lo fijado para las horas ordinarias", "encabezado": "TEXTO LITERAL · ART. 66", "fuente": "Ley Federal del Trabajo, art. 66",
+   "texto": "Si se trabaja más allá de la jornada, esas horas son extraordinarias. El artículo sesenta y seis dice que se pagan con «un cien por ciento más de lo fijado para las horas ordinarias»."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

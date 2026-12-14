@@ -127,6 +127,18 @@ def descargar(entrada, destino, env=os.environ, abrir=urllib.request.urlopen):
     return f
 
 
+def url_publica(entrada, env=os.environ, abrir=urllib.request.urlopen):
+    """URL pública del archivo en las versiones del repositorio público (IG la descarga con video_url). None si falla."""
+    if env.get("IG_VIA") != "video_url" or not entrada.get("asset_id"): return None
+    repo = env.get("GITHUB_REPOSITORY", "alejandrorenteriasimental-lgtm/derecho-para-todos-mexico")
+    try:
+        req = urllib.request.Request(f'https://api.github.com/repos/{repo}/releases/assets/{entrada["asset_id"]}',
+                                     headers={"Accept": "application/vnd.github+json", "Authorization": f'Bearer {env.get("GITHUB_TOKEN", "")}'})
+        with abrir(req, timeout=60) as r: return json.loads(r.read()).get("browser_download_url")
+    except Exception:
+        return None
+
+
 VERSIONES_IG = RAIZ / "estado" / "versiones_ig.json"
 
 
@@ -162,7 +174,7 @@ def con_autorizacion(env, archivo=None):
     try: a = json.loads(Path(archivo).read_text())
     except (OSError, ValueError): return dict(env)
     out = dict(env)
-    for k in ("PUBLICAR", "LANZAMIENTO_AUTORIZADO", "IG_REELS", "IG_REEL_MAX_S", "YOUTUBE", "TIKTOK", "TIKTOK_MODO", "PUBLICAR_HASTA", "PUBLICAR_DESDE", "ADELANTO_AUTORIZADO", "ADELANTO_RESERVA", "IG_VENTANA_H"):
+    for k in ("PUBLICAR", "LANZAMIENTO_AUTORIZADO", "IG_REELS", "IG_VIA", "IG_REEL_MAX_S", "YOUTUBE", "TIKTOK", "TIKTOK_MODO", "PUBLICAR_HASTA", "PUBLICAR_DESDE", "ADELANTO_AUTORIZADO", "ADELANTO_RESERVA", "IG_VENTANA_H"):
         if not out.get(k) and a.get(k) is not None: out[k] = str(a[k])
     return out
 
@@ -229,7 +241,8 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
                         acc["instagram"] = "REEL_IG_EN_ESPERA"     # Reel fuera del límite de IG o Reels de IG desactivados; no detiene lo demás
                 elif timedelta(0) <= ahora - cuando <= ventana_ig:
                     f = bajar(e, carpeta, env); comprobar(e, f, ahora)
-                    r = instagram.publicar_ig(e["pieza"], fmt, f, texto(e["pieza"]), e["version"], modo=modo, env=env, http=http)
+                    r = instagram.publicar_ig(e["pieza"], fmt, f, texto(e["pieza"]), e["version"], modo=modo, env=env, http=http,
+                                              video_url=url_publica(e, env) if fmt == "reel" else None)
                     acc["instagram"] = r.get("estado")
                 elif ahora - cuando > ventana_ig and modo == "real" and (fmt == "imagen" or env.get("IG_REELS") in ("1", "corto")):
                     marcas = [publicar.marca(e["pieza"], e["version"]) + "-ig"]
