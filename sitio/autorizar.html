@@ -22,7 +22,9 @@
   const cuerpo = '```\n' + JSON.stringify({ plataforma, cifrado, llave, iv: b64(iv) }) + '\n```';
   const url = 'https://github.com/alejandrorenteriasimental-lgtm/derecho-para-todos-mexico/issues/new?title=' +
     encodeURIComponent('[Conexión] ' + plataforma) + '&body=' + encodeURIComponent(cuerpo);
-  m.textContent = 'Código cifrado. Abriendo GitHub para registrar la conexión…';
-  location.replace(url);
+  m.textContent = 'Código cifrado. Registra la conexión en GitHub:';
+  const pre = document.createElement('pre'); pre.id = 'bloque'; pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;font-size:12px;background:#f4f4f4;padding:12px';
+  pre.textContent = cuerpo; m.after(pre);
+  const a = document.createElement('a'); a.href = url; a.textContent = 'Abrir GitHub con el bloque prellenado'; pre.after(a);
 })().catch(e => { document.getElementById('m').textContent = 'Error: ' + (e.name || '') + ' ' + (e.message || ''); });
 </script></body></html>
