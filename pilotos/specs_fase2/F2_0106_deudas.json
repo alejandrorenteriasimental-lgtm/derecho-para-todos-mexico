@@ -1,0 +1,129 @@
+{
+ "id": "F2_0106_deudas",
+ "fecha": "2027-01-06",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "documental",
+ "base": "Fase 2 · CPEUM art. 17, último párrafo (texto oficial, última reforma DOF 07-10-2026)",
+ "doc_dir": "pilotos/doc_cpeum17",
+ "pausa": 0.55,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«SI NO PAGAS, VAS A LA CÁRCEL»",
+   "personajes": [
+    {
+     "quien": "DONA",
+     "x": 520,
+     "pose": "telefono",
+     "telefono": true,
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "vas a ir"
+    }
+   ],
+   "texto": "Suena el teléfono. Una voz le dice a doña Carmen: «Si no pagas, vas a ir a la cárcel». ¿De verdad te pueden meter a prisión por una deuda?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "No por una deuda puramente civil",
+   "color": "#E5645A",
+   "paleta": "noche",
+   "texto": "Por una deuda puramente civil, no."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Nadie puede ser aprisionado por deudas de carácter puramente civil",
+   "encabezado": "TEXTO LITERAL · ART. 17",
+   "fuente": "Constitución, art. 17",
+   "texto": "El artículo diecisiete de la Constitución lo dice así: «Nadie puede ser aprisionado por deudas de carácter puramente civil»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "DEBER DINERO",
+    "puntos": [
+     "No te lleva a prisión por sí mismo"
+    ]
+   },
+   "der": {
+    "titulo": "UN DELITO",
+    "puntos": [
+     "Como un fraude: eso sí puede tener consecuencias penales"
+    ]
+   },
+   "en_der": "Otra cosa",
+   "texto": "Deber dinero, por sí mismo, no te lleva a prisión. Otra cosa es cometer un delito, como un fraude: eso sí puede tener consecuencias penales."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "tarjeta": "La deuda no desaparece: te pueden demandar ante un juez para cobrarla.",
+   "texto": "Pero ojo: eso no borra la deuda. Te pueden demandar ante un juez para cobrarla."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "LO QUE UN DESPACHO *NO DEBE*"
+   ],
+   "paleta": "vino",
+   "items": [
+    {
+     "texto": "Amenazar o insultar",
+     "icono": "x",
+     "en": "amenazar"
+    },
+    {
+     "texto": "Fingir ser autoridad",
+     "sub": "Ni enviar papeles que parezcan judiciales",
+     "icono": "x",
+     "en": "hacerse pasar"
+    },
+    {
+     "texto": "Cobrarle a otra persona",
+     "sub": "Que no es la deudora",
+     "icono": "x",
+     "en": "cobrarle"
+    }
+   ],
+   "texto": "Y si la deuda es con un banco o una financiera, las reglas de la Condusef prohíben a los despachos de cobranza amenazar, hacerse pasar por autoridad o cobrarle a alguien que no es el deudor."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *AMENAZAN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "No te dejes presionar",
+     "sub": "Una deuda civil no es motivo de cárcel",
+     "en": "No te dejes"
+    },
+    {
+     "titulo": "Guarda las pruebas",
+     "sub": "Mensajes, llamadas, cartas",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Queja ante la Condusef",
+     "sub": "Si el acreedor es un banco o financiera",
+     "en": "Condusef"
+    }
+   ],
+   "texto": "Si te amenazan con la cárcel: no te dejes presionar, guarda mensajes y llamadas, y si el acreedor es un banco o una financiera, puedes presentar una queja ante la Condusef."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal."
+  }
+ ]
+}

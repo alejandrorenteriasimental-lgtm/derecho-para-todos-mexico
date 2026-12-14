@@ -1,0 +1,122 @@
+{
+ "id": "F2_0105_renuncia",
+ "fecha": "2027-01-05",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TUS DERECHOS EN EL TRABAJO",
+ "musica": "documental",
+ "base": "Fase 2 · LFT arts. 79, 87 y 162 (texto oficial, última reforma DOF 14-05-2026); art. 48 para el contraste con el despido",
+ "doc_dir": "pilotos/doc_lft79",
+ "doc2_dir": "pilotos/doc_lft87",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "ÚLTIMO DÍA",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "entrega",
+     "pose2": "piensa",
+     "emo": "firme",
+     "emo2": "duda",
+     "en": "se pregunta",
+     "papel": true
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "recibe",
+     "emo": "neutral"
+    }
+   ],
+   "texto": "Ana decidió renunciar. Entregó su carta y ahora se pregunta: ¿me tienen que pagar algo?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "SÍ",
+   "sub": "Lo que ya ganaste se paga",
+   "paleta": "jade",
+   "texto": "Sí. Aunque la decisión fue tuya, hay pagos que ya ganaste y que te deben entregar."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "LO QUE *TE TOCA*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Días trabajados",
+     "sub": "El sueldo que aún no te pagan",
+     "icono": "dinero",
+     "en": "Primero"
+    },
+    {
+     "texto": "Vacaciones",
+     "sub": "La parte del tiempo que trabajaste",
+     "icono": "sombrilla",
+     "en": "Segundo"
+    },
+    {
+     "texto": "Aguinaldo",
+     "sub": "La parte proporcional",
+     "icono": "caja",
+     "en": "tercero"
+    }
+   ],
+   "texto": "Primero, el sueldo de los días que trabajaste y aún no te pagan. Segundo, la parte de tus vacaciones que corresponde al tiempo trabajado. Y tercero, la parte proporcional de tu aguinaldo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "una remuneración proporcionada al tiempo de servicios prestados",
+   "encabezado": "TEXTO LITERAL · ART. 79",
+   "fuente": "Ley Federal del Trabajo, art. 79",
+   "texto": "Sobre las vacaciones, el artículo setenta y nueve dice que, si la relación termina antes de cumplir el año, tienes derecho a «una remuneración proporcionada al tiempo de servicios prestados»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "la parte proporcional del mismo",
+   "encabezado": "TEXTO LITERAL · ART. 87",
+   "fuente": "Ley Federal del Trabajo, art. 87",
+   "texto": "Y sobre el aguinaldo, el artículo ochenta y siete dice que quien no completó el año tiene derecho a que se le pague «la parte proporcional del mismo»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "RENUNCIA VOLUNTARIA",
+    "puntos": [
+     "Te pagan lo que ya ganaste"
+    ]
+   },
+   "der": {
+    "titulo": "DESPIDO SIN CAUSA",
+    "puntos": [
+     "Además puedes pedir reinstalación o indemnización"
+    ]
+   },
+   "en_der": "despido",
+   "texto": "Ojo: la indemnización de tres meses es para el despido sin causa, no para una renuncia voluntaria."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*PRIMA DE ANTIGÜEDAD*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Si renuncias, se paga a trabajadores de planta con al menos 15 años de servicio.",
+   "texto": "Y la prima de antigüedad, si renuncias, se paga a los trabajadores de planta que tengan por lo menos quince años de servicio."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}
