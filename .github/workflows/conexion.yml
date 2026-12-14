@@ -1,0 +1,40 @@
+# Conexión segura de TikTok o YouTube: el issue «[Conexión] …» trae el código CIFRADO (lo cifra sitio/autorizar.html).
+# Solo actúa si el issue lo abrió el dueño del repositorio. Canjea el código, guarda tokens cifrados y cierra el issue.
+name: conexion
+on:
+  issues:
+    types: [opened]
+concurrency: { group: tiktok, cancel-in-progress: false }
+permissions: { contents: write, issues: write }
+jobs:
+  canjear:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[Conexión]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q "cryptography>=42"
+      - name: Descifrar y canjear
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          RESULTADO: /tmp/conexion.json
+        run: python sistema/conexion_segura.py canjear
+      - name: Guardar tokens cifrados
+        if: always()
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          mkdir -p registro/automatizacion && cp /tmp/conexion.json registro/automatizacion/conexion_$(date -u +%Y%m%d%H%M%S).json 2>/dev/null || true
+          git add estado/tiktok_token.enc estado/youtube_token.enc registro/automatizacion 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "conexión segura ${{ github.run_id }}" && git pull --rebase -q && git push)
+      - name: Responder y cerrar
+        if: always()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}", N: "${{ github.event.issue.number }}" }
+        run: |
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "Resultado: $(cat /tmp/conexion.json 2>/dev/null || echo 'sin resultado')"
+          gh issue close "$N" --repo "$GITHUB_REPOSITORY"

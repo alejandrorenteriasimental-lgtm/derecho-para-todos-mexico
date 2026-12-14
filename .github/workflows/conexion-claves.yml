@@ -1,0 +1,17 @@
+# Genera el par de claves de la conexión segura (pública en sitio/, privada cifrada en estado/). Solo a mano.
+name: conexion-claves
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  claves:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q "cryptography>=42"
+      - env: { TIKTOK_CLAVE: "${{ secrets.TIKTOK_CLAVE }}" }
+        run: python sistema/conexion_segura.py claves
+      - run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add sitio/clave_publica.json estado/clave_conexion.enc && git commit -qm "conexión segura: claves" && git pull --rebase -q && git push

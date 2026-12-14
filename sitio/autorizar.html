@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aquí Dice la Ley · Conexión segura</title><link rel="stylesheet" href="estilo.css"></head>
+<body><main style="max-width:640px;margin:40px auto;padding:0 20px;font-family:system-ui,sans-serif">
+<h1>Conexión segura</h1><p id="m">Procesando la autorización…</p>
+<p style="color:#666;font-size:14px">El código de autorización se cifra en este navegador con la clave pública del proyecto. Solo el proceso automático del repositorio puede descifrarlo, canjearlo una vez y guardar el acceso cifrado. El código nunca se muestra ni se guarda en claro.</p>
+</main>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search), codigo = q.get('code'), estado = q.get('state') || '';
+  history.replaceState(null, '', location.pathname);           // quita el código de la barra de direcciones y del historial
+  const m = document.getElementById('m');
+  if (!codigo) { m.textContent = 'No llegó ningún código de autorización.' + (q.get('error') ? ' Error: ' + q.get('error') : ''); return; }
+  const plataforma = estado.startsWith('yt') ? 'youtube' : 'tiktok';
+  const k = await (await fetch('clave_publica.json', { cache: 'no-store' })).json();
+  const der = Uint8Array.from(atob(k.spki_b64), c => c.charCodeAt(0));
+  const pub = await crypto.subtle.importKey('spki', der, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['encrypt']);
+  const c = new Uint8Array(await crypto.subtle.encrypt({ name: 'RSA-OAEP' }, pub, new TextEncoder().encode(codigo)));
+  const cifrado = btoa(String.fromCharCode(...c));
+  const cuerpo = '```\n' + JSON.stringify({ plataforma, cifrado }) + '\n```';
+  const url = 'https://github.com/alejandrorenteriasimental-lgtm/derecho-para-todos-mexico/issues/new?title=' +
+    encodeURIComponent('[Conexión] ' + plataforma) + '&body=' + encodeURIComponent(cuerpo);
+  m.textContent = 'Código cifrado. Abriendo GitHub para registrar la conexión…';
+  location.replace(url);
+})().catch(e => { document.getElementById('m').textContent = 'Error: ' + e.message; });
+</script></body></html>
