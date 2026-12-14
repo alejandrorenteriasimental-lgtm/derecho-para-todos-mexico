@@ -14,12 +14,15 @@
   const k = await (await fetch('clave_publica.json', { cache: 'no-store' })).json();
   const der = Uint8Array.from(atob(k.spki_b64), c => c.charCodeAt(0));
   const pub = await crypto.subtle.importKey('spki', der, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['encrypt']);
-  const c = new Uint8Array(await crypto.subtle.encrypt({ name: 'RSA-OAEP' }, pub, new TextEncoder().encode(codigo)));
-  const cifrado = btoa(String.fromCharCode(...c));
-  const cuerpo = '```\n' + JSON.stringify({ plataforma, cifrado }) + '\n```';
+  const b64 = u => btoa(String.fromCharCode(...new Uint8Array(u)));
+  const aes = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt']);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const cifrado = b64(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, new TextEncoder().encode(codigo)));
+  const llave = b64(await crypto.subtle.encrypt({ name: 'RSA-OAEP' }, pub, await crypto.subtle.exportKey('raw', aes)));
+  const cuerpo = '```\n' + JSON.stringify({ plataforma, cifrado, llave, iv: b64(iv) }) + '\n```';
   const url = 'https://github.com/alejandrorenteriasimental-lgtm/derecho-para-todos-mexico/issues/new?title=' +
     encodeURIComponent('[Conexión] ' + plataforma) + '&body=' + encodeURIComponent(cuerpo);
   m.textContent = 'Código cifrado. Abriendo GitHub para registrar la conexión…';
   location.replace(url);
-})().catch(e => { document.getElementById('m').textContent = 'Error: ' + e.message; });
+})().catch(e => { document.getElementById('m').textContent = 'Error: ' + (e.name || '') + ' ' + (e.message || ''); });
 </script></body></html>

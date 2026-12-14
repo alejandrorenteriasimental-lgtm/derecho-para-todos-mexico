@@ -30,11 +30,16 @@ def claves(env):
     print("claves generadas")
 
 
-def descifrar(env, cifrado_b64):
+def descifrar(env, cifrado_b64, llave_b64=None, iv_b64=None):
+    """Híbrido: RSA-OAEP envuelve una llave AES-GCM de un solo uso (los códigos de TikTok exceden lo que RSA cifra directo)."""
     from cryptography.hazmat.primitives import serialization, hashes
     from cryptography.hazmat.primitives.asymmetric import padding
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
     k = serialization.load_pem_private_key(_fernet(env["TIKTOK_CLAVE"]).decrypt(PRIV.read_bytes()), password=None)
-    return k.decrypt(base64.b64decode(cifrado_b64), padding.OAEP(mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None)).decode()
+    oaep = padding.OAEP(mgf=padding.MGF1(hashes.SHA256()), algorithm=hashes.SHA256(), label=None)
+    if not llave_b64: return k.decrypt(base64.b64decode(cifrado_b64), oaep).decode()
+    aes = k.decrypt(base64.b64decode(llave_b64), oaep)
+    return AESGCM(aes).decrypt(base64.b64decode(iv_b64), base64.b64decode(cifrado_b64), None).decode()
 
 
 def canjear_youtube(env, codigo, redirect):
@@ -62,7 +67,7 @@ def canjear_tiktok(env, codigo, redirect):
 def canjear(env):
     try: d = json.loads(env["ISSUE_BODY"].strip().strip("`").strip())
     except ValueError: return {"ok": False, "error": "el cuerpo del issue no es el bloque esperado"}
-    plataforma, codigo = d.get("plataforma"), descifrar(env, d["cifrado"])
+    plataforma, codigo = d.get("plataforma"), descifrar(env, d["cifrado"], d.get("llave"), d.get("iv"))
     redirect = SITIO
     return canjear_tiktok(env, codigo, redirect) if plataforma == "tiktok" else canjear_youtube(env, codigo, redirect) if plataforma == "youtube" else {"ok": False, "error": "plataforma desconocida"}
 
