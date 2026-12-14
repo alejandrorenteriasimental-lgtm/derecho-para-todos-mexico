@@ -29,6 +29,33 @@ def inverso(s):
     return s
 
 
+def sintetizar_prosodia(texto, voz, pausa):
+    """Dirección de voz por oración (Kokoro no admite SSML): preguntas un poco más lentas y con más pausa; oraciones
+    con datos (artículos, cifras, plazos) más lentas para que se entiendan; microfundidos para evitar chasquidos;
+    pausa breve tras «:»."""
+    piezas, tiempos, t, sr0 = [], [], 0.0, 24000
+    for f in voces.frases(texto):
+        v = dict(voz); base = voz.get("velocidad", 1.0)
+        if f.endswith("?"): v["velocidad"] = base * .95
+        elif re.search(r"\d|artículo|meses|días|por ciento|pesos|años|horas", f, re.I): v["velocidad"] = base * .96
+        a, sr = voces.sintetizar_frase(f, v); sr0 = sr
+        idx = np.where(np.abs(a) > .006)[0]
+        if len(idx): a = a[max(0, idx[0] - int(.03 * sr)): idx[-1] + int(.09 * sr)]
+        n = min(len(a) // 4, int(.012 * sr)); a = a.copy()
+        if n: a[:n] *= np.linspace(0, 1, n); a[-n:] *= np.linspace(1, 0, n)
+        pz = pausa * (1.45 if f.endswith("?") else 1.0) + (.08 if ":" in f else 0)
+        tiempos.append((f, round(t, 3), round(t + len(a) / sr, 3)))
+        piezas += [a.astype(np.float32), np.zeros(int(pz * sr), np.float32)]; t += len(a) / sr + pz
+    return np.concatenate(piezas), sr0, tiempos
+
+
+# Posproducción de voz v3: limpieza de graves, menos «caja», presencia y aire suaves, de-esser, compresión ligera y una
+# sala muy discreta (quita la sequedad artificial), sonoridad −16 LUFS.
+CADENA_V3 = ("highpass=f=80,equalizer=f=320:t=q:w=1.1:g=-2.5,equalizer=f=3200:t=q:w=1.4:g=2,highshelf=f=9500:g=1.5,"
+             "deesser=i=0.4,acompressor=threshold=0.1:ratio=2.2:attack=6:release=140:makeup=1.25,"
+             "aecho=0.9:0.55:18|31:0.07|0.05,alimiter=limit=0.95,loudnorm=I=-16:TP=-1.5:LRA=8,aresample=48000")
+
+
 def voz_config(spec):
     if spec.get("voz"): return spec["voz"]
     return json.loads((AQUI / "voz.json").read_text())["voz"]
@@ -46,7 +73,7 @@ def narrar(spec, tmp):
         if not e.get("texto"):
             e["ini"], e["fin"] = round(t, 3), round(t + e.get("dur", 2.5), 3); e["marcas"] = [0]
             pistas.append(np.zeros(int(e.get("dur", 2.5) * sr0), np.float32)); t += e.get("dur", 2.5); continue
-        audio, sr, ors = voces.sintetizar(lexico(e["texto"]), voz, pausa=e.get("pausa_oracion", .32), con_tiempos=True); sr0 = sr
+        audio, sr, ors = sintetizar_prosodia(lexico(e["texto"]), voz, e.get("pausa_oracion", .32)); sr0 = sr
         idx = np.where(np.abs(audio) > .006)[0]
         if len(idx): audio = audio[: idx[-1] + int(.08 * sr)]
         dur = len(audio) / sr; extra = e.get("extra", 0)
@@ -63,7 +90,7 @@ def narrar(spec, tmp):
     spec["escenas"][-1]["fin"] = round(t + spec.get("cola", 1.0), 3)
     spec["duracion"] = spec["escenas"][-1]["fin"]; spec["palabras"] = palabras
     crudo = tmp / "voz_cruda.wav"; sf.write(crudo, np.concatenate(pistas), sr0)
-    voces.postproceso(crudo, tmp / "voz.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(crudo), "-af", CADENA_V3, "-ac", "1", str(tmp / "voz.wav")], check=True)
     return spec
 
 

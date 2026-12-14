@@ -35,7 +35,7 @@ function recorteDoc(img, meta, cita, x, y, w, h, k = 1) {
 }
 const CAR = {
  despido: [
-  () => { oficinaFondo(); g.save(); g.translate(0, -320); persona({ ...MARTA, x: 330, y: 1262, s: 1.02, t: 2, pose: 'lee', emo: 'preocupada', papel: true }); persona({ ...JEFE, x: 760, y: 1250, s: 1.05, dir: -1, t: 2, pose: 'habla', emo: 'firme' }); g.restore();
+  () => { oficinaFondo(); g.save(); g.translate(0, -320); g.translate(540, 900); g.scale(1.12, 1.12); g.translate(-540, -900); persona({ ...MARTA, x: 330, y: 1262, s: 1.02, t: 2, pose: 'lee', emo: 'preocupada', papel: true }); persona({ ...JEFE, x: 760, y: 1250, s: 1.05, dir: -1, t: 2, pose: 'habla', emo: 'firme' }); g.restore();
     g.fillStyle = C.noche; g.fillRect(0, 900, W, H - 900); etiqueta('GUÍA PARA GUARDAR', 60, 950, 1, { size: 26 });
     txt('Te despidieron', 60, 1060, { f: 'InterD', w: 900, size: 92 }); txt('sin causa:', 60, 1150, { f: 'InterD', w: 900, size: 92 }); txt('esto puedes pedir', 60, 1215, { f: 'InterD', w: 900, size: 52, color: C.cem }); pie(1, 6); },
   () => { fondoClaro(); numero('2', 60, 230); txt('opciones que puedes pedir', 230, 200, { f: 'InterD', w: 900, size: 58, color: C.tinta2 });
@@ -50,7 +50,7 @@ const CAR = {
     calendario(120, 560, 840, 12, 12.3, { cols: 6 }); fuenteNota('Ley Federal del Trabajo, artículo 48. La indemnización se calcula con el salario que corresponda a la fecha en que se realice el pago.', 1090); pie(4, 6); },
   () => { fondoClaro(); etiqueta('TEXTO LITERAL', 60, 120, 1, { size: 26 }); txt('Así lo dice la ley', 60, 270, { f: 'InterD', w: 900, size: 72, color: C.tinta2 });
     recorteDoc(IMGS.pagina, SPEC.doc, SPEC.cita, 60, 330, 960, 420);
-    txt('«…que se le reinstale en el trabajo que desempeñaba, o', 60, 840, { f: 'Lora', italic: true, size: 38, color: C.tinta2, w: 400 }); txt('que se le indemnice con el importe de tres meses', 60, 890, { f: 'Lora', italic: true, size: 38, color: C.tinta2, w: 400 }); txt('de salario…»', 60, 940, { f: 'Lora', italic: true, size: 38, color: C.tinta2, w: 400 });
+    tarjeta(60, 790, 960, 200, { fondo: '#FFFFFF', r: 20 }); txt('«', 84, 868, { f: 'Lora', size: 90, color: C.cem, w: 700 }); txt('…que se le reinstale en el trabajo que desempeñaba,', 140, 850, { f: 'Lora', italic: true, size: 36, color: C.tinta2, w: 400 }); txt('o que se le indemnice con el importe de tres', 140, 898, { f: 'Lora', italic: true, size: 36, color: C.tinta2, w: 400 }); txt('meses de salario…»', 140, 946, { f: 'Lora', italic: true, size: 36, color: C.tinta2, w: 400 });
     fuenteNota('Ley Federal del Trabajo, art. 48. Texto oficial de la Cámara de Diputados (' + ((SPEC.doc.portada || '').match(/Última Reforma DOF \d{2}-\d{2}-\d{4}/) || ['versión vigente'])[0] + ').', 1030, true); pie(5, 6, true); },
   () => { fondoOscuro(); txt('Guárdalo', W / 2, 420, { f: 'InterD', w: 900, size: 120, align: 'center' }); txt('y compártelo', W / 2, 540, { f: 'InterD', w: 900, size: 90, align: 'center', color: C.cem });
     textoBloque('con quien lo necesite.', W / 2, 640, 900, 44, { align: 'center', w: 600 });
@@ -84,6 +84,6 @@ const CAR = {
 };
 function fondoClaro() { g.fillStyle = C.crema; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(26,36,51,.035)'; for (let x = 0; x < W; x += 40) for (let y = 0; y < H; y += 40) g.fillRect(x, y, 2, 2); }
 function fondoOscuro() { estudio(0, { c1: '#1E3A5C' }); }
-function oficinaFondo() { g.save(); g.translate(0, -320); oficina(2); g.restore(); }
+function oficinaFondo() { g.save(); g.translate(0, -320); capa('of_c', () => oficina(2), 2.2); g.restore(); }
 function dibujar(nombre, i) { g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); CAR[nombre][i](); grano(1, .035); return cv.toDataURL('image/png'); }
 </script></body></html>

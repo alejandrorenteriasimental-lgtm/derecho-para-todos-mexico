@@ -15,7 +15,8 @@ _cache = {}
 def _kokoro():
     if "k" not in _cache:
         from kokoro_onnx import Kokoro
-        _cache["k"] = Kokoro(str(RAIZ / "models/kokoro-v1.0.int8.onnx"), str(RAIZ / "models/voices-v1.0.bin"))
+        completo = RAIZ / "models/kokoro-v1.0.onnx"   # modelo completo (mejor timbre que int8); int8 como respaldo
+        _cache["k"] = Kokoro(str(completo if completo.exists() else RAIZ / "models/kokoro-v1.0.int8.onnx"), str(RAIZ / "models/voices-v1.0.bin"))
     return _cache["k"]
 
 

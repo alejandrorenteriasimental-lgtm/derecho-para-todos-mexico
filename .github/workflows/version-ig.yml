@@ -23,7 +23,7 @@ jobs:
           pip install -q -r requirements.txt
       - name: Modelos de voz (caché)
         uses: actions/cache@v4
-        with: { path: models, key: modelos-v0.2-kokoro1.0-piper-claude }
+        with: { path: models, key: modelos-v0.3-kokoro1.0-completo-piper-claude }
       - run: bash sistema/descargar_modelos.sh
       - name: Copias de respaldo de fuentes oficiales (caché)
         uses: actions/cache@v4

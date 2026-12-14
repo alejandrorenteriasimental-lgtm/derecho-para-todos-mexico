@@ -11,8 +11,8 @@ function T(e, frase, def) {
   return (e._T[frase] = r);
 }
 const M = (e, i) => (e.marcas && e.marcas[Math.min(i, e.marcas.length - 1)]) ?? (e.dur * i / 4);
-const MARTA = { ropa: '#3E7C6B', pantalon: '#3B3F4D', piel: '#B97A57', pelo: '#2A1A12', peinado: 'largo', fase: 1.3 };
-const JEFE = { ropa: '#3A4250', ropa2: '#F4F1EA', corbata: '#7A2E3A', pantalon: '#2B2F3A', piel: '#D8A07A', pelo: '#6A6A6A', peinado: 'canoso', lentes: true, fase: .4 };
+const MARTA = { ropa: '#3E7C6B', saco: '#2E5E52', pantalon: '#3B3F4D', piel: '#B97A57', pelo: '#2A1A12', peinado: 'largo', fase: 1.3 };
+const JEFE = { ropa: '#F4F1EA', saco: '#3A4250', ropa2: '#F4F1EA', corbata: '#7A2E3A', pantalon: '#2B2F3A', piel: '#D8A07A', pelo: '#6A6A6A', peinado: 'canoso', lentes: true, fase: .4 };
 const VECINO = { ropa: '#7A5C8E', pantalon: '#394150', piel: '#C68B63', pelo: '#1F1712', peinado: 'corto', fase: 2.1 };
 const JUEZ = { ropa: '#14171D', ropa2: '#F4F1EA', pantalon: '#14171D', piel: '#A86F4E', pelo: '#2B2B2B', peinado: 'chongo', lentes: true, fase: .9 };
 const INSPECTOR = { ropa: '#4A5C6E', pantalon: '#2E3742', piel: '#D19A72', pelo: '#3B2A20', peinado: 'corto', gafete: true, gorra: true, fase: 1.7 };
@@ -27,18 +27,19 @@ const ESC = {};
 // ═════════════════════════════ ESTILO A · caso cotidiano ilustrado ══════════════════════════════
 ESC.a_gancho = (e, p, lt, t) => {
   const cam = camaraEn([{ p: 0, x: 540, y: 820, z: .92 }, { p: .55, x: 520, y: 760, z: 1.08 }, { p: 1, x: 430, y: 700, z: 1.28 }], p, t);
-  g.save(); aplicarCamara(cam); oficina(t);
+  g.save(); aplicarCamara(cam); capa('oficina', () => oficina(0), 1.2);
   const k1 = cl((lt - T(e, 'le dicen') + .2) / .8);
   persona({ ...JEFE, x: 760, y: 1250, s: 1.05, dir: -1, t, pose: 'habla', pose2: 'entrega', k: eo(lt / 1.2), emo: 'firme', papel: lt < T(e, 'le dicen') + .3 });
   persona({ ...MARTA, x: 360, y: 1262, s: 1.02, dir: 1, t, pose: 'escucha', pose2: k1 < .5 ? 'recibe' : 'lee', k: k1 < .5 ? eo(k1 * 2) : eo((k1 - .5) * 2), emo: 'neutral', emo2: 'preocupada', ke: eo((lt - T(e, 'le dicen') - .5) / 1.2), papel: lt > T(e, 'le dicen') + .3 });
   polvo(t, 30); g.restore();
+  g.save(); g.translate(-ruido1(t * .35) * 18, 0); capa('hojas_pp', () => { for (let i = 0; i < 6; i++) { g.save(); g.translate(-30, 1900); g.rotate(-1.1 + i * .22); g.fillStyle = i % 2 ? '#2F6B5A' : '#3E7C6B'; g.beginPath(); g.ellipse(0, -260, 60, 260, 0, 0, Math.PI * 2); g.fill(); g.restore(); } }, 14); g.restore();
   hazDeLuz(-100, 300, .35, 1400, 260, 'rgba(255,200,130,A)', .1); vineta(.5);
   rotulo('CASO HIPOTÉTICO', eo(lt / .5), { y: 150 });
   conAlfa(eo((lt - .2) / .4), () => maquina('VIERNES · 6:00 P. M.', 60, 290, (lt - .2) / 1.1, { f: 'InterD', w: 900, size: 64, color: '#fff' }));
 };
 ESC.a_pregunta = (e, p, lt, t) => {
   const cam = camaraEn([{ p: 0, x: 400, y: 820, z: 1.5 }, { p: 1, x: 390, y: 800, z: 1.72 }], p, t, 1.4);
-  g.save(); aplicarCamara(cam); oficina(t); persona({ ...MARTA, x: 360, y: 1262, s: 1.02, t, pose: 'lee', pose2: 'preocupada', k: eo((lt - .4) / 1), emo: 'preocupada', papel: lt < .6 }); g.restore();
+  g.save(); aplicarCamara(cam); capa('oficina_dof', () => oficina(0), 5); persona({ ...MARTA, x: 360, y: 1262, s: 1.02, t, pose: 'lee', pose2: 'preocupada', k: eo((lt - .4) / 1), emo: 'preocupada', papel: lt < .6 }); g.restore();
   tinte('#0B1626', .35 + .15 * eo(lt / 1), 'multiply'); vineta(.7, .2);
   const pulso = 1 + .03 * Math.max(0, Math.sin(lt * 7.5)) ** 8;
   g.save(); g.translate(W / 2, 520); g.scale(pulso, pulso); titular(['¿QUÉ PUEDE', '*PEDIR*?'], 0, 0, .15, lt, { size: 128 }); g.restore();
@@ -166,6 +167,39 @@ ESC.b_cita = (e, p, lt, t) => {
   const kz = cl(lt / 1.4); const k = kPalabras(e, e.desdeOracion || 0, null, lt);
   _pagB(e, lt, e.doc || 'doc', e.cita, k, 0, 0, 2.2, e.zoom || 3.1, kz);
   tarjeta(60, 190, 960, 110, { fondo: 'rgba(11,22,38,.9)' }); txt(e.encabezado || 'LO QUE DICE EL TEXTO', 100, 264, { f: 'InterD', w: 900, size: 46, color: C.cem });
+};
+// Documento vivo v3: la página oficial arriba (contexto y autenticidad) y la cita tipografiada abajo, legible en el
+// teléfono, que se «lee» palabra por palabra al ritmo de la narración.
+ESC.doc_cita = (e, p, lt, t) => {
+  capa('escritorio', () => escritorio(0), 3);
+  const quien = e.doc || 'doc', meta = SPEC[quien], img = IMGS[quien === 'doc' ? 'pagina' : 'pagina2']; if (!meta || !img) return;
+  const L = lineasDeCita(meta, e.cita); const kIn = eo(lt / .8);
+  const fx = L.length ? (Math.min(...L.map(l => l.x0)) + Math.max(...L.map(l => l.x1))) / 2 : meta.ancho_pt / 2, fy = L.length ? (L[0].top + L[L.length - 1].bottom) / 2 : meta.alto_pt / 2;
+  // ventana de la página auténtica
+  g.save(); g.translate(0, (1 - kIn) * -120); g.globalAlpha *= kIn;
+  const cx = W / 2, cy = 560, ww = 960, hh = 470; g.save(); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 50; g.shadowOffsetY = 24; g.fillStyle = '#fff'; rr(cx - ww / 2, cy - hh / 2, ww, hh, 18); g.fill(); g.restore();
+  g.save(); rr(cx - ww / 2, cy - hh / 2, ww, hh, 18); g.clip();
+  const anchoCita = L.length ? Math.max(...L.map(l => l.x1)) - Math.min(...L.map(l => l.x0)) : 360; const esc = Math.min((ww - 60) / anchoCita, 3) * lerp(.92, 1, eio(lt / 6));
+  const kq = kPalabras(e, 0, null, lt);
+  paginaOficial(img, meta, { cx, cy, escala: esc, foco: { x: fx, y: fy }, rot: 0, resaltes: [[L, cl(kq * 1.15)]] });
+  g.restore(); g.strokeStyle = 'rgba(0,0,0,.25)'; g.lineWidth = 2; rr(cx - ww / 2, cy - hh / 2, ww, hh, 18); g.stroke();
+  etiqueta(e.encabezado || 'TEXTO OFICIAL', 60, 270, 1, { size: 26 });
+  const ref = (meta.portada || '').match(/Última [Rr]eforma (?:publicada )?DOF \d{2}-\d{2}-\d{4}/); txt((e.fuente || '') + (ref ? ' · ' + ref[0] : ''), W - 60, 815, { size: 24, w: 600, color: 'rgba(255,255,255,.75)', align: 'right' });
+  g.restore();
+  // cita tipografiada, sincronizada con las palabras de la narración
+  const texto = e.citaTexto || e.cita; const ws = texto.split(' ');
+  const pal = (SPEC.palabras || []).filter(w => w.ini >= e.ini - .01 && w.ini < e.fin); const n0 = _norm(ws[0]), n1 = _norm(ws[1]);
+  let i0 = pal.findIndex((w, i) => _norm(w.t) === n0 && _norm(pal[i + 1]?.t) === n1); if (i0 < 0) i0 = 0;
+  const leidas = pal.slice(i0).filter(w => w.ini <= t).length;
+  const kc = eo((lt - .4) / .6); g.save(); g.globalAlpha *= kc; g.translate(0, (1 - kc) * 60);
+  const size = ws.length > 28 ? 40 : 46, lh = size * 1.32, maxW = 880; const lineas = []; let l = [];
+  g.font = fuente(size, 400, 'Lora', true); for (const w of ws) { const q = [...l, w].join(' '); if (g.measureText(q).width > maxW && l.length) { lineas.push(l); l = [w]; } else l.push(w); } if (l.length) lineas.push(l);
+  const alto = lineas.length * lh + 80, y0 = Math.max(880, 1340 - alto);
+  tarjeta(60, y0 - 30, 960, alto + 30, { fondo: C.papel, r: 22 }); txt('«', 78, y0 + 62, { f: 'Lora', size: 96, color: C.cem, w: 700 });
+  let k = 0; lineas.forEach((ln, li) => { let x = 150; ln.forEach(w => { g.font = fuente(size, 400, 'Lora', true); const ww2 = g.measureText(w + ' ').width; const leida = k < leidas;
+    if (leida && k >= leidas - 1) { g.fillStyle = 'rgba(242,181,68,.45)'; rr(x - 4, y0 + li * lh + 14, g.measureText(w).width + 8, size + 6, 6); g.fill(); }
+    txt(w, x, y0 + 50 + li * lh, { f: 'Lora', italic: true, w: 400, size, color: leida ? C.tinta2 : 'rgba(26,36,51,.32)' }); x += ww2; k++; }); });
+  g.restore(); vineta(.35);
 };
 ESC.b_juez = (e, p, lt, t) => {
   estudio(t, { c1: '#2A3F5C' }); titular(['ORDEN DE *CATEO*'], W / 2, 290, .05, lt, { size: 92 });
@@ -345,6 +379,7 @@ ESC.d_consulado = (e, p, lt, t) => {
   g.fillStyle = C.bruma; circ(...A, 16); g.fill(); txt('Francia', A[0], A[1] - 40, { size: 34, w: 800, align: 'center', color: C.bruma });
   g.fillStyle = C.cem; circ(...B, 16); g.fill(); txt('México', B[0], B[1] - 40, { size: 34, w: 800, align: 'center', color: C.cem });
   g.save(); g.strokeStyle = 'rgba(255,255,255,.5)'; g.lineWidth = 5; g.setLineDash([3, 16]); g.lineCap = 'round'; g.beginPath(); const n = 60; for (let i = 0; i <= n * k; i++) { const u = i / n; const x = lerp(A[0], B[0], u), y = lerp(A[1], B[1], u) - Math.sin(u * Math.PI) * 220; i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
+  { const u = cl(k); const x = lerp(A[0], B[0], u), y = lerp(A[1], B[1], u) - Math.sin(u * Math.PI) * 220; const a = Math.atan2(-Math.cos(u * Math.PI) * 220 * Math.PI / 1000, 1); g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(22, 0); g.lineTo(-16, -8); g.lineTo(-10, 0); g.lineTo(-16, 8); g.closePath(); g.fill(); g.fillRect(-6, -18, 6, 36); g.restore(); }
   conAlfa(eo((lt - .3) / .5), () => txt('Convención de Viena sobre Relaciones Consulares, artículo 36', W / 2, 200, { size: 32, w: 600, align: 'center', color: C.bruma }));
   const kc = cl((lt - T(e, 'el primer contacto')) / 2.2); if (kc > 0) { txt('≈ ' + contador(0, 35, kc) + ' h', W / 2, 820, { f: 'InterD', w: 900, size: 190, align: 'center', color: C.coral }); txt('hasta el primer contacto con su consulado, según la Corte', W / 2, 900, { size: 32, w: 600, align: 'center', color: C.bruma, alpha: eo(kc) }); }
   vineta(.6); letterbox();

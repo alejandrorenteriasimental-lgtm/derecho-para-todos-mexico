@@ -39,10 +39,15 @@ function render(t) {
   const ES = SPEC.escenas; let i = ES.findIndex(e => t >= e.ini && t < e.fin); if (i < 0) i = t < ES[0].ini ? 0 : ES.length - 1;
   const e = ES[i]; const lt = t - e.ini;
   dibujarEscena(i, t, g);
-  if (i > 0 && lt < TRANS) {  // barrido con estela: la escena anterior sale, la nueva entra
+  const tr = e.trans || ['barrido', 'iris', 'zoom', 'barrido', 'flash'][i % 5];
+  if (i > 0 && lt < TRANS) {  // transiciones variadas entre escenas
     dibujarEscena(i - 1, t, BUFG); const k = eio(lt / TRANS); const dirx = (i % 2 ? 1 : -1);
-    g.save(); g.globalAlpha = 1 - k; for (let j = 0; j < 3; j++) { g.globalAlpha = (1 - k) * (.5 - j * .15); g.drawImage(BUF, -dirx * W * k * (1 + j * .08), 0); } g.restore();
-    g.save(); g.globalAlpha = .25 * (1 - Math.abs(k - .5) * 2); g.fillStyle = C.cem; g.fillRect(dirx > 0 ? W * (1 - k) - 30 : W * k, 0, 30, H); g.restore();
+    if (tr === 'iris') { g.save(); g.beginPath(); g.rect(0, 0, W, H); g.arc(W / 2, H * .45, Math.hypot(W, H) * .6 * k, 0, Math.PI * 2); g.clip('evenodd'); g.drawImage(BUF, 0, 0); g.restore();
+      g.save(); g.strokeStyle = C.cem; g.lineWidth = 14 * (1 - k); g.beginPath(); g.arc(W / 2, H * .45, Math.hypot(W, H) * .6 * k, 0, Math.PI * 2); g.stroke(); g.restore(); }
+    else if (tr === 'zoom') { g.save(); g.globalAlpha = 1 - k; g.translate(W / 2, H / 2); g.scale(1 + k * .35, 1 + k * .35); g.drawImage(BUF, -W / 2, -H / 2); g.restore(); }
+    else if (tr === 'flash') { if (k < .5) g.drawImage(BUF, 0, 0); g.save(); g.globalAlpha = .85 * (1 - Math.abs(k - .5) * 2); g.fillStyle = '#FFF8EA'; g.fillRect(0, 0, W, H); g.restore(); }
+    else { g.save(); for (let j = 0; j < 3; j++) { g.globalAlpha = (1 - k) * (.5 - j * .15); g.drawImage(BUF, -dirx * W * k * (1 + j * .08), 0); } g.restore();
+      g.save(); g.globalAlpha = .25 * (1 - Math.abs(k - .5) * 2); g.fillStyle = C.cem; g.fillRect(dirx > 0 ? W * (1 - k) - 30 : W * k, 0, 30, H); g.restore(); }
   }
   // capas comunes
   const vertical = H > W;

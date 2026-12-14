@@ -12,6 +12,7 @@ bajar() {  # url destino tamaño_minimo_bytes
   fi
 }
 bajar https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx models/kokoro-v1.0.int8.onnx 80000000
+bajar https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx models/kokoro-v1.0.onnx 300000000
 bajar https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin models/voices-v1.0.bin 20000000
 if [ ! -d models/piper/vits-piper-es_MX-claude-high ]; then   # voz alterna (respaldo rápido)
   curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_MX-claude-high.tar.bz2 | tar -xj -C models/piper

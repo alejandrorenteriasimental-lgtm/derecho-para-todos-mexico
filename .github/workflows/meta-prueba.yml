@@ -5,6 +5,8 @@
 #    con piezas ya aprobadas descargadas del respaldo. Resultado en registro/meta_prueba_no_publica.json.
 name: meta-prueba
 on:
+  schedule:
+    - cron: "7 16 * * 1"   # lunes 10:07 CDMX: métricas + tablero antes de la auditoría semanal (10:37)
   workflow_dispatch:
     inputs:
       modo: { description: "lectura | no_publica | metricas", required: true, default: "lectura" }
@@ -28,12 +30,12 @@ jobs:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
         run: python sistema/meta_prueba.py
       - name: Métricas (solo lectura)
-        if: inputs.modo == 'metricas'
+        if: inputs.modo == 'metricas' || github.event_name == 'schedule'
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
-        run: python sistema/metricas_redes.py
+        run: python sistema/metricas_redes.py; python sistema/tablero.py
       - name: Piezas aprobadas desde el respaldo
         if: inputs.modo == 'no_publica'
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
