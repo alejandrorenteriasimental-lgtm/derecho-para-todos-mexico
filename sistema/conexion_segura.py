@@ -65,8 +65,10 @@ def canjear_tiktok(env, codigo, redirect):
 
 
 def canjear(env):
-    try: d = json.loads(env["ISSUE_BODY"].strip().strip("`").strip())
-    except ValueError: return {"ok": False, "error": "el cuerpo del issue no es el bloque esperado"}
+    import re
+    m = re.search(r"\{[^{}]*\"plataforma\"[^{}]*\}", env.get("ISSUE_BODY", ""))
+    try: d = json.loads(m.group(0))
+    except (ValueError, AttributeError): return {"ok": False, "error": "el cuerpo del issue no es el bloque esperado"}
     plataforma, codigo = d.get("plataforma"), descifrar(env, d["cifrado"], d.get("llave"), d.get("iv"))
     redirect = SITIO
     return canjear_tiktok(env, codigo, redirect) if plataforma == "tiktok" else canjear_youtube(env, codigo, redirect) if plataforma == "youtube" else {"ok": False, "error": "plataforma desconocida"}
