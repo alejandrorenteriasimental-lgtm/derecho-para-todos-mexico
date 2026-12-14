@@ -1,0 +1,22 @@
+{
+ "id": "F2_0108_aguinaldo", "fecha": "2027-01-08", "estilo": "C · explicación (plantillas)", "serie": "TU DINERO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 87 y 516 (texto oficial, última reforma DOF 14-05-2026). Publicación en enero: aguinaldo de 2026 ya vencido.",
+ "doc_dir": "pilotos/doc_lft87b", "doc2_dir": "pilotos/doc_lft516", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "sala", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "8 DE ENERO",
+   "personajes": [{"quien": "ANA", "x": 520, "pose": "lee", "pose2": "preocupada", "emo": "duda", "emo2": "preocupada", "en": "no llegó", "papel": true}],
+   "texto": "Ya es enero y el aguinaldo de Ana nunca llegó. ¿Se le pasó la fecha para reclamarlo?", "pausa": 0.5},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "antes del día veinte de diciembre, equivalente a quince días de salario, por lo menos", "encabezado": "TEXTO LITERAL · ART. 87", "fuente": "Ley Federal del Trabajo, art. 87",
+   "texto": "Primero, lo que dice la ley. El artículo ochenta y siete marca que el aguinaldo debe pagarse «antes del día veinte de diciembre, equivalente a quince días de salario, por lo menos»."},
+  {"tipo": "p_calendario", "titulo": ["*15 DÍAS* DE SALARIO"], "valor": 15, "en": "quince días", "etiqueta": "Como mínimo. Si trabajaste menos de un año, te toca la parte proporcional.",
+   "texto": "Es decir, quince días de salario como mínimo. Y si trabajaste menos de un año, te toca la parte proporcional al tiempo trabajado."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "Las acciones de trabajo prescriben en un año", "encabezado": "TEXTO LITERAL · ART. 516", "fuente": "Ley Federal del Trabajo, art. 516",
+   "texto": "¿Y si ya pasó la fecha? El artículo quinientos dieciséis dice que, como regla general, «las acciones de trabajo prescriben en un año», contado desde el día siguiente a que la obligación es exigible."},
+  {"tipo": "p_respuesta", "palabra": "1 AÑO", "sub": "Regla general para reclamar, con excepciones en la ley", "paleta": "jade", "tamCifra": 240,
+   "texto": "Así que, en general, el aguinaldo que no te pagaron en diciembre todavía se puede reclamar, aunque la ley tiene excepciones para otros casos."},
+  {"tipo": "p_pasos", "titulo": ["SI NO TE LO *PAGARON*"], "paleta": "azul",
+   "pasos": [{"titulo": "Revisa tus recibos", "sub": "Confirma qué se pagó y qué no", "en": "Revisa"}, {"titulo": "Guarda pruebas", "sub": "Recibos, depósitos, mensajes", "en": "guarda"}, {"titulo": "Pide asesoría gratuita", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Revisa tus recibos, guarda pruebas y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

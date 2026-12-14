@@ -77,7 +77,7 @@ ESC.p_pregunta = (e, p, lt, t) => {
 // p_respuesta: palabra gigante (SÍ / NO / DEPENDE) y una línea. e.palabra, e.sub, e.color
 ESC.p_respuesta = (e, p, lt, t) => {
   fondoPaleta(e.paleta || 'noche'); rayosFondo(t, e.color || C.cem);
-  const k = spring(lt * 1.4, 9, 6); g.save(); g.translate(W / 2, 760); g.scale(k, k); txt(e.palabra || 'SÍ', 0, 0, { f: 'InterD', w: 900, size: 330, color: e.color || C.cem, align: 'center' }); g.restore();
+  const k = spring(lt * 1.4, 9, 6); g.save(); g.translate(W / 2, 760); g.scale(k, k); const pal = e.palabra || 'SÍ', szp = Math.min(e.tamCifra || 330, Math.floor(330 * 940 / Math.max(1, ancho(pal, 330, 900, 'InterD')))); txt(pal, 0, 0, { f: 'InterD', w: 900, size: szp, color: e.color || C.cem, align: 'center' }); g.restore();
   if (e.sub) conAlfa(eo((lt - .4) / .5), () => textoBloque(e.sub, W / 2, 960, 900, 50, { align: 'center', w: 800, color: '#fff' }));
 };
 function rayosFondo(t, color) { g.save(); g.globalAlpha = .07; g.fillStyle = color; g.translate(W / 2, 700); g.rotate(t * .05); for (let i = 0; i < 18; i++) { g.rotate(Math.PI / 9); g.beginPath(); g.moveTo(0, 0); g.lineTo(1800, -150); g.lineTo(1800, 150); g.fill(); } g.restore(); }

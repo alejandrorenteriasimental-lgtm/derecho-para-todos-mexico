@@ -82,6 +82,13 @@ def probar(env, imagen, reel, texto_img, texto_reel, http=publicar.http_real, do
             vid = r.get("video_id"); up = r.get("upload_url") or f"https://rupload.facebook.com/video-upload/{publicar.GRAPH_VERSION}/{vid}"
             s = g.subir(up, Path(reel).read_bytes())
             est, _ = publicar.estado_video(g, vid)
+            if env.get("PORTADA"):   # 14-12-2026: miniatura diseñada sobre el video NO finalizado (no se publica nada)
+                try:
+                    cuerpo, ctype = publicar._multipart({"is_preferred": "true"}, Path(env["PORTADA"]).name, Path(env["PORTADA"]).read_bytes(), "image/jpeg")
+                    rt = publicar._json(*g.http("POST", f"{publicar.GRAPH}/{vid}/thumbnails", g._cab({"Content-Type": ctype}), cuerpo, 120))
+                    paso("Facebook: miniatura personalizada aceptada (video sin publicar)", bool(rt.get("success") or rt.get("id")), json.dumps(rt)[:200])
+                except (ErrorGraph, SinRed) as e:
+                    paso("Facebook: miniatura personalizada aceptada (video sin publicar)", False, e)
             paso("Facebook: Reel cargado completo SIN finalizar (no publicado)", s.get("success") and est in ("SUBIDO", "SUBIENDO"), f"video {vid}: {est}")
         except (ErrorGraph, SinRed) as e:
             paso("Facebook: Reel cargado completo SIN finalizar (no publicado)", False, e)
@@ -90,7 +97,8 @@ def probar(env, imagen, reel, texto_img, texto_reel, http=publicar.http_real, do
         for fmt, archivo, texto in ((("reel", reel, texto_reel),) if solo_reel_ig else (("imagen", imagen, texto_img), ("reel", reel, texto_reel))):
             libro = Path("/tmp") / f"ops_prueba_{fmt}.jsonl"; libro.unlink(missing_ok=True)
             try:
-                cid = instagram.crear_contenedor(g, ig, fmt, archivo, texto, page, libro=libro, base={"pieza": "prueba", "red": "instagram"}, dormir=dormir)
+                cid = instagram.crear_contenedor(g, ig, fmt, archivo, texto, page, libro=libro, base={"pieza": "prueba", "red": "instagram"}, dormir=dormir,
+                                                 portada=env.get("PORTADA") if fmt == "reel" else None)
                 est = instagram.esperar_contenedor(g, cid, dormir=dormir)
                 ruta = [json.loads(l).get("fase") + (f"({json.loads(l).get('error', '')[:120]})" if json.loads(l).get("error") else "") for l in libro.read_text().splitlines()] if libro.exists() else []
                 paso(f"Instagram: contenedor de {fmt} procesado SIN publicar", est == "FINISHED", f"contenedor {cid}: {est}" + ("" if est == "FINISHED" else f" · {instagram.detalle_contenedor(g, cid)}") + f" · ruta: {' → '.join(ruta)}")

@@ -99,13 +99,18 @@ def subir_por_partes(g, uri, datos, parte=PARTE):
     return r
 
 
-def crear_contenedor(g, ig, formato, archivo, texto, page=None, libro=None, base=None, dormir=time.sleep):
-    """Crea el contenedor (NO publica). Devuelve su id."""
+def crear_contenedor(g, ig, formato, archivo, texto, page=None, libro=None, base=None, dormir=time.sleep, portada=None):
+    """Crea el contenedor (NO publica). Devuelve su id. portada (14-12-2026): imagen diseñada para la cuadrícula;
+    se aloja como foto no publicada y se pasa como cover_url (mecanismo oficial de la API de contenido de Instagram)."""
     if formato == "imagen":
         url = url_publica_imagen(g, page, archivo, libro, base)
         return g.post(f"{ig}/media", image_url=url, caption=texto).get("id")
+    extra = {}
+    if portada and page:
+        extra["cover_url"] = url_publica_imagen(g, page, portada, libro, base)
+        if base is not None: registrar({**base, "fase": "PORTADA_ALOJADA"}, libro)
     try:
-        r = g.post(f"{ig}/media", media_type="REELS", upload_type="resumable", caption=texto, share_to_feed="true")
+        r = g.post(f"{ig}/media", media_type="REELS", upload_type="resumable", caption=texto, share_to_feed="true", **extra)
     except ErrorGraph as e:
         raise ErrorGraph(e.estado, e.codigo, f"creación del contenedor de Reel: {e}", transitorio=e.transitorio)
     archivo = adaptar_reel_ig(archivo)
@@ -121,7 +126,7 @@ def crear_contenedor(g, ig, formato, archivo, texto, page=None, libro=None, base
         # respaldo: el video se aloja como NO publicado en la Página y se crea otro contenedor con su URL
         if base is not None: registrar({**base, "fase": "CARGA_REANUDABLE_FALLIDA", "contenedor": cid, "error": str(e)[:200]}, libro)
         url = url_publica_video(g, page, archivo, libro, base, dormir=dormir)
-        cid = g.post(f"{ig}/media", media_type="REELS", video_url=url, caption=texto, share_to_feed="true").get("id")
+        cid = g.post(f"{ig}/media", media_type="REELS", video_url=url, caption=texto, share_to_feed="true", **extra).get("id")
         if base is not None: registrar({**base, "fase": "CONTENEDOR_CREADO", "contenedor": cid, "via": "video_url"}, libro)
     return cid
 
@@ -133,7 +138,7 @@ def buscar_publicado(g, ig, texto):
     return None
 
 
-def publicar_ig(pieza_id, formato, archivo, texto, huella, modo=None, env=os.environ, http=http_real, libro=None, dormir=time.sleep):
+def publicar_ig(pieza_id, formato, archivo, texto, huella, modo=None, env=os.environ, http=http_real, libro=None, dormir=time.sleep, portada=None):
     etiqueta = marca(pieza_id, huella) + "-ig"
     if modo is None: modo, motivo = publicar.modo_operacion(env)
     else: motivo = "modo indicado por quien llama"
@@ -157,7 +162,7 @@ def publicar_ig(pieza_id, formato, archivo, texto, huella, modo=None, env=os.env
         cid = None
     if not cid:
         registrar({**base, "fase": "CREANDO_CONTENEDOR"}, libro)
-        cid = crear_contenedor(g, ig, formato, archivo, texto, page, libro, base, dormir)
+        cid = crear_contenedor(g, ig, formato, archivo, texto, page, libro, base, dormir, portada=portada)
         registrar({**base, "fase": "CONTENEDOR_CREADO", "contenedor": cid}, libro)
     est = esperar_contenedor(g, cid, dormir=dormir)
     if est != "FINISHED":

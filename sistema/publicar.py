@@ -184,7 +184,7 @@ def estado_video(g, video_id):
 
 
 # ---------------- publicación ----------------
-def publicar_reel(pieza_id, mp4, descripcion, huella, programar_unix=None, modo=None, env=os.environ, http=http_real, libro=None):
+def publicar_reel(pieza_id, mp4, descripcion, huella, programar_unix=None, modo=None, env=os.environ, http=http_real, libro=None, portada=None):
     etiqueta = marca(pieza_id, huella)
     texto = descripcion
     if modo is None:
@@ -239,6 +239,13 @@ def publicar_reel(pieza_id, mp4, descripcion, huella, programar_unix=None, modo=
         if not r.get("success"): raise ErrorGraph(200, None, f"subida no confirmada: {r}", transitorio=True)
         registrar({**base, "fase": "BYTES_SUBIDOS", "video_id": vid, "bytes": len(datos)}, libro)
 
+    if portada:   # 14-12-2026: miniatura diseñada (mecanismo oficial /{video}/thumbnails); si falla, no detiene la publicación
+        try:
+            cuerpo, ctype = _multipart({"is_preferred": "true"}, Path(portada).name, Path(portada).read_bytes(), "image/jpeg")
+            _json(*g.http("POST", f"{GRAPH}/{vid}/thumbnails", g._cab({"Content-Type": ctype}), cuerpo, 120))
+            registrar({**base, "fase": "MINIATURA_PUESTA", "video_id": vid}, libro)
+        except Exception as x:
+            registrar({**base, "fase": "MINIATURA_FALLIDA", "video_id": vid, "error": str(x)[:200]}, libro)
     campos = {"upload_phase": "finish", "video_id": vid, "description": texto}
     if programar_unix:
         campos.update(video_state="SCHEDULED", scheduled_publish_time=str(int(programar_unix)))
