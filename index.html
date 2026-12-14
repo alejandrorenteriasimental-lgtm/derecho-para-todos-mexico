@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquí Dice la Ley · Derecho mexicano, explicado</title>
+<meta name="titulo-es" content="Aquí Dice la Ley · Derecho mexicano, explicado">
+<meta name="titulo-en" content="Aquí Dice la Ley · Mexican law, explained">
+<meta name="description" content="App de publicación de Aquí Dice la Ley, medio de divulgación jurídica de México.">
+<link rel="icon" href="img/simbolo.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="idioma.js"></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="logo" href="index.html"><img src="img/logo_oscuro.png" alt="Aquí Dice la Ley" width="176" height="44"></a>
+    <nav aria-label="Principal">
+      <a href="index.html" data-pag="index" aria-current="page"><span lang="es">Inicio</span><span lang="en">Home</span></a>
+      <a href="programar.html" data-pag="programar"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+      <a href="conectar.html" data-pag="conectar"><span lang="es">Conectar TikTok</span><span lang="en">Connect TikTok</span></a>
+      <a href="privacidad.html" data-pag="privacidad"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a>
+      <a href="terminos.html" data-pag="terminos"><span lang="es">Términos</span><span lang="en">Terms</span></a>
+      <span class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-idioma="es">ES</button><button type="button" data-idioma="en">EN</button></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada">
+    <div class="envoltura">
+      <p class="lema"><span lang="es">Derecho mexicano, con la fuente a la vista</span><span lang="en">Mexican law, with the source on screen</span></p>
+      <h1><span lang="es">Aquí Dice la Ley</span><span lang="en">Aquí Dice la Ley</span></h1>
+      <p class="bajada" lang="es">Somos un medio de divulgación jurídica para el público general de México. Cada día publicamos un video corto que responde una pregunta legal cotidiana y muestra el artículo exacto de la ley que la sustenta.</p>
+      <p class="bajada" lang="en">We are a legal-literacy outlet for the general public in Mexico. Every day we publish one short video that answers an everyday legal question and shows the exact article of the law behind the answer.</p>
+      <div class="botones">
+        <a class="boton primario" href="programar.html"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+        <a class="boton secundario" href="#como-funciona"><span lang="es">Cómo funciona</span><span lang="en">How it works</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="envoltura" id="app">
+    <h2><span lang="es">La app «Aquí Dice la Ley»</span><span lang="en">The “Aquí Dice la Ley” app</span></h2>
+    <p lang="es">Esta es la herramienta de publicación del medio. Permite al creador revisar los videos originales de la semana que ya aprobó, decidir para cada uno cómo se publicará en su cuenta de TikTok (quién puede verlo, si se permiten comentarios, dúos y stitch, y si es contenido comercial), dar su consentimiento expreso y dejarlo programado para su hora. Se conecta a TikTok con <strong>Login Kit</strong> y publica con la <strong>Content Posting API</strong>.</p>
+    <p lang="en">This is the outlet’s publishing tool. It lets the creator review the week’s original videos they have already approved, decide for each one how it will be posted to their TikTok account (who can view it, whether comments, Duet and Stitch are allowed, and whether it is commercial content), give explicit consent, and schedule it for its time slot. It connects to TikTok with <strong>Login Kit</strong> and posts with the <strong>Content Posting API</strong>.</p>
+    <p><a href="privacidad.html"><span lang="es">Aviso de privacidad</span><span lang="en">Privacy Policy</span></a> · <a href="terminos.html"><span lang="es">Términos del servicio</span><span lang="en">Terms of Service</span></a></p>
+
+    <h2 id="como-funciona"><span lang="es">Cómo funciona</span><span lang="en">How it works</span></h2>
+    <div class="rejilla">
+      <div class="tarjeta"><span class="paso">1</span>
+        <h3><span lang="es">Conecta tu cuenta</span><span lang="en">Connect your account</span></h3>
+        <p lang="es">Inicias sesión en TikTok y autorizas la app (Login Kit). Puedes retirar el permiso cuando quieras desde la configuración de TikTok.</p>
+        <p lang="en">You log in to TikTok and authorize the app (Login Kit). You can revoke access at any time from your TikTok settings.</p></div>
+      <div class="tarjeta"><span class="paso">2</span>
+        <h3><span lang="es">Revisa la semana</span><span lang="en">Review the week</span></h3>
+        <p lang="es">Ves cada video con su vista previa, el texto (que puedes editar) y la cuenta en la que se publicará: tu apodo y foto de TikTok.</p>
+        <p lang="en">You see each video with its preview, its caption (which you can edit) and the account it will be posted to: your TikTok nickname and avatar.</p></div>
+      <div class="tarjeta"><span class="paso">3</span>
+        <h3><span lang="es">Elige y consiente</span><span lang="en">Choose and consent</span></h3>
+        <p lang="es">Eliges la privacidad (sin valor predeterminado), las interacciones y la divulgación comercial, y das tu consentimiento por cada video.</p>
+        <p lang="en">You choose the privacy level (no default), interactions and commercial-content disclosure, and give your consent for each video.</p></div>
+      <div class="tarjeta"><span class="paso">4</span>
+        <h3><span lang="es">Se publica a su hora</span><span lang="en">Posted on schedule</span></h3>
+        <p lang="es">Solo los videos con tu consentimiento se publican, a la hora indicada. La página muestra el estado de cada publicación.</p>
+        <p lang="en">Only the videos you consented to are posted, at the time shown. The page shows the status of each post.</p></div>
+    </div>
+
+    <h2><span lang="es">Lo que la app no hace</span><span lang="en">What the app does not do</span></h2>
+    <ul lang="es">
+      <li>No publica nada sin tu consentimiento expreso para ese video concreto.</li>
+      <li>No copia contenido de otras plataformas ni de otras personas: solo publica los videos originales de Aquí Dice la Ley.</li>
+      <li>No agrega marcas de agua, logotipos ni enlaces promocionales al contenido que se envía a TikTok.</li>
+      <li>No lee tus mensajes, seguidores ni datos de otras personas, ni vende o comparte datos.</li>
+    </ul>
+    <ul lang="en">
+      <li>It never posts anything without your explicit consent for that specific video.</li>
+      <li>It does not copy content from other platforms or other people: it only posts Aquí Dice la Ley’s original videos.</li>
+      <li>It does not add watermarks, logos or promotional links to the content sent to TikTok.</li>
+      <li>It does not read your messages, followers or other people’s data, and it does not sell or share data.</li>
+    </ul>
+
+    <h2><span lang="es">Síguenos</span><span lang="en">Follow us</span></h2>
+    <p>TikTok <a href="https://www.tiktok.com/@aquidicelaley" rel="noopener">@aquidicelaley</a> · Facebook <a href="https://www.facebook.com/aquidicelaley" rel="noopener">/aquidicelaley</a> · Instagram <a href="https://www.instagram.com/aquidicelaley" rel="noopener">@aquidicelaley</a> · YouTube <a href="https://www.youtube.com/@aquidicelaley" rel="noopener">@aquidicelaley</a></p>
+    <p class="nota" lang="es">El contenido de Aquí Dice la Ley es información general sobre el Derecho mexicano; no es asesoría legal.</p>
+    <p class="nota" lang="en">Aquí Dice la Ley’s content is general information about Mexican law; it is not legal advice.</p>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="enlaces">
+      <a href="privacidad.html"><span lang="es">Aviso de privacidad</span><span lang="en">Privacy Policy</span></a>
+      <a href="terminos.html"><span lang="es">Términos del servicio</span><span lang="en">Terms of Service</span></a>
+      <a href="programar.html"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+    </div>
+    <div>© 2026 Aquí Dice la Ley · <span lang="es">Divulgación jurídica, Ciudad de México</span><span lang="en">Legal literacy outlet, Mexico City</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
