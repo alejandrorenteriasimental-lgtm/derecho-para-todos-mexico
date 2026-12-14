@@ -135,7 +135,7 @@ def tiktok(env):
     r["permisos"] = (t1 or {}).get("scope"); r["caduca_acceso"] = (t1 or {}).get("expira"); r["caduca_renovacion"] = (t1 or {}).get("renovacion_expira")
     cab = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
     API = "https://open.tiktokapis.com/v2"
-    st, u = http("GET", f"{API}/user/info/?fields=open_id,display_name,username,follower_count,video_count,is_verified", cab)
+    st, u = http("GET", f"{API}/user/info/?fields=open_id,display_name,follower_count,following_count,likes_count,video_count", cab)
     r["cuenta"] = (u.get("data") or {}).get("user") or u.get("error")
     st, ci = http("POST", f"{API}/post/publish/creator_info/query/", cab, b"{}")
     d = ci.get("data") or {}
