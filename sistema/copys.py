@@ -22,8 +22,15 @@ def palabras(t): return [w for w in re.findall(r"[\wáéíóúüñÁÉÍÓÚÜÑ
 def _sin(t): return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
 
 
-def revisar(texto, plataforma):
+CTA = r"(compárte|comparte|guárda|guarda esto|mándaselo|envíaselo|etiqueta a|cuéntanos|comenta|síguenos)"
+
+
+def revisar(texto, plataforma, fecha=None, hipotetico=True):
+    """fecha: AAAA-MM-DD de publicación (referencias temporales); hipotetico: la pieza es un caso hipotético o recreación."""
     fallas = []
+    if hipotetico and re.search(r"\bcasos? real(es)?\b", texto, re.I): fallas.append("dice «caso real» en una pieza hipotética o recreada")
+    if fecha and fecha[5:7] in ("01", "02") and re.search(r"diciembre", texto, re.I) and re.search(r"\b(llega|llegue|este diciembre|antes del 20 de diciembre, )\b", texto, re.I):
+        fallas.append("referencia temporal en futuro sobre diciembre en una pieza de enero o febrero")
     n = len(palabras(texto)); lo, hi = LIMITES.get(plataforma, (12, 45))
     if not lo <= n <= hi: fallas.append(f"extensión: {n} palabras (meta {lo}–{hi})")
     if re.search(IA, texto, re.I): fallas.append("menciona la IA en el copy (el aviso obligatorio va en la etiqueta de la plataforma)")
@@ -40,6 +47,9 @@ def revisar(texto, plataforma):
 def revisar_lote(copys):
     """copys: lista de (id, plataforma, texto). Agrega fallas de repetición dentro del lote."""
     res = {k: revisar(t, p) for k, p, t in copys}
+    cierre = [k for k, p, t in copys if re.sub(r"#\w+", "", t).strip().endswith("?") or re.search(CTA, re.sub(r"#\w+", "", t).strip().split(".")[-1] or "", re.I)]
+    if len(copys) >= 4 and len(cierre) > 0.4 * len(copys):
+        for k in cierre: res[k]["fallas"].append("demasiados copys del lote terminan en pregunta o llamada a la acción"); res[k]["ok"] = False
     for p in {p for _, p, _ in copys}:
         grupo = [(k, t) for k, pp, t in copys if pp == p]
         ini = Counter(" ".join(_sin(t).split()[:2]) for _, t in grupo); fin = Counter(" ".join(re.sub(r"#\w+", "", _sin(t)).split()[-2:]) for _, t in grupo)
@@ -54,6 +64,9 @@ if __name__ == "__main__":
     lote = []
     for tema, c in d["temas"].items():
         for p in ("facebook", "instagram", "tiktok", "youtube_descripcion"): lote.append((f"{tema}/{p}", p, c[p]))
+        for p in ("facebook", "instagram", "tiktok", "youtube_descripcion"):
+            f = revisar(c[p], p, c.get("fecha_publicacion"))
+            if not f["ok"]: print("FECHA/HIPOTÉTICO", tema, p, f["fallas"])
         if c.get("antes"): lote.append((f"{tema}/antes", "facebook", c["antes"]))
     r = revisar_lote([x for x in lote if not x[0].endswith("/antes")])
     r.update({k: revisar(t, p) for k, p, t in lote if k.endswith("/antes")})

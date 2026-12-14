@@ -13,3 +13,8 @@ def test_detecta_ia_fuentes_relleno_y_repeticion():
     assert not copys.revisar("En este video te explicamos tus derechos. Video creado con IA. Fuente: LFT. " * 1 + "palabra " * 10, "facebook")["ok"]
     r = copys.revisar_lote([("a", "tiktok", "¿Te despidieron? esto debes saber hoy mismo #a"), ("b", "tiktok", "¿Te despidieron? otra cosa distinta que saber hoy #b")])
     assert not r["a"]["ok"] and not r["b"]["ok"]
+
+def test_fecha_y_casos_reales():
+    assert not copys.revisar("Si el 20 de diciembre llega y el aguinaldo no, la ley marca un mínimo de quince días de salario para ti.", "facebook", "2027-01-08")["ok"]
+    assert copys.revisar("Ya pasó el 20 de diciembre. Si el aguinaldo no llegó, la ley marca un mínimo de quince días y puedes reclamarlo.", "facebook", "2027-01-08")["ok"]
+    assert not copys.revisar("Un caso real que le puede pasar a cualquiera en su trabajo cuando lo despiden sin causa alguna.", "facebook")["ok"]
