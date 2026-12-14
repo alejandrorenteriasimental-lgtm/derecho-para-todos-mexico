@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
           mkdir -p registro/automatizacion && cp /tmp/conexion.json registro/automatizacion/conexion_$(date -u +%Y%m%d%H%M%S).json 2>/dev/null || true
-          git add estado/tiktok_token.enc estado/youtube_token.enc registro/automatizacion 2>/dev/null || true
+          for f in estado/tiktok_token.enc estado/youtube_token.enc registro/automatizacion; do [ -e "$f" ] && git add "$f"; done; true
           git diff --cached --quiet || (git commit -qm "conexión segura ${{ github.run_id }}" && git pull --rebase -q && git push)
       - name: Responder y cerrar
         if: always()
