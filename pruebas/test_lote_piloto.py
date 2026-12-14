@@ -10,7 +10,7 @@ sys.path.insert(0, str(AQUI.parent / "sistema")); sys.path.insert(0, str(AQUI))
 import ciclo, modelos, planificador, razonamiento, redactor
 from test_ciclo import raiz, raiz_vacia   # noqa: F401 (fixtures)
 
-LOTE_REAL = json.loads((AQUI.parent / "data" / "lote_piloto.json").read_text())
+LOTE_REAL = {**json.loads((AQUI.parent / "data" / "lote_piloto.json").read_text()), "activo": True}   # las pruebas simulan un lote activo aunque el real esté en pausa (13-12-2026)
 
 
 # ---------- tipos de pregunta ----------
@@ -125,6 +125,7 @@ def test_modelo_con_5xx_repetidos_no_se_vuelve_a_llamar_en_el_ciclo(tmp_path, mo
         if modelo == "m-caido": raise modelos.Saturado("m-caido: HTTP 500")
         return {"choices": [{"message": {"content": "{\"ok\": 1}"}}], "usage": {}}
     monkeypatch.setattr(modelos.Modelo, "_http_gemini", http)
+    monkeypatch.setattr(modelos, "modelo_gratuito", lambda prov, modelo: True)   # modelos ficticios de la prueba
     monkeypatch.setattr(modelos.Modelo, "caidos_ciclo", set()); monkeypatch.setattr(modelos.Modelo, "llamadas_ciclo", 0)
     m = modelos.Modelo("auditor", cfg, {"GEMINI_API_KEY": "x"}, archivo_uso=tmp_path / "uso.jsonl")
     assert m.completar("s", "u") == {"ok": 1} and m.completar("s", "u") == {"ok": 1}
