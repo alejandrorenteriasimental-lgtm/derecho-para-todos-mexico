@@ -83,7 +83,18 @@ class Graph:
 
     def subir(self, upload_url, datos, offset=0):
         cab = self._cab({"offset": str(offset), "file_size": str(len(datos) + offset), "Content-Type": "application/octet-stream"})
-        return _json(*self.http("POST", upload_url, cab, datos, 900))
+        try:
+            return _json(*self.http("POST", upload_url, cab, datos, 900))
+        except ErrorGraph as e:
+            # 14-12-2026: rupload responde a veces HTTP 400 «Request processing failed» (debug_info, sin código) por una
+            # falla intermitente de Meta: el 13-12 el mismo error en la carga de R20261224-T118 se resolvió solo en el
+            # siguiente intento, y el 14-12 pausó el publicador en R20270120-T145 (archivo idéntico en formato a los
+            # Reels que sí se cargaron). Subir bytes no publica nada (solo «finish» crea la publicación) y la sesión
+            # se reanuda o se abandona con el libro, así que reintentar en el siguiente ciclo es seguro.
+            if not e.transitorio and e.estado == 400 and e.codigo is None and "Request processing failed" in str(e):
+                raise ErrorGraph(e.estado, e.codigo, f"carga rupload (falla intermitente de Meta): {str(e).split(': ', 1)[-1]}",
+                                 transitorio=True)
+            raise
 
 
 # ---------------- libro de operaciones ----------------

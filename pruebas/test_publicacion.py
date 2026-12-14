@@ -140,6 +140,17 @@ def test_limite_de_tasa_es_transitorio(entorno):
     assert e.value.transitorio
 
 
+def test_rupload_request_processing_failed_es_transitorio_y_se_recupera(entorno):
+    """14-12-2026: un 400 «Request processing failed» de rupload pausó el publicador (R20270120-T145). Es intermitente:
+    debe tratarse como transitorio, no publicar nada y completarse en el siguiente intento sin duplicar."""
+    entorno["meta"].fallar("upload", "rupload_400")
+    with pytest.raises(publicar.ErrorGraph) as e:
+        pub(entorno)
+    assert e.value.transitorio and entorno["meta"].publicaciones_visibles() == []
+    r = pub(entorno)
+    assert r["estado"] in ("PROGRAMADO", "PUBLICADO") and len(entorno["meta"].publicaciones_visibles()) == 1
+
+
 def test_sesion_expirada_se_abandona_y_crea_una_nueva(entorno):
     entorno["meta"].fallar("upload", "red_antes")
     with pytest.raises(publicar.SinRed):

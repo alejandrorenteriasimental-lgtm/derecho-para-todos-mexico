@@ -39,6 +39,7 @@ class MetaFalsa:
         if ef == "limite": return self._err(400, 4, "Application request limit reached")
         if ef == "500": return 500, b'{"error":{"code":2,"message":"Service temporarily unavailable"}}'
         if ef == "html": return 502, b"<html>Bad Gateway</html>"
+        if ef == "rupload_400": return 400, b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
         res = self._aplicar(metodo, u, q, campos, cab, datos, clave)
         if ef == "red_despues": raise publicar.SinRed("tiempo de espera agotado tras enviar (simulado)")
         if ef == "vacio": return 200, b"{}"
