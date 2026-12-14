@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(../../fuentes/Inter-Regular.otf)}
+@font-face{font-family:Inter;font-weight:600;src:url(../../fuentes/Inter-SemiBold.otf)}
+@font-face{font-family:Inter;font-weight:700;src:url(../../fuentes/Inter-Bold.otf)}
+@font-face{font-family:Inter;font-weight:800;src:url(../../fuentes/Inter-Bold.otf)}
+@font-face{font-family:InterD;font-weight:900;src:url(../../fuentes/InterDisplay-Black.otf)}
+@font-face{font-family:Lora;src:url(../../fuentes/Lora-Variable.ttf)}
+@font-face{font-family:Lora;font-style:italic;src:url(../../fuentes/Lora-Italic-Variable.ttf)}
+html,body{margin:0;background:#000}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="base.js"></script><script src="escenarios.js"></script><script src="escenas.js"></script>
+<script>
+'use strict';
+// Portadas de Aquí Dice la Ley (13-12-2026). Cada portada se diseña aparte: no es un fotograma del video.
+// Zonas seguras: Instagram muestra la portada recortada a 3:4 en la cuadrícula (1080×1440 al centro: y 240–1680);
+// TikTok también recorta a 3:4 en el perfil y pone el contador de vistas abajo a la izquierda. Todo lo esencial va
+// en y 300–1500 y lejos del borde inferior del recorte. YouTube: 1280×720, texto fuera de la esquina inferior derecha.
+async function cargar() { await document.fonts.load('900 80px InterD'); await document.fonts.load('700 40px Inter'); await document.fonts.load('800 40px Inter'); await document.fonts.load('600 40px Inter'); await document.fonts.load('italic 40px Lora'); await document.fonts.ready; prepararGrano(); }
+function lienzo(w, h) { cv.width = w; cv.height = h; W = w; H = h; g = cv.getContext('2d'); for (const k in _CACHE) delete _CACHE[k]; }
+
+// ── piezas de diseño ──
+const CAJAS = [];
+function titulo(lineas, x, y, o = {}) {           // lineas: [['TE', 'DESPIDIERON?'], ...]; palabra con * = acento
+  const size = o.size || 150, lh = o.lh || .98, al = o.align || 'left', col = o.color || '#fff', acc = o.acento || C.cem, accT = o.acentoTexto || C.noche;
+  lineas.forEach((ln, i) => {
+    const yy = y + i * size * lh; const partes = ln.split(' '); const anchos = partes.map(p => ancho(p.replace('*', ''), size, 900, 'InterD') + size * .26);
+    const total = anchos.reduce((a, b) => a + b, 0) - size * .26; let xx = al === 'center' ? x - total / 2 : al === 'right' ? x - total : x;
+    partes.forEach((p, j) => {
+      const s = p.replace('*', ''), w = ancho(s, size, 900, 'InterD');
+      if (p.includes('*')) { g.save(); g.fillStyle = acc; g.translate(xx + w / 2, yy - size * .34); g.rotate(o.rotAcento ?? -.02); rr(-w / 2 - size * .1, -size * .5, w + size * .2, size * .98, size * .12); g.fill(); g.restore(); txt(s, xx, yy, { f: 'InterD', w: 900, size, color: accT }); }
+      else { if (o.sombra !== false) { g.save(); g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = size * .25; g.shadowOffsetY = size * .05; txt(s, xx, yy, { f: 'InterD', w: 900, size, color: col }); g.restore(); } else txt(s, xx, yy, { f: 'InterD', w: 900, size, color: col }); }
+      xx += anchos[j];
+    });
+    CAJAS.push({ x0: al === 'center' ? x - total / 2 : al === 'right' ? x - total : x, x1: (al === 'center' ? x - total / 2 : al === 'right' ? x - total : x) + total, y0: yy - size * .8, y1: yy + size * .1, size, palabras: partes.length });
+  });
+  return y + (lineas.length - 1) * size * lh;
+}
+function kicker(s, x, y, o = {}) { etiqueta(s, x, y, 1, { size: o.size || 30, fondo: o.fondo || C.cem, color: o.color || C.noche, align: o.align }); }
+function sello_marca(x, y, o = {}) { const col = o.color || '#fff'; g.fillStyle = C.cem; rr(x, y - 30, 10, 38, 5); g.fill(); txt('AQUÍ DICE LA LEY', x + 24, y, { size: o.size || 26, w: 800, ls: 3, color: col }); }
+function degradado(y0, y1, c0, c1) { const gr = g.createLinearGradient(0, y0, 0, y1); gr.addColorStop(0, c0); gr.addColorStop(1, c1); g.fillStyle = gr; g.fillRect(0, y0, W, y1 - y0); }
+function cara(pers, x, y, s, o = {}) { persona({ ...pers, x, y: y + 516 * s, s, t: o.t || 1.3, pose: o.pose || 'parado', emo: o.emo || 'neutral', dir: o.dir || 1, mira: o.mira || 0, papel: o.papel, telefono: o.telefono }); }
+function fondoColor(c1, c2) { const gr = g.createRadialGradient(W * .5, H * .4, 40, W * .5, H * .5, Math.max(W, H) * .8); gr.addColorStop(0, c1); gr.addColorStop(1, c2); g.fillStyle = gr; g.fillRect(0, 0, W, H); }
+function trama(color = 'rgba(255,255,255,.06)', paso = 44) { g.fillStyle = color; for (let x = 0; x < W; x += paso) for (let y = 0; y < H; y += paso) g.fillRect(x, y, 3, 3); }
+function rayos(cx, cy, color, n = 18, a = .12) { g.save(); g.globalAlpha = a; g.fillStyle = color; for (let i = 0; i < n; i++) { const a0 = i / n * Math.PI * 2; g.beginPath(); g.moveTo(cx, cy); g.arc(cx, cy, Math.max(W, H) * 1.2, a0, a0 + Math.PI / n); g.closePath(); g.fill(); } g.restore(); }
+const PEND = {};  // (reservado)
+
+// Personajes adicionales para variedad
+const LUIS = { ropa: '#C46A4B', pantalon: '#2F3540', piel: '#8E5B3E', pelo: '#15100C', peinado: 'corto', fase: .7 };
+const ANA = { ropa: '#6C5B9E', pantalon: '#2B2F3A', piel: '#E0AE8B', pelo: '#5A3420', peinado: 'largo', fase: 2.4 };
+const DONA = { ropa: '#9E4A5A', pantalon: '#3A3340', piel: '#B27B5B', pelo: '#C9CDD3', peinado: 'chongo', lentes: true, fase: 1.1 };
+const POLI = { ...INSPECTOR, ropa: '#24364E', pantalon: '#1B2638' };
+
+// ── temas: cada uno con portada IG (editorial), TikTok (reacción) ──
+const TEMAS = {
+ despido: {
+  ig: () => { capa('of', () => oficina(0), 3); tinte('#0B1626', .35, 'multiply'); g.save(); g.translate(0, 330); persona({ ...MARTA, x: 330, y: 1262, s: 1.25, t: 2, pose: 'lee', emo: 'preocupada', papel: true }); persona({ ...JEFE, x: 790, y: 1250, s: 1.25, dir: -1, t: 2, pose: 'habla', emo: 'firme' }); g.restore();
+    degradado(0, 980, 'rgba(11,22,38,.96)', 'rgba(11,22,38,0)'); kicker('TRABAJO', 72, 300); titulo(['¿TE', '*DESPIDIERON?'], 72, 520, { size: 128 }); txt('Antes de firmar, mira esto', 76, 760, { size: 46, w: 700, color: '#F2E6CF' }); sello_marca(76, 1640); },
+  tt: () => { fondoColor('#2A4B6E', '#0B1626'); rayos(540, 1100, '#F2B544', 20, .08); cara(MARTA, 600, 1080, 3.4, { emo: 'sorpresa', pose: 'parado' });
+    degradado(0, 820, 'rgba(11,22,38,.9)', 'rgba(11,22,38,0)'); { const yb = titulo(['NO FIRMES', '*NADA'], 540, 470, { size: 160, align: 'center' }); txt('si te despidieron sin causa', 540, yb + 92, { size: 48, w: 800, color: '#fff', align: 'center' }); } sello_marca(64, 1530); } },
+ cateo: {
+  ig: () => { capa('pa', () => pasillo(1, { pies: true }), 2); tinte('#05080F', .4, 'multiply'); degradado(980, 1920, 'rgba(11,22,38,0)', 'rgba(11,22,38,.95)');
+    kicker('TU CASA', 72, 1060, { fondo: C.coral, color: '#fff' }); titulo(['¿PUEDEN', 'ENTRAR SIN', '*ORDEN?'], 72, 1260, { size: 128, acento: C.coral, acentoTexto: '#fff' }); sello_marca(76, 1660); },
+  tt: () => { fondoColor('#3A1E2A', '#120A10'); g.save(); g.translate(540, 980); g.scale(1.25, 1.25); g.translate(-540, -980); capa('pa2', () => pasillo(1, { pies: true }), 0); g.restore(); tinte('#120A10', .45, 'multiply');
+    { const yb = titulo(['¡ABRA,', 'ES LA', '*POLICÍA!'], 540, 420, { size: 150, align: 'center', acento: C.coral, acentoTexto: '#fff' }); txt('¿Estás obligado a abrir?', 540, yb + 96, { size: 52, w: 800, align: 'center' }); } sello_marca(64, 1530); } },
+ prima: {
+  ig: () => { cielo('#F6C88A', '#F2E2C2', 0, 1050); g.fillStyle = '#4BA3B5'; g.fillRect(0, 1000, W, 160); g.fillStyle = '#EED7A6'; g.fillRect(0, 1150, W, 770); g.fillStyle = 'rgba(255,248,226,.95)'; circ(800, 640, 110); g.fill();
+    icono('sombrilla', 260, 1200, 3.2, C.coral); txt('+25 %', 540, 900, { f: 'InterD', w: 900, size: 330, color: C.noche, align: 'center' });
+    kicker('TU DINERO', 540, 300, { align: 'center', fondo: C.noche, color: '#fff' }); titulo(['EN TUS', '*VACACIONES'], 540, 470, { size: 120, align: 'center', color: C.noche, sombra: false, acento: C.noche, acentoTexto: C.cem }); txt('La prima vacacional que muchos no revisan', 540, 1460, { size: 40, w: 700, color: C.tinta2, align: 'center' }); sello_marca(360, 1640, { color: C.tinta2 }); },
+  tt: () => { fondoColor('#F2B544', '#E09A2D'); rayos(540, 960, '#FFFFFF', 16, .14); cara(ANA, 470, 1100, 3.3, { emo: 'contenta', pose: 'parado', dir: 1 });
+    { const yb = titulo(['¿TE PAGARON', 'LA *PRIMA?'], 540, 420, { size: 132, align: 'center', color: C.noche, sombra: false, acento: C.noche, acentoTexto: C.cem }); txt('Haz la cuenta en 10 segundos', 540, yb + 90, { size: 46, w: 800, color: C.noche, align: 'center' }); } sello_marca(64, 1530, { color: C.noche }); } },
+ renuncia: {
+  ig: () => { g.fillStyle = C.papel; g.fillRect(0, 0, W / 2, H); g.fillStyle = C.noche; g.fillRect(W / 2, 0, W / 2, H);
+    g.save(); g.translate(0, 300); persona({ ...LUIS, x: 270, y: 1230, s: 1.15, t: 1, pose: 'entrega', emo: 'duda', papel: true }); persona({ ...LUIS, x: 810, y: 1230, s: 1.15, t: 1, pose: 'encoge', emo: 'preocupada', dir: -1 }); g.restore();
+    txt('RENUNCIO', 270, 470, { f: 'InterD', w: 900, size: 74, color: C.noche, align: 'center' }); txt('ME CORREN', 810, 470, { f: 'InterD', w: 900, size: 74, color: '#fff', align: 'center' });
+    g.fillStyle = C.cem; circ(540, 640, 86); g.fill(); txt('VS', 540, 670, { f: 'InterD', w: 900, size: 80, color: C.noche, align: 'center' });
+    kicker('NO ES LO MISMO', 540, 290, { align: 'center' }); txt('Lo que te pagan cambia', 540, 1600, { size: 46, w: 800, color: C.cem, align: 'center' }); sello_marca(620, 1660, { color: '#fff' }); },
+  tt: () => { fondoColor('#3E7C6B', '#173A31'); trama(); documento(250, 760, 580, 720, { titulo: 'RENUNCIA', tsize: 46, lineas: 9, rot: -.06 });
+    titulo(['¿RENUNCIASTE?', 'TE DEBEN *ESTO'], 540, 430, { size: 112, align: 'center' }); g.save(); g.translate(760, 1340); g.rotate(-.2); g.strokeStyle = C.coral; g.lineWidth = 12; rr(-170, -60, 340, 120, 16); g.stroke(); txt('¿FIRMASTE?', 0, 22, { f: 'InterD', w: 900, size: 58, color: C.coral, align: 'center' }); g.restore(); sello_marca(64, 1530); } },
+ aguinaldo: {
+  ig: () => { fondoColor('#1E3A5C', '#0B1626'); trama(); const y0 = 760; for (let i = 0; i < 15; i++) { const cx = 150 + (i % 5) * 195, cy = y0 + Math.floor(i / 5) * 180; g.fillStyle = C.cem; rr(cx - 80, cy - 70, 160, 140, 20); g.fill(); txt(String(i + 1), cx, cy + 24, { f: 'InterD', w: 900, size: 72, color: C.noche, align: 'center' }); }
+    kicker('DICIEMBRE', 72, 300); titulo(['AGUINALDO:', '*15 DÍAS', 'COMO MÍNIMO'], 72, 470, { size: 104 }); txt('¿Y si no te lo pagaron?', 76, 1380, { size: 52, w: 800, color: '#fff' }); sello_marca(76, 1640); },
+  tt: () => { fondoColor('#7A2E3A', '#2E0F16'); rayos(540, 1000, '#F2B544', 22, .1); cara(LUIS, 620, 1100, 3.4, { emo: 'enojo', pose: 'firme', dir: -1 });
+    { const yb = titulo(['¿Y MI', '*AGUINALDO?'], 540, 430, { size: 150, align: 'center' }); txt('Cuánto es y qué hacer si no llega', 540, yb + 88, { size: 44, w: 800, align: 'center' }); } sello_marca(64, 1530); } },
+ garantia: {
+  ig: () => { fondoColor('#F6F1E6', '#E2D6BE'); g.save(); g.translate(540, 1030); g.rotate(-.08); g.fillStyle = '#B98A5A'; rr(-260, -200, 520, 400, 18); g.fill(); g.fillStyle = '#A0764A'; g.fillRect(-260, -40, 520, 40); g.fillStyle = 'rgba(0,0,0,.2)'; for (let i = 0; i < 3; i++) g.fillRect(-60 + i * 40, -200, 14, 400); g.restore();
+    icono('alerta', 760, 830, 2.4, C.coral); persona({ ...ANA, x: 250, y: 1560, s: 1.15, t: 1, pose: 'piensa', emo: 'duda' });
+    kicker('CONSUMIDOR', 72, 300, { fondo: C.noche, color: '#fff' }); titulo(['¿SALIÓ', '*DEFECTUOSO?'], 72, 470, { size: 128, color: C.noche, sombra: false }); txt('No aceptes un “así se vende”', 76, 690, { size: 44, w: 700, color: C.tinta2 }); sello_marca(600, 1640, { color: C.tinta2 }); },
+  tt: () => { fondoColor('#2F5D8A', '#0F2238'); cara(ANA, 440, 1100, 3.4, { emo: 'enojo', pose: 'firme' });
+    { const yb = titulo(['“NO HAY', '*CAMBIOS”'], 540, 430, { size: 150, align: 'center', acento: C.coral, acentoTexto: '#fff' }); txt('¿Lo pueden decir? Esto dice la ley', 540, yb + 88, { size: 44, w: 800, align: 'center' }); } sello_marca(64, 1530); } },
+ deudas: {
+  ig: () => { fondoColor('#152942', '#0B1626'); for (let i = 0; i < 9; i++) { g.fillStyle = 'rgba(255,255,255,.07)'; g.fillRect(120 + i * 105, 700, 26, 900); }
+    persona({ ...LUIS, x: 540, y: 1560, s: 1.35, t: 1, pose: 'alivio', emo: 'alivio' }); kicker('MITO', 540, 300, { align: 'center', fondo: C.coral, color: '#fff' });
+    titulo(['¿CÁRCEL', 'POR *DEUDAS?'], 540, 470, { size: 132, align: 'center' }); txt('Lo que dice la Constitución', 540, 700, { size: 46, w: 700, color: '#F2E6CF', align: 'center' }); sello_marca(380, 1660); },
+  tt: () => { fondoColor('#E5645A', '#8E2A22'); trama('rgba(255,255,255,.08)'); cara(DONA, 620, 1100, 3.4, { emo: 'sorpresa', pose: 'escucha', dir: -1 });
+    { const yb = titulo(['“TE VAMOS', 'A *DEMANDAR”'], 540, 430, { size: 132, align: 'center', acento: C.noche, acentoTexto: '#fff' }); txt('¿Te pueden meter a la cárcel por deber?', 540, yb + 86, { size: 42, w: 800, align: 'center' }); } sello_marca(64, 1530); } },
+ horas: {
+  ig: () => { fondoColor('#2E5E52', '#102620'); g.save(); g.translate(540, 1080); g.fillStyle = C.papel; circ(0, 0, 330); g.fill(); g.strokeStyle = C.noche; g.lineWidth = 16; circ(0, 0, 330); g.stroke(); for (let i = 0; i < 12; i++) { g.save(); g.rotate(i / 12 * Math.PI * 2); g.fillStyle = C.noche; g.fillRect(-6, -310, 12, 40); g.restore(); }
+    g.lineCap = 'round'; g.lineWidth = 22; g.beginPath(); g.moveTo(0, 0); g.lineTo(150, -90); g.stroke(); g.lineWidth = 14; g.beginPath(); g.moveTo(0, 0); g.lineTo(-40, -240); g.stroke(); g.restore();
+    kicker('TRABAJO', 72, 300); titulo(['HORAS EXTRA:', '¿TE LAS PAGAN', '*DOBLE?'], 72, 470, { size: 104 }); sello_marca(76, 1640); },
+  tt: () => { fondoColor('#1E3A5C', '#0B1626'); capa('of3', () => oficina(0, { hora: 21 }), 6); tinte('#0B1626', .55, 'multiply'); cara(MARTA, 460, 1100, 3.3, { emo: 'preocupada', pose: 'parado' });
+    { const yb = titulo(['SALES', 'A LAS *10 P. M.'], 540, 430, { size: 128, align: 'center' }); txt('¿Cómo se pagan esas horas?', 540, yb + 90, { size: 46, w: 800, align: 'center' }); } sello_marca(64, 1530); } },
+ deposito: {
+  ig: () => { fondoColor('#F3E4CC', '#E0C9A4'); g.save(); g.translate(470, 1060); g.rotate(.25); g.strokeStyle = '#C79A3B'; g.lineWidth = 34; circ(-150, 0, 90); g.stroke(); g.fillStyle = '#C79A3B'; g.fillRect(-70, -20, 380, 40); g.fillRect(230, 20, 34, 70); g.fillRect(150, 20, 34, 50); g.restore();
+    kicker('RENTA', 72, 300, { fondo: C.noche, color: '#fff' }); titulo(['¿Y MI', '*DEPÓSITO?'], 72, 470, { size: 140, color: C.noche, sombra: false }); txt('Cuando el casero no te lo devuelve', 76, 710, { size: 44, w: 700, color: C.tinta2 }); persona({ ...VECINO, x: 870, y: 1640, s: 1.05, t: 1, dir: -1, pose: 'encoge', emo: 'duda' }); sello_marca(76, 1640, { color: C.tinta2 }); },
+  tt: () => { fondoColor('#5B7F8E', '#1F3540'); cara(VECINO, 600, 1100, 3.4, { emo: 'duda', pose: 'parado', dir: -1 });
+    { const yb = titulo(['TE MUDASTE', 'Y NO TE *PAGAN'], 540, 430, { size: 120, align: 'center' }); txt('El depósito tiene reglas', 540, yb + 90, { size: 46, w: 800, align: 'center' }); } sello_marca(64, 1530); } },
+ herencia: {
+  ig: () => { fondoColor('#1A2433', '#0B1626'); documento(300, 820, 480, 620, { titulo: 'TESTAMENTO', tsize: 40, lineas: 8, rot: .05 }); g.save(); g.translate(540, 1130); g.rotate(-.3); g.strokeStyle = C.coral; g.lineWidth = 26; g.beginPath(); g.moveTo(-300, 0); g.lineTo(300, 0); g.stroke(); g.restore();
+    kicker('FAMILIA', 72, 300); titulo(['SIN', '*TESTAMENTO,', '¿QUIÉN HEREDA?'], 72, 470, { size: 104 }); sello_marca(76, 1640); },
+  tt: () => { fondoColor('#6C5B9E', '#241C3E'); persona({ ...DONA, x: 300, y: 1500, s: 1.3, t: 1, pose: 'piensa', emo: 'duda' }); persona({ ...LUIS, x: 560, y: 1520, s: 1.3, t: 1, pose: 'cruzados', emo: 'enojo', dir: -1 }); persona({ ...ANA, x: 800, y: 1520, s: 1.3, t: 1, pose: 'encoge', emo: 'preocupada', dir: -1 });
+    { const yb = titulo(['LA CASA', 'DE LA *ABUELA'], 540, 430, { size: 122, align: 'center' }); txt('¿Quién se queda con ella si no hubo testamento?', 540, yb + 82, { size: 38, w: 800, align: 'center' }); } sello_marca(64, 1600); } },
+};
+// ── miniaturas de YouTube (1280×720) ──
+const YT = {
+ cassez: () => { fondoColor('#1E3A5C', '#05080F'); g.fillStyle = '#20252E'; rr(50, 160, 440, 330, 26); g.fill(); g.fillStyle = '#7FA7C4'; rr(74, 184, 392, 262, 12); g.fill(); g.fillStyle = '#C0534A'; g.fillRect(92, 200, 120, 44); txt('EN VIVO', 152, 232, { size: 30, w: 800, align: 'center' });
+   g.fillStyle = '#2A3140'; for (let i = 0; i < 5; i++) { circ(130 + i * 70, 360, 22); g.fill(); g.fillRect(113 + i * 70, 378, 34, 60); }
+   titulo(['¿DETENCIÓN', '*EN VIVO?'], 1230, 260, { size: 104, align: 'right' }); txt('6:47 a. m. · lo que revisó la Suprema Corte', 1230, 480, { size: 34, w: 800, align: 'right', color: '#F2E6CF' }); kicker('RECREACIÓN', 90, 610, { fondo: C.coral, color: '#fff', size: 24 }); },
+ jornada: () => { fondoColor('#3B2A20', '#140D08'); rayos(420, 400, '#F2B544', 18, .1); cara(JEFE, 360, 330, 2.6, { emo: 'firme', dir: 1 });
+   titulo(['¿POR QUÉ', '*8 HORAS?'], 1220, 280, { size: 128, align: 'right' }); txt('La historia detrás de tu jornada', 1220, 520, { size: 40, w: 800, align: 'right', color: '#F2E6CF' }); },
+ divorcio: () => { g.fillStyle = C.papel; g.fillRect(0, 0, 640, 720); g.fillStyle = C.noche; g.fillRect(640, 0, 640, 720); g.save(); g.beginPath(); g.rect(0, 0, 640, 720); g.clip(); cara(ANA, 360, 330, 2.6, { emo: 'firme', dir: -1 }); g.restore(); g.save(); g.beginPath(); g.rect(640, 0, 640, 720); g.clip(); cara(LUIS, 920, 330, 2.6, { emo: 'duda', dir: 1 }); g.restore();
+   g.fillStyle = C.coral; g.save(); g.translate(640, 0); g.fillRect(-10, 0, 20, 720); g.restore(); titulo(['DIVORCIO', '*SIN CAUSA'], 640, 540, { size: 104, align: 'center' }); },
+ pension: () => { fondoColor('#2E5E52', '#0E241E'); trama(); persona({ ...DONA, x: 260, y: 700, s: 1.05, t: 1, pose: 'firme', emo: 'firme' }); icono('dinero', 430, 470, 2.2, C.cem);
+   titulo(['PENSIÓN', '*ALIMENTICIA:', '¿QUIÉN PAGA?'], 1220, 200, { size: 98, align: 'right' }); },
+ deposito: () => { fondoColor('#F3E4CC', '#D9BE92'); cara(VECINO, 340, 330, 2.6, { emo: 'enojo' }); titulo(['EL CASERO', 'NO DEVUELVE', 'EL *DEPÓSITO'], 1220, 200, { size: 100, align: 'right', color: C.noche, sombra: false }); },
+};
+function dibujarPortada(tema, plat) { CAJAS.length = 0; lienzo(1080, 1920); g.clearRect(0, 0, W, H); TEMAS[tema][plat](); grano(0, .05); return cv.toDataURL('image/jpeg', .92); }
+function dibujarYT(tema) { CAJAS.length = 0; lienzo(1280, 720); YT[tema](); grano(0, .05); return cv.toDataURL('image/jpeg', .92); }
+</script></body></html>

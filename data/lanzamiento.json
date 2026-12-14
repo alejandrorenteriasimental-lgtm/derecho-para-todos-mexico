@@ -18,7 +18,12 @@
   "fecha_decision": "2026-10-29T21:05-06:00",
   "decision_responsable": "«quiero que sea lo más autónomo posible, que todo se vaya publicando sin mi intervención en la medida de lo posible»; opción elegida: «Yo reviso; tú puedes vetar»",
   "regla": "Claude revisa y corrige cada pieza (texto oficial, coherencia de lo visible con lo narrado, cuadro por cuadro) y la aprueba con decidir.py --delegada. El responsable recibe un resumen con las piezas; cada pieza solo se publica 72 h después de su aprobación delegada. Dentro de ese plazo el responsable puede vetarla («rechazar»). Las piezas de los lotes 1 a 3 conservan la aprobación directa del responsable.",
-  "veto_horas": 72
+  "veto_horas": 72,
+  "fase2": {
+   "fecha_decision": "2026-12-13T20:08-06:00",
+   "decision_responsable": "«de hecho quiero que todo lo apruebes TÚ»; antes: «de todos los pendientes haz lo que puedas tú solo y solo búscame cuando sea realmente necesaria mi participación»",
+   "regla": "Claude aprueba todas las piezas de la fase 2 (1-01 al 28-02-2027), incluidos los pilotos v3, solo después de superar los controles: cotejo literal con el texto oficial vigente, coherencia guion–narración–subtítulos–imagen, control de copys (sistema/copys.py) y de portadas, y revisión independiente en documentales y temas con jurisprudencia. Se mantiene la ventana de veto de 72 h del responsable. La cancelación de publicaciones antiguas ya programadas se confirma con el responsable antes de ejecutarla."
+  }
  },
  "instagram_reels": {
   "decision": "activar Reels en Instagram con tope de 45 s (IG_REELS=corto, IG_REEL_MAX_S=45)",
