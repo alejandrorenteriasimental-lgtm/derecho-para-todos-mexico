@@ -1,0 +1,120 @@
+{
+ "id": "F2_0114_precio",
+ "fecha": "2027-01-14",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFPC art. 7 (texto oficial de la Cámara de Diputados, cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lfpc7",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "EN LA CAJA",
+   "personajes": [
+    {
+     "quien": "DONA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "sorpresa",
+     "en": "más caro"
+    },
+    {
+     "quien": "VENDEDOR",
+     "x": 780,
+     "pose": "habla",
+     "emo": "neutral",
+     "en": "en la caja"
+    }
+   ],
+   "texto": "En el anaquel la licuadora decía cuatrocientos noventa y nueve pesos. Pero en la caja le cobran a doña Rosa quinientos ochenta. ¿Tiene que pagar la diferencia?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "El proveedor debe respetar el precio que ofreció",
+   "paleta": "noche",
+   "texto": "No. La tienda tiene que respetar el precio que anunció."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "está obligado a informar y a respetar los precios",
+   "encabezado": "TEXTO LITERAL · ART. 7",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 7",
+   "texto": "El artículo siete de la Ley Federal de Protección al Consumidor dice que todo proveedor «está obligado a informar y a respetar los precios», tarifas, garantías y demás condiciones que ofreció."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "sobre todos aquellos que se hubiera ofrecido, obligado o convenido con el consumidor",
+   "encabezado": "TEXTO LITERAL · ART. 7",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 7",
+   "texto": "Y la obligación aplica «sobre todos aquellos que se hubiera ofrecido, obligado o convenido con el consumidor». Lo que la tienda anunció en el anaquel cuenta como una oferta."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "LA *DIFERENCIA*"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "LO QUE DEBE PAGAR",
+   "filas": [
+    {
+     "etiqueta": "Precio exhibido",
+     "valor": 499,
+     "en": "cuatrocientos noventa y nueve",
+     "color": "#1E6E46"
+    },
+    {
+     "etiqueta": "Lo que querían cobrar",
+     "valor": 580,
+     "en": "quinientos ochenta"
+    }
+   ],
+   "total": {
+    "etiqueta": "Cobro de más",
+    "valor": 81,
+    "en": "ochenta y un"
+   },
+   "nota": "Debe pagar el precio anunciado",
+   "texto": "El precio que cuenta es el anunciado: cuatrocientos noventa y nueve. Los ochenta y un pesos de más no tiene por qué pagarlos.",
+   "extra": 1.0
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *PASA*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Toma foto del precio",
+     "sub": "Etiqueta, anuncio o anaquel",
+     "en": "foto"
+    },
+    {
+     "titulo": "Pide el precio exhibido",
+     "sub": "Con calma, en la caja",
+     "en": "pide"
+    },
+    {
+     "titulo": "Acude a la Profeco",
+     "sub": "Si no lo respetan",
+     "en": "Profeco"
+    }
+   ],
+   "texto": "Si te pasa: toma foto del precio exhibido, de la etiqueta o del anuncio. Pide en la caja, con calma, que lo respeten. Y si no lo hacen, acude a la Profeco con tu ticket y tu foto."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a compras de consumo en México."
+  }
+ ]
+}

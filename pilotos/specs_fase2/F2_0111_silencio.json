@@ -1,0 +1,107 @@
+{
+ "id": "F2_0111_silencio",
+ "fecha": "2027-01-11",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 20, apartado B, fracción II (texto oficial de la Cámara de Diputados, cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_cpeum20",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "calle",
+   "camara": "acercar",
+   "rotulo": "RECREACIÓN · CASO HIPOTÉTICO",
+   "texto_pantalla": "11:40 P. M.",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "sorpresa",
+     "emo2": "preocupada",
+     "en": "detenido"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 780,
+     "pose": "habla",
+     "emo": "neutral",
+     "en": "le preguntan"
+    }
+   ],
+   "texto": "A Luis lo acaban de detener y le preguntan qué pasó. Está nervioso y no sabe si tiene que contestar todo.",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Tienes derecho a guardar silencio",
+   "paleta": "noche",
+   "texto": "No está obligado. La Constitución reconoce el derecho a guardar silencio."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "A declarar o a guardar silencio",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "El artículo veinte, en el apartado de los derechos de toda persona imputada, dice en su fracción segunda: «A declarar o a guardar silencio»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "el cual no podrá ser utilizado en su perjuicio",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "Desde la detención le deben decir los motivos y su derecho a guardar silencio, «el cual no podrá ser utilizado en su perjuicio». Callar no es admitir nada."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Queda prohibida y será sancionada por la ley penal, toda incomunicación, intimidación o tortura",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "La misma fracción es tajante: «Queda prohibida y será sancionada por la ley penal, toda incomunicación, intimidación o tortura». Nadie puede presionarte para que hables."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "Y la misma fracción agrega: «La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio»."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *DETIENEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Pide saber el motivo",
+     "sub": "Te lo deben informar",
+     "en": "motivo"
+    },
+    {
+     "titulo": "Puedes guardar silencio",
+     "sub": "No se usa en tu contra",
+     "en": "silencio"
+    },
+    {
+     "titulo": "Pide a tu defensor",
+     "sub": "Antes de declarar",
+     "en": "defensor"
+    }
+   ],
+   "texto": "En resumen: pregunta el motivo de la detención, recuerda que puedes guardar silencio y, si vas a declarar, hazlo con tu defensor."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a personas imputadas en un proceso penal en México."
+  }
+ ]
+}
