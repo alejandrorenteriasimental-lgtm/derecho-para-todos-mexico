@@ -54,7 +54,7 @@ jobs:
             mkdir -p "$FF" && curl -fL --retry 3 -sS -m 240 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar -xJ -C "$FF" --strip-components=1
           fi
           echo "$FF/bin" >> "$GITHUB_PATH"
-          pip install -q "pillow>=10" "numpy>=1.26" "soundfile>=0.12"
+          pip install -q "pillow>=10" "numpy>=1.26" "soundfile>=0.12" "cryptography>=42"
       - name: Armar, auditar y respaldar el video de la semana
         if: steps.guardia.outputs.continuar == 'true'
         env:
@@ -90,6 +90,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
         run: python3 sistema/youtube_semanal.py programar
       - name: Guardar registros
         if: always()

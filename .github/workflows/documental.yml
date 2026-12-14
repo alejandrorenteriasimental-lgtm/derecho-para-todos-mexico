@@ -73,6 +73,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
         run: python3 sistema/documental.py programar
       - name: Guardar registros
         if: always()

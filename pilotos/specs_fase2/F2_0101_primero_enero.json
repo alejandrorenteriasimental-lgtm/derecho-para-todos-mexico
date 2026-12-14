@@ -1,0 +1,32 @@
+{
+ "id": "F2_0101_primero_enero",
+ "fecha": "2027-01-01",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 74 y 75 (texto oficial Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en registro/textos y pagina.json)",
+ "doc_dir": "pilotos/doc_lft74",
+ "doc2_dir": "pilotos/doc_lft75",
+ "pausa": 0.45,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "tienda", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "1 DE ENERO · 9:00 A. M.",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "parado", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "le toca"}, {"quien": "JEFE", "x": 780, "dir": -1, "pose": "habla", "emo": "firme"}],
+   "texto": "Primero de enero. Media ciudad descansa, pero a Luis le toca abrir la tienda. ¿Le tienen que pagar algo distinto?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "SÍ", "sub": "El 1 de enero es día de descanso obligatorio", "paleta": "noche",
+   "texto": "Sí. El primero de enero es día de descanso obligatorio, y si trabajas ese día, la ley marca un pago especial."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Son días de descanso obligatorio", "encabezado": "TEXTO LITERAL · ART. 74", "fuente": "Ley Federal del Trabajo, art. 74",
+   "texto": "La Ley Federal del Trabajo, en su artículo setenta y cuatro, empieza así: «Son días de descanso obligatorio». Y el primero de la lista es el primero de enero."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "un salario doble por el servicio prestado", "encabezado": "TEXTO LITERAL · ART. 75", "fuente": "Ley Federal del Trabajo, art. 75",
+   "texto": "El artículo setenta y cinco agrega que, además del salario que te corresponde por el descanso, te deben pagar «un salario doble por el servicio prestado»."},
+  {"tipo": "p_calculo", "titulo": ["HAGAMOS LA *CUENTA*"], "rotulo": "EJEMPLO", "encabezado": "TU PAGO DEL 1 DE ENERO",
+   "filas": [{"etiqueta": "Salario del día de descanso", "valor": 400, "en": "los cuatrocientos"}, {"etiqueta": "Salario doble por trabajar", "valor": 800, "en": "más ochocientos", "color": "#1E6E46"}],
+   "total": {"etiqueta": "Total del día", "valor": 1200, "en": "mil doscientos"}, "nota": "El triple de un día normal",
+   "texto": "Hagamos la cuenta. Si ganas cuatrocientos pesos al día, ese día te corresponden los cuatrocientos del descanso, más ochocientos por trabajar: mil doscientos pesos. El triple de un día normal.", "extra": 1.2},
+  {"tipo": "p_alerta", "titulo": ["*OJO*"], "tarjeta": "Quién trabaja ese día se acuerda entre trabajadores y patrón. Si no hay acuerdo, decide el Tribunal.",
+   "texto": "Un detalle: quién trabaja ese día lo acuerdan los trabajadores y el patrón. Si no se ponen de acuerdo, resuelve el Tribunal."},
+  {"tipo": "p_pasos", "titulo": ["¿NO TE LO *PAGARON*?"], "paleta": "jade",
+   "pasos": [{"titulo": "Revisa tu recibo", "sub": "Busca el pago del 1 de enero", "en": "Revisa"}, {"titulo": "Guarda pruebas", "sub": "Recibos, horarios, mensajes", "en": "guarda"}, {"titulo": "Pide asesoría gratuita", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Si no te lo pagaron: revisa tu recibo, guarda tus comprobantes y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

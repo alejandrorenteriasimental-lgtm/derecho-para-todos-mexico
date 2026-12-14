@@ -1,0 +1,30 @@
+# Reautorización de YouTube: canjea el código de un solo uso con los secretos del repositorio y guarda el token cifrado.
+name: youtube-conectar
+on:
+  workflow_dispatch:
+    inputs:
+      codigo: { description: "Código de autorización de Google (un solo uso)", required: true }
+permissions: { contents: write }
+concurrency: { group: tiktok, cancel-in-progress: false }
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ocultar el código en los registros
+        run: echo "::add-mask::${{ inputs.codigo }}"
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q "cryptography>=42"
+      - name: Canjear y guardar cifrado
+        env:
+          CODIGO: ${{ inputs.codigo }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
+        run: python sistema/youtube_conectar.py | tee /tmp/r.txt
+      - name: Guardar
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          mkdir -p registro/automatizacion && cp /tmp/r.txt registro/automatizacion/youtube_conectar_$(date -u +%Y%m%d%H%M).txt
+          git add estado/youtube_token.enc registro/automatizacion && git commit -qm "YouTube reautorizado (token cifrado)" && git pull --rebase -q && git push

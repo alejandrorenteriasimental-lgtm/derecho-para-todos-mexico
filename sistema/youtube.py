@@ -57,9 +57,32 @@ def _json(estado, cuerpo):
     return d
 
 
+TOKENS_YT = Path(__file__).resolve().parent.parent / "estado" / "youtube_token.enc"
+
+
+def _fernet_yt(clave):
+    import base64, hashlib
+    from cryptography.fernet import Fernet
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(("aquidicelaley-youtube:" + clave).encode()).digest()))
+
+
+def guardar_refresh(clave, refresh, alcances, archivo=None):
+    Path(archivo or TOKENS_YT).write_bytes(_fernet_yt(clave).encrypt(json.dumps({"refresh_token": refresh, "scope": alcances}).encode()))
+
+
+def refresh_vigente(env, archivo=None):
+    """14-12-2026: si existe la autorización cifrada (youtube-conectar.yml, con permisos de lectura y Analytics), se usa;
+    si no, el secreto YT_REFRESH_TOKEN (solo carga de videos)."""
+    archivo = Path(archivo or TOKENS_YT)
+    if archivo.exists() and env.get("TIKTOK_CLAVE"):
+        try: return json.loads(_fernet_yt(env["TIKTOK_CLAVE"]).decrypt(archivo.read_bytes()))["refresh_token"]
+        except Exception: pass
+    return env["YT_REFRESH_TOKEN"]
+
+
 def token_acceso(env, http=http_real):
     datos = urllib.parse.urlencode({"client_id": env["YT_CLIENT_ID"], "client_secret": env["YT_CLIENT_SECRET"],
-                                    "refresh_token": env["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+                                    "refresh_token": refresh_vigente(env), "grant_type": "refresh_token"}).encode()
     est, cuerpo = http("POST", TOKEN_URL, {"Content-Type": "application/x-www-form-urlencoded"}, datos)
     return _json(est, cuerpo)["access_token"]
 

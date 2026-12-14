@@ -125,11 +125,11 @@ ESC.p_linea = (e, p, lt, t) => {
     conAlfa(eo(k), () => { g.fillStyle = C.cem; circ(x, y, 26 * spring(k * 2, 9, 6)); g.fill(); txt(s.etiqueta, x, i % 2 ? y + 110 : y - 70, { f: 'InterD', w: 900, size: 54, color: '#fff', align: 'center' });
       if (s.sub) textoBloque(s.sub, x, i % 2 ? y + 160 : y - 160, 300, 30, { align: 'center', w: 600, color: '#EADBC8' }); }); });
 };
-// p_alerta: excepción u «ojo». e.titulo, e.texto
+// p_alerta: excepción u «ojo». e.titulo, e.tarjeta (texto de la tarjeta)
 ESC.p_alerta = (e, p, lt, t) => {
   fondoPaleta(e.paleta || 'vino'); titular(e.titulo || ['*OJO*'], W / 2, 330, .05, lt, { size: 96, acento: C.coral, colorCaja: '#fff' });
   const k = eo(cl((lt - .3) / .6)); tarjeta(110, 520 + (1 - k) * 80, 860, 560, { fondo: 'rgba(255,255,255,.06)' }); g.strokeStyle = C.coral; g.lineWidth = 5; rr(110, 520 + (1 - k) * 80, 860, 560, 30); g.stroke();
-  conAlfa(k, () => { icono('alerta', W / 2, 660, 2, C.coral); textoBloque(e.texto || '', W / 2, 820, 760, 46, { align: 'center', w: 700, color: '#fff' }); });
+  conAlfa(k, () => { icono('alerta', W / 2, 660, 2, C.coral); textoBloque(e.tarjeta || '', W / 2, 820, 760, 46, { align: 'center', w: 700, color: '#fff' }); });
 };
 // p_institucion: ¿a dónde acudir? e.lugares: [{nombre, en}], flecha entre ellos
 ESC.p_institucion = (e, p, lt, t) => {

@@ -27,6 +27,7 @@ jobs:
         with: { ref: main }
       - name: ffmpeg (copia de Reels conforme a la especificación de Instagram)
         run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q "cryptography>=42" || true
       - name: Publicar lo que corresponde
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -42,6 +43,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
         run: python sistema/publicador.py
       - name: Guardar registros
         if: always()
