@@ -40,6 +40,16 @@ def generar(hoy=None):
     md += ["", "| Red | Programadas | Previstas |", "|---|---|---|"] + [f"| {red} | {prog[red]} | {previstas[red]} |" for red in REDES]
     md += ["", f"Ritmo: {res['ritmo_aprobadas_por_dia']} aprobadas/día · necesario: {res['necesario_por_dia_hasta_27_dic']}/día · **{res['proyeccion']}**", "",
            "Errores recientes:" if errores else "Sin errores registrados."] + [f"- {x}" for x in errores[-20:]]
+    try:
+        pl = json.loads((D / "plataformas.json").read_text())
+        md += ["", "## Plataformas", "| Red | Publicación automática | Programación | Portadas | Métricas | Intervención |", "|---|---|---|---|---|---|"]
+        md += [f"| {k} | {v['publicacion_automatica']} | {v['programacion']} | {v['portadas']} | {v['metricas']} | {v['intervencion']} |" for k, v in pl.items() if isinstance(v, dict)]
+        pr = json.loads((D / "pendientes_responsable.json").read_text())
+        md += ["", "## Lo que necesito del responsable"] + [f"{i+1}. **{a['accion']}** · {a['tiempo']} · {a['cuando']} · {a['bloquea']}" for i, a in enumerate(pr)]
+    except (OSError, ValueError, KeyError):
+        pass
+    md += ["", "## Hitos", "- 23-12-2026: primeros 14 días listos", "- 31-12-2026: producción completa y programación preparada", "- 01-01-2027: lanzamiento", "- 28-02-2027: cierre de la fase 2",
+           "", "Plan y decisiones: docs/fase2/plan_produccion.md · Calendario: docs/fase2/calendario_fase2.csv"]
     (D / "tablero.md").write_text("\n".join(md) + "\n")
     return res
 
