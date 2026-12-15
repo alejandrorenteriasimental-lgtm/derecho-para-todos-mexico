@@ -1,0 +1,216 @@
+{
+  "id": "R20270209-T165-TT",
+  "formato": "reel",
+  "titulo": "¿Si te detienen, tienes derecho a llamar a alguien?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T165",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Nacional de Procedimientos Penales",
+      "articulo": "113",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf",
+      "texto_literal": "A comunicarse con un familiar y con su Defensor cuando sea detenido, debiendo brindarle el Ministerio Público todas las facilidades para lograrlo",
+      "cita": "Código Nacional de Procedimientos Penales, artículo 113",
+      "jurisdiccion": "nacional",
+      "consultado": "2026-12-15"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Código Nacional de Procedimientos Penales",
+      "articulo": "113",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf",
+      "texto_literal": "A que se informe a la embajada o consulado que corresponda cuando sea detenido, y se le proporcione asistencia migratoria cuando tenga nacionalidad extranjera",
+      "cita": "Código Nacional de Procedimientos Penales, artículo 113",
+      "jurisdiccion": "nacional",
+      "consultado": "2026-12-15"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Si te detienen, tienes derecho a llamar a alguien?",
+      "titulo": [
+        "¿DERECHO A",
+        "UNA LLAMADA?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí. Al momento de la detención, la persona tiene el derecho garantizado a comunicarse con un familiar y con su Defensor.",
+      "titulo": [
+        "TIENES DERECHO",
+        "A COMUNICARTE"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "El Código Nacional de Procedimientos Penales lo reconoce así: «A comunicarse con un familiar y con su Defensor cuando sea detenido, debiendo brindarle el Ministerio Público todas las facilidades para lograrlo».",
+      "etiqueta": "CNPP, artículo 113, fracción II",
+      "cita": "A comunicarse con un familiar y con su Defensor cuando sea detenido, debiendo brindarle el Ministerio Público todas las facilidades para lograrlo",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El imputado tiene derecho a comunicarse con un familiar y con su defensor al ser detenido.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Fíjate bien: la norma no menciona un medio único ni limita el derecho a una sola llamada. Lo que señala explícitamente es la obligación del Ministerio Público de brindar todas las facilidades para lograr dicha comunicación, ya sea con un familiar o con la persona encargada de la defensa.",
+      "titulo": [
+        "TODAS LAS",
+        "FACILIDADES"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "excepcion",
+      "texto": "Existe también una regla específica si la persona detenida es extranjera: el Código establece expresamente que debe informarse a su embajada o consulado y proporcionársele asistencia migratoria durante el procedimiento.",
+      "numero": "REGLA ADICIONAL",
+      "encabezado": "Si la persona es extranjera",
+      "detalle": "Debe informarse a su consulado",
+      "fuente_corta": "CNPP, art. 113, fracc. XVIII",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Cuando la persona detenida tenga nacionalidad extranjera, se debe informar a la embajada o consulado correspondiente y proporcionarle asistencia migratoria.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Si te detienen, tienes derecho a llamar a alguien?",
+    "concepto_central": "derecho a comunicarse con un familiar y con el Defensor al ser detenido",
+    "respuesta_corta": "Sí: al ser detenido tienes derecho a comunicarte con un familiar y con tu Defensor, y el Ministerio Público debe darte facilidades.",
+    "reglas": [
+      {
+        "conclusion": "El imputado tiene derecho a comunicarse con un familiar y con su Defensor al ser detenido, debiendo el Ministerio Público otorgar facilidades.",
+        "fuente": "F1",
+        "cita_literal": "A comunicarse con un familiar y con su Defensor cuando sea detenido, debiendo brindarle el Ministerio Público todas las facilidades para lograrlo",
+        "condiciones": [
+          "cuando sea detenido"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Código Nacional de Procedimientos Penales",
+          "articulo": "113"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El imputado tiene derecho a comunicarse con un familiar y con su Defensor, contando con facilidades del Ministerio Público.",
+        "fuente": "F1",
+        "cita_literal": "A comunicarse con un familiar y con su Defensor cuando sea detenido, debiendo brindarle el Ministerio Público todas las facilidades para lograrlo"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "El derecho aplica en el momento en que la persona es detenida.",
+        "fuente": "F1",
+        "cita_literal": "A comunicarse con un familiar y con su Defensor cuando sea detenido"
+      },
+      {
+        "elemento": "excepcion",
+        "estado": "no_aplica",
+        "respuesta": "",
+        "fuente": "F1",
+        "cita_literal": "",
+        "motivo": "El texto oficial no prevé excepciones para este derecho de comunicación."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no detalla el medio específico de comunicación ni un plazo exacto, más allá de la obligación de brindar facilidades."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-15T06:53:37+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.6-flash"
+    }
+  },
+  "pregunta_original": "¿Si te detienen, tienes derecho a llamar a alguien?",
+  "variante": "tiktok",
+  "tipo_pregunta": "derecho",
+  "revision_razonamiento": [],
+  "copy": "¿Si te detienen, tienes derecho a llamar a alguien?\n\nSí: el artículo 113, fracción II, del Código Nacional de Procedimientos Penales reconoce al imputado el derecho «A comunicarse con un familiar y con su Defensor cuando sea detenido, debiendo brindarle el Ministerio Público todas las facilidades para lograrlo».\n\nEl artículo no se refiere a una llamada en particular: habla de comunicarse.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El imputado tiene derecho a comunicarse con un familiar y con su defensor al ser detenido.",
+              "sostenida": "si",
+              "motivo": "El artículo 113, fracción II, del Código Nacional de Procedimientos Penales establece explícitamente este derecho."
+            },
+            {
+              "conclusion": "La norma no limita el derecho a una sola llamada.",
+              "sostenida": "si",
+              "motivo": "El texto oficial no establece un límite cuantitativo de llamadas, por lo que la interpretación es jurídicamente válida al no restringir el derecho más allá de lo que la ley señala."
+            },
+            {
+              "conclusion": "Cuando la persona detenida tenga nacionalidad extranjera, se debe informar a la embajada o consulado correspondiente.",
+              "sostenida": "si",
+              "motivo": "El artículo 113, fracción XVIII, del Código Nacional de Procedimientos Penales establece esta obligación específica."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270209-T165",
+    "huella_guion_base": "a4d72d8a98684277de58760eca0aab601ca09b85080473165d9760afd1823571",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se agregó la condición especial de notificación a la embajada o consulado y asistencia migratoria para personas extranjeras detenidas, según la fracción XVIII del artículo 113 del CNPP, respaldada por la cita literal «A que se informe a la embajada o consulado que corresponda cuando sea detenido, y se le proporcione asistencia migratoria cuando tenga nacionalidad extranjera»."
+    },
+    "version_base": "367dfa7abfd20cb2",
+    "fecha_calendario": "2027-01-31"
+  }
+}

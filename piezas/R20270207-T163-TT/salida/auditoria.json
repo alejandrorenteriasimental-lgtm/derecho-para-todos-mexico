@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "65.4 s"
+      "detalle": "67.2 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "65.4 s"
+      "detalle": "67.2 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -43,7 +43,7 @@
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.5 dBTP"
+      "detalle": "-1.4 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "54 bloques"
+      "detalle": "55 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "6d6374240fba8eab"
+      "detalle": "b6a04cab1d6579b3"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 9 oraciones"
+      "detalle": "desfase máximo 30 ms en 10 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270207-T163-TT",
     "titulo": "¿México es un país pluricultural según la Constitución?",
-    "fecha": "2026-12-14T06:10:05+00:00",
-    "sha256": "6d6374240fba8eab7fb9d54ff1d711095de816c953607b8a289a7df7afeb3fa0",
-    "duracion_s": 65.4,
+    "fecha": "2026-12-15T06:51:58+00:00",
+    "sha256": "b6a04cab1d6579b3a86cbc7f81b238809ecaebf8e0e7fe970fe13b8f5480fa9c",
+    "duracion_s": 67.2,
     "estado": "APTO",
-    "huella_guion": "8736e2fb64c0ff8f03659c7194cff5a0e5b66e86dd500d2f28e02fe1bc589a82",
+    "huella_guion": "996456eb50555e76e64e1bffe30d735fd01a22ee40d52d5c8e726a31bcaa6cf0",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 13.7,
-      "musica": 1.9,
-      "render_video": 32.8,
-      "mezcla_audio": 1.7,
+      "narracion": 20.7,
+      "musica": 3.2,
+      "render_video": 45.6,
+      "mezcla_audio": 2.2,
       "auditoria_tecnica": 7.2
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 0.95,
-      "computo_equivalente_runner_usd": 0.0057,
+      "computo_minutos": 1.32,
+      "computo_equivalente_runner_usd": 0.0079,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1960,
-    "caracteres_narrados": 990
+    "frames": 2015,
+    "caracteres_narrados": 1024
   }
 }
