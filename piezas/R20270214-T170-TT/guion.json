@@ -1,0 +1,259 @@
+{
+  "id": "R20270214-T170-TT",
+  "formato": "reel",
+  "titulo": "¿El Ministerio Público debe informarte tus derechos si eres víctima?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T170",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de Víctimas",
+      "articulo": "12",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf",
+      "texto_literal": "con total independencia de que exista o no un probable responsable de los hechos",
+      "cita": "Ley General de Víctimas, artículo 12",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-16"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de Víctimas",
+      "articulo": "12",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf",
+      "texto_literal": "El Ministerio Público deberá comunicar a la víctima los derechos que reconocen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y esta Ley a su favor, dejando constancia en la carpeta de investigación de este hecho",
+      "cita": "Ley General de Víctimas, artículo 12",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-16"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de Víctimas",
+      "articulo": "12",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf",
+      "texto_literal": "ser informadas de manera clara, precisa y accesible de sus derechos por el Ministerio Público o la primera autoridad con la que tenga contacto o que conozca del hecho delictivo, tan pronto éste ocurra",
+      "cita": "Ley General de Víctimas, artículo 12",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-16"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley General de Víctimas",
+      "articulo": "12",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf",
+      "texto_literal": "En los casos en que no quieran o no puedan contratar un abogado, les será proporcionado por el Estado a solicitud de la víctima de acuerdo al procedimiento que determine esta Ley",
+      "cita": "Ley General de Víctimas, artículo 12",
+      "jurisdiccion": "general",
+      "consultado": "2026-12-16"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿El Ministerio Público debe informarte tus derechos si eres víctima?",
+      "titulo": [
+        "¿TE INFORMAN",
+        "TUS DERECHOS?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí. El Ministerio Público debe comunicar a la víctima sus derechos de forma inmediata, con total independencia de que exista o no un probable responsable de los hechos.",
+      "titulo": [
+        "SÍ, ES SU",
+        "OBLIGACIÓN"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El Ministerio Público debe comunicar a la víctima sus derechos de forma inmediata sin importar si hay un probable responsable.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "cita",
+      "texto": "El Ministerio Público deberá comunicar a la víctima los derechos que reconocen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y esta Ley a su favor, dejando constancia en la carpeta de investigación de este hecho.",
+      "etiqueta": "Ley General de Víctimas, art. 12",
+      "cita": "El Ministerio Público deberá comunicar a la víctima los derechos que reconocen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y esta Ley a su favor, dejando constancia en la",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "El Ministerio Público tiene la obligación de comunicar los derechos a la víctima y dejar constancia en la carpeta de investigación.",
+          "fuente": "F2",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Y debe dejar constancia de ello en la carpeta de investigación.",
+      "titulo": [
+        "REGISTRO EN",
+        "LA CARPETA"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "encabezado": "PRIMERA AUTORIDAD",
+      "detalle": "También deben informar a la víctima",
+      "fuente_corta": "F1",
+      "texto": "Esta información debe brindarse de manera clara, precisa y accesible. Incluso, la primera autoridad con la que tengas contacto o que conozca del hecho delictivo tiene esta misma obligación tan pronto ocurra el suceso.",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "La primera autoridad que tenga contacto con la víctima también tiene la obligación de informar sobre sus derechos de forma clara.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "También tienes derecho a recibir asesoría jurídica y, si no puedes contratar un abogado, el Estado debe proporcionarte uno de forma gratuita a tu solicitud.",
+      "titulo": [
+        "ASESORÍA",
+        "GRATUITA"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "El Estado debe proporcionar un abogado gratuito a la víctima si esta no puede o no quiere contratar uno.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿El Ministerio Público debe informarte tus derechos si eres víctima?",
+    "concepto_central": "obligación del Ministerio Público de informar derechos a la víctima",
+    "respuesta_corta": "Sí. El Ministerio Público debe comunicar a la víctima sus derechos de forma clara y accesible tan pronto ocurra el hecho, sin importar si hay un probable responsable.",
+    "reglas": [
+      {
+        "conclusion": "El Ministerio Público debe comunicar a la víctima los derechos reconocidos en la Constitución, tratados internacionales y la Ley General de Víctimas, y dejar constancia en la carpeta de investigación.",
+        "fuente": "F1",
+        "cita_literal": "El Ministerio Público deberá comunicar a la víctima los derechos que reconocen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y esta Ley a su favor, dejando constancia en la carpeta de investigación de este hecho",
+        "condiciones": [
+          "Tan pronto ocurra el hecho delictivo o la autoridad tenga contacto con la víctima",
+          "Con total independencia de que exista o no un probable responsable"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley General de Víctimas",
+          "articulo": "12"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El Ministerio Público debe informar a la víctima sus derechos de manera clara, precisa y accesible, dejando constancia de dicha comunicación en la carpeta de investigación.",
+        "fuente": "F1",
+        "cita_literal": "El Ministerio Público deberá comunicar a la víctima los derechos que reconocen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y esta Ley a su favor, dejando constancia en la carpeta de investigación de este hecho"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "La información debe brindarse tan pronto ocurra el hecho y se tenga contacto con la autoridad, sin importar si existe o no un probable responsable identificado.",
+        "fuente": "F1",
+        "cita_literal": "con total independencia de que exista o no un probable responsable de los hechos"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "La Ley General de Víctimas no establece en este artículo las sanciones específicas para el servidor público en caso de omitir esta obligación, ni fija un plazo contado en días u horas."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-16T22:50:56+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿El Ministerio Público debe informarte tus derechos si eres víctima?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿El Ministerio Público debe informarte tus derechos si eres víctima?\n\nSí. El Ministerio Público debe comunicar a la víctima sus derechos de forma clara y accesible tan pronto ocurra el hecho, sin importar si hay un probable responsable.\n\nFuente: Ley General de Víctimas, artículo 12.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El Ministerio Público debe comunicar a la víctima sus derechos de forma inmediata sin importar si hay un probable responsable.",
+              "sostenida": "si",
+              "motivo": "El artículo 12, fracción I, establece explícitamente esta obligación y la independencia de la existencia de un probable responsable."
+            },
+            {
+              "conclusion": "El Ministerio Público tiene la obligación de comunicar los derechos a la víctima y dejar constancia en la carpeta de investigación.",
+              "sostenida": "si",
+              "motivo": "El artículo 12, fracción I, señala expresamente la obligación de dejar constancia en la carpeta de investigación."
+            },
+            {
+              "conclusion": "La primera autoridad que tenga contacto con la víctima también tiene la obligación de informar sobre sus derechos de forma clara.",
+              "sostenida": "si",
+              "motivo": "El artículo 12, fracción I, incluye a la primera autoridad con la que tenga contacto o que conozca del hecho delictivo."
+            },
+            {
+              "conclusion": "El Estado debe proporcionar un abogado gratuito a la víctima si esta no puede o no quiere contratar uno.",
+              "sostenida": "si",
+              "motivo": "El artículo 12, fracción IV, establece el derecho a asesoría y la obligación del Estado de proporcionarla a solicitud de la víctima."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270214-T170",
+    "huella_guion_base": "c744f6670b7bf0c0df129f1ce55485e39ab4e29b4d69d209022f2662599c6028",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se añade la condición de que la obligación de informar derechos también recae en la primera autoridad que tenga contacto con la víctima, según la fracción I del artículo 12 de la Ley General de Víctimas."
+    },
+    "version_base": "53a40183448c56ef",
+    "fecha_calendario": "2027-02-05"
+  }
+}

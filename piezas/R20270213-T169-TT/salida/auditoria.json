@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "69.3 s"
+      "detalle": "69.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "69.3 s"
+      "detalle": "69.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "0bce9d9b150c6ed1"
+      "detalle": "7abef998a70f1e6e"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 10 oraciones"
+      "detalle": "desfase máximo 30 ms en 9 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270213-T169-TT",
     "titulo": "¿Un niño menor de 15 años puede trabajar?",
-    "fecha": "2026-12-16T07:45:23+00:00",
-    "sha256": "0bce9d9b150c6ed160a65b29139623b528f82ea4ec4f834c8fe6546a32a91246",
-    "duracion_s": 69.3,
+    "fecha": "2026-12-16T22:50:07+00:00",
+    "sha256": "7abef998a70f1e6e969afd65b3c08a2783634d02c2ad89e14b3e4fb8e1832e32",
+    "duracion_s": 69.5,
     "estado": "APTO",
-    "huella_guion": "e027574fe2e368a06ceb0d43a4546a87e0bdd4c8ec50639201378a61c1cf9d23",
+    "huella_guion": "1feabdafc006ff21a60dd373f57791bd42f89ba896080dcff1112f0d06818d25",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 30.0,
-      "musica": 3.3,
-      "render_video": 60.7,
-      "mezcla_audio": 2.9,
-      "auditoria_tecnica": 10.3
+      "narracion": 28.2,
+      "musica": 3.8,
+      "render_video": 55.2,
+      "mezcla_audio": 2.3,
+      "auditoria_tecnica": 8.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.79,
-      "computo_equivalente_runner_usd": 0.0107,
+      "computo_minutos": 1.63,
+      "computo_equivalente_runner_usd": 0.0098,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 2077,
-    "caracteres_narrados": 1031
+    "frames": 2083,
+    "caracteres_narrados": 1039
   }
 }
