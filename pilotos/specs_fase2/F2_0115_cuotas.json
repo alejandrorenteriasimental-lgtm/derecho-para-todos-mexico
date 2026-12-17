@@ -1,0 +1,27 @@
+{
+ "id": "F2_0115_cuotas", "fecha": "2027-01-15", "estilo": "B · documento animado (plantillas)", "serie": "TUS DERECHOS", "musica": "claro",
+ "base": "Fase 2 · Ley General de Educación, art. 7, fr. IV, incisos a), b) y c) (texto oficial de la Cámara de Diputados, última reforma DOF 15-01-2026; cotejo literal en pagina.json, p. 4). Aplica a la educación que imparte el Estado.",
+ "doc_dir": "pilotos/doc_lge7", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "sala", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "CUOTA ESCOLAR",
+   "personajes": [{"quien": "ANA", "x": 540, "pose": "lee", "pose2": "preocupada", "emo": "neutral", "emo2": "duda", "en": "boleta", "papel": true}],
+   "texto": "En la escuela pública de su hija le piden a Ana una cuota de quinientos pesos. Y le dicen que, si no paga, no le entregan la boleta. ¿Pueden hacer eso?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "En la educación pública, los trámites no pueden condicionarse a un pago", "paleta": "noche",
+   "texto": "No. En la educación que imparte el Estado, eso no está permitido."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Se prohíbe el pago de cualquier contraprestación que impida o condicione la prestación de este servicio", "encabezado": "TEXTO LITERAL · ART. 7, FR. IV", "fuente": "Ley General de Educación, art. 7",
+   "texto": "La Ley General de Educación dice que la educación pública es gratuita. Y en su artículo séptimo establece: «Se prohíbe el pago de cualquier contraprestación que impida o condicione la prestación de este servicio»."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "No se podrá condicionar la inscripción, el acceso a los planteles, la aplicación de evaluaciones o exámenes, la entrega de documentación", "encabezado": "TEXTO LITERAL · ART. 7, FR. IV", "fuente": "Ley General de Educación, art. 7",
+   "texto": "Y lo dice muy claro: «No se podrá condicionar la inscripción, el acceso a los planteles, la aplicación de evaluaciones o exámenes, la entrega de documentación» al pago de una contraprestación."},
+  {"tipo": "p_lista", "titulo": ["NO DEPENDEN *DE UN PAGO*"], "paleta": "tinta",
+   "items": [{"texto": "Inscripción", "sub": "Entrar al ciclo escolar", "icono": "persona", "en": "inscribirse"}, {"texto": "Entrar a la escuela", "sub": "El acceso al plantel", "icono": "casa", "en": "entrar"}, {"texto": "Exámenes", "sub": "Presentar evaluaciones", "icono": "lupa", "en": "exámenes"}, {"texto": "Boletas y documentos", "sub": "La entrega de documentación", "icono": "caja", "en": "boletas"}],
+   "texto": "O sea: inscribirse, entrar a la escuela, presentar exámenes y recibir boletas o documentos no pueden depender de que pagues."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "en ningún caso se entenderán como contraprestación del servicio educativo", "encabezado": "TEXTO LITERAL · ART. 7, FR. IV", "fuente": "Ley General de Educación, art. 7",
+   "texto": "¿Y las cuotas? La ley las trata como donaciones o aportaciones voluntarias, que «en ningún caso se entenderán como contraprestación del servicio educativo». Es decir, puedes aportar, pero no es una condición."},
+  {"tipo": "p_alerta", "titulo": ["*OJO*"], "paleta": "vino", "tarjeta": "Esta regla es para la educación que imparte el Estado. Las colegiaturas de escuelas particulares siguen otras reglas.",
+   "texto": "Ojo: esto aplica a las escuelas públicas. Las colegiaturas de las escuelas particulares siguen otras reglas."},
+  {"tipo": "p_pasos", "titulo": ["SI TE *PASA*"], "paleta": "azul",
+   "pasos": [{"titulo": "Pregunta si es voluntaria", "sub": "Con calma, en la dirección", "en": "pregunta"}, {"titulo": "Pide la respuesta por escrito", "sub": "Si condicionan un trámite", "en": "escrito"}, {"titulo": "Repórtalo", "sub": "A la autoridad educativa de tu estado", "en": "repórtalo"}],
+   "texto": "Si te pasa: pregunta en la dirección si la cuota es voluntaria, pide la respuesta por escrito si condicionan un trámite y repórtalo a la autoridad educativa de tu estado."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a la educación pública en México."}
+ ]
+}

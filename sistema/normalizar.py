@@ -13,7 +13,7 @@ SIGLAS = {
 LEXICO = {"Oaxaca": "Oajaca", "Xalapa": "Jalapa", "Texcoco": "Tescoco", "Mixcoac": "Miscoac", "Ixtapaluca": "Istapaluca",
           "Ixtapa": "Istapa", "Taxco": "Tasco", "Xalisco": "Jalisco", "Tuxtla": "Tustla",
           "Ixtepec": "Istepec", "Xoxocotlán": "Jojocotlán"}
-ABREV = {r"\bart\.\s*": "artículo ", r"\barts\.\s*": "artículos ", r"\bfr\.\s*": "fracción ", r"\bNo\.\s*": "número ",
+ABREV = {r"\bart\.\s*": "artículo ", r"\barts\.\s*": "artículos ", r"\bfr\.\s*": "fracción ", r"\bNo\.\s*(?=\d)": "número ",
          r"\bLic\.\s*": "licenciado ", r"\bDr\.\s*": "doctor ", r"\bEE\.\s*UU\.": "Estados Unidos"}
 
 

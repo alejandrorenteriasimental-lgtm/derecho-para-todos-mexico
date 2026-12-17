@@ -1,0 +1,24 @@
+{
+ "id": "F2_0116_defectuoso", "fecha": "2027-01-16", "estilo": "A · caso cotidiano (plantillas)", "serie": "TU DINERO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFPC arts. 82 y 92 TER (texto oficial de la Cámara de Diputados, última reforma DOF 12-12-2025; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lfpc82", "doc2_dir": "pilotos/doc_lfpc92ter", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "tienda", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "NO PRENDE",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "parado", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "cambios"}, {"quien": "VENDEDOR", "x": 780, "pose": "habla", "emo": "neutral", "en": "en la tienda"}],
+   "texto": "Luis le regaló a su hijo una consola el Día de Reyes. A la semana dejó de prender, y en la tienda le dicen que ya no hay cambios. ¿Se tiene que quedar así?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "Un producto con defectos le da derechos a quien lo compró", "paleta": "noche",
+   "texto": "No. Si el producto tiene defectos, la ley le da opciones a quien lo compró."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "la restitución del bien o servicio, la rescisión del contrato o la reducción del precio", "encabezado": "TEXTO LITERAL · ART. 82", "fuente": "Ley Federal de Protección al Consumidor, art. 82",
+   "texto": "El artículo ochenta y dos de la Ley Federal de Protección al Consumidor dice que, si el producto tiene defectos o vicios ocultos que lo hagan impropio para su uso normal, el consumidor puede pedir «la restitución del bien o servicio, la rescisión del contrato o la reducción del precio»."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "el proveedor tiene la obligación de reintegrarle el precio pagado", "encabezado": "TEXTO LITERAL · ART. 82", "fuente": "Ley Federal de Protección al Consumidor, art. 82",
+   "texto": "Rescindir es deshacer la compra. Y si eliges eso, la ley dice que «el proveedor tiene la obligación de reintegrarle el precio pagado»."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "no podrá ser menor al veinte por ciento del precio pagado", "encabezado": "TEXTO LITERAL · ART. 92 TER", "fuente": "Ley Federal de Protección al Consumidor, art. 92 TER",
+   "texto": "Además, en cualquier caso, también puedes pedir una bonificación. Y según el artículo noventa y dos Ter, esa bonificación «no podrá ser menor al veinte por ciento del precio pagado»."},
+  {"tipo": "p_respuesta", "palabra": "20 %", "sub": "Bonificación mínima sobre el precio pagado", "paleta": "jade", "tamCifra": 240,
+   "texto": "Por ejemplo, si la consola costó seis mil pesos, la bonificación sería de al menos mil doscientos."},
+  {"tipo": "p_pasos", "titulo": ["SI TE *PASA*"], "paleta": "azul",
+   "pasos": [{"titulo": "Guarda el ticket", "sub": "Y la póliza de garantía", "en": "ticket"}, {"titulo": "Reclama en la tienda", "sub": "Explica el defecto", "en": "reclama"}, {"titulo": "Acude a la Profeco", "sub": "Si no te resuelven", "en": "Profeco"}],
+   "texto": "Si te pasa: guarda el ticket y la póliza de garantía, reclama en la tienda explicando el defecto y, si no te resuelven, acude a la Profeco."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a compras de consumo en México."}
+ ]
+}

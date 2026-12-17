@@ -7,7 +7,7 @@ n = lambda s: re.sub(r"\s+", " ", unicodedata.normalize("NFC", s)).strip()
 
 def test_citas_literales_en_documento_oficial():
     fallas = []
-    for f in (RAIZ / "pilotos/specs2").glob("*.json"):
+    for f in [*(RAIZ / "pilotos/specs2").glob("*.json"), *(RAIZ / "pilotos/specs_fase2").glob("*.json")]:
         s = json.loads(f.read_text())
         for e in s["escenas"]:
             if e["tipo"] not in ("doc_cita", "b_orden", "b_cita"): continue
