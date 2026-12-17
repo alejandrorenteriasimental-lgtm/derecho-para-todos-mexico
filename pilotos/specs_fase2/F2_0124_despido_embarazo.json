@@ -1,0 +1,120 @@
+{
+ "id": "F2_0124_despido_embarazo",
+ "fecha": "2027-01-24",
+ "estilo": "B · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 133, fracción XV; art. 48, primer y segundo párrafos; art. 518 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, pp. 38 y 16).",
+ "doc_dir": "pilotos/doc_lft133",
+ "doc2_dir": "pilotos/doc_lft48",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«YA NO TE NECESITAMOS»",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "preocupada",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "embarazada"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "su jefe"
+    }
+   ],
+   "texto": "Ana avisó en su trabajo que está embarazada. Una semana después, su jefe le dijo que ya no la necesitaban. ¿Pueden despedirla por eso?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley lo prohíbe expresamente",
+   "paleta": "vino",
+   "texto": "No. La Ley Federal del Trabajo lo prohíbe expresamente."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Despedir a una trabajadora o coaccionarla directa o indirectamente para que renuncie por estar embarazada",
+   "encabezado": "TEXTO LITERAL · ART. 133, XV",
+   "fuente": "Ley Federal del Trabajo, art. 133",
+   "texto": "Entre las prohibiciones para los empleadores, la Ley Federal del Trabajo incluye esta, y lo dice con todas sus letras: «Despedir a una trabajadora o coaccionarla directa o indirectamente para que renuncie por estar embarazada»."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "TAMPOCO *PRESIONARLA*"
+   ],
+   "paleta": "noche",
+   "tarjeta": "La fracción XV también prohíbe coaccionarla, directa o indirectamente, para que renuncie.",
+   "texto": "Fíjate: no solo prohíbe despedirla. También prohíbe presionarla, directa o indirectamente, para que renuncie."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "que se le reinstale en el trabajo que desempeñaba",
+   "encabezado": "TEXTO LITERAL · ART. 48",
+   "fuente": "Ley Federal del Trabajo, art. 48",
+   "texto": "¿Y si ya la despidieron? El artículo cuarenta y ocho dice que puede pedir, ante la autoridad conciliadora o el tribunal, «que se le reinstale en el trabajo que desempeñaba»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "REINSTALACIÓN",
+    "icono": "check",
+    "puntos": [
+     "Volver a su puesto"
+    ]
+   },
+   "der": {
+    "titulo": "INDEMNIZACIÓN",
+    "icono": "dinero",
+    "puntos": [
+     "3 meses de salario"
+    ]
+   },
+   "en_der": "indemnicen",
+   "texto": "Puede pedir que la reinstalen, o que la indemnicen con el importe de tres meses de salario. Y si en el juicio el patrón no comprueba la causa del despido, además tiene derecho a salarios vencidos, hasta por doce meses."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "*DOS MESES*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Plazo de dos meses",
+     "sub": "Desde el día siguiente al despido",
+     "en": "dos meses"
+    },
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Mensajes, avisos, constancias",
+     "en": "pruebas"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Pero hay que moverse rápido: según el artículo quinientos dieciocho, tiene dos meses, desde el día siguiente al despido, para reclamar. Guarda pruebas, como mensajes y avisos, y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a trabajadoras regidas por la Ley Federal del Trabajo."
+  }
+ ]
+}

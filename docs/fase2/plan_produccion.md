@@ -47,3 +47,10 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - **Sustitución 20-01:** «Cobranza: lo que no pueden hacerte» → «Renunciaste: te deben dar constancia de trabajo» (LFT 132). La búsqueda en la LPDUSF vigente (DOF 14-11-2025) no regula la cobranza y las disposiciones de Condusef no se pudieron cotejar en fuente oficial desde el flujo. Calendario regenerado (`calendario_fase2.py`).
 - Revisión de cuadros: `p_linea` recorta etiquetas largas en los extremos (≥ 9 caracteres o subtítulos de más de ~12); se sustituyó por `p_pasos`/`p_comparacion`. Títulos de `p_pasos` en dos líneas rozan el paso 1: usar una línea.
 - Pendiente menor de plantilla: en `p_comparacion` el panel claro de la izquierda tapa parte del pie «Información general…».
+
+## Bitácora de producción (17-12-2026, 3.ª sesión programada)
+- 04-01 ya estaba en 64.0 s (≥ 61 s): sin cambios.
+- Reels 23 a 26-01 producidos: licencia de paternidad (LFT 132 XXVII Bis), despido por embarazo (LFT 133 XV, 48 y 518), descanso semanal (LFT 69, 70 y 73) y prima dominical (LFT 71). Citas cotejadas en el PDF oficial vigente (última reforma DOF 14-05-2026), `test_citas_en_pantalla` en verde; duraciones 70–82 s.
+- WER por escena: el ASR transcribe «ciento treinta y dos/tres» como «130 y 2/3»; se reformuló la narración para no depender de esas cifras. En 24-01 queda 5.7 % en la cita del art. 133 solo porque el ASR separa «coaccionarla» (cita literal, no se puede cambiar).
+- `documento_vivo.py` usa ~1.8 GB por proceso: correr las extracciones una a una (en paralelo el contenedor se queda sin memoria).
+- Los MP4 siguen solo en el contenedor (ver pendiente técnico de la 1.ª sesión).

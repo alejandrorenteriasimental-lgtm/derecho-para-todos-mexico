@@ -1,0 +1,78 @@
+{
+ "id": "F2_0125_descanso_semanal",
+ "fecha": "2027-01-25",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 69 (reformado DOF 01-05-2026), 70 y 73 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lft69",
+ "doc2_dir": "pilotos/doc_lft73",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "LUNES A DOMINGO",
+   "personajes": [
+    {"quien": "LUIS", "x": 360, "pose": "parado", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "ningún día"},
+    {"quien": "JEFE", "x": 780, "pose": "cruzados", "emo": "firme", "en": "tienda"}
+   ],
+   "texto": "Luis trabaja en una tienda de lunes a domingo, sin ningún día libre. Su patrón dice que así es el negocio. ¿Es legal?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Por cada 6 días de trabajo, al menos 1 de descanso",
+   "paleta": "noche",
+   "texto": "No. Por cada seis días de trabajo, la ley exige por lo menos un día de descanso."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Por cada seis días de trabajo se deberá otorgar, por lo menos, un día de descanso con goce de salario íntegro",
+   "encabezado": "TEXTO LITERAL · ART. 69",
+   "fuente": "Ley Federal del Trabajo, art. 69",
+   "texto": "El artículo sesenta y nueve de la Ley Federal del Trabajo dice: «Por cada seis días de trabajo se deberá otorgar, por lo menos, un día de descanso con goce de salario íntegro»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": ["LO QUE *SIGNIFICA*"],
+   "paleta": "tinta",
+   "items": [
+    {"texto": "Al menos un día", "sub": "Por cada seis trabajados", "icono": "reloj", "en": "un día"},
+    {"texto": "Pagado completo", "sub": "Con salario íntegro", "icono": "dinero", "en": "pagado"},
+    {"texto": "Labor continua", "sub": "El día se fija de común acuerdo", "icono": "check", "en": "común acuerdo"}
+   ],
+   "texto": "Es decir: al menos un día por cada seis trabajados, y pagado completo. Y si el trabajo requiere labor continua, el artículo setenta dice que el día de descanso se fija de común acuerdo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Los trabajadores no están obligados a prestar servicios en sus días de descanso",
+   "encabezado": "TEXTO LITERAL · ART. 73",
+   "fuente": "Ley Federal del Trabajo, art. 73",
+   "texto": "¿Y si le piden trabajar su día de descanso? El artículo setenta y tres dice: «Los trabajadores no están obligados a prestar servicios en sus días de descanso»."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": ["SI LO *TRABAJA*"],
+   "rotulo": "EJEMPLO",
+   "encabezado": "SU DÍA DE DESCANSO TRABAJADO",
+   "filas": [
+    {"etiqueta": "Salario del día de descanso", "valor": 400, "en": "los cuatrocientos"},
+    {"etiqueta": "Salario doble por trabajar", "valor": 800, "en": "más ochocientos", "color": "#1E6E46"}
+   ],
+   "total": {"etiqueta": "Total del día", "valor": 1200, "en": "mil doscientos"},
+   "nota": "Art. 73: salario doble por el servicio prestado",
+   "texto": "Y si aun así lo trabaja, el patrón debe pagarle un salario doble por el servicio prestado, además del salario del descanso. Por ejemplo, si gana cuatrocientos pesos al día: los cuatrocientos del descanso, más ochocientos por trabajar. Mil doscientos pesos.",
+   "extra": 1.2
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

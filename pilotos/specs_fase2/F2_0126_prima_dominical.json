@@ -1,0 +1,143 @@
+{
+ "id": "F2_0126_prima_dominical",
+ "fecha": "2027-01-26",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 71 (párrafo reformado DOF 01-05-2026; texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 23).",
+ "doc_dir": "pilotos/doc_lft71",
+ "doc2_dir": "pilotos/doc_lft71b",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "DOMINGO",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 540,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "domingo",
+     "papel": true
+    }
+   ],
+   "texto": "Ana trabaja de miércoles a domingo y descansa lunes y martes. En su recibo, el domingo se lo pagaron igual que cualquier otro día. ¿Está bien?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Le toca una prima de al menos 25 %",
+   "paleta": "vino",
+   "texto": "No. Por trabajar en domingo le toca una prima de al menos veinticinco por ciento."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "tendrán derecho a una prima adicional de un veinticinco por ciento, por lo menos",
+   "encabezado": "TEXTO LITERAL · ART. 71",
+   "fuente": "Ley Federal del Trabajo, art. 71",
+   "texto": "El artículo setenta y uno de la Ley Federal del Trabajo dice que las personas que laboren en domingo «tendrán derecho a una prima adicional de un veinticinco por ciento, por lo menos»."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "HAGAMOS LA *CUENTA*"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "SU PAGO DEL DOMINGO",
+   "filas": [
+    {
+     "etiqueta": "Salario de un día ordinario",
+     "valor": 400,
+     "en": "cuatrocientos pesos"
+    },
+    {
+     "etiqueta": "Prima dominical (25 %)",
+     "valor": 100,
+     "en": "cien pesos",
+     "color": "#1E6E46"
+    }
+   ],
+   "total": {
+    "etiqueta": "Total del domingo",
+    "valor": 500,
+    "en": "quinientos"
+   },
+   "nota": "Se calcula sobre el salario de los días ordinarios",
+   "texto": "Hagamos la cuenta. Si Ana gana cuatrocientos pesos al día, el veinticinco por ciento son cien pesos. Ese domingo le corresponden, por lo menos, quinientos pesos.",
+   "extra": 1.2
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "*CLAVES*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Por trabajar en domingo",
+     "sub": "Aunque no sea su día de descanso",
+     "icono": "reloj",
+     "en": "aunque"
+    },
+    {
+     "texto": "Es un mínimo",
+     "sub": "«Por lo menos» 25 %",
+     "icono": "check",
+     "en": "mínimo"
+    },
+    {
+     "texto": "Sobre el salario ordinario",
+     "sub": "El de los días normales de trabajo",
+     "icono": "dinero",
+     "en": "ordinarios"
+    }
+   ],
+   "texto": "Las claves: se paga por trabajar en domingo, aunque ese no sea su día de descanso. Es un mínimo, por lo menos el veinticinco por ciento. Y se calcula sobre el salario de los días ordinarios de trabajo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "se procurará que el día de descanso semanal sea el domingo",
+   "encabezado": "TEXTO LITERAL · ART. 71",
+   "fuente": "Ley Federal del Trabajo, art. 71",
+   "texto": "¿Y por qué el domingo? El mismo artículo dice que en los reglamentos de la ley «se procurará que el día de descanso semanal sea el domingo»."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "¿NO TE LA *PAGARON*?"
+   ],
+   "paleta": "jade",
+   "pasos": [
+    {
+     "titulo": "Revisa tu recibo",
+     "sub": "Busca la prima dominical",
+     "en": "Revisa"
+    },
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Recibos, horarios, mensajes",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si no te la pagaron: revisa tu recibo, guarda tus comprobantes y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

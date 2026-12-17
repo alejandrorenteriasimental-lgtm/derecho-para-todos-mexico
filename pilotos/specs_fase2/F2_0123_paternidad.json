@@ -1,0 +1,129 @@
+{
+ "id": "F2_0123_paternidad",
+ "fecha": "2027-01-23",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 132, fracción XXVII Bis (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 36).",
+ "doc_dir": "pilotos/doc_lft132p",
+ "doc2_dir": "pilotos/doc_lft132a",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿NINGÚN PERMISO?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "ningún permiso"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "Su jefe"
+    }
+   ],
+   "texto": "Luis acaba de ser papá. Su jefe le dice que a los hombres no les toca ningún permiso por el nacimiento de un hijo. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Le tocan 5 días laborables con goce de sueldo",
+   "paleta": "noche",
+   "texto": "No. La Ley Federal del Trabajo le da cinco días laborables, y con goce de sueldo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Otorgar permiso de paternidad de cinco días laborables con goce de sueldo",
+   "encabezado": "TEXTO LITERAL · ART. 132, XXVII BIS",
+   "fuente": "Ley Federal del Trabajo, art. 132",
+   "texto": "Entre las obligaciones de los patrones, la Ley Federal del Trabajo dice que deben «Otorgar permiso de paternidad de cinco días laborables con goce de sueldo»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "¿QUÉ *SIGNIFICA*?"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Es un permiso",
+     "sub": "Una obligación del patrón, no un favor",
+     "icono": "check",
+     "en": "obligación"
+    },
+    {
+     "texto": "Días laborables",
+     "sub": "Cinco días de trabajo",
+     "icono": "reloj",
+     "en": "laborables"
+    },
+    {
+     "texto": "Con goce de sueldo",
+     "sub": "Esos días se pagan",
+     "icono": "dinero",
+     "en": "se pagan"
+    }
+   ],
+   "texto": "Es una obligación del patrón, no un favor. Son cinco días laborables, es decir, días de trabajo. Y esos días se pagan: no le pueden descontar el sueldo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "de igual manera en el caso de la adopción de un infante",
+   "encabezado": "TEXTO LITERAL · ART. 132, XXVII BIS",
+   "fuente": "Ley Federal del Trabajo, art. 132",
+   "texto": "¿Y si en vez de nacer, el hijo llega por adopción? La misma fracción dice que aplica «de igual manera en el caso de la adopción de un infante»."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "PARA *PEDIRLO*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Avisa a tu patrón",
+     "sub": "Mejor por escrito",
+     "en": "Avisa"
+    },
+    {
+     "titulo": "Guarda el acta o constancia",
+     "sub": "Del nacimiento o la adopción",
+     "en": "acta"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Para pedirlo: avisa a tu patrón, de preferencia por escrito, y guarda el acta o la constancia del nacimiento o de la adopción. Si te lo niegan, pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Cinco días laborables es lo que fija la ley. Tu contrato o tu empresa pueden darte más.",
+   "texto": "Ojo: cinco días laborables es lo que fija la ley. Tu contrato o tu empresa pueden darte más."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a trabajadores regidos por la Ley Federal del Trabajo."
+  }
+ ]
+}
