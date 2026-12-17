@@ -1,0 +1,244 @@
+{
+  "id": "R20270216-T172-TT",
+  "formato": "reel",
+  "titulo": "¿Te deben dar comprobante de los trabajos de reparación?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T172",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "62",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados, en los que deberán especificarse las partes, refacciones y materiales empleados",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 62",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-17"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "62",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 62",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-17"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "62",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "deberán especificarse las partes, refacciones y materiales empleados; el precio de ellos y de la mano de obra; la garantía que en su caso se haya otorgado",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 62",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-17"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Te deben dar comprobante de los trabajos de reparación?",
+      "titulo": [
+        "¿TE DAN",
+        "COMPROBANTE?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí, es una obligación legal para quien presta el servicio de reparación.",
+      "titulo": [
+        "SÍ, ES",
+        "OBLIGATORIO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley exige: \"Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados, en los que deberán especificarse las partes, refacciones y materiales empleados\".",
+      "etiqueta": "LFPC, artículo 62",
+      "cita": "Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados, en los que deberán especificarse las partes, refacciones y materiales empleados",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "Los prestadores de servicios están obligados a entregar una factura o comprobante por los trabajos realizados.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Este documento debe ser detallado. Debe incluir las partes, refacciones y materiales usados, su precio, el costo de la mano de obra y la garantía, si es que se te otorgó alguna por el trabajo.",
+      "items": [
+        "Partes y refacciones",
+        "Precio de los materiales",
+        "Costo de mano de obra",
+        "Garantía otorgada"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Por ejemplo, si pides la reparación de un aparato, el prestador debe entregarte el comprobante especificando qué refacciones usó y cuánto costó el trabajo, cumpliendo con su obligación legal.",
+      "titulo": [
+        "EJEMPLO",
+        "PRÁCTICO"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "interpretacion",
+          "texto": "En servicios como la reparación de aparatos, el prestador debe entregar un comprobante que detalle las piezas y el costo del trabajo.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Exige siempre tu comprobante detallado por cada trabajo realizado. Es tu derecho contar con el desglose de lo que estás pagando y la evidencia de las refacciones que fueron empleadas en el servicio.",
+      "titulo": [
+        "PIDE TU",
+        "COMPROBANTE"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "El comprobante debe detallar las partes, refacciones, materiales, precios, mano de obra y garantía si existe.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te deben dar comprobante de los trabajos de reparación?",
+    "concepto_central": "comprobante de los trabajos efectuados",
+    "respuesta_corta": "Sí, los prestadores de servicios tienen la obligación de entregarte una factura o comprobante que detalle las piezas, la mano de obra y el precio.",
+    "reglas": [
+      {
+        "conclusion": "Los prestadores de servicios están obligados a entregar una factura o comprobante por los trabajos realizados.",
+        "fuente": "F1",
+        "cita_literal": "Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados, en los que deberán especificarse las partes, refacciones y materiales empleados",
+        "condiciones": [
+          "Que se trate de trabajos efectuados por prestadores de servicios."
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "62"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "El documento debe detallar las partes, refacciones, materiales, el precio de estos, el costo de la mano de obra y la garantía si se otorgó.",
+        "fuente": "F1",
+        "cita_literal": "deberán especificarse las partes, refacciones y materiales empleados; el precio de ellos y de la mano de obra; la garantía que en su caso se haya otorgado"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "La obligación de expedir el comprobante recae sobre los prestadores de servicios al realizar trabajos.",
+        "fuente": "F1",
+        "cita_literal": "Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados"
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [
+      {
+        "a": "comprobante",
+        "b": "garantia",
+        "diferencia": "El comprobante es el documento obligatorio que detalla el trabajo y costos, mientras que la garantía es el compromiso sobre la calidad que debe incluirse en dicho comprobante si se otorgó."
+      }
+    ],
+    "limites": "El texto no establece sanciones por el incumplimiento de esta obligación, plazos para exigir el comprobante, ni el procedimiento de queja ante la autoridad."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-17T11:55:20+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 1,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 1,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Te deben dar comprobante de los trabajos de reparación?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Te deben dar comprobante de los trabajos de reparación?\n\nSí, los prestadores de servicios tienen la obligación de entregarte una factura o comprobante que detalle las piezas, la mano de obra y el precio.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 62.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Los prestadores de servicios están obligados a entregar una factura o comprobante por los trabajos realizados.",
+              "sostenida": "si",
+              "motivo": "El artículo 62 de la Ley Federal de Protección al Consumidor establece de forma directa la obligación de expedir factura o comprobante de los trabajos efectuados."
+            },
+            {
+              "conclusion": "En servicios como la reparación de aparatos, el prestador debe entregar un comprobante que detalle las piezas y el costo del trabajo.",
+              "sostenida": "si",
+              "motivo": "El artículo 62 enumera los elementos que deben especificarse, incluyendo partes, refacciones, materiales y mano de obra, lo cual es aplicable a servicios de reparación."
+            },
+            {
+              "conclusion": "El comprobante debe detallar las partes, refacciones, materiales, precios, mano de obra y garantía si existe.",
+              "sostenida": "si",
+              "motivo": "El artículo 62 lista estos elementos como requisitos obligatorios que deben constar en el comprobante expedido por el prestador de servicios."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270216-T172",
+    "huella_guion_base": "8344d733b49ef21cc5228357e1017265a813f5767625bc403adc16534da2fedc",
+    "ampliacion": {
+      "tipo": "ejemplo",
+      "resumen": "Se añadió un ejemplo práctico sobre la reparación de aparatos para ilustrar la obligación de entrega del comprobante detallado, basado en el artículo 62 de la LFPC.",
+      "cita": "Los prestadores de servicios tendrán obligación de expedir factura o comprobante de los trabajos efectuados"
+    },
+    "version_base": "6a1aa8145aaa8237",
+    "fecha_calendario": "2027-02-06"
+  }
+}

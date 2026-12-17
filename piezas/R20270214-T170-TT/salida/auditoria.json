@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "65.7 s"
+      "detalle": "66.1 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "65.7 s"
+      "detalle": "66.1 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "763ec7b7e2b09605"
+      "detalle": "db989e4e035cbfc6"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -82,11 +82,13 @@
     }
   ],
   "juridica": {
-    "decision": "APTO",
-    "tipo_retencion": null,
-    "motivos": [],
+    "decision": "RETENIDO",
+    "tipo_retencion": "sustantivo",
+    "motivos": [
+      "Regla: Sin personas reales identificables"
+    ],
     "verificacion": "APTA",
-    "carril": "A",
+    "carril": "C",
     "reglas": [
       {
         "control": "Aviso de información general",
@@ -105,8 +107,8 @@
       },
       {
         "control": "Sin personas reales identificables",
-        "resultado": "APROBADO",
-        "detalle": "ninguna"
+        "resultado": "FALLA",
+        "detalle": "Asesor Jurídico"
       },
       {
         "control": "La fuente al pie de cada cita es el artículo citado",
@@ -118,27 +120,27 @@
   "registro": {
     "id": "R20270214-T170-TT",
     "titulo": "¿El Ministerio Público debe informarte tus derechos si eres víctima?",
-    "fecha": "2026-12-16T22:52:20+00:00",
-    "sha256": "763ec7b7e2b096053fa092705d0f9beeddf11a543f06e8b0e7076a399b75e0d0",
-    "duracion_s": 65.7,
-    "estado": "APTO",
-    "huella_guion": "e56702b03cb15ed0f1fff707a1b2739bed0613e4d36b115c7413ca0fc16fcff2",
-    "carril": "A",
+    "fecha": "2026-12-17T11:52:19+00:00",
+    "sha256": "db989e4e035cbfc6282a4d07b9cc4656b4ae8989f860fead55ddf7a631dc807e",
+    "duracion_s": 66.1,
+    "estado": "RETENIDO",
+    "huella_guion": "61903cea13270bd0d7118db43198b34e9f5771b720a2219188316d41d9c2fe59",
+    "carril": "C",
     "tiempos_s": {
-      "auditoria_juridica": 0.0,
-      "narracion": 18.4,
-      "musica": 3.6,
-      "render_video": 49.8,
-      "mezcla_audio": 2.3,
-      "auditoria_tecnica": 8.2
+      "auditoria_juridica": 0.1,
+      "narracion": 14.2,
+      "musica": 1.9,
+      "render_video": 35.0,
+      "mezcla_audio": 1.6,
+      "auditoria_tecnica": 7.0
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.37,
-      "computo_equivalente_runner_usd": 0.0082,
+      "computo_minutos": 1.0,
+      "computo_equivalente_runner_usd": 0.006,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1970,
-    "caracteres_narrados": 1009
+    "frames": 1980,
+    "caracteres_narrados": 1022
   }
 }
