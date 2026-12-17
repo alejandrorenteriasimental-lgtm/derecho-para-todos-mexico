@@ -68,7 +68,7 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "db989e4e035cbfc6"
+      "detalle": "7b862b592c84a017"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
@@ -82,13 +82,11 @@
     }
   ],
   "juridica": {
-    "decision": "RETENIDO",
-    "tipo_retencion": "sustantivo",
-    "motivos": [
-      "Regla: Sin personas reales identificables"
-    ],
+    "decision": "APTO",
+    "tipo_retencion": null,
+    "motivos": [],
     "verificacion": "APTA",
-    "carril": "C",
+    "carril": "A",
     "reglas": [
       {
         "control": "Aviso de información general",
@@ -107,8 +105,8 @@
       },
       {
         "control": "Sin personas reales identificables",
-        "resultado": "FALLA",
-        "detalle": "Asesor Jurídico"
+        "resultado": "APROBADO",
+        "detalle": "ninguna"
       },
       {
         "control": "La fuente al pie de cada cita es el artículo citado",
@@ -120,24 +118,24 @@
   "registro": {
     "id": "R20270214-T170-TT",
     "titulo": "¿El Ministerio Público debe informarte tus derechos si eres víctima?",
-    "fecha": "2026-12-17T11:52:19+00:00",
-    "sha256": "db989e4e035cbfc6282a4d07b9cc4656b4ae8989f860fead55ddf7a631dc807e",
+    "fecha": "2026-12-17T16:03:01+00:00",
+    "sha256": "7b862b592c84a01721615d493b62a20e12dab36a1220636fca19ea0ae170d37e",
     "duracion_s": 66.1,
-    "estado": "RETENIDO",
+    "estado": "APTO",
     "huella_guion": "61903cea13270bd0d7118db43198b34e9f5771b720a2219188316d41d9c2fe59",
-    "carril": "C",
+    "carril": "A",
     "tiempos_s": {
-      "auditoria_juridica": 0.1,
-      "narracion": 14.2,
-      "musica": 1.9,
-      "render_video": 35.0,
+      "auditoria_juridica": 0.0,
+      "narracion": 13.1,
+      "musica": 1.7,
+      "render_video": 32.8,
       "mezcla_audio": 1.6,
-      "auditoria_tecnica": 7.0
+      "auditoria_tecnica": 6.5
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.0,
-      "computo_equivalente_runner_usd": 0.006,
+      "computo_minutos": 0.93,
+      "computo_equivalente_runner_usd": 0.0056,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
     "frames": 1980,

@@ -1589,10 +1589,10 @@
   "version_base": "53a40183448c56ef",
   "fecha_calendario": "2027-02-05",
   "huella_guion_base": "c744f6670b7bf0c0df129f1ce55485e39ab4e29b4d69d209022f2662599c6028",
-  "fecha": "2026-12-17T11:51:15+00:00",
+  "fecha": "2026-12-17T16:02:01+00:00",
   "intentos": 0,
   "archivo": "R20270214-T170-TT_final.mp4",
-  "estado": "PENDIENTE",
+  "estado": "REVISION_HUMANA",
   "ediciones": [
    {
     "fecha": "2026-12-17",
@@ -1601,37 +1601,45 @@
    }
   ],
   "duracion_s": 66.1,
-  "sha256": "db989e4e035cbfc6282a4d07b9cc4656b4ae8989f860fead55ddf7a631dc807e",
-  "asset_id": 895601999,
+  "sha256": "7b862b592c84a01721615d493b62a20e12dab36a1220636fca19ea0ae170d37e",
+  "asset_id": 896598407,
   "release": "piezas-2026-12",
-  "dictamen": "RETENIDO",
+  "dictamen": "APTO",
   "fallas_tecnicas": [],
-  "motivo": "17-12: retenida por falso positivo del sistema («Asesor Jurídico», cargo de LGV 12-IV, leído como persona real); corregido en auditoria.py con prueba; se re-produce el guion editado",
-  "reproducir_editado": true
+  "revision": {
+   "version": "74bdf5c56f9542d6",
+   "huella_guion": "b4601cdccf29e2fc0d24f067d270d1750d855f8a66adcf98dba60029ca6b2155",
+   "huella_archivo": "7b862b592c84a01721615d493b62a20e12dab36a1220636fca19ea0ae170d37e",
+   "preparada": "2026-12-17T16:03:05+00:00"
+  }
  },
  "R20270216-T172-TT": {
   "de": "R20270216-T172",
   "version_base": "6a1aa8145aaa8237",
   "fecha_calendario": "2027-02-06",
   "huella_guion_base": "8344d733b49ef21cc5228357e1017265a813f5767625bc403adc16534da2fedc",
-  "fecha": "2026-12-17T11:52:24+00:00",
+  "fecha": "2026-12-17T16:03:05+00:00",
   "intentos": 0,
-  "duracion_s": 64.9,
-  "sha256": "8f4383532e312a081831e60a4b48732bee0bc345e0955f710fb126396b1a4c63",
-  "asset_id": 895615901,
-  "release": "piezas-2026-12",
-  "dictamen": "APTO_CON_CRITERIO",
-  "fallas_tecnicas": [],
   "archivo": "R20270216-T172-TT_final.mp4",
-  "estado": "PENDIENTE",
-  "reproducir_editado": true,
-  "motivo": "revisión editorial 17-12: lista «Precio de los materiales»/«Garantía otorgada» y «evidencia de las refacciones» sin sustento literal en LFPC 62; guion editado (ver ediciones), a re-producción",
+  "estado": "REVISION_HUMANA",
   "ediciones": [
    {
     "fecha": "2026-12-17",
     "por": "Claude (revisión editorial delegada)",
     "que": "Revisión de la v58134b4c contra LFPC art. 62: (1) lista: «Precio de los materiales» → «Su precio» (el art. 62 dice «el precio de ellos»: partes, refacciones y materiales) y «Garantía otorgada» → «Garantía, si se otorgó» («la garantía que en su caso se haya otorgado»), como en el Reel aprobado; (2) escena 6: «la evidencia de las refacciones» no está en el art. 62 (exige especificarlas en el comprobante) → «saber qué partes, refacciones y materiales se emplearon, cuánto cuestan ellos y la mano de obra, y qué garantía se otorgó, en su caso»; (3) ejemplo sin el relleno «cumpliendo con su obligación legal» y con «su precio y cuánto costó la mano de obra»."
    }
-  ]
+  ],
+  "duracion_s": 64.6,
+  "sha256": "1a0521ac081a1fa429ae9f1ba8cb881eafcebdb47a3208da889f4e55475177ca",
+  "asset_id": 896600309,
+  "release": "piezas-2026-12",
+  "dictamen": "APTO_CON_CRITERIO",
+  "fallas_tecnicas": [],
+  "revision": {
+   "version": "756969358d5257b9",
+   "huella_guion": "34a1298cf8c10904b719a561b414a5e959d5d8fad8920ad596b2bd5995e0bd5f",
+   "huella_archivo": "1a0521ac081a1fa429ae9f1ba8cb881eafcebdb47a3208da889f4e55475177ca",
+   "preparada": "2026-12-17T16:04:08+00:00"
+  }
  }
 }
