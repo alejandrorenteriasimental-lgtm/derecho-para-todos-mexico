@@ -1,0 +1,23 @@
+{
+ "id": "F2_0118_incapacidad", "fecha": "2027-01-18", "estilo": "C · explicación (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · Ley del Seguro Social, arts. 96, 97 y 98 (texto oficial de la Cámara de Diputados, última reforma DOF 15-01-2026; cotejo literal en pagina.json). Enfermedad general (no profesional).",
+ "doc_dir": "pilotos/doc_lss96", "doc2_dir": "pilotos/doc_lss98", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "5 DÍAS DE INCAPACIDAD",
+   "personajes": [{"quien": "ANA", "x": 540, "pose": "lee", "pose2": "piensa", "emo": "neutral", "emo2": "duda", "en": "cinco días", "papel": true}],
+   "texto": "Ana se enfermó de una gripe fuerte y el médico del Seguro Social le dio cinco días de incapacidad. ¿Le pagan esos cinco días?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "DÍA 4", "sub": "En enfermedad general, el subsidio empieza el cuarto día", "paleta": "noche", "tamCifra": 220,
+   "texto": "No todos. Cuando es una enfermedad general, el pago empieza a partir del cuarto día."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "El subsidio se pagará a partir del cuarto día del inicio de la incapacidad", "encabezado": "TEXTO LITERAL · ART. 96", "fuente": "Ley del Seguro Social, art. 96",
+   "texto": "El artículo noventa y seis de la Ley del Seguro Social, para la enfermedad que no es de trabajo, dice: «El subsidio se pagará a partir del cuarto día del inicio de la incapacidad», mientras esta dure."},
+  {"tipo": "p_comparacion", "izq": {"titulo": "DÍAS 1 A 3", "icono": "x", "puntos": ["Sin subsidio del Seguro Social"]}, "der": {"titulo": "DÍAS 4 Y 5", "icono": "check", "puntos": ["Con subsidio del Seguro Social"]}, "en_der": "cuarto",
+   "texto": "Así, de los cinco días de Ana, los primeros tres no tienen subsidio, y el cuarto y el quinto, sí."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "será igual al sesenta por ciento del último salario diario de cotización", "encabezado": "TEXTO LITERAL · ART. 98", "fuente": "Ley del Seguro Social, art. 98",
+   "texto": "¿Y cuánto le pagan? El artículo noventa y ocho dice que el subsidio «será igual al sesenta por ciento del último salario diario de cotización»."},
+  {"tipo": "p_calculo", "titulo": ["*CUÁNTO* RECIBE"], "rotulo": "EJEMPLO", "encabezado": "SUBSIDIO", "filas": [{"etiqueta": "Salario diario de cotización", "valor": 500, "en": "quinientos"}, {"etiqueta": "Subsidio por día (60 %)", "valor": 300, "en": "trescientos", "color": "#1E6E46"}], "total": {"etiqueta": "Por los días 4 y 5", "valor": 600, "en": "seiscientos"},
+   "texto": "Por ejemplo, si su salario diario de cotización es de quinientos pesos, recibe trescientos pesos por día. Por el cuarto y el quinto día, seiscientos pesos.", "extra": 0.8},
+  {"tipo": "p_alerta", "titulo": ["*OJO*"], "paleta": "vino", "tarjeta": "Se necesitan al menos 4 semanas cotizadas antes de la enfermedad (6 en 4 meses si eres eventual). Si es un accidente o enfermedad de trabajo, las reglas son otras.",
+   "texto": "Ojo: para cobrarlo necesitas, por lo menos, cuatro semanas cotizadas justo antes de enfermarte, o seis en los últimos cuatro meses si eres eventual. Y si es un accidente o una enfermedad de trabajo, las reglas son otras."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a personas aseguradas en el Seguro Social."}
+ ]
+}

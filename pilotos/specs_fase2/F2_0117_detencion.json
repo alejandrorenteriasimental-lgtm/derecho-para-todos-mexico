@@ -1,0 +1,26 @@
+{
+ "id": "F2_0117_detencion", "fecha": "2027-01-17", "estilo": "B · documento animado (plantillas)", "serie": "TUS DERECHOS", "musica": "claro",
+ "base": "Fase 2 · CPEUM art. 16, párrafos sobre orden de aprehensión, flagrancia, caso urgente y ratificación (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json, pp. 19 y 20).",
+ "doc_dir": "pilotos/doc_cpeum16", "doc2_dir": "pilotos/doc_cpeum16b", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "calle", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "¿Y LA ORDEN?",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "parado", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "orden"}, {"quien": "POLICIA", "x": 780, "pose": "habla", "emo": "neutral", "en": "detenido"}],
+   "texto": "Un policía se acerca a Luis en la calle y le dice que queda detenido. Luis pregunta por la orden de un juez. ¿El policía la necesita?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "DEPENDE", "sub": "La regla es la orden de un juez, con dos excepciones", "paleta": "noche", "tamCifra": 200,
+   "texto": "Depende. La regla general es que se necesita una orden, pero la Constitución marca dos excepciones."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "No podrá librarse orden de aprehensión sino por la autoridad judicial", "encabezado": "TEXTO LITERAL · ART. 16", "fuente": "Constitución, art. 16",
+   "texto": "Primero, la regla. El artículo dieciséis dice: «No podrá librarse orden de aprehensión sino por la autoridad judicial». Es decir, la orden para detener a alguien la da un juez."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "Cualquier persona puede detener al indiciado en el momento en que esté cometiendo un delito o inmediatamente después de haberlo cometido", "encabezado": "TEXTO LITERAL · ART. 16", "fuente": "Constitución, art. 16",
+   "texto": "La primera excepción es la flagrancia: «Cualquier persona puede detener al indiciado en el momento en que esté cometiendo un delito o inmediatamente después de haberlo cometido»."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "poniéndolo sin demora a disposición de la autoridad civil más cercana", "encabezado": "TEXTO LITERAL · ART. 16", "fuente": "Constitución, art. 16",
+   "texto": "Y hay que hacerlo así: «poniéndolo sin demora a disposición de la autoridad civil más cercana», que a su vez debe llevarlo con la misma prontitud ante el Ministerio Público."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "Sólo en casos urgentes, cuando se trate de delito grave así calificado por la ley", "encabezado": "TEXTO LITERAL · ART. 16", "fuente": "Constitución, art. 16",
+   "texto": "La segunda excepción es el caso urgente: «Sólo en casos urgentes, cuando se trate de delito grave así calificado por la ley», con riesgo fundado de que la persona escape y sin poder acudir a un juez por la hora, el lugar o las circunstancias, el Ministerio Público puede ordenar la detención."},
+  {"tipo": "p_lista", "titulo": ["CUÁNDO SE PUEDE *DETENER*"], "paleta": "tinta",
+   "items": [{"texto": "Orden de un juez", "sub": "La regla general", "icono": "mazo", "en": "orden"}, {"texto": "Flagrancia", "sub": "Al cometer el delito o justo después", "icono": "alerta", "en": "flagrancia"}, {"texto": "Caso urgente", "sub": "Lo ordena el Ministerio Público", "icono": "reloj", "en": "urgente"}],
+   "texto": "En resumen: con orden de un juez, en flagrancia o en un caso urgente ordenado por el Ministerio Público."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "deberá inmediatamente ratificar la detención o decretar la libertad", "encabezado": "TEXTO LITERAL · ART. 16", "fuente": "Constitución, art. 16",
+   "texto": "Y en las dos excepciones, el juez que recibe a la persona detenida «deberá inmediatamente ratificar la detención o decretar la libertad»."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a detenciones en México."}
+ ]
+}

@@ -192,7 +192,7 @@ ESC.doc_cita = (e, p, lt, t) => {
   let i0 = pal.findIndex((w, i) => _norm(w.t) === n0 && _norm(pal[i + 1]?.t) === n1); if (i0 < 0) i0 = 0;
   const leidas = pal.slice(i0).filter(w => w.ini <= t).length;
   const kc = eo((lt - .4) / .6); g.save(); g.globalAlpha *= kc; g.translate(0, (1 - kc) * 60);
-  const size = ws.length > 28 ? 40 : 46, lh = size * 1.32, maxW = 880; const lineas = []; let l = [];
+  const size = ws.length > 28 ? 40 : 46, lh = size * 1.32, maxW = 820; /* tarjeta 60–1020, texto desde x=150: margen derecho de 50 px */ const lineas = []; let l = [];
   g.font = fuente(size, 400, 'Lora', true); for (const w of ws) { const q = [...l, w].join(' '); if (g.measureText(q).width > maxW && l.length) { lineas.push(l); l = [w]; } else l.push(w); } if (l.length) lineas.push(l);
   const alto = lineas.length * lh + 80, y0 = Math.max(880, 1340 - alto);
   tarjeta(60, y0 - 30, 960, alto + 30, { fondo: C.papel, r: 22 }); txt('«', 78, y0 + 62, { f: 'Lora', size: 96, color: C.cem, w: 700 });

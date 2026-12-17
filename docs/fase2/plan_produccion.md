@@ -34,3 +34,10 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Cuenta de prueba de TikTok: eliminada. La demostración puede hacerse con la cuenta de la marca en modo privado (SELF_ONLY, no es publicación pública); Claude evalúa la viabilidad de la auditoría antes de pedir nada.
 - Publicar desde la bandeja de borradores de TikTok: solo aplicaría desde el 01-01 y solo si TikTok no aprueba la publicación automática; se reevaluará con alternativas antes de esa fecha.
 - Reels completos en Instagram (vía video_url): opcional. Hoy Instagram publica versiones de hasta 45 s; no bloquea nada.
+
+## Bitácora de producción (17-12-2026, sesión programada)
+- Corregido en `normalizar.py`: «No.» al inicio de una respuesta se narraba «número» (afectaba los Reels del 07, 12, 13 y 14-01; re-narrados). El WER no lo detectaba porque normaliza igual la referencia; ahora hay prueba de regresión.
+- Corregido en `escenas.js` (doc_cita): la cita tipografiada desbordaba el borde derecho de la tarjeta; ancho de línea 880 → 820 px. Aplica a todo render nuevo.
+- `test_citas_en_pantalla.py` ahora también coteja `pilotos/specs_fase2`.
+- Reels 15 a 18-01 producidos (LGE 7; LFPC 82 y 92 TER; CPEUM 16; LSS 96-98). 08-01 y 13-01 ya superan 61 s.
+- **Pendiente técnico (no requiere al responsable):** los MP4 viven solo en el contenedor de trabajo; antes de programar, renderizar desde `specs_fase2` en GitHub Actions (o subirlos) para que el publicador los encuentre.
