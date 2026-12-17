@@ -27,3 +27,10 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 2. Reautorizar YouTube: `youtube.upload`, `youtube.force-ssl` y `yt-analytics.readonly` → secreto `YT_REFRESH_TOKEN`.
 3. Enviar la solicitud de TikTok.
 4. Confirmar la cancelación de las programadas antiguas cuando sus sustitutas estén listas.
+
+
+## Depuración de pendientes del responsable (16-12-2026)
+- Lista inmediata: **vacía**. Meta (token sin caducidad), YouTube y TikTok (renovación hasta 11-2027) verificados el 14-12.
+- Cuenta de prueba de TikTok: eliminada. La demostración puede hacerse con la cuenta de la marca en modo privado (SELF_ONLY, no es publicación pública); Claude evalúa la viabilidad de la auditoría antes de pedir nada.
+- Publicar desde la bandeja de borradores de TikTok: solo aplicaría desde el 01-01 y solo si TikTok no aprueba la publicación automática; se reevaluará con alternativas antes de esa fecha.
+- Reels completos en Instagram (vía video_url): opcional. Hoy Instagram publica versiones de hasta 45 s; no bloquea nada.

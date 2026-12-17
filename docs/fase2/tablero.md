@@ -1,5 +1,5 @@
 # Tablero de producción · fase 2
-Actualizado: 2026-12-16T21:26+00:00 UTC · gasto: $0.00 MXN
+Actualizado: 2026-12-17T02:00+00:00 UTC · gasto: $0.00 MXN
 
 | Etapa | Hechas | de |
 |---|---|---|
@@ -31,8 +31,6 @@ Errores recientes:
 | YouTube | Sí (publishAt); Shorts salen públicos (comprobado) | Sin límite de anticipación | OK (thumbnails.set probado) | OK (YouTube Analytics) | Ninguna |
 
 ## Lo que necesito del responsable
-1. **Crear una cuenta de prueba de TikTok en modo privado y entrar con ella una vez mientras grabo la demostración** · 20 min · antes del 20-12 · No bloquea la producción; sin ella TikTok queda manual
-2. **Publicar en TikTok desde la bandeja de borradores (1 toque por video), mientras TikTok no apruebe la publicación automática** · 1 min por video · diario desde el 01-01-2027 · No
 
 ## Hitos
 - 23-12-2026: primeros 14 días listos
