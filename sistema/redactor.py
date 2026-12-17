@@ -406,7 +406,7 @@ def construir_reel(sol, borrador, fuentes):
     fichas, mapa = _fuentes_guion(fuentes, afs)
     escenas = []
     for i, e in enumerate(borrador.get("escenas", [])):
-        e = {k: v for k, v in e.items() if k not in ("fuente", "cita_literal")}
+        e = {k: v for k, v in e.items() if k not in ("fuente", "cita_literal", "cita_recortada")}
         if e.get("tipo") == "cita":
             src = borrador["escenas"][i]
             cita = (src.get("cita_literal") or "").strip().strip("«»\"")
@@ -414,6 +414,8 @@ def construir_reel(sol, borrador, fuentes):
             if not (f and verificador.contiene(f["texto_oficial"], cita)):
                 continue                                         # una cita no verificable no se muestra en pantalla
             e["cita"] = cita if len(cita) <= 220 else cita[:214].rsplit(" ", 1)[0] + " …"   # en pantalla, fragmento literal; la voz dice la cita completa
+            if borrador["escenas"][i].get("cita_recortada") and not e["cita"].endswith("…"):
+                e["cita"] += " …"                                # fragmento recortado en el Reel aprobado: se marca la omisión
             if not e.get("etiqueta") or etiqueta_generica(e["etiqueta"]):
                 # el modelo copia el ejemplo del formato («Ley, artículo N») y la tarjeta no decía de qué ley era la cita
                 # (R20270108-T133, 10-11: «LEY, ARTÍCULO 58» en lugar de la Ley Federal de Protección al Consumidor)
@@ -1136,6 +1138,10 @@ def restituir_cita(borrador, base, fuentes):
                     not verificador.contiene(fuentes.get(e.get("fuente"), {}).get("texto_oficial", ""), e.get("cita_literal") or ""):
                 e.update(cita_literal=cita, fuente=fid)        # la MISMA cita aprobada, no una más larga o más corta
             e.pop("cita", None)
+        # 17-12-2026: si en el Reel aprobado la tarjeta terminaba en «…» (fragmento recortado), la versión larga conserva la
+        # marca de omisión; antes salía «dejando constancia en la» sin «…» (R20270214-T170-TT).
+        if bc["cita"].rstrip().endswith("…") and plano(cita) == plano(corta):
+            escenas[idx]["cita_recortada"] = True
         if not any(isinstance(a, dict) and a.get("escena") == idx for a in afs):
             afs.append({"escena": idx, "fuente": fid, "tipo": (ab or {}).get("tipo", "hecho_normativo"),
                         "texto": (ab or {}).get("texto") or bc.get("texto", ""), "cita_literal": cita, "duda": None})

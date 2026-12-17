@@ -420,3 +420,20 @@ def test_linea_de_fuente_de_otro_articulo_no_pasa():
     assert redactor.fuente_visible_coherente(g) == []
     g["escenas"][-2]["fuente_corta"] = "Constitución, art. 20 B"; g["fuentes"]["F9"]["articulo"] = "20"
     assert redactor.fuente_visible_coherente(g) == []                             # apartado B del art. 20
+
+
+@pytest.mark.parametrize("dañar", [_sin_claves_de_cita, _sin_escena_de_cita])
+def test_regresion_cita_recortada_del_reel_conserva_los_puntos_suspensivos(tmp_path, dañar):
+    """17-12-2026: R20270214-T170-TT. El Reel aprobado mostraba «… dejando constancia en la …»; la versión larga restituía la
+    cita sin «…» y la tarjeta terminaba a media frase sin marcar la omisión."""
+    base = _base()
+    for e in base["escenas"]:
+        if e["tipo"] == "cita":
+            palabras = e["cita"].rstrip(" …").split()
+            assert len(palabras) > 4
+            e["cita"] = " ".join(palabras[:-2]) + " …"
+    g = redactor.ampliar_tiktok(base, transporte, simulador_con(redactar=dañar(_largo())), env={}, archivo_uso=tmp_path / "u.jsonl")
+    citas = [e["cita"] for e in g["escenas"] if e["tipo"] == "cita"]
+    assert citas and all(c.endswith("…") for c in citas)
+    assert redactor.controles_ampliacion(g, base) == [] and esquema.validar(g) == []
+    assert not any("cita_recortada" in e for e in g["escenas"])
