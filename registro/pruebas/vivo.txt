@@ -1,4 +1,56 @@
-..........s.....................                                         [100%]
+..........s................F....                                         [100%]
+=================================== FAILURES ===================================
+______________ test_pdf_oficial_existe_y_es_el_ordenamiento[LNEP] ______________
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1357: in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py:1386: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py:1432: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py:1381: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py:1141: in _send_output
+    self.send(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py:1085: in send
+    self.connect()
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py:1527: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py:1054: in _create
+    self.do_handshake()
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py:1332: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
+
+During handling of the above exception, another exception occurred:
+sistema/verificador.py:47: in transporte_http
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:215: in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:515: in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:532: in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:492: in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1405: in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1360: in do_open
+    raise URLError(err)
+E   urllib.error.URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+
+During handling of the above exception, another exception occurred:
+pruebas/test_vivo_ia.py:62: in test_pdf_oficial_existe_y_es_el_ordenamiento
+    estado, ctype, datos = verificador.transporte_http(o["url"], 120)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sistema/verificador.py:52: in transporte_http
+    raise SinConexion(str(e))
+E   verificador.SinConexion: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
 ==================================== PASSES ====================================
 =========================== short test summary info ============================
 PASSED pruebas/test_vivo.py::test_cpeum_17_verificado_en_el_documento_oficial
@@ -27,10 +79,10 @@ PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LGD
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LFPDPPP]
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LSS]
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LGV]
-PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LNEP]
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LFDA]
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LGAMVLV]
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LOPJF]
 PASSED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LGE]
 SKIPPED [1] pruebas/test_vivo_ia.py:54: ningún rol usa GitHub Models
-31 passed, 1 skipped, 468 deselected in 216.90s (0:03:36)
+FAILED pruebas/test_vivo_ia.py::test_pdf_oficial_existe_y_es_el_ordenamiento[LNEP] - verificador.SinConexion: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>
+1 failed, 30 passed, 1 skipped, 468 deselected in 160.87s (0:02:40)
