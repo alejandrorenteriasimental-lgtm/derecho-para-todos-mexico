@@ -41,3 +41,9 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - `test_citas_en_pantalla.py` ahora también coteja `pilotos/specs_fase2`.
 - Reels 15 a 18-01 producidos (LGE 7; LFPC 82 y 92 TER; CPEUM 16; LSS 96-98). 08-01 y 13-01 ya superan 61 s.
 - **Pendiente técnico (no requiere al responsable):** los MP4 viven solo en el contenedor de trabajo; antes de programar, renderizar desde `specs_fase2` en GitHub Actions (o subirlos) para que el publicador los encuentre.
+
+## Bitácora de producción (17-12-2026, 2.ª sesión programada)
+- Reels 19 a 22-01 producidos: compra fuera del establecimiento (LFPC 51 y 56), constancia de trabajo (LFT 132 VII y VIII), presunción de inocencia (CPEUM 20 A-V y B-I) y licencia de maternidad (LFT 170). Duraciones 73–89 s; WER 0.0–1.4 %; citas cotejadas en página oficial (pagina.json) y `test_citas_en_pantalla` en verde.
+- **Sustitución 20-01:** «Cobranza: lo que no pueden hacerte» → «Renunciaste: te deben dar constancia de trabajo» (LFT 132). La búsqueda en la LPDUSF vigente (DOF 14-11-2025) no regula la cobranza y las disposiciones de Condusef no se pudieron cotejar en fuente oficial desde el flujo. Calendario regenerado (`calendario_fase2.py`).
+- Revisión de cuadros: `p_linea` recorta etiquetas largas en los extremos (≥ 9 caracteres o subtítulos de más de ~12); se sustituyó por `p_pasos`/`p_comparacion`. Títulos de `p_pasos` en dos líneas rozan el paso 1: usar una línea.
+- Pendiente menor de plantilla: en `p_comparacion` el panel claro de la izquierda tapa parte del pie «Información general…».

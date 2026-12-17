@@ -1,0 +1,124 @@
+{
+ "id": "F2_0119_compra_linea",
+ "fecha": "2027-01-19",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFPC arts. 51 y 56 (texto oficial de la Cámara de Diputados, última reforma DOF 12-12-2025; cotejo literal en pagina.json). Sustituye el fundamento genérico «ventas a distancia» del calendario por los artículos exactos.",
+ "doc_dir": "pilotos/doc_lfpc56",
+ "doc2_dir": "pilotos/doc_lfpc51",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "YA NO LA QUIERE",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 540,
+     "pose": "telefono",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "ya no la quiere",
+     "telefono": true
+    }
+   ],
+   "texto": "Ana compró una chamarra en una tienda en línea. Se la entregaron en su casa, se la puso y ya no la quiere. ¿Todavía puede echarse para atrás?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "SÍ",
+   "sub": "Las compras fuera del local del proveedor tienen un plazo para cancelarse",
+   "paleta": "noche",
+   "texto": "Sí, pero hay un plazo. Las compras fuera de la tienda tienen una regla especial."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "fuera del local o establecimiento del proveedor",
+   "encabezado": "TEXTO LITERAL · ART. 51",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 51",
+   "texto": "El artículo cincuenta y uno de la Ley Federal de Protección al Consumidor habla de la venta que se propone o se lleva a cabo «fuera del local o establecimiento del proveedor». Ana compró desde su casa."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "tendrá el derecho de revocar su consentimiento sin responsabilidad alguna",
+   "encabezado": "TEXTO LITERAL · ART. 56",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 56",
+   "texto": "Y el artículo cincuenta y seis dice que, durante cinco días hábiles contados desde la entrega del bien o la firma del contrato, lo último que suceda, el consumidor «tendrá el derecho de revocar su consentimiento sin responsabilidad alguna»."
+  },
+  {
+   "tipo": "p_calendario",
+   "titulo": [
+    "*5 DÍAS* HÁBILES"
+   ],
+   "valor": 5,
+   "en": "cinco días",
+   "etiqueta": "Desde la entrega del bien o la firma del contrato, lo último que suceda.",
+   "texto": "Revocar es echar atrás la compra, y el plazo es de cinco días hábiles. No lo dejes para el último momento."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "LA TIENDA",
+    "icono": "dinero",
+    "puntos": [
+     "Devuelve el precio pagado"
+    ]
+   },
+   "der": {
+    "titulo": "ANA",
+    "icono": "caja",
+    "puntos": [
+     "Paga el flete y el seguro"
+    ]
+   },
+   "en_der": "Eso sí",
+   "texto": "Si Ana cancela, la compra queda sin efecto y la tienda debe devolverle el precio pagado. Eso sí: los costos de flete y seguro corren por su cuenta."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "CÓMO *CANCELAR*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Avisa o devuelve",
+     "sub": "Un aviso, o la entrega del producto",
+     "en": "avisa"
+    },
+    {
+     "titulo": "Usa un medio con prueba",
+     "sub": "En persona, correo certificado u otro",
+     "en": "correo"
+    },
+    {
+     "titulo": "Guarda el comprobante",
+     "sub": "Cuenta la fecha de envío",
+     "en": "comprobante"
+    }
+   ],
+   "texto": "Para cancelar, avisa al proveedor o devuélvele el producto, en persona, por correo registrado o certificado, o por otro medio que deje prueba. Y guarda el comprobante de envío."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "No aplica a bienes perecederos recibidos y pagados de contado. En servicios, no aplica si se prestan a 10 días hábiles o menos de la orden de compra.",
+   "texto": "Ojo: no aplica a productos perecederos que recibiste y pagaste de contado, como la comida. Y en servicios, no aplica si el servicio se presta a diez días hábiles o menos de la fecha de la orden de compra."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a compras de consumo en México."
+  }
+ ]
+}

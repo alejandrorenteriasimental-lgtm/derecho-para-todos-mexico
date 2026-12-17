@@ -1,0 +1,122 @@
+{
+ "id": "F2_0120_constancia",
+ "fecha": "2027-01-20",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 132, fracciones VII y VIII (texto oficial de la Cámara de Diputados; cotejo literal en pagina.json). Sustituye «Cobranza: lo que no pueden hacerte» (fuente Condusef no verificable en el texto oficial de la LPDUSF; 17-12-2026).",
+ "doc_dir": "pilotos/doc_lft132",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MI CONSTANCIA?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "no tiene por qué"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "cruzados",
+     "emo": "firme",
+     "en": "antiguo jefe"
+    }
+   ],
+   "texto": "Luis renunció a su trabajo. En su nuevo empleo le piden una constancia de que trabajó ahí, pero su antiguo jefe le dice que no tiene por qué dársela. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Si la pides o dejas la empresa, te la deben dar",
+   "paleta": "noche",
+   "texto": "No. Si la pide, o si deja la empresa, el patrón tiene la obligación de dársela."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "dentro del término de tres días, una constancia escrita relativa a sus servicios",
+   "encabezado": "TEXTO LITERAL · ART. 132",
+   "fuente": "Ley Federal del Trabajo, art. 132, fr. VIII",
+   "texto": "El artículo ciento treinta y dos de la Ley Federal del Trabajo, en su fracción octava, obliga a expedir al trabajador que lo solicite o se separe de la empresa, «dentro del término de tres días, una constancia escrita relativa a sus servicios»."
+  },
+  {
+   "tipo": "p_calendario",
+   "titulo": [
+    "*3 DÍAS* PARA DÁRTELA"
+   ],
+   "valor": 3,
+   "en": "tres días",
+   "etiqueta": "Basta con pedirla, o con dejar la empresa.",
+   "texto": "Son tres días. Y la ley no pide un motivo: basta con que la solicite o con que deje la empresa."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "una constancia escrita del número de días trabajados y del salario percibido",
+   "encabezado": "TEXTO LITERAL · ART. 132",
+   "fuente": "Ley Federal del Trabajo, art. 132, fr. VII",
+   "texto": "Y mientras trabajas, la fracción séptima te da otro derecho: pedir, cada quince días, «una constancia escrita del número de días trabajados y del salario percibido»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "AL SALIR",
+    "icono": "caja",
+    "puntos": [
+     "Constancia de tus servicios",
+     "En 3 días"
+    ]
+   },
+   "der": {
+    "titulo": "MIENTRAS TRABAJAS",
+    "icono": "reloj",
+    "puntos": [
+     "Días trabajados y salario",
+     "Cada 15 días, si la pides"
+    ]
+   },
+   "en_der": "mientras",
+   "texto": "En resumen: al salir, una constancia de tus servicios en tres días; y mientras trabajas, una de días y salario cada quince días, si la pides."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LA *NIEGAN*"
+   ],
+   "paleta": "jade",
+   "pasos": [
+    {
+     "titulo": "Pídela por escrito",
+     "sub": "Con fecha",
+     "en": "por escrito"
+    },
+    {
+     "titulo": "Guarda tu acuse",
+     "sub": "Firma o sello de recibido",
+     "en": "recibido"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te la niegan: pídela por escrito, guarda una copia con la firma o el sello de recibido y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a relaciones de trabajo regidas por la Ley Federal del Trabajo."
+  }
+ ]
+}

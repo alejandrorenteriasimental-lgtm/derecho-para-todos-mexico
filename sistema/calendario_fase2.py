@@ -30,7 +30,7 @@ REELS = [
  ("¿Te pueden detener sin orden?", "CPEUM 16 (flagrancia)", FED, "B"),
  ("Incapacidad del IMSS: desde qué día paga", "LSS 96", FED, "C"),
  ("Compraste en línea: ¿puedes cancelar?", "LFPC (ventas a distancia)", FED, "A"),
- ("Cobranza: lo que no pueden hacerte", "Condusef / disposiciones de despachos de cobranza", VER, "A"),
+ ("Renunciaste: te deben dar constancia de trabajo", "LFT 132 VII y VIII", FED, "A"),   # sustituye «Cobranza» (17-12-2026): la LPDUSF vigente no regula la cobranza; las disposiciones de Condusef no se pudieron cotejar en fuente oficial
  ("Presunción de inocencia", "CPEUM 20 B I", FED, "B"),
  ("Licencia de maternidad", "LFT 170", FED, "C"),
  ("Licencia de paternidad", "LFT 132 XXVII Bis", FED, "C"),

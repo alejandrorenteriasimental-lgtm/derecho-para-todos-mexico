@@ -1,0 +1,108 @@
+{
+ "id": "F2_0121_presuncion",
+ "fecha": "2027-01-21",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 20, apartado A fr. V y apartado B fr. I (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_cpeum20bi",
+ "doc2_dir": "pilotos/doc_cpeum20av",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "calle",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«YA ES CULPABLE»",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 380,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "ratero"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 760,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "Detienen"
+    }
+   ],
+   "texto": "Detienen a Luis por un robo en su colonia, y en redes ya le dicen ratero. ¿Para la ley ya es culpable?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Solo una sentencia puede declarar su responsabilidad",
+   "paleta": "noche",
+   "texto": "No. Para la ley, se presume inocente hasta que una sentencia declare lo contrario."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "A que se presuma su inocencia mientras no se declare su responsabilidad",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, I",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 20",
+   "texto": "El artículo veinte de la Constitución, en su apartado B, le da a toda persona imputada este derecho: «A que se presuma su inocencia mientras no se declare su responsabilidad» mediante sentencia emitida por el juez de la causa."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora",
+   "encabezado": "TEXTO LITERAL · ART. 20, A, V",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 20",
+   "texto": "Y en la parte de principios generales, el mismo artículo dice: «La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora». Es decir, quien acusa es quien tiene que probar."
+  },
+  {
+   "tipo": "p_mito",
+   "mito": "Si te detienen, ya eres culpable",
+   "realidad": "Detención y sentencia son cosas distintas",
+   "en_realidad": "no lo convierte",
+   "texto": "Por eso, que a alguien lo detengan no lo convierte en culpable. La detención y la sentencia son cosas distintas."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "EL *CAMINO*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Detención",
+     "sub": "Todavía no hay culpable",
+     "en": "Primero"
+    },
+    {
+     "titulo": "Proceso",
+     "sub": "La acusación presenta pruebas",
+     "en": "proceso"
+    },
+    {
+     "titulo": "Sentencia",
+     "sub": "Aquí se decide",
+     "en": "al final"
+    }
+   ],
+   "texto": "Primero viene la detención; luego, el proceso, donde la acusación presenta sus pruebas; y al final, la sentencia. Solo ahí puede declararse la responsabilidad."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Este derecho no impide que haya un proceso ni, en ciertos casos, prisión preventiva. Pero la culpabilidad solo se declara en sentencia.",
+   "texto": "Ojo: este derecho no impide que haya un proceso, ni que en ciertos casos se ordene prisión preventiva. Pero la culpabilidad solo se declara en una sentencia."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Vale para los procesos penales en México."
+  }
+ ]
+}

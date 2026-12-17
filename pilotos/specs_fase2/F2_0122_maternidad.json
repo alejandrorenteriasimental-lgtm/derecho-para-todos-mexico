@@ -1,0 +1,124 @@
+{
+ "id": "F2_0122_maternidad",
+ "fecha": "2027-01-22",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 170, fracciones II, II Bis, IV, V y VI (texto oficial de la Cámara de Diputados; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lft170",
+ "doc2_dir": "pilotos/doc_lft170v",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿SOLO UN MES?",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "preocupada",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "un mes"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "Su jefe"
+    }
+   ],
+   "texto": "Ana está embarazada y trabaja en una fábrica. Su jefe le dice que solo puede descansar un mes después del parto. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley le da doce semanas de descanso",
+   "paleta": "noche",
+   "texto": "No. La Ley Federal del Trabajo le da doce semanas de descanso."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Disfrutarán de un descanso de seis semanas anteriores y seis posteriores al parto",
+   "encabezado": "TEXTO LITERAL · ART. 170, II",
+   "fuente": "Ley Federal del Trabajo, art. 170",
+   "texto": "El artículo ciento setenta, en su fracción segunda, dice que las madres trabajadoras «Disfrutarán de un descanso de seis semanas anteriores y seis posteriores al parto»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "ANTES DEL PARTO",
+    "icono": "reloj",
+    "puntos": [
+     "6 semanas"
+    ]
+   },
+   "der": {
+    "titulo": "DESPUÉS DEL PARTO",
+    "icono": "check",
+    "puntos": [
+     "6 semanas",
+     "Puede sumar hasta 4 de las previas"
+    ]
+   },
+   "en_der": "seis después",
+   "texto": "Seis semanas antes y seis después. Y si ella lo pide, con autorización escrita del médico, puede pasar hasta cuatro de las semanas previas para después del parto."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "percibirán su salario íntegro",
+   "encabezado": "TEXTO LITERAL · ART. 170, V",
+   "fuente": "Ley Federal del Trabajo, art. 170",
+   "texto": "¿Y le pagan esas semanas? La fracción quinta dice que, durante esos periodos de descanso, «percibirán su salario íntegro»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "OTROS *DERECHOS*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Hasta 8 semanas después",
+     "sub": "Si el bebé nace con discapacidad o requiere hospital",
+     "icono": "alerta",
+     "en": "ocho semanas"
+    },
+    {
+     "texto": "Lactancia",
+     "sub": "Dos reposos de media hora al día, hasta 6 meses",
+     "icono": "reloj",
+     "en": "lactancia"
+    },
+    {
+     "texto": "Regresar a su puesto",
+     "sub": "Si no ha pasado más de un año del parto",
+     "icono": "check",
+     "en": "regresar"
+    }
+   ],
+   "texto": "Además, el descanso posterior puede ser de hasta ocho semanas si el bebé nace con discapacidad o requiere atención médica hospitalaria. En la lactancia, hasta por seis meses, tiene dos reposos de media hora al día. Y puede regresar a su puesto si no ha pasado más de un año del parto."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "En caso de adopción: seis semanas de descanso con goce de sueldo, después del día en que reciben al infante.",
+   "texto": "Ojo: en caso de adopción, la ley da seis semanas de descanso con goce de sueldo, contadas después del día en que reciben al infante."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a trabajadoras regidas por la Ley Federal del Trabajo."
+  }
+ ]
+}
