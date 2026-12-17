@@ -17,6 +17,9 @@ def main(url, cita, sal, ancla=None):
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (AquiDiceLaLey; verificacion)"})
         pdf.write_bytes(urllib.request.urlopen(req, timeout=120).read())
     objetivo = norm(cita)[:60]
+    with pdfplumber.open(pdf) as doc:      # 17-12-2026: también el texto íntegro por página (para verificar cada dato del guion)
+        (sal / "texto.txt").write_text("".join(f"\n\n===== PÁGINA {k + 1} =====\n{p.extract_text() or ''}"
+                                               for k, p in enumerate(doc.pages)).strip() + "\n")
     with pdfplumber.open(pdf) as doc:
         portada = norm(doc.pages[0].extract_text() or "")[:600]
         for i, pg in enumerate(doc.pages):
