@@ -474,6 +474,24 @@ def test_nacion_mexicana_no_es_persona_real():
         assert [x for x in r["reglas"] if x["control"] == "Sin personas reales identificables" and x["resultado"] == "FALLA"]
 
 
+def test_asesor_juridico_no_es_persona_real():
+    """R20270214-T170-TT (17-12): «Asesor Jurídico» (LGV 12, fracc. IV; cargo, no persona) retuvo la versión larga."""
+    import auditoria
+    from datetime import date
+    f = {"tipo": "ley", "nivel": "oficial", "documento": "Ley General de Víctimas", "articulo": "12",
+         "cita": "Ley General de Víctimas, artículo 12", "consultado": "2026-12-16",
+         "texto_literal": "En los casos en que no quieran o no puedan contratar un abogado, les será proporcionado por el Estado a solicitud de la víctima"}
+    esc = [{"tipo": "titular", "texto": "También tienes derecho a un Asesor Jurídico en la investigación y el proceso.",
+            "afirmaciones": [{"id": "A1", "tipo": "hecho_normativo", "texto": "x", "fuente": "F1"}]},
+           {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal.", "afirmaciones": []}]
+    g = {"formato": "reel", "fuentes": {"F1": f}, "escenas": esc}
+    for r in (auditoria.juridica(g, date(2026, 12, 17)), auditoria.editorial(g)):
+        assert not [x for x in r["reglas"] if x["control"] == "Sin personas reales identificables" and x["resultado"] == "FALLA"], r
+    g2 = {**g, "escenas": [{**esc[0], "texto": esc[0]["texto"] + " Juan Pérez lo explica."}, esc[1]]}
+    for r in (auditoria.juridica(g2, date(2026, 12, 17)), auditoria.editorial(g2)):
+        assert [x for x in r["reglas"] if x["control"] == "Sin personas reales identificables" and x["resultado"] == "FALLA"]
+
+
 def test_encabezado_de_excepcion_coincide_con_la_narracion():
     """R20261130-T014 (29-10): tarjeta «Excepción por fallecimiento» con narración sobre salarios vencidos."""
     esc = {"tipo": "excepcion", "texto": "Y si en el juicio el patrón no comprueba la causa del despido, además te deben pagar los salarios vencidos.",
