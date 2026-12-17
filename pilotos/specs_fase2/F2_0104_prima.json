@@ -1,0 +1,23 @@
+{
+ "id": "F2_0104_prima", "fecha": "2027-01-04", "estilo": "C · explicación (plantillas)", "serie": "TU DINERO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 76, 80 y 81 (texto oficial, cotejo literal en pilotos/doc_lft80 y pilotos/doc_lft76).",
+ "doc_dir": "pilotos/doc_lft80", "doc2_dir": "pilotos/doc_lft76", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "VACACIONES",
+   "personajes": [{"quien": "LUIS", "x": 540, "pose": "lee", "pose2": "piensa", "emo": "neutral", "emo2": "duda", "en": "solo", "papel": true}],
+   "texto": "Luis se va de vacaciones. En su recibo solo vienen los días de salario. ¿Le falta algo?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "SÍ", "sub": "La prima vacacional", "paleta": "jade",
+   "texto": "Sí. Si trabaja bajo la Ley Federal del Trabajo, le corresponde además una prima vacacional."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Los trabajadores tendrán derecho a una prima no menor de veinticinco por ciento sobre los salarios que les correspondan durante el período de vacaciones", "encabezado": "TEXTO LITERAL · ART. 80", "fuente": "Ley Federal del Trabajo, art. 80",
+   "texto": "El artículo ochenta dice: «Los trabajadores tendrán derecho a una prima no menor de veinticinco por ciento sobre los salarios que les correspondan durante el período de vacaciones»."},
+  {"tipo": "p_calculo", "titulo": ["HAGAMOS LA *CUENTA*"], "rotulo": "EJEMPLO", "encabezado": "VACACIONES DE LUIS",
+   "filas": [{"etiqueta": "12 días × $400", "valor": 4800, "en": "cuatro mil ochocientos"}, {"etiqueta": "Prima mínima (25 %)", "valor": 1200, "en": "mil doscientos", "color": "#1E6E46"}],
+   "total": {"etiqueta": "Total a recibir", "valor": 6000, "en": "seis mil"}, "nota": "La prima va además del salario",
+   "texto": "Hagamos la cuenta. Si Luis gana cuatrocientos pesos diarios y tiene doce días de vacaciones, su salario de esos días suma cuatro mil ochocientos. La prima mínima es de mil doscientos. En total, seis mil pesos.", "extra": 1.2},
+  {"tipo": "p_alerta", "titulo": ["ES EL *MÍNIMO*"], "paleta": "azul", "tarjeta": "El 25 % es lo menos que marca la ley. Tu contrato puede darte más, nunca menos.",
+   "texto": "Ese veinticinco por ciento es el mínimo. Un contrato puede dar más, pero nunca menos."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Los patrones entregarán anualmente a sus trabajadores una constancia que contenga su antigüedad", "encabezado": "TEXTO LITERAL · ART. 81", "fuente": "Ley Federal del Trabajo, art. 81",
+   "texto": "Y para que sepas cuántos días te tocan, el artículo ochenta y uno dice: «Los patrones entregarán anualmente a sus trabajadores una constancia que contenga su antigüedad»."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}
