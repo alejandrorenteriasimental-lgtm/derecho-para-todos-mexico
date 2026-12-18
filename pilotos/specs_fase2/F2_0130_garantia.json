@@ -1,0 +1,131 @@
+{
+ "id": "F2_0130_garantia",
+ "fecha": "2027-01-30",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFPC arts. 77, 78, 83 y 84 (texto oficial de la Cámara de Diputados, última reforma DOF 12-12-2025; cotejo literal en pagina.json, pp. 33 y 34). Sustituye el fundamento genérico «LFPC» del calendario por los artículos exactos.",
+ "doc_dir": "pilotos/doc_lfpc77",
+ "doc2_dir": "pilotos/doc_lfpc83",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "GARANTÍA: 30 DÍAS",
+   "personajes": [
+    {
+     "quien": "MARTA",
+     "x": 360,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "treinta",
+     "papel": true
+    },
+    {
+     "quien": "VENDEDOR",
+     "x": 780,
+     "pose": "parado",
+     "emo": "neutral",
+     "en": "licuadora"
+    }
+   ],
+   "texto": "Marta compró una licuadora con garantía. En la póliza dice: garantía de treinta días. ¿Puede ser tan corta?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "90 DÍAS",
+   "sub": "Mínimo de una garantía, contado desde la entrega",
+   "paleta": "jade",
+   "tamCifra": 200,
+   "texto": "No. Si un producto se vende con garantía, esta no puede ser menor de noventa días."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "la garantía no podrá ser inferior a noventa días contados a partir de la entrega del bien",
+   "encabezado": "TEXTO LITERAL · ART. 77",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 77",
+   "texto": "La Ley Federal de Protección al Consumidor, en su artículo setenta y siete, dice que «la garantía no podrá ser inferior a noventa días contados a partir de la entrega del bien»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "LA PÓLIZA *DEBE* DECIR"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Alcance y duración",
+     "sub": "Qué cubre y por cuánto tiempo",
+     "icono": "reloj",
+     "en": "alcance"
+    },
+    {
+     "texto": "Condiciones",
+     "sub": "Y cómo hacerla efectiva",
+     "icono": "check",
+     "en": "condiciones"
+    },
+    {
+     "texto": "Dónde reclamar",
+     "sub": "Domicilio y talleres de servicio",
+     "icono": "casa",
+     "en": "domicilio"
+    }
+   ],
+   "texto": "Además, la póliza te la deben dar por escrito al recibir el producto, y debe decir por lo menos su alcance, duración y condiciones, cómo hacerla efectiva, el domicilio para reclamaciones y los talleres de servicio."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "El tiempo que duren las reparaciones efectuadas al amparo de la garantía no es computable dentro del plazo de la misma",
+   "encabezado": "TEXTO LITERAL · ART. 83",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 83",
+   "texto": "¿Y si se queda semanas en el taller? El artículo ochenta y tres dice: «El tiempo que duren las reparaciones efectuadas al amparo de la garantía no es computable dentro del plazo de la misma»."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "SI TE LO *CAMBIAN*"
+   ],
+   "paleta": "azul",
+   "tarjeta": "Si te reponen el producto por uno nuevo, el plazo de la garantía debe renovarse (art. 83).",
+   "texto": "Y si en lugar de repararlo te lo cambian por uno nuevo, el plazo de la garantía debe renovarse."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "PARA *RECLAMAR*"
+   ],
+   "paleta": "jade",
+   "pasos": [
+    {
+     "titulo": "Guarda ticket y póliza",
+     "sub": "Son tu prueba de compra",
+     "en": "ticket"
+    },
+    {
+     "titulo": "Reclama dentro del plazo",
+     "sub": "Y guarda constancia de que fuiste",
+     "en": "plazo"
+    },
+    {
+     "titulo": "Acude a Profeco",
+     "sub": "Procuraduría Federal del Consumidor",
+     "en": "Procuraduría"
+    }
+   ],
+   "texto": "Para reclamar: guarda tu ticket y la póliza, acude con el proveedor dentro del plazo y guarda constancia de que fuiste. Si no te responde, puedes acudir a la Procuraduría Federal del Consumidor."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a compras de consumo en México."
+  }
+ ]
+}

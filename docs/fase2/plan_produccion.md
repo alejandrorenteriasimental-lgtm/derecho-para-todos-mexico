@@ -54,3 +54,10 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - WER por escena: el ASR transcribe «ciento treinta y dos/tres» como «130 y 2/3»; se reformuló la narración para no depender de esas cifras. En 24-01 queda 5.7 % en la cita del art. 133 solo porque el ASR separa «coaccionarla» (cita literal, no se puede cambiar).
 - `documento_vivo.py` usa ~1.8 GB por proceso: correr las extracciones una a una (en paralelo el contenedor se queda sin memoria).
 - Los MP4 siguen solo en el contenedor (ver pendiente técnico de la 1.ª sesión).
+
+## Bitácora de producción (17-12-2026, 4.ª sesión programada)
+- Contenedor nuevo: se reinstalaron dependencias y modelos (Kokoro, Piper, Whisper small). Los MP4 de sesiones anteriores no están en este contenedor (ver pendiente técnico).
+- Reels 27 a 30-01 producidos: descuentos al salario (LFT 107, 110 y 111), periodo de prueba (LFT 39-A a 39-E), pago con vales (LFT 88, 99-102) y garantía (LFPC 77, 78, 83 y 84). PDF oficiales descargados de diputados.gob.mx (LFT última reforma DOF 14-05-2026; LFPC DOF 12-12-2025); `documento_vivo.py` local, una extracción a la vez.
+- **Sustitución 29-01:** «Si no hay testamento, ¿quién hereda?» → «¿Te pueden pagar con vales o mercancía?» (LFT 88 y 101). La sucesión legítima depende del código civil de cada entidad; no es verificable en fuente federal. Calendario regenerado (el carrusel del 29-01 hereda el tema).
+- Revisión de cuadros: la tarjeta de `p_alerta` desborda el recuadro con ~165 caracteres o más; se acortaron a ≤ 135 y se re-renderizaron 27 y 28-01.
+- Pendiente siguiente: 31-01 «Pensión alimenticia» también requiere código local → sustituir por tema federal o cotejar en fuente oficial local con revisión independiente.

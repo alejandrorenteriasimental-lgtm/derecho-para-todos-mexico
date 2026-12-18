@@ -1,0 +1,135 @@
+{
+ "id": "F2_0127_descuentos",
+ "fecha": "2027-01-27",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 107, 110 (fracciones I, III, V y VI) y 111 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 28).",
+ "doc_dir": "pilotos/doc_lft107",
+ "doc2_dir": "pilotos/doc_lft110",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "MULTA: $200",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "multa"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "cruzados",
+     "emo": "firme",
+     "en": "celular"
+    }
+   ],
+   "texto": "Luis trabaja en una tienda. Su jefe lo vio usando el celular y le avisó que le pondría una multa de doscientos pesos, descontada de su sueldo. ¿Se puede?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley prohíbe multar a los trabajadores",
+   "paleta": "noche",
+   "texto": "No. La Ley Federal del Trabajo prohíbe ponerles multas a los trabajadores."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Está prohibida la imposición de multas a los trabajadores, cualquiera que sea su causa",
+   "encabezado": "TEXTO LITERAL · ART. 107",
+   "fuente": "Ley Federal del Trabajo, art. 107",
+   "texto": "El artículo ciento siete lo dice así: «Está prohibida la imposición de multas a los trabajadores, cualquiera que sea su causa» o concepto."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Los descuentos en los salarios de los trabajadores, están prohibidos salvo en los casos",
+   "encabezado": "TEXTO LITERAL · ART. 110",
+   "fuente": "Ley Federal del Trabajo, art. 110",
+   "texto": "¿Y los descuentos en general? El artículo ciento diez dice que «los descuentos en los salarios de los trabajadores, están prohibidos salvo en los casos» que la propia ley enumera."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "CUÁNDO *SÍ* SE PUEDE"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Deudas con el patrón",
+     "sub": "Anticipos, pagos de más, errores",
+     "icono": "dinero",
+     "en": "deudas"
+    },
+    {
+     "texto": "Crédito de vivienda",
+     "sub": "Fondo Nacional de la Vivienda",
+     "icono": "casa",
+     "en": "vivienda"
+    },
+    {
+     "texto": "Pensión alimenticia",
+     "sub": "Ordenada por la autoridad",
+     "icono": "mazo",
+     "en": "pensión"
+    },
+    {
+     "texto": "Cuotas sindicales",
+     "sub": "Las ordinarias de los estatutos",
+     "icono": "check",
+     "en": "sindicales"
+    }
+   ],
+   "texto": "Algunos de esos casos: deudas con el patrón, como anticipos de salario o pagos hechos de más; abonos de un crédito de vivienda del Fondo Nacional de la Vivienda; una pensión alimenticia ordenada por la autoridad; y las cuotas sindicales ordinarias."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*CON* LÍMITE"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Deudas con el patrón: el descuento se acuerda entre ambos, máximo 30 % del excedente del salario mínimo, y sin intereses.",
+   "texto": "Ojo: aunque le debas dinero al patrón, el descuento lo tienen que acordar los dos, y no puede pasar del treinta por ciento de lo que ganes por encima del salario mínimo. Además, esas deudas no generan intereses."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *PASA*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Revisa tu recibo",
+     "sub": "Cada descuento y su concepto",
+     "en": "revisa"
+    },
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Recibos, mensajes, avisos",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te pasa: revisa en tu recibo cada descuento y su concepto, guarda tus pruebas y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

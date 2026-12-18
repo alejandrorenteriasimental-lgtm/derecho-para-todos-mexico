@@ -1,0 +1,123 @@
+{
+ "id": "F2_0129_pago_vales",
+ "fecha": "2027-01-29",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 88, 99, 100, 101 y 102 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, pp. 25 y 27). SUSTITUYE «Si no hay testamento, ¿quién hereda?» (requiere código civil local; fuera del alcance federal verificable).",
+ "doc_dir": "pilotos/doc_lft101",
+ "doc2_dir": "pilotos/doc_lft88",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "MITAD EN VALES",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "vales"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "quincena"
+    }
+   ],
+   "texto": "Ana trabaja en una mueblería. Su patrón le dijo que esta quincena le pagaría la mitad en efectivo y la otra mitad en vales para comprar en la misma tienda. ¿Se puede?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "El salario en efectivo se paga en moneda de curso legal",
+   "paleta": "noche",
+   "texto": "No. El salario en efectivo se tiene que pagar en dinero, no en vales ni en mercancía."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "no siendo permitido hacerlo en mercancías, vales, fichas o cualquier otro signo representativo",
+   "encabezado": "TEXTO LITERAL · ART. 101",
+   "fuente": "Ley Federal del Trabajo, art. 101",
+   "texto": "El artículo ciento uno de la Ley Federal del Trabajo dice que se paga en moneda de curso legal, «no siendo permitido hacerlo en mercancías, vales, fichas o cualquier otro signo representativo» que pretenda sustituir la moneda."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "EFECTIVO",
+    "icono": "dinero",
+    "puntos": [
+     "Moneda de curso legal"
+    ]
+   },
+   "der": {
+    "titulo": "MEDIO ELECTRÓNICO",
+    "icono": "check",
+    "puntos": [
+     "Solo si tú aceptas"
+    ]
+   },
+   "en_der": "depósito",
+   "texto": "Se puede pagar en efectivo o, si tú das tu consentimiento, por depósito en cuenta, tarjeta de débito o transferencia. Y los costos de esos medios los cubre el patrón."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Los plazos para el pago del salario nunca podrán ser mayores de una semana",
+   "encabezado": "TEXTO LITERAL · ART. 88",
+   "fuente": "Ley Federal del Trabajo, art. 88",
+   "texto": "¿Y cada cuándo te deben pagar? El artículo ochenta y ocho dice que «los plazos para el pago del salario nunca podrán ser mayores de una semana» en el trabajo material, y de quince días para los demás."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "*CLAVES*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Se paga directo a ti",
+     "sub": "O a quien autorices con carta poder",
+     "icono": "persona",
+     "en": "directamente"
+    },
+    {
+     "texto": "Recibo con detalle",
+     "sub": "Conceptos y deducciones",
+     "icono": "check",
+     "en": "detalle"
+    },
+    {
+     "texto": "Es irrenunciable",
+     "sub": "No puedes renunciar a tu salario",
+     "icono": "x",
+     "en": "el derecho a tu salario"
+    }
+   ],
+   "texto": "Más claves: el salario se paga directamente a ti, o a quien autorices con carta poder si no puedes cobrar. Tienes derecho a ver el detalle de conceptos y deducciones. Y el derecho a tu salario es irrenunciable."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Las prestaciones en especie son aparte: apropiadas para ti y tu familia, y proporcionadas al salario en efectivo (art. 102).",
+   "texto": "Ojo: las prestaciones en especie son otra cosa. Pueden darse además del salario en efectivo, pero deben ser apropiadas para tu uso y el de tu familia, y proporcionadas a lo que te pagan en efectivo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

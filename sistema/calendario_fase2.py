@@ -39,7 +39,7 @@ REELS = [
  ("Prima dominical", "LFT 71", FED, "C"),
  ("¿Te pueden descontar del sueldo?", "LFT 110", FED, "B"),
  ("Periodo de prueba: cuánto puede durar", "LFT 39-A", FED, "C"),
- ("Si no hay testamento, ¿quién hereda?", "Código Civil local", LOCAL, "B"),
+ ("¿Te pueden pagar con vales o mercancía?", "LFT 88 y 101", FED, "B"),   # sustituye «Si no hay testamento, ¿quién hereda?» (17-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Garantía: cuánto debe durar", "LFPC", FED, "C"),
  ("Pensión alimenticia: quién debe darla", "Código Civil local", LOCAL, "B"),
  ("Hoy es día de descanso obligatorio", "LFT 74", FED, "C"),

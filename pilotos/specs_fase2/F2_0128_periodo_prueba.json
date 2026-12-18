@@ -1,0 +1,125 @@
+{
+ "id": "F2_0128_periodo_prueba",
+ "fecha": "2027-01-28",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 39-A, 39-C, 39-D y 39-E (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, pp. 11 y 12).",
+ "doc_dir": "pilotos/doc_lft39a",
+ "doc2_dir": "pilotos/doc_lft39a2",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "6 MESES A PRUEBA",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "prueba",
+     "papel": true
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "auxiliar"
+    }
+   ],
+   "texto": "Ana entró a trabajar como auxiliar de oficina, por tiempo indeterminado. Le dijeron que estaría seis meses a prueba y que, si no les convencía, la darían de baja. ¿Eso es legal?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "30 DÍAS",
+   "sub": "Máximo del periodo de prueba, por regla general",
+   "paleta": "jade",
+   "tamCifra": 200,
+   "texto": "No. Para un puesto como el suyo, el periodo de prueba no puede durar más de treinta días."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "el cual no podrá exceder de treinta días",
+   "encabezado": "TEXTO LITERAL · ART. 39-A",
+   "fuente": "Ley Federal del Trabajo, art. 39-A",
+   "texto": "La Ley Federal del Trabajo permite un periodo a prueba en los trabajos por tiempo indeterminado, pero dice que es uno «el cual no podrá exceder de treinta días»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "REGLA GENERAL",
+    "icono": "reloj",
+    "puntos": [
+     "Hasta 30 días"
+    ]
+   },
+   "der": {
+    "titulo": "CASOS ESPECIALES",
+    "icono": "check",
+    "puntos": [
+     "Hasta 180 días"
+    ]
+   },
+   "en_der": "dirección",
+   "texto": "Solo puede extenderse hasta ciento ochenta días en puestos de dirección, gerenciales o de administración general, o en labores técnicas o profesionales especializadas."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "disfrutará del salario, la garantía de la seguridad social y de las prestaciones",
+   "encabezado": "TEXTO LITERAL · ART. 39-A",
+   "fuente": "Ley Federal del Trabajo, art. 39-A",
+   "texto": "Y a prueba no significa sin derechos. Durante ese periodo, la persona «disfrutará del salario, la garantía de la seguridad social y de las prestaciones» de su puesto."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "*CLAVES*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Debe constar por escrito",
+     "sub": "Si no, es por tiempo indeterminado",
+     "icono": "check",
+     "en": "escrito"
+    },
+    {
+     "texto": "No se puede alargar",
+     "sub": "Ni repetir en la misma empresa",
+     "icono": "x",
+     "en": "alargar"
+    },
+    {
+     "texto": "Cuenta para tu antigüedad",
+     "sub": "Si sigues trabajando",
+     "icono": "reloj",
+     "en": "si te quedas"
+    }
+   ],
+   "texto": "Más claves: debe constar por escrito; si no, se entiende que el trabajo es por tiempo indeterminado. No se puede alargar ni repetir en la misma empresa. Y si te quedas, ese tiempo cuenta para tu antigüedad."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Si no acreditas los requisitos, el patrón puede terminar la relación sin responsabilidad, oyendo a la Comisión Mixta de Capacitación.",
+   "texto": "Ojo: si al terminar la prueba no acreditas los requisitos del puesto, el patrón puede terminar la relación sin responsabilidad. Pero debe tomar en cuenta la opinión de la comisión mixta de capacitación."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}
