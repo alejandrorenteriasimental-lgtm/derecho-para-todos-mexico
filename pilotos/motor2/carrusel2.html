@@ -109,7 +109,7 @@ const GEN = {
   alerta(t, n, N) { fondoOscuro(); etiqueta(t.etiqueta || 'OJO', 60, 140, 1, { size: 30, fondo: C.coral, color: '#fff' }); lineaAncha(t.titulo, 60, 330, 76, 960);
     tarjeta(60, 400, 960, 560, { fondo: 'rgba(122,46,58,.92)', borde: C.coral }); icono('alerta', 150, 500, 1.4, C.cem); bloque(t.texto, 110, 600, 860, 42, 930, { w: 600 });
     if (t.nota) bloque(t.nota, 60, 1040, 960, 26, H - 110, { w: 600, color: C.bruma }); pie(n, N); },
-  cierre(t, n, N) { fondoOscuro(); txt(t.titulo || 'Guárdalo', W / 2, 420, { f: 'InterD', w: 900, size: 120, align: 'center' }); lineaAncha(t.sub || 'y compártelo', W / 2, 540, 80, 960, { align: 'center', color: C.cem });
+  cierre(t, n, N) { fondoOscuro(); lineaAncha(t.titulo || 'Guárdalo', W / 2, 420, 120, 960, { align: 'center' }); lineaAncha(t.sub || 'y compártelo', W / 2, 540, 80, 960, { align: 'center', color: C.cem });
     bloque(t.texto || 'con quien lo necesite.', W / 2, 640, 900, 44, 800, { align: 'center', w: 600 });
     bloque(t.nota || 'Información general, no asesoría legal.', W / 2, 860, 860, 30, H - 120, { align: 'center', w: 600, color: C.bruma }); pie(n, N); },
 };
