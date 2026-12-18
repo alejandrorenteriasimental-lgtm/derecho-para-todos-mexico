@@ -85,5 +85,34 @@ const CAR = {
 function fondoClaro() { g.fillStyle = C.crema; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(26,36,51,.035)'; for (let x = 0; x < W; x += 40) for (let y = 0; y < H; y += 40) g.fillRect(x, y, 2, 2); }
 function fondoOscuro() { estudio(0, { c1: '#1E3A5C' }); }
 function oficinaFondo() { g.save(); g.translate(0, -320); capa('of_c', () => oficina(2), 2.2); g.restore(); }
+// ── Carrusel genérico desde JSON (fase 2, 18-12-2026) ─────────────────────────────────────────────────────────────
+// spec.tarjetas: [{tipo: portada|cifra|lista|literal|alerta|cierre, ...}]. Cada bloque de texto registra su límite
+// inferior; si lo rebasa se anota en AVISOS y el script de Python rechaza el carrusel (control de desbordes).
+let AVISOS = [];
+function bloque(s, x, y, maxW, size, lim, o = {}) { const fin = textoBloque(s, x, y, maxW, size, o); if (fin - size * .3 > lim) AVISOS.push(`desborde: «${s.slice(0, 40)}…» termina en ${Math.round(fin)} > ${lim}`); return fin; }
+function lineaAncha(s, x, y, size, maxW, o = {}) { if (ancho(s, size, o.w || 900, o.f || 'InterD') > maxW) AVISOS.push(`línea ancha: «${s}»`); txt(s, x, y, { f: 'InterD', w: 900, size, ...o }); }
+function reformaDe(meta) { return ((meta.portada || '').match(/Última Reforma DOF \d{2}-\d{2}-\d{4}/) || ['versión vigente'])[0]; }
+const GEN = {
+  portada(t, n, N) { fondoOscuro(); g.fillStyle = 'rgba(242,181,68,.12)'; circ(W / 2, 430, 250); g.fill(); g.fillStyle = C.noche3; circ(W / 2, 430, 170); g.fill(); g.strokeStyle = C.cem; g.lineWidth = 8; circ(W / 2, 430, 170); g.stroke(); icono(t.icono || 'balanza', W / 2, 430, 3.2, C.cem);
+    g.fillStyle = C.noche; g.fillRect(0, 760, W, H - 760); etiqueta(t.etiqueta || 'GUÍA PARA GUARDAR', 60, 800, 1, { size: 26 });
+    (t.titulo || []).forEach((l, i) => lineaAncha(l, 60, 935 + i * 96, 88, 960)); if (t.sub) bloque(t.sub, 60, 935 + (t.titulo || []).length * 96 - 10, 960, 46, H - 110, { w: 700, color: C.cem }); pie(n, N); },
+  cifra(t, n, N) { fondoOscuro(); lineaAncha(t.numero, 60, 340, 230, 960, { color: C.cem }); lineaAncha(t.titulo, 60, 440, 64, 960);
+    const y = bloque(t.texto, 60, 560, 960, 44, 1020, { w: 600 }); if (t.nota) bloque(t.nota, 60, Math.max(y + 60, 1060), 960, 26, H - 110, { w: 600, color: C.bruma }); pie(n, N); },
+  lista(t, n, N) { fondoClaro(); lineaAncha(t.titulo, 60, 220, 72, 960, { color: C.tinta2 }); const k = t.items.length, alto = k > 3 ? 175 : 215, paso = alto + 30;
+    t.items.forEach((it, i) => { const y = 290 + i * paso; tarjeta(60, y, 960, alto, { fondo: '#fff' }); g.fillStyle = it.color === 'coral' ? C.coral : (i % 2 ? C.cem : C.jade); circ(160, y + alto / 2, 58); g.fill(); icono(it.icono || 'check', 160, y + alto / 2, 1.15, it.color === 'coral' ? '#fff' : C.noche);
+      const ys = it.sub ? y + alto / 2 - 8 : y + alto / 2 + 14; bloque(it.texto, 250, ys, 730, 40, y + alto - 20, { w: 800, color: C.tinta2 }); if (it.sub) bloque(it.sub, 250, ys + 50, 730, 30, y + alto - 10, { w: 600, color: C.tinta }); });
+    if (t.nota) bloque(t.nota, 60, 290 + k * paso + 30, 960, 26, H - 110, { w: 600, color: C.tinta }); pie(n, N, true); },
+  literal(t, n, N) { fondoClaro(); const d = t.doc === 'doc2' ? 'doc2' : 'doc'; etiqueta('TEXTO LITERAL', 60, 110, 1, { size: 26 }); txt(t.titulo || 'Así lo dice la ley', 60, 260, { f: 'InterD', w: 900, size: 72, color: C.tinta2 });
+    recorteDoc(IMGS[d === 'doc2' ? 'pagina2' : 'pagina'], SPEC.docs[d], t.cita, 60, 320, 960, 400);
+    const y = bloque('«' + t.cita + '»', 60, 810, 860, 40, 1120, { f: 'Lora', italic: true, w: 400, color: C.tinta2 });
+    bloque(t.fuente + '. Texto oficial de la Cámara de Diputados (' + reformaDe(SPEC.docs[d]) + ').', 60, Math.max(y + 40, 1120), 960, 24, H - 110, { w: 600, color: C.tinta }); pie(n, N, true); },
+  alerta(t, n, N) { fondoOscuro(); etiqueta(t.etiqueta || 'OJO', 60, 140, 1, { size: 30, fondo: C.coral, color: '#fff' }); lineaAncha(t.titulo, 60, 330, 76, 960);
+    tarjeta(60, 400, 960, 560, { fondo: 'rgba(122,46,58,.92)', borde: C.coral }); icono('alerta', 150, 500, 1.4, C.cem); bloque(t.texto, 110, 600, 860, 42, 930, { w: 600 });
+    if (t.nota) bloque(t.nota, 60, 1040, 960, 26, H - 110, { w: 600, color: C.bruma }); pie(n, N); },
+  cierre(t, n, N) { fondoOscuro(); txt(t.titulo || 'Guárdalo', W / 2, 420, { f: 'InterD', w: 900, size: 120, align: 'center' }); lineaAncha(t.sub || 'y compártelo', W / 2, 540, 80, 960, { align: 'center', color: C.cem });
+    bloque(t.texto || 'con quien lo necesite.', W / 2, 640, 900, 44, 800, { align: 'center', w: 600 });
+    bloque(t.nota || 'Información general, no asesoría legal.', W / 2, 860, 860, 30, H - 120, { align: 'center', w: 600, color: C.bruma }); pie(n, N); },
+};
+function cargarGenerico(spec) { const T = spec.tarjetas; CAR.gen = T.map((t, i) => () => GEN[t.tipo](t, i + 1, T.length)); AVISOS = []; return T.length; }
 function dibujar(nombre, i) { g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); CAR[nombre][i](); grano(1, .035); return cv.toDataURL('image/png'); }
 </script></body></html>

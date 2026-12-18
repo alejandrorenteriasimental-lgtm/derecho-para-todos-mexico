@@ -61,3 +61,11 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - **Sustitución 29-01:** «Si no hay testamento, ¿quién hereda?» → «¿Te pueden pagar con vales o mercancía?» (LFT 88 y 101). La sucesión legítima depende del código civil de cada entidad; no es verificable en fuente federal. Calendario regenerado (el carrusel del 29-01 hereda el tema).
 - Revisión de cuadros: la tarjeta de `p_alerta` desborda el recuadro con ~165 caracteres o más; se acortaron a ≤ 135 y se re-renderizaron 27 y 28-01.
 - Pendiente siguiente: 31-01 «Pensión alimenticia» también requiere código local → sustituir por tema federal o cotejar en fuente oficial local con revisión independiente.
+
+## Bitácora de producción (18-12-2026, sesión programada)
+- Contenedor nuevo: dependencias y modelos reinstalados (Kokoro, Piper, Whisper small vía sherpa-onnx, fpdf2 y parselmouth para pruebas). El repo local estaba en HEAD separado; se cambió a `main` al día con `origin/main`.
+- **Sustitución 31-01:** «Pensión alimenticia: quién debe darla» (código civil local) → «Propinas: el patrón no puede quedarse con ellas» (LFT 344, 346, 347 y 350 fr. II; PDF oficial última reforma DOF 14-05-2026, p. 104). Calendario regenerado. Reel de 77.0 s; WER 0.0 % en las 8 escenas. El caso se ubicó en la barra de una cafetería para que coincida con el escenario «tienda» (no hay escenario de restaurante; los cafés están en el art. 344).
+- **Reels de enero completos (31/31).** Siguiente prioridad: carruseles, portadas y copys.
+- **Nuevo generador de carruseles desde JSON** (`pilotos/motor2/carruseles_f2.py` + `GEN` en `carrusel2.html`): 6 tarjetas (portada, cifra, lista, literal, alerta, cierre). Rechaza el carrusel si una cita no está en la página oficial o si algún texto se desborda (línea ancha o bloque fuera de su caja). `test_citas_en_pantalla.py` ahora también coteja `pilotos/carruseles_f2`.
+- Carruseles 01-01 (LFT 74 y 75) y 05-01 (LFT 48, 79, 87 y 162) producidos y revisados cuadro por cuadro. Lecciones: el ícono «dinero» sobre círculo de color se ve como bloque (usar otro); la cita en Lora itálica se mide sin itálica, por eso el ancho útil es 860 px.
+- Pendiente siguiente: carruseles 08, 12, 15, 19, 22, 26 y 29-01; después portadas y copys por pieza. Los PNG y MP4 siguen solo en el contenedor (pendiente técnico ya registrado).

@@ -16,3 +16,14 @@ def test_citas_literales_en_documento_oficial():
             texto = n(" ".join(w["t"] for w in d["palabras"]).replace("- ", ""))
             if n(e.get("citaTexto") or e["cita"]) not in texto: fallas.append(f"{f.name}:{e['tipo']}")
     assert not fallas, fallas
+
+
+def test_citas_de_carruseles_en_documento_oficial():
+    fallas = []
+    for f in (RAIZ / "pilotos/carruseles_f2").glob("*.json"):
+        s = json.loads(f.read_text())
+        for t in s["tarjetas"]:
+            if t["tipo"] != "literal": continue
+            d = json.loads((RAIZ / s["doc2_dir" if t.get("doc") == "doc2" else "doc_dir"] / "pagina.json").read_text())
+            if n(t["cita"]) not in n(" ".join(w["t"] for w in d["palabras"]).replace("- ", "")): fallas.append(f.name)
+    assert not fallas, fallas

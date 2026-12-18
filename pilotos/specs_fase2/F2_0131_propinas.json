@@ -1,0 +1,123 @@
+{
+ "id": "F2_0131_propinas",
+ "fecha": "2027-01-31",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 344, 346, 347 y 350 fr. II (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 104). SUSTITUYE «Pensión alimenticia: quién debe darla» (requiere código civil local; fuera del alcance federal verificable).",
+ "doc_dir": "pilotos/doc_lft346",
+ "doc2_dir": "pilotos/doc_lft350",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MIS PROPINAS?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "parte"
+    },
+    {
+     "quien": "GERENTE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "junta"
+    }
+   ],
+   "texto": "Luis atiende la barra de una cafetería. Al final de cada turno, el gerente junta todas las propinas y se queda con una parte para el negocio. ¿Se puede?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Las propinas son de los trabajadores",
+   "paleta": "noche",
+   "texto": "No. La ley prohíbe que el patrón se quede con cualquier parte de las propinas."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Los patrones no podrán reservarse ni tener participación alguna en ellas",
+   "encabezado": "TEXTO LITERAL · ART. 346",
+   "fuente": "Ley Federal del Trabajo, art. 346",
+   "texto": "La Ley Federal del Trabajo dice que las propinas son parte del salario, y agrega: «Los patrones no podrán reservarse ni tener participación alguna en ellas»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "*¿A QUIÉN APLICA?*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Cafés y restaurantes",
+     "sub": "También fondas",
+     "icono": "persona",
+     "en": "cafés"
+    },
+    {
+     "texto": "Hoteles y bares",
+     "sub": "Y casas de asistencia",
+     "icono": "casa",
+     "en": "hoteles"
+    },
+    {
+     "texto": "Lugares parecidos",
+     "sub": "Establecimientos análogos",
+     "icono": "check",
+     "en": "parecidos"
+    }
+   ],
+   "texto": "Esta regla está en el capítulo para quienes trabajan en cafés, restaurantes, fondas, hoteles, bares, casas de asistencia y otros lugares parecidos."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "PROPINAS",
+    "icono": "dinero",
+    "puntos": [
+     "Son parte del salario"
+    ]
+   },
+   "der": {
+    "titulo": "INDEMNIZACIONES",
+    "icono": "check",
+    "puntos": [
+     "Se calculan con ellas"
+    ]
+   },
+   "en_der": "indemnización",
+   "texto": "¿Por qué importa que sean salario? Porque cuentan para tus pagos. Si no hay un porcentaje fijo de propina sobre los consumos, las partes deben acordar cuánto aumenta tu salario base para calcular cualquier indemnización o prestación."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Verificar que las propinas correspondan en su totalidad a los trabajadores",
+   "encabezado": "TEXTO LITERAL · ART. 350",
+   "fuente": "Ley Federal del Trabajo, art. 350",
+   "texto": "Y hay quien lo vigila. Entre los deberes de los inspectores del trabajo está: «Verificar que las propinas correspondan en su totalidad a los trabajadores»."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "La ley habla de lo que hace el patrón con las propinas. Cómo se reparten entre el personal no está detallado ahí.",
+   "texto": "Ojo: la ley dice que las propinas son de los trabajadores y que el patrón no puede tomar parte. La forma de repartirlas entre el personal no está detallada en esos artículos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}
