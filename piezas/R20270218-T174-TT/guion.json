@@ -122,7 +122,7 @@
     },
     {
       "tipo": "excepcion",
-      "numero": "II y III",
+      "numero": 1,
       "encabezado": "Conflictos de competencia",
       "detalle": "Vulneración de soberanía o invasión",
       "texto": "También resuelven casos donde actos federales vulneran la soberanía estatal o cuando autoridades locales invaden la competencia federal.",
@@ -245,5 +245,12 @@
     },
     "version_base": "5c8a92389f30b843",
     "fecha_calendario": "2027-02-09"
-  }
+  },
+  "ediciones": [
+    {
+      "fecha": "2026-12-18",
+      "por": "Claude (revisión editorial delegada)",
+      "que": "Revisión de la v6d5a86ff (archivo accac1a5…, verificado por su huella) contra CPEUM art. 103: contenido sustentado (fracc. I literal; fracc. II y III resumidas sin alterar su sentido), pero en la escena de las fracciones II y III el «numero» era «II y III» y el texto se salía del círculo rojo (defecto visible) → «numero»: 1 (las fracciones siguen en la narración y en el encabezado «Conflictos de competencia»). Causa del sistema corregida: esquema.validar exige un contador de 1 a 9 (prueba test_numero_de_excepcion_debe_ser_contador)."
+    }
+  ]
 }

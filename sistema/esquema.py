@@ -78,6 +78,9 @@ def validar(g):
         for ln in e.get("titulo", []) if isinstance(e.get("titulo"), list) else []:
             if len(ln) > 20: err.append(f"escena {i}: línea de título demasiado larga para pantalla («{ln}», {len(ln)} caracteres; máximo 20): pártela en otra línea o acórtala")
         if isinstance(e.get("titulo"), list) and len(e["titulo"]) > 3: err.append(f"escena {i}: más de 3 líneas de título")
+        # 18-12-2026: R20270218-T174-TT puso «numero»: "II y III" (fracciones) y el texto se salió del círculo rojo
+        if e["tipo"] == "excepcion" and e.get("numero") not in (None, "") and not re.fullmatch(r"[1-9]", str(e["numero"]).strip()):
+            err.append(f"escena {i}: «numero» de la excepción debe ser un contador de 1 a 9 (es «{e['numero']}»); las fracciones van en «encabezado» o en la narración")
         for it in e.get("items", []) or []:
             if len(it) > 32: err.append(f"escena {i}: elemento de lista demasiado largo («{it[:30]}…»)")
         if len(e.get("items", []) or []) > 4: err.append(f"escena {i}: más de 4 elementos en la lista")

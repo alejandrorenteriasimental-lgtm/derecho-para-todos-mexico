@@ -353,3 +353,15 @@ def test_el_prompt_del_analisis_recibe_la_respuesta_fija():
     except Exception:
         pass
     assert vistos and fija in vistos[0]
+
+
+def test_numero_de_excepcion_debe_ser_contador():
+    """18-12-2026: R20270218-T174-TT puso «numero»: "II y III" y el texto se salió del círculo rojo del Reel."""
+    g = json.loads(Path(__file__).resolve().parent.parent.joinpath("piezas/R20270218-T174-TT/guion.json").read_text())
+    exc = [e for e in g["escenas"] if e["tipo"] == "excepcion"][0]
+    for malo in ("II y III", "10", "III"):
+        exc["numero"] = malo
+        assert any("«numero» de la excepción" in e for e in esquema.validar(g)), malo
+    for bueno in (1, 2, "1"):
+        exc["numero"] = bueno
+        assert not any("«numero» de la excepción" in e for e in esquema.validar(g)), bueno
