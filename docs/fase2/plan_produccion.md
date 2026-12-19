@@ -70,3 +70,7 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Carruseles 01-01 (LFT 74 y 75) y 05-01 (LFT 48, 79, 87 y 162) producidos y revisados cuadro por cuadro. Lecciones: el ícono «dinero» sobre círculo de color se ve como bloque (usar otro); la cita en Lora itálica se mide sin itálica, por eso el ancho útil es 860 px.
 - Pendiente siguiente: carruseles 08, 12, 15, 19, 22, 26 y 29-01; después portadas y copys por pieza. Los PNG y MP4 siguen solo en el contenedor (pendiente técnico ya registrado).
 - **18-12 (tarde):** carruseles 08-01 (aguinaldo no pagado: LFT 87 y 516), 12-01 (vacaciones: LFT 76-81), 15-01 (cuotas escolares: LGE 7 fr. IV) y 19-01 (compra fuera del establecimiento: LFPC 51 y 56) producidos y revisados cuadro por cuadro. El control de desbordes no medía el título de la tarjeta de cierre («Pide tu constancia» rozaba los bordes): ahora usa `lineaAncha` y lo rechaza. Pendiente siguiente: carruseles 22, 26 y 29-01; después portadas y copys por pieza.
+
+## Bitácora de producción (18-12-2026, sesión programada nocturna)
+- Carruseles 22-01 (maternidad: LFT 170 frs. II, II Bis, V, VI y VII), 26-01 (prima dominical: LFT 71) y 29-01 (pago con vales: LFT 88, 101 y 102) producidos; citas cotejadas en pagina.json, control de desbordes en verde y revisión cuadro por cuadro. **Carruseles de enero completos (9/9).**
+- Lección: en tarjetas de alerta, títulos de más de ~23 caracteres desbordan (`lineaAncha`); en `cifra`, el número debe ser corto («12» + «semanas…» en el título).
