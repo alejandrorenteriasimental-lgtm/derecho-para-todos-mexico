@@ -43,7 +43,7 @@ REELS = [
  ("Garantía: cuánto debe durar", "LFPC", FED, "C"),
  ("Propinas: el patrón no puede quedarse con ellas", "LFT 346 y 350", FED, "B"),   # sustituye «Pensión alimenticia: quién debe darla» (18-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Hoy es día de descanso obligatorio", "LFT 74", FED, "C"),
- ("Divorcio sin causa", "Código Civil local (CDMX)", LOCAL, "A"),
+ ("¿Te pueden pedir prueba de no embarazo?", "LFT 133 XIV y XV", FED, "A"),   # sustituye «Divorcio sin causa» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Si te detienen, tienes derecho a un abogado", "CPEUM 20 B VIII", FED, "B"),
  ("Contrato de renta: qué debe decir", "Código Civil local", LOCAL, "A"),
  ("5 de febrero: qué celebramos", "CPEUM (1917); LFT 74", FED, "C"),

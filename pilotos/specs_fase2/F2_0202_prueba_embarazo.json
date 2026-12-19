@@ -1,0 +1,119 @@
+{
+ "id": "F2_0202_prueba_embarazo",
+ "fecha": "2027-02-02",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 133, fracciones XIV y XV (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; fr. XIV reformada DOF 22-06-2018; cotejo literal en pagina.json, p. 38). Sustituye «Divorcio sin causa» (código civil local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft133",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "ENTREVISTA DE TRABAJO",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "certificado"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme"
+    }
+   ],
+   "texto": "Ana va a una entrevista de trabajo. Le dicen que, para contratarla, tiene que traer un certificado médico de que no está embarazada. ¿Se lo pueden pedir?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley lo prohíbe expresamente",
+   "paleta": "vino",
+   "texto": "No. La Ley Federal del Trabajo lo prohíbe expresamente."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Exigir la presentación de certificados médicos de no embarazo para el ingreso, permanencia o ascenso en el empleo",
+   "encabezado": "TEXTO LITERAL · ART. 133",
+   "fuente": "Ley Federal del Trabajo, art. 133, fr. XIV",
+   "texto": "Entre las prohibiciones para los patrones, la Ley Federal del Trabajo incluye esta: «Exigir la presentación de certificados médicos de no embarazo para el ingreso, permanencia o ascenso en el empleo»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "NO TE LO PUEDEN *PEDIR*"
+   ],
+   "paleta": "vino",
+   "items": [
+    {
+     "texto": "Para contratarte",
+     "sub": "Ingreso",
+     "icono": "x",
+     "en": "contratarte"
+    },
+    {
+     "texto": "Para que sigas en tu puesto",
+     "sub": "Permanencia",
+     "icono": "x",
+     "en": "conserves"
+    },
+    {
+     "texto": "Para darte un ascenso",
+     "sub": "Ascenso",
+     "icono": "x",
+     "en": "darte"
+    }
+   ],
+   "texto": "Fíjate en las tres palabras: ingreso, permanencia y ascenso. No te lo pueden exigir para contratarte, para que conserves tu trabajo ni para darte un ascenso."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*ADEMÁS*"
+   ],
+   "tarjeta": "La fracción siguiente prohíbe despedir a una trabajadora, o presionarla para que renuncie, por estar embarazada.",
+   "texto": "Y la fracción que sigue prohíbe despedir a una trabajadora, o presionarla para que renuncie, por estar embarazada, por cambio de estado civil o por tener el cuidado de hijos menores."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LO *PIDEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Guarda la prueba",
+     "sub": "Correo, mensaje o formato",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Anota fecha y nombres",
+     "sub": "Quién te lo pidió y cuándo",
+     "en": "anota"
+    },
+    {
+     "titulo": "Busca asesoría legal",
+     "sub": "Con tus pruebas a la mano",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te lo piden: guarda el correo, el mensaje o el formato donde te lo exigen, anota la fecha y quién te lo pidió, y busca asesoría legal con tus pruebas a la mano."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}
