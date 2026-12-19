@@ -85,3 +85,11 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - **Reel 01-02** (descanso obligatorio del primer lunes de febrero: LFT 74 frs. II, III y VI y 75): 83.7 s, WER 0.0 %.
 - **Sustitución 02-02:** «Divorcio sin causa» (código civil local) → «¿Te pueden pedir prueba de no embarazo?» (LFT 133 frs. XIV y XV, p. 38). Calendario regenerado (el carrusel del 02-02 hereda el tema).
 - Pendientes de febrero que también dependen de ley local o de fuente por verificar: 04-02 (renta), 07-02 (depósito), 13-02 (concubinato), 14-02 (multa local), 27-02 (patria potestad); 06-02 (salario mínimo: resolución CONASAMI en el DOF), 10-02 (Ley General de Salud), 18-02 (LFPDPPP), 24-02 (LSS) requieren cotejo antes de producir.
+
+## Bitácora de producción (19-12-2026, sesión programada de la tarde)
+- Contenedor nuevo: dependencias y modelos reinstalados (requirements, `descargar_modelos.sh`, Whisper small, imagehash). PDF oficiales vigentes descargados de diputados.gob.mx: CPEUM (última reforma DOF 07-10-2026) y LFT (DOF 14-05-2026).
+- **Reel 03-02** (derecho a un abogado: CPEUM 20 B VIII y IX, p. 26): 73.6 s, WER 0.0 %.
+- **Sustitución 04-02:** «Contrato de renta: qué debe decir» (código civil local) → «¿Te pueden cobrar la herramienta de trabajo?» (LFT 132 fr. III, p. 33; incluye la excepción de herramienta propia). 72.6 s, WER 0.0 %. Calendario regenerado. En revisión se corrigió la concordancia («darlos/reponerlos»: el antecedente es «útiles, instrumentos y materiales»).
+- **Reel 05-02** (5 de febrero: publicación DOF 05-02-1917, expedición en Querétaro el 31-01-1917, inicio de vigencia el 1-05-1917 según el Primero transitorio, art. 136 original y LFT 74 fr. II): 89.1 s, WER 0.4 %. Sin afirmaciones fuera del texto oficial.
+- Lecciones: en `p_comparacion` los subtítulos sobre el panel claro son ilegibles (se usó `p_lista`); en portadas el resaltado se marca solo con `*` inicial (un `*` de cierre se dibuja). `documento_vivo.py` deja `texto.txt` y no encuentra rectángulos si los primeros 60 caracteres de la cita cruzan salto de línea: anclar con una cita que empiece en una sola línea.
+- Siguiente: 06-02 (salario mínimo 2027: requiere la resolución de la CONASAMI en el DOF), 07-02 (depósito, ley local → sustituir) y carruseles de febrero.
