@@ -126,6 +126,42 @@ const YT = {
    titulo(['PENSIÓN', '*ALIMENTICIA:', '¿QUIÉN PAGA?'], 1220, 200, { size: 98, align: 'right' }); },
  deposito: () => { fondoColor('#F3E4CC', '#D9BE92'); cara(VECINO, 340, 330, 2.6, { emo: 'enojo' }); titulo(['EL CASERO', 'NO DEVUELVE', 'EL *DEPÓSITO'], 1220, 200, { size: 100, align: 'right', color: C.noche, sombra: false }); },
 };
+
+// ── Fase 2: portada genérica desde datos (pilotos/portadas_f2/*.json) ──
+// Cuatro composiciones (cara, cifra, escena, documento); el título se reduce hasta caber en 960 px (mínimo 100).
+const AVISOS = [];
+const PERS_F2 = { LUIS, ANA, DONA, MARTA, JEFE, VECINO, POLICIA: POLI };
+function ajustarTitulo(lineas, size) { while (size > 100 && Math.max(...lineas.map(l => l.split(' ').reduce((a, p) => a + ancho(p.replace('*', ''), size, 900, 'InterD') + size * .26, -size * .26) + size * .2)) > 960) size -= 4; return size; }
+function subF2(s, x, y, o) { let size = o.size || 46; while (size > 34 && ancho(s, size, 800) > 960) size -= 2; if (ancho(s, size, 800) > 960) AVISOS.push('subtítulo ancho: ' + s); txt(s, x, y, { size, w: 800, color: o.color, align: o.align || 'center' }); }
+function dibujarF2(s) {
+  CAJAS.length = 0; AVISOS.length = 0; lienzo(1080, 1920); g.clearRect(0, 0, W, H);
+  const claro = !!s.claro, abajo = s.pos === 'abajo', tcol = claro ? C.noche : '#fff', oT = claro ? { color: C.noche, sombra: false, acento: C.noche, acentoTexto: C.cem } : { acento: s.acento || C.cem, acentoTexto: s.acentoTexto || C.noche };
+  const P = PERS_F2[s.quien || 'LUIS'], c1 = s.c1 || '#1E3A5C', c2 = s.c2 || '#0B1626', velo = claro ? 'rgba(246,241,230,.94)' : 'rgba(11,22,38,.93)';
+  const kick = (y) => kicker(s.kicker, 540, y, { align: 'center', fondo: claro ? C.noche : (s.kfondo || C.cem), color: claro ? '#fff' : (s.kcolor || C.noche) });
+  const bloque = (y) => { kick(y - 200); const size = ajustarTitulo(s.titulo, s.size || 140); const yb = titulo(s.titulo, 540, y, { size, align: 'center', ...oT }); subF2(s.sub, 540, yb + 92, { color: s.layout === 'escena' && !claro ? '#F2E6CF' : tcol }); };
+  if (s.layout === 'cara') {
+    fondoColor(c1, c2); rayos(s.x || 600, abajo ? 700 : 1100, s.rayos || '#F2B544', 20, .09);
+    cara(P, s.x || 600, abajo ? 620 : 1080, abajo ? 3.0 : 3.4, { emo: s.emo || 'duda', pose: s.pose || 'parado', dir: s.dir || 1 });
+    if (abajo) { degradado(980, 1920, 'rgba(11,22,38,0)', velo); bloque(1250); } else { degradado(0, 900, velo, 'rgba(11,22,38,0)'); bloque(520); }
+  } else if (s.layout === 'cifra') {
+    fondoColor(c1, c2); trama(claro ? 'rgba(11,22,38,.06)' : 'rgba(255,255,255,.06)'); bloque(abajo ? 1250 : 520);
+    let cs = 300; while (cs > 140 && ancho(s.cifra, cs, 900, 'InterD') > 860) cs -= 10; const wc = ancho(s.cifra, cs, 900, 'InterD') + 100, yc = abajo ? 760 : 1250;
+    g.fillStyle = s.cfondo || (claro ? C.noche : C.cem); rr(540 - wc / 2, yc - cs * .82, wc, cs * 1.05, 40); g.fill();
+    txt(s.cifra, 540, yc, { f: 'InterD', w: 900, size: cs, color: claro ? C.cem : C.noche, align: 'center' });
+  } else if (s.layout === 'escena') {
+    capa('esc_' + s.escenario, () => (s.escenario === 'pasillo' ? pasillo(1, { pies: true }) : oficina(0)), 3); tinte(s.tinte || '#0B1626', .35, 'multiply');
+    const P2 = PERS_F2[s.quien2 || 'JEFE'], xa = s.invertir ? 790 : 330, xb = s.invertir ? 330 : 790; g.save(); g.translate(0, abajo ? -60 : 330);
+    persona({ ...P, x: xa, y: 1262, s: 1.25, t: 2, dir: s.invertir ? -1 : 1, pose: s.pose || 'parado', emo: s.emo || 'preocupada' }); persona({ ...P2, x: xb, y: 1250, s: 1.25, dir: s.invertir ? 1 : -1, t: 2, pose: s.pose2 || 'habla', emo: s.emo2 || 'firme' }); g.restore();
+    if (abajo) { degradado(1000, 1920, 'rgba(11,22,38,0)', 'rgba(11,22,38,.96)'); bloque(1300); } else { degradado(0, 1000, 'rgba(11,22,38,.96)', 'rgba(11,22,38,0)'); bloque(520); }
+  } else {
+    fondoColor(c1, c2); trama(claro ? 'rgba(11,22,38,.06)' : 'rgba(255,255,255,.06)'); const dx = s.docx ?? 300, dy = abajo ? 330 : 860;
+    documento(dx, dy, 480, 620, { titulo: s.doc, tsize: 40, lineas: 8, rot: s.rot ?? .05 });
+    if (s.tache) { g.save(); g.translate(dx + 240, dy + 310); g.rotate(-.3); g.strokeStyle = C.coral; g.lineWidth = 26; g.beginPath(); g.moveTo(-300, 0); g.lineTo(300, 0); g.stroke(); g.restore(); }
+    if (s.sello) { g.save(); g.translate(dx + 420, dy + 520); g.rotate(-.18); g.strokeStyle = claro ? C.noche : C.cem; g.lineWidth = 10; rr(-170, -56, 340, 112, 16); g.stroke(); txt(s.sello, 0, 22, { f: 'InterD', w: 900, size: 54, color: claro ? C.noche : C.cem, align: 'center' }); g.restore(); }
+    bloque(abajo ? 1250 : 500);
+  }
+  sello_marca(claro && (s.layout === 'cifra' || s.layout === 'documento') ? 360 : 64, abajo ? 1660 : 1600, { color: claro ? C.tinta2 : '#fff' }); grano(0, .05); return cv.toDataURL('image/jpeg', .92);
+}
 function dibujarPortada(tema, plat) { CAJAS.length = 0; lienzo(1080, 1920); g.clearRect(0, 0, W, H); TEMAS[tema][plat](); grano(0, .05); return cv.toDataURL('image/jpeg', .92); }
 function dibujarYT(tema) { CAJAS.length = 0; lienzo(1280, 720); YT[tema](); grano(0, .05); return cv.toDataURL('image/jpeg', .92); }
 </script></body></html>
