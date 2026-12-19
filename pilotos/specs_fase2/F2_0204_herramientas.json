@@ -1,0 +1,129 @@
+{
+ "id": "F2_0204_herramientas",
+ "fecha": "2027-02-04",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 132, fracción III (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 33). Sustituye «Contrato de renta: qué debe decir» (código civil local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft132iii",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«TE LO VOY A COBRAR»",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "se desgastó"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "le dice"
+    }
+   ],
+   "texto": "Luis trabaja en una ferretería y usa todos los días el taladro del negocio. Después de meses, se desgastó, y su jefe le dice que se lo va a cobrar. ¿Puede hacerlo?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "El desgaste natural no se le cobra al trabajador",
+   "paleta": "vino",
+   "texto": "No. La Ley Federal del Trabajo dice que el desgaste natural no se le puede cobrar al trabajador."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Proporcionar oportunamente a los trabajadores los útiles, instrumentos y materiales necesarios para la ejecución del trabajo",
+   "encabezado": "TEXTO LITERAL · ART. 132, FR. III",
+   "fuente": "Ley Federal del Trabajo, art. 132, fr. III",
+   "texto": "Primero, entre las obligaciones del patrón, la ley dice: «Proporcionar oportunamente a los trabajadores los útiles, instrumentos y materiales necesarios para la ejecución del trabajo»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "El patrón no podrá exigir indemnización alguna por el desgaste natural que sufran los útiles, instrumentos y materiales de trabajo",
+   "encabezado": "TEXTO LITERAL · ART. 132, FR. III",
+   "fuente": "Ley Federal del Trabajo, art. 132, fr. III",
+   "texto": "Y la misma fracción termina así: «El patrón no podrá exigir indemnización alguna por el desgaste natural que sufran los útiles, instrumentos y materiales de trabajo»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "EL PATRÓN *DEBE*"
+   ],
+   "paleta": "jade",
+   "items": [
+    {
+     "texto": "Darlos a tiempo",
+     "sub": "Lo necesario para trabajar",
+     "icono": "reloj",
+     "en": "a tiempo"
+    },
+    {
+     "texto": "En buen estado",
+     "sub": "Y de buena calidad",
+     "icono": "check",
+     "en": "buen estado"
+    },
+    {
+     "texto": "Reponerlos",
+     "sub": "Cuando ya no sirvan",
+     "icono": "caja",
+     "en": "reponerlos"
+    }
+   ],
+   "texto": "La misma fracción dice que el patrón debe darlos a tiempo, de buena calidad y en buen estado, y reponerlos en cuanto dejen de servir."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "La regla cambia si te comprometiste a usar tu propia herramienta.",
+   "texto": "Ojo: esta obligación de darlos tiene una excepción. No aplica si el trabajador se comprometió a usar herramienta propia."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LO *COBRAN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Pídelo por escrito",
+     "sub": "Qué y por qué",
+     "en": "por escrito"
+    },
+    {
+     "titulo": "Revisa tu recibo",
+     "sub": "Que no haya descuentos",
+     "en": "recibo"
+    },
+    {
+     "titulo": "Busca asesoría legal",
+     "sub": "Con tus pruebas a la mano",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te lo quieren cobrar: pide por escrito qué te cobran y por qué, revisa que no te lo descuenten en tu recibo de nómina, y busca asesoría legal con tus pruebas a la mano."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

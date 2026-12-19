@@ -1,0 +1,129 @@
+{
+ "id": "F2_0203_abogado",
+ "fecha": "2027-02-03",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 20, apartado B, fracciones VIII y IX (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json, p. 26).",
+ "doc_dir": "pilotos/doc_cpeum20b8",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "pasillo",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MI ABOGADO?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 380,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "no tiene dinero"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 760,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "acaban de detener"
+    }
+   ],
+   "texto": "A Luis lo acaban de detener. No tiene dinero para pagar un abogado y cree que tendrá que defenderse solo. ¿Es así?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Tiene derecho a un abogado desde la detención",
+   "paleta": "noche",
+   "texto": "No. La Constitución le garantiza una defensa con abogado desde el momento de su detención."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Tendrá derecho a una defensa adecuada por abogado, al cual elegirá libremente incluso desde el momento de su detención",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, VIII",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 20",
+   "texto": "El artículo veinte, en los derechos de toda persona imputada, dice: «Tendrá derecho a una defensa adecuada por abogado, al cual elegirá libremente incluso desde el momento de su detención»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, VIII",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 20",
+   "texto": "¿Y si no puede pagarlo? La misma fracción responde: «Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "SU *DEFENSA*"
+   ],
+   "paleta": "noche",
+   "items": [
+    {
+     "texto": "Elige a su abogado",
+     "sub": "Desde la detención",
+     "icono": "persona",
+     "en": "elegir"
+    },
+    {
+     "texto": "Defensor público",
+     "sub": "Si no puede nombrar uno",
+     "icono": "mazo",
+     "en": "defensor público"
+    },
+    {
+     "texto": "En todos los actos",
+     "sub": "Del proceso",
+     "icono": "check",
+     "en": "todos los actos"
+    }
+   ],
+   "texto": "En resumen: puede elegir a su abogado desde la detención; si no puede nombrar uno, tiene un defensor público; y su defensor debe poder estar en todos los actos del proceso."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*ADEMÁS*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "En ningún caso puede alargarse la prisión o detención por no pagar los honorarios del abogado.",
+   "texto": "Además, la fracción siguiente dice que en ningún caso podrá prolongarse la prisión o detención por falta de pago de honorarios de defensores."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *DETIENEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Pide un abogado",
+     "sub": "Desde el primer momento",
+     "en": "pide"
+    },
+    {
+     "titulo": "¿No puedes pagar?",
+     "sub": "Tienes defensor público",
+     "en": "no puedes"
+    },
+    {
+     "titulo": "Declara con él",
+     "sub": "Nunca sin tu defensor",
+     "en": "declarar"
+    }
+   ],
+   "texto": "Si te detienen: pide un abogado desde el primer momento; si no puedes pagarlo, tienes derecho a un defensor público; y si vas a declarar, hazlo con tu defensor."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a personas imputadas en un proceso penal en México."
+  }
+ ]
+}

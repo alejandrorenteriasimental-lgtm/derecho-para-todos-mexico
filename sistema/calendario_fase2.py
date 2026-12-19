@@ -45,7 +45,7 @@ REELS = [
  ("Hoy es día de descanso obligatorio", "LFT 74", FED, "C"),
  ("¿Te pueden pedir prueba de no embarazo?", "LFT 133 XIV y XV", FED, "A"),   # sustituye «Divorcio sin causa» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Si te detienen, tienes derecho a un abogado", "CPEUM 20 B VIII", FED, "B"),
- ("Contrato de renta: qué debe decir", "Código Civil local", LOCAL, "A"),
+ ("¿Te pueden cobrar la herramienta de trabajo?", "LFT 132 III", FED, "A"),   # sustituye «Contrato de renta: qué debe decir» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("5 de febrero: qué celebramos", "CPEUM (1917); LFT 74", FED, "C"),
  ("Salario mínimo 2027", "Resolución CONASAMI (DOF)", VER, "C"),
  ("El casero no te devuelve el depósito", "Código Civil local (CDMX)", LOCAL, "A"),
