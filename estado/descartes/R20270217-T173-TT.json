@@ -1,0 +1,72 @@
+{
+ "pieza": "R20270217-T173-TT",
+ "fecha": "2026-12-19T15:12:35+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 889 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 41: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial\"], \"visible\": \"  \\n ¿Un migrante sin papeles tiene derechos en México? \\n ¿UN MIGRANTE SIN \\n PAPELES TIENE \\n DERECHOS? \\n Sí. En",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "narración de 905 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 25: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ],
+   "visible": "  \n ¿Un migrante sin papeles tiene derechos en México? \n ¿UN MIGRANTE SIN \n PAPELES TIENE \n DERECHOS? \n Sí. El hecho de no contar con una estancia legal no significa que la persona pierda su protección jurídica básica ante la ley. \n SÍ, PUEDE \n EJERCERLOS \n El artículo sesenta y seis de la Ley de Migración dice: «La situación migratoria de un migrante no impedirá el ejercicio de sus derechos y libertades reconocidos en la Constitución, en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano». \n La situación migratoria de un migrante no impedirá el ejercicio de sus derechos y libertades reconocidos en la Constitución, en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano \n Esto abarca los derechos reconocidos en la Constitución y los tratados internacionales en los que México participa. \n La Constitución \n Tratados internacio"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 905 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 25: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "No se especifican las autoridades ante las cuales se pueden ejercer estos derechos ni los procedimientos para hacerlo."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "La falta de documentos o situación migratoria irregular no es un obstáculo para que el migrante ejerza sus derechos y libertades.",
+      "sostenida": "si",
+      "motivo": "Se deriva directamente de la prohibición de que la situación migratoria impida el ejercicio de derechos reconocidos en la Constitución y tratados."
+     },
+     {
+      "conclusion": "La seguridad personal es una prioridad de protección estatal para cualquier migrante.",
+      "sostenida": "parcial",
+      "motivo": "El texto oficial establece que el Estado 'garantizará' el derecho a la seguridad personal, pero no utiliza el término 'prioridad', que es una valoración subjetiva no contenida en la norma."
+     },
+     {
+      "conclusion": "La falta de documentos no es obstáculo para que el Estado proteja la seguridad personal del migrante.",
+      "sostenida": "si",
+      "motivo": "El artículo 66 establece explícitamente que la garantía de seguridad personal se da 'con independencia de su situación migratoria'."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "interpretaciones -> afirmacion",
+      "problema": "Uso de lenguaje valorativo no presente en la norma ('prioridad').",
+      "correccion": "Sustituir 'La seguridad personal es una prioridad de protección estatal' por 'El Estado mexicano garantizará el derecho a la seguridad personal de los migrantes, con independencia de su situación migratoria'."
+     },
+     {
+      "donde": "escenas -> tipo: titular",
+      "problema": "La pieza responde la pregunta de forma general pero omite información esencial sobre la operatividad del derecho (ante quién o cómo).",
+      "correccion": "Aunque la respuesta es correcta, para una cobertura completa se debería mencionar que la ley no detalla los procedimientos o autoridades específicas en este artículo."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "narración de 889 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 41: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ],
+   "visible": "  \n ¿Un migrante sin papeles tiene derechos en México? \n ¿UN MIGRANTE SIN \n PAPELES TIENE \n DERECHOS? \n Sí. En nuestro país, la situación migratoria de una persona no es un obstáculo para que pueda ejercer plenamente sus derechos fundamentales. \n SÍ, PUEDE \n EJERCERLOS \n La Ley de Migración, en su artículo sesenta y seis, establece: «La situación migratoria de un migrante no impedirá el ejercicio de sus derechos y libertades reconocidos en la Constitución, en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano». \n La situación migratoria de un migrante no impedirá el ejercicio de sus derechos y libertades reconocidos en la Constitución, en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano \n Esto abarca los derechos reconocidos en: \n La Constitución \n Tratados internacionales \n El Estado mexicano garantizará el derecho a la"
+  }
+ ]
+}
