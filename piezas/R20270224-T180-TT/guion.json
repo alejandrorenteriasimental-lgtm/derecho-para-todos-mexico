@@ -1,0 +1,345 @@
+{
+  "id": "R20270224-T180-TT",
+  "formato": "reel",
+  "titulo": "¿Te deben devolver tu dinero si no es lo ofrecido?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T180",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "92",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Si el bien no corresponde a la calidad, marca, o especificaciones y demás elementos sustanciales bajo los cuales se haya ofrecido o no cumple con las normas oficiales mexicanas",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 92",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-20"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "92",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Si el bien no corresponde a la calidad, marca, o especificaciones y demás elementos sustanciales bajo los cuales se haya ofrecido o no cumple con las normas oficiales mexicanas",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 92",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-20"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "92",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "Cuando el contenido neto de un producto o la cantidad entregada sea menor a la indicada en el envase, recipiente, empaque",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 92",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-20"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "92",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "se estará al juicio de peritos o a la verificación en laboratorios debidamente acreditados",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 92",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-20"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "92",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "ésta se efectuará utilizando la misma forma de pago con la que se realizó la compra, pudiendo hacerse por una forma de pago distinta si el consumidor lo acepta",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 92",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-20"
+    },
+    "F6": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal de Protección al Consumidor",
+      "articulo": "92",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "texto_literal": "y en todo caso, a una bonificación",
+      "cita": "Ley Federal de Protección al Consumidor, artículo 92",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-20"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Lo que compraste no es lo que te ofrecieron?",
+      "titulo": [
+        "¿NO ES LO QUE",
+        "COMPRASTE?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Sí: puedes elegir que te devuelvan tu dinero si no cumple con la calidad, marca o especificaciones ofrecidas. Este derecho está protegido legalmente para los consumidores.",
+      "titulo": [
+        "SÍ TIENES",
+        "DERECHO"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley indica: \"Los consumidores tendrán derecho, a su elección, a la reposición del producto o a la devolución de la cantidad pagada, contra la entrega del producto adquirido\".",
+      "etiqueta": "Ley Federal de Protección al Consumidor, artículo 92",
+      "cita": "Los consumidores tendrán derecho, a su elección, a la reposición del producto o a la devolución de la cantidad pagada, contra la entrega del producto adquirido",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El consumidor puede elegir la devolución si el bien no corresponde a lo ofrecido.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Por ejemplo, esta regla aplica cuando se presentan situaciones como las siguientes:",
+      "items": [
+        "Marca o calidad distinta",
+        "Contenido menor al envase",
+        "Incumple normas oficiales"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Aplica si el bien no corresponde a la calidad, marca o especificaciones ofrecidas o no cumple con las normas oficiales mexicanas.",
+          "fuente": "F2"
+        },
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Aplica si el contenido neto es menor al indicado en el envase.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Ojo: en aparatos técnicos deciden peritos o laboratorios acreditados. Se requiere este juicio técnico para determinar si procede la devolución.",
+      "encabezado": "Aparatos técnicos",
+      "detalle": "Lo revisan peritos o laboratorios",
+      "fuente_corta": "Ley, art. 92",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "En bienes que ameriten conocimientos técnicos se estará al juicio de peritos o a la verificación en laboratorios acreditados.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "Además, la devolución se realiza con la misma forma de pago que usaste, salvo que aceptes otra forma al momento del reembolso.",
+      "encabezado": "Misma forma de pago",
+      "detalle": "Reembolso en el medio original",
+      "fuente_corta": "Ley, art. 92",
+      "afirmaciones": [
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "La devolución del dinero se efectuará utilizando la misma forma de pago empleada en la compra, salvo que el consumidor acepte otra.",
+          "fuente": "F5"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "Si eliges la devolución, entregas el producto y recuperas tu pago, más una bonificación. La ley exige que siempre se otorgue este derecho adicional al consumidor.",
+      "titulo": [
+        "DINERO Y",
+        "BONIFICACIÓN"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A6",
+          "tipo": "hecho_normativo",
+          "texto": "En todo caso el consumidor tiene derecho a una bonificación.",
+          "fuente": "F6"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te deben devolver tu dinero si el producto no es lo que te ofrecieron?",
+    "concepto_central": "devolución de dinero",
+    "respuesta_corta": "Sí, tienes derecho a elegir la devolución de tu dinero si el producto no cumple con la calidad, marca o especificaciones bajo las cuales se te ofreció.",
+    "reglas": [
+      {
+        "conclusion": "El consumidor tiene el derecho legal de elegir que se le reintegre el monto pagado si el producto no coincide con lo que se le prometió al comprarlo.",
+        "fuente": "F1",
+        "cita_literal": "Los consumidores tendrán derecho, a su elección, a la reposición del producto o a la devolución de la cantidad pagada, contra la entrega del producto adquirido",
+        "condiciones": [
+          "Que el bien no corresponda a la calidad, marca, o especificaciones y demás elementos sustanciales bajo los cuales se haya ofrecido",
+          "Que se entregue el producto adquirido para que proceda el reembolso"
+        ],
+        "excepciones": [
+          "En bienes que requieran conocimientos técnicos, la procedencia dependerá del juicio de peritos o verificación en laboratorios."
+        ],
+        "ref": {
+          "documento": "Ley Federal de Protección al Consumidor",
+          "articulo": "92"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "Se debe devolver la cantidad pagada en la misma forma de pago original, además de otorgar una bonificación.",
+        "fuente": "F1",
+        "cita_literal": "ésta se efectuará utilizando la misma forma de pago con la que se realizó la compra, pudiendo hacerse por una forma de pago distinta si el consumidor lo acepta"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "El derecho aplica si el contenido es menor al indicado o si el producto no cumple con las normas oficiales mexicanas.",
+        "fuente": "F1",
+        "cita_literal": "Si el bien no corresponde a la calidad, marca, o especificaciones y demás elementos sustanciales bajo los cuales se haya ofrecido"
+      },
+      {
+        "elemento": "excepcion",
+        "estado": "cubierto",
+        "respuesta": "Para productos complejos que necesiten análisis técnico, la devolución queda sujeta a un peritaje.",
+        "fuente": "F1",
+        "cita_literal": "En los casos de aparatos, unidades y bienes que por sus características ameriten conocimientos técnicos, se estará al juicio de peritos"
+      }
+    ],
+    "interpretaciones": [
+      {
+        "afirmacion": "La devolución del dinero no es la única opción, ya que el consumidor puede preferir que le cambien el producto por uno nuevo.",
+        "condicion": "Siempre que el consumidor así lo elija en lugar del reembolso.",
+        "base": "F1: 'Los consumidores tendrán derecho, a su elección, a la reposición del producto o a la devolución de la cantidad pagada'"
+      }
+    ],
+    "distinciones": [
+      {
+        "a": "devolución dinero",
+        "b": "bonificación",
+        "diferencia": "La devolución es el reembolso del precio pagado, mientras que la bonificación es una compensación adicional que se debe entregar en todo caso."
+      },
+      {
+        "a": "devolución dinero",
+        "b": "cambio reposición",
+        "diferencia": "En la devolución se recupera el dinero entregando el bien; en la reposición se recibe un producto nuevo a cambio del que no cumplió lo ofrecido."
+      }
+    ],
+    "limites": "Los textos no establecen un plazo máximo de días para solicitar la devolución tras la compra, ni definen el porcentaje exacto de la bonificación."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-20T19:42:36+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 3,
+        "auditor": 2
+      },
+      "llamadas_ia_total": 5,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Te deben devolver tu dinero si el producto no es lo que te ofrecieron?",
+  "variante": "tiktok",
+  "tipo_pregunta": "derecho",
+  "revision_razonamiento": [],
+  "copy": "¿Te deben devolver tu dinero si el producto no es lo que te ofrecieron?\n\nSí. Puedes elegir entre la reposición del producto o la devolución de lo que pagaste, contra la entrega del producto, y en todo caso te corresponde una bonificación. Aplica, por ejemplo, si el bien no corresponde a la calidad, marca o especificaciones con que se ofreció.\n\nOjo: en aparatos que requieren conocimientos técnicos, se estará al juicio de peritos o a la verificación en laboratorios acreditados.\n\nFuente: Ley Federal de Protección al Consumidor, artículo 92.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemini-3.1-flash-lite",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 1075 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 35: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ],
+        "visible": "  \n ¿Lo que compraste no es lo que te ofrecieron? \n ¿NO ES LO QUE \n COMPRASTE? \n Sí: puedes elegir que te devuelvan tu dinero si no cumple con la calidad, marca o especificaciones ofrecidas. Este derecho está protegido legalmente para todos los consumidores. \n SÍ TIENES \n DERECHO \n La ley indica: \"Los consumidores tendrán derecho, a su elección, a la reposición del producto o a la devolución de la cantidad pagada, contra la entrega del producto adquirido\". \n Los consumidores tendrán derecho, a su elección, a la reposición del producto o a la devolución de la cantidad pagada, contra la entrega del producto adquirido \n Por ejemplo, esta regla aplica cuando se presentan situaciones como las siguientes: \n Marca o calidad distinta \n Contenido menor al envase \n Incumple normas oficiales \n Ojo: en aparatos técnicos, deciden peritos o laboratorios acreditados. En bienes complejos se requiere dic"
+      },
+      {
+        "etapa": "reparacion_puntual",
+        "intento": 1,
+        "errores": [
+          "narración de 1075 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 35: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+        ]
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "El consumidor tiene el derecho legal de elegir que se le reintegre el monto pagado si el producto no coincide con lo que se le prometió al comprarlo.",
+              "sostenida": "si",
+              "motivo": "El artículo 92 establece explícitamente el derecho a la elección entre reposición o devolución cuando el bien no corresponde a la calidad, marca o especificaciones ofrecidas."
+            },
+            {
+              "conclusion": "La devolución del dinero debe ir acompañada de una bonificación.",
+              "sostenida": "si",
+              "motivo": "El artículo 92 señala que el consumidor tiene derecho a la devolución y, en todo caso, a una bonificación."
+            },
+            {
+              "conclusion": "La devolución está sujeta a la entrega del producto adquirido.",
+              "sostenida": "si",
+              "motivo": "El artículo 92 condiciona la devolución a la entrega del producto adquirido."
+            },
+            {
+              "conclusion": "En bienes que requieren conocimientos técnicos, la procedencia de la devolución depende de un peritaje.",
+              "sostenida": "si",
+              "motivo": "El artículo 92 establece que para estos bienes se estará al juicio de peritos o verificación en laboratorios."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": false
+  },
+  "version_tiktok": {
+    "de": "R20270224-T180",
+    "huella_guion_base": "1004fd4fef246cb1de30e3a48f213f2690b8df6ae0210306b623f670f00bdb46",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se agregó la condición de la forma de pago en la devolución según la Ley Federal de Protección al Consumidor, artículo 92: \"ésta se efectuará utilizando la misma forma de pago con la que se realizó la compra, pudiendo hacerse por una forma de pago distinta si el consumidor lo acepta\"."
+    },
+    "version_base": "84000be6d50d77df",
+    "fecha_calendario": "2027-02-14"
+  }
+}
