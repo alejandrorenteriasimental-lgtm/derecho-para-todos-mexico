@@ -1,0 +1,132 @@
+{
+ "id": "F2_0208_hostigamiento",
+ "fecha": "2027-02-08",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "tenso",
+ "base": "Fase 2 · LFT art. 3o. Bis (p. 2), art. 51 fr. II y art. 52 (p. 20) y art. 133 frs. XII y XIII (p. 37) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lft3bis",
+ "doc2_dir": "pilotos/doc_lft51ii",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "TODOS LOS DÍAS",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "preocupada",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "humilla"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "su jefe"
+    }
+   ],
+   "texto": "Todos los días, frente a sus compañeros, su jefe humilla a Ana y la amenaza con despedirla. Ella se pregunta si eso tiene nombre en la ley.",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "SÍ",
+   "sub": "La ley lo llama hostigamiento",
+   "paleta": "noche",
+   "texto": "Sí lo tiene. La Ley Federal del Trabajo lo define y le da consecuencias."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Hostigamiento, el ejercicio del poder en una relación de subordinación real de la víctima frente al agresor en el ámbito laboral",
+   "encabezado": "TEXTO LITERAL · ART. 3o. BIS",
+   "fuente": "Ley Federal del Trabajo, art. 3o. Bis",
+   "texto": "La ley lo define así: «Hostigamiento, el ejercicio del poder en una relación de subordinación real de la víctima frente al agresor en el ámbito laboral». Y puede ser con palabras, con actos físicos o con ambos."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "DOS *CONCEPTOS*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Hostigamiento",
+     "sub": "Hay subordinación real",
+     "icono": "persona",
+     "en": "Hostigamiento"
+    },
+    {
+     "texto": "Acoso sexual",
+     "sub": "Sin subordinación, con abuso",
+     "icono": "alerta",
+     "en": "acoso sexual"
+    }
+   ],
+   "texto": "La misma ley define aparte el acoso sexual: una forma de violencia en la que no hay subordinación, pero sí un ejercicio abusivo del poder que deja a la víctima indefensa y en riesgo."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*PROHIBIDO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "El patrón no puede hostigar ni acosar, ni permitir o tolerar esos actos en el centro de trabajo.",
+   "texto": "Además, la ley le prohíbe al patrón hostigar o acosar sexualmente, y también permitir o tolerar esos actos en el centro de trabajo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "actos de violencia, amenazas, injurias, hostigamiento y/o acoso sexual, malos tratamientos",
+   "encabezado": "TEXTO LITERAL · ART. 51, FR. II",
+   "fuente": "Ley Federal del Trabajo, art. 51, fr. II",
+   "texto": "Y si lo hace el patrón, un familiar suyo o un representante, dentro del servicio, el trabajador puede rescindir la relación sin responsabilidad. Entre esas causas están: «actos de violencia, amenazas, injurias, hostigamiento y/o acoso sexual, malos tratamientos»."
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "30 DÍAS",
+   "sub": "Para separarte, desde que ocurre. Y el patrón debe indemnizarte.",
+   "paleta": "jade",
+   "tamCifra": 200,
+   "texto": "Ojo con el plazo: tienes treinta días desde que ocurre para separarte del trabajo, y el patrón debe indemnizarte como lo marca la ley."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *PASA*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Anota lo que pasa",
+     "sub": "Fechas, lugares, testigos",
+     "en": "anota"
+    },
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Mensajes, correos, audios",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Busca asesoría legal",
+     "sub": "Antes de que pase el plazo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te pasa: anota fechas, lugares y testigos; guarda mensajes y correos; y busca asesoría legal antes de que pase el plazo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

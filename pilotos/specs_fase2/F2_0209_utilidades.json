@@ -1,0 +1,116 @@
+{
+ "id": "F2_0209_utilidades",
+ "fecha": "2027-02-09",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 122 y 123 (p. 31) y art. 127 frs. I, VI, VII y VIII (pp. 32-33) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json); LISR arts. 9 (tres meses siguientes al cierre del ejercicio) y 150 (abril del año siguiente), última reforma DOF 13-11-2026.",
+ "doc_dir": "pilotos/doc_lft122",
+ "doc2_dir": "pilotos/doc_lft127",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_pregunta",
+   "titulo": [
+    "REPARTO DE",
+    "*UTILIDADES*"
+   ],
+   "sub": "Cuándo y quién",
+   "paleta": "noche",
+   "personaje": {
+    "quien": "ANA",
+    "emo": "duda",
+    "pose": "piensa"
+   },
+   "texto": "¿Cuándo te tienen que pagar el reparto de utilidades, y quién tiene derecho? Vamos por partes.",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "El reparto de utilidades entre los trabajadores deberá efectuarse dentro de los sesenta días siguientes",
+   "encabezado": "TEXTO LITERAL · ART. 122",
+   "fuente": "Ley Federal del Trabajo, art. 122",
+   "texto": "Primero, el cuándo. La ley dice: «El reparto de utilidades entre los trabajadores deberá efectuarse dentro de los sesenta días siguientes» a la fecha límite para pagar el impuesto anual."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "¿Y ESO *CUÁNDO* ES?"
+   ],
+   "paleta": "jade",
+   "items": [
+    {
+     "texto": "Si es empresa",
+     "sub": "Hacia fines de mayo",
+     "icono": "reloj",
+     "en": "empresa"
+    },
+    {
+     "texto": "Si es persona física",
+     "sub": "Hacia fines de junio",
+     "icono": "persona",
+     "en": "persona física"
+    }
+   ],
+   "texto": "Según la ley del impuesto sobre la renta, una empresa paga su impuesto anual dentro de los tres meses siguientes al cierre del año, y una persona física, en abril. Así, este año el reparto debe llegar hacia fines de mayo si tu patrón es una empresa, y hacia fines de junio si es persona física."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "La utilidad repartible se dividirá en dos partes iguales",
+   "encabezado": "TEXTO LITERAL · ART. 123",
+   "fuente": "Ley Federal del Trabajo, art. 123",
+   "texto": "¿Y cómo se reparte? La ley dice: «La utilidad repartible se dividirá en dos partes iguales». Una mitad se reparte por igual según los días trabajados, y la otra, según el salario que ganaste en el año."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "¿QUIÉN *NO* RECIBE?"
+   ],
+   "paleta": "vino",
+   "items": [
+    {
+     "texto": "Directores",
+     "sub": "Y gerentes generales",
+     "icono": "x",
+     "en": "directores"
+    },
+    {
+     "texto": "Trabajo del hogar",
+     "sub": "No participa",
+     "icono": "casa",
+     "en": "hogar"
+    },
+    {
+     "texto": "Eventuales",
+     "sub": "Con menos de 60 días",
+     "icono": "reloj",
+     "en": "eventuales"
+    }
+   ],
+   "texto": "Hay excepciones: no participan los directores, administradores y gerentes generales, ni los trabajadores del hogar. Y los eventuales, solo si trabajaron por lo menos sesenta días en el año."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "límite máximo tres meses del salario del trabajador o el promedio de la participación recibida en los últimos tres años",
+   "encabezado": "TEXTO LITERAL · ART. 127, FR. VIII",
+   "fuente": "Ley Federal del Trabajo, art. 127, fr. VIII",
+   "texto": "Y hay un tope. El monto tiene como «límite máximo tres meses del salario del trabajador o el promedio de la participación recibida en los últimos tres años». Se aplica el que más te favorezca."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "azul",
+   "tarjeta": "Lo que no se reclame en el año en que se puede cobrar se suma al reparto del año siguiente.",
+   "texto": "Ojo: las utilidades que no se reclamen en el año en que se pueden cobrar se agregan a lo que se reparte el año siguiente."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

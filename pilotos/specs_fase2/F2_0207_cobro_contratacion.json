@@ -1,0 +1,130 @@
+{
+ "id": "F2_0207_cobro_contratacion",
+ "fecha": "2027-02-07",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 133, párrafo inicial y frs. II y III (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 37). Sustituye «El casero no te devuelve el depósito» (código civil local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft133iii",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«SON $1,500 POR EL PUESTO»",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "contraten",
+     "papel": true
+    },
+    {
+     "quien": "GERENTE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "le dice"
+    }
+   ],
+   "texto": "Ana por fin consiguió trabajo. Pero antes de firmar, la encargada le dice que tiene que pagar mil quinientos para que la contraten. ¿Es legal?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "No te pueden cobrar por darte el trabajo",
+   "paleta": "vino",
+   "texto": "No. La Ley Federal del Trabajo le prohíbe al patrón cobrarte por darte el empleo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Queda prohibido a las personas empleadoras o a sus representantes",
+   "encabezado": "TEXTO LITERAL · ART. 133",
+   "fuente": "Ley Federal del Trabajo, art. 133",
+   "texto": "La lista de prohibiciones al patrón empieza así: «Queda prohibido a las personas empleadoras o a sus representantes»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Exigir o aceptar dinero de los trabajadores como gratificación porque se les admita en el trabajo",
+   "encabezado": "TEXTO LITERAL · ART. 133, FR. III",
+   "fuente": "Ley Federal del Trabajo, art. 133, fr. III",
+   "texto": "Y en la fracción tercera dice: «Exigir o aceptar dinero de los trabajadores como gratificación porque se les admita en el trabajo»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "FÍJATE *BIEN*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Exigirlo",
+     "sub": "Pedirte dinero para entrar",
+     "icono": "x",
+     "en": "exigirlo"
+    },
+    {
+     "texto": "Aceptarlo",
+     "sub": "Aunque tú lo ofrezcas",
+     "icono": "x",
+     "en": "aceptarlo"
+    },
+    {
+     "texto": "Por otro motivo",
+     "sub": "Ligado a las condiciones",
+     "icono": "alerta",
+     "en": "otro motivo"
+    }
+   ],
+   "texto": "Fíjate bien: no solo está prohibido exigirlo, también aceptarlo, aunque tú lo ofrezcas. Y la misma fracción incluye el dinero que te pidan por cualquier otro motivo que se refiera a las condiciones del trabajo."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OTRA* PROHIBICIÓN"
+   ],
+   "paleta": "vino",
+   "tarjeta": "No te pueden exigir que compres tus artículos de consumo en una tienda o lugar determinado.",
+   "texto": "Y en esa lista hay otra prohibición: no te pueden exigir que compres tus artículos de consumo en una tienda o lugar determinado."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LO *PIDEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Mensajes, audios, testigos",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Conserva comprobantes",
+     "sub": "Si ya pagaste",
+     "en": "comprobante"
+    },
+    {
+     "titulo": "Busca asesoría legal",
+     "sub": "Con tus pruebas a la mano",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te lo piden: guarda mensajes y cualquier prueba; si ya pagaste, conserva el comprobante; y busca asesoría legal con tus pruebas a la mano."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

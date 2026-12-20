@@ -48,7 +48,7 @@ REELS = [
  ("¿Te pueden cobrar la herramienta de trabajo?", "LFT 132 III", FED, "A"),   # sustituye «Contrato de renta: qué debe decir» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("5 de febrero: qué celebramos", "CPEUM (1917); LFT 74", FED, "C"),
  ("Salario mínimo 2027", "Resolución CONASAMI (DOF)", VER, "C"),
- ("El casero no te devuelve el depósito", "Código Civil local (CDMX)", LOCAL, "A"),
+ ("¿Te cobraron por darte el trabajo?", "LFT 133 III", FED, "A"),   # sustituye «El casero no te devuelve el depósito» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Hostigamiento y acoso en el trabajo", "LFT 3 Bis y 51", FED, "A"),
  ("Reparto de utilidades: quién y cuándo", "LFT 117 y 122", FED, "C"),
  ("Urgencias médicas: no te pueden negar la atención", "Ley General de Salud", VER, "B"),
