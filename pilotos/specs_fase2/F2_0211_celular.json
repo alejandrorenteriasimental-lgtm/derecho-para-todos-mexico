@@ -1,0 +1,140 @@
+{
+ "id": "F2_0211_celular",
+ "fecha": "2027-02-11",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 16, párrafos sobre comunicaciones privadas (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json, pp. 20 y 21).",
+ "doc_dir": "pilotos/doc_cpeum16c",
+ "doc2_dir": "pilotos/doc_cpeum17a",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "calle",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«DESBLOQUÉALO»",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "telefono",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "mensajes",
+     "telefono": true
+    },
+    {
+     "quien": "POLICIA",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "policía"
+    }
+   ],
+   "texto": "En una revisión en la calle, un policía le pide a Ana que desbloquee su celular para leer sus mensajes. ¿Qué dice la Constitución sobre eso?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "PROTEGIDAS",
+   "sub": "Tus comunicaciones privadas son inviolables",
+   "paleta": "noche",
+   "tamCifra": 150,
+   "texto": "Que tus comunicaciones privadas están protegidas. Y que intervenirlas requiere la autorización de un juez."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Las comunicaciones privadas son inviolables",
+   "encabezado": "TEXTO LITERAL · ART. 16",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 16",
+   "texto": "El artículo dieciséis lo dice así: «Las comunicaciones privadas son inviolables». Y agrega que la ley castigará penalmente cualquier acto contra su libertad y privacidad."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Exclusivamente la autoridad judicial federal",
+   "encabezado": "TEXTO LITERAL · ART. 16",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 16",
+   "texto": "¿Quién puede autorizar que se intervenga una comunicación privada? «Exclusivamente la autoridad judicial federal», a petición de la autoridad que señale la ley, y explicando las causas legales."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "carecerán de todo valor probatorio",
+   "encabezado": "TEXTO LITERAL · ART. 16",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 16",
+   "texto": "¿Y si se intervienen sin cumplir los requisitos y límites de la ley? Los resultados «carecerán de todo valor probatorio». Es decir, no sirven como prueba."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "LO QUE *DICE*"
+   ],
+   "paleta": "noche",
+   "items": [
+    {
+     "texto": "Son inviolables",
+     "sub": "Tus comunicaciones privadas",
+     "icono": "alerta",
+     "en": "inviolables"
+    },
+    {
+     "texto": "Solo un juez federal",
+     "sub": "Autoriza intervenirlas",
+     "icono": "mazo",
+     "en": "juez federal"
+    },
+    {
+     "texto": "Sin requisitos",
+     "sub": "No valen como prueba",
+     "icono": "x",
+     "en": "no valen"
+    }
+   ],
+   "texto": "En resumen: tus comunicaciones privadas son inviolables; solo un juez federal puede autorizar intervenirlas; y lo obtenido sin cumplir los requisitos no vale como prueba."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Si alguien que participó en la conversación la entrega por voluntad propia, sí puede usarse.",
+   "texto": "Ojo: hay una excepción. Si una de las personas que participó en la conversación la entrega de forma voluntaria, sí puede aportarse, y el juez valorará su alcance."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LO *PIDEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "No forcejees",
+     "sub": "Mantén la calma",
+     "en": "calma"
+    },
+    {
+     "titulo": "Pregunta por el juez",
+     "sub": "¿Hay una autorización?",
+     "en": "autorización"
+    },
+    {
+     "titulo": "Busca un abogado",
+     "sub": "Y anota lo que pasó",
+     "en": "abogado"
+    }
+   ],
+   "texto": "Si te lo piden: mantén la calma y no forcejees; pregunta por la autorización de un juez; y busca a un abogado y anota lo que pasó."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Cada caso concreto lo valoran los jueces."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "F2_0219_plazo_detencion",
+ "fecha": "2027-02-19",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 16 (retención por el Ministerio Público, p. 20) y art. 19 (plazo de 72 horas y prórroga, pp. 23-24) (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_cpeum16c",
+ "doc2_dir": "pilotos/doc_cpeum19",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "pasillo",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿CUÁNTO TIEMPO?",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 380,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "cuánto tiempo"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 760,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "detenido"
+    }
+   ],
+   "texto": "Detuvieron al hermano de Ana y lo llevaron ante el Ministerio Público. Ana quiere saber cuánto tiempo pueden tenerlo ahí.",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "48 HORAS",
+   "sub": "Para liberarlo o ponerlo ante un juez",
+   "paleta": "noche",
+   "tamCifra": 170,
+   "texto": "La regla general son cuarenta y ocho horas. En ese plazo deben liberarlo o ponerlo ante un juez."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Ningún indiciado podrá ser retenido por el Ministerio Público por más de cuarenta y ocho horas",
+   "encabezado": "TEXTO LITERAL · ART. 16",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 16",
+   "texto": "El artículo dieciséis lo dice así: «Ningún indiciado podrá ser retenido por el Ministerio Público por más de cuarenta y ocho horas». En ese plazo debe ordenarse su libertad o ponerlo a disposición de la autoridad judicial."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*EXCEPCIÓN*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "En los casos que la ley prevea como delincuencia organizada, el plazo puede duplicarse.",
+   "texto": "Hay una excepción: en los casos que la ley prevea como delincuencia organizada, ese plazo puede duplicarse. Y todo abuso se sanciona por la ley penal."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Ninguna detención ante autoridad judicial podrá exceder del plazo de setenta y dos horas",
+   "encabezado": "TEXTO LITERAL · ART. 19",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 19",
+   "texto": "¿Y ya ante el juez? El artículo diecinueve dice: «Ninguna detención ante autoridad judicial podrá exceder del plazo de setenta y dos horas», salvo que se justifique con un auto de vinculación a proceso."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "LOS *PLAZOS*"
+   ],
+   "paleta": "noche",
+   "items": [
+    {
+     "texto": "48 horas",
+     "sub": "Ante el Ministerio Público",
+     "icono": "reloj",
+     "en": "Ministerio Público"
+    },
+    {
+     "texto": "Hasta el doble",
+     "sub": "Delincuencia organizada",
+     "icono": "alerta",
+     "en": "doble"
+    },
+    {
+     "texto": "72 horas",
+     "sub": "Ante el juez, sin vinculación",
+     "icono": "mazo",
+     "en": "juez"
+    }
+   ],
+   "texto": "En resumen: cuarenta y ocho horas ante el Ministerio Público; hasta el doble en delincuencia organizada; y setenta y dos horas ante el juez sin vinculación a proceso. Ese último plazo solo puede ampliarse si lo pide la persona detenida."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI DETIENEN A *ALGUIEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Anota la hora",
+     "sub": "De la detención",
+     "en": "hora"
+    },
+    {
+     "titulo": "Pregunta dónde está",
+     "sub": "Y ante qué autoridad",
+     "en": "dónde"
+    },
+    {
+     "titulo": "Busca un abogado",
+     "sub": "O pide defensor público",
+     "en": "abogado"
+    }
+   ],
+   "texto": "Si detienen a alguien cercano: anota la hora de la detención; pregunta dónde está y ante qué autoridad; y busca un abogado o pide un defensor público."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a detenciones en procesos penales en México."
+  }
+ ]
+}

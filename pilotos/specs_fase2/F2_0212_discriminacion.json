@@ -1,0 +1,130 @@
+{
+ "id": "F2_0212_discriminacion",
+ "fecha": "2027-02-12",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 1o., párrafos tercero y quinto (p. 1; continuación en p. 2) (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json, p. 1) y LFT art. 133 fr. I (DOF 14-05-2026; cotejo literal en pagina.json, p. 37).",
+ "doc_dir": "pilotos/doc_cpeum1d",
+ "doc2_dir": "pilotos/doc_lft133iii",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«MÁS JOVEN»",
+   "personajes": [
+    {
+     "quien": "MARTA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "joven"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "neutral",
+     "en": "entrevista"
+    }
+   ],
+   "texto": "Marta tiene cincuenta y dos años. Al final de una entrevista de trabajo, el gerente le dice que no la contratarán porque buscan a alguien más joven. ¿Eso está permitido?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La Constitución prohíbe discriminar por edad",
+   "paleta": "noche",
+   "texto": "No. La Constitución prohíbe la discriminación, y la edad es uno de los motivos que menciona expresamente."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Queda prohibida toda discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades",
+   "encabezado": "TEXTO LITERAL · ART. 1o.",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 1o.",
+   "texto": "El artículo primero dice: «Queda prohibida toda discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades», y sigue la lista."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "OTROS *MOTIVOS*"
+   ],
+   "paleta": "noche",
+   "items": [
+    {
+     "texto": "Condición social",
+     "sub": "Y condiciones de salud",
+     "icono": "persona",
+     "en": "condición social"
+    },
+    {
+     "texto": "Religión y opiniones",
+     "sub": "Y preferencias sexuales",
+     "icono": "check",
+     "en": "religión"
+    },
+    {
+     "texto": "Estado civil",
+     "sub": "O cualquier otro",
+     "icono": "alerta",
+     "en": "estado civil"
+    }
+   ],
+   "texto": "También menciona la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*ADEMÁS*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Todas las autoridades deben promover, respetar, proteger y garantizar los derechos humanos.",
+   "texto": "Además, el mismo artículo obliga a todas las autoridades, en el ámbito de sus competencias, a promover, respetar, proteger y garantizar los derechos humanos."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Negarse a aceptar trabajadores por razón de origen étnico o nacional, género, edad",
+   "encabezado": "TEXTO LITERAL · LFT, ART. 133, FR. I",
+   "fuente": "Ley Federal del Trabajo, art. 133",
+   "texto": "Y en el trabajo, la Ley Federal del Trabajo lo aterriza. A las personas empleadoras les prohíbe: «Negarse a aceptar trabajadores por razón de origen étnico o nacional, género, edad», entre otros motivos."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *PASA*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Mensajes, anuncios, correos",
+     "en": "pruebas"
+    },
+    {
+     "titulo": "Anota los datos",
+     "sub": "Quién, cuándo y dónde",
+     "en": "anota"
+    },
+    {
+     "titulo": "Busca orientación",
+     "sub": "Laboral o legal",
+     "en": "orientación"
+    }
+   ],
+   "texto": "Si te pasa: guarda pruebas, como mensajes, anuncios o correos; anota quién te lo dijo, cuándo y dónde; y busca orientación laboral o legal."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica en todo México."
+  }
+ ]
+}
