@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "67.5 s"
+      "detalle": "66.4 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "67.5 s"
+      "detalle": "66.4 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,12 +38,12 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.0 LUFS"
+      "detalle": "-14.1 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
       "resultado": "APROBADO",
-      "detalle": "-1.6 dBTP"
+      "detalle": "-1.5 dBTP"
     },
     {
       "control": "Sin silencios mayores a 1.5 s",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "54 bloques"
+      "detalle": "52 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "408b44db2934e260"
+      "detalle": "16eb852e1781cd9e"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 10 oraciones"
+      "detalle": "desfase máximo 30 ms en 9 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -120,27 +120,27 @@
   "registro": {
     "id": "R20270217-T173-TT",
     "titulo": "¿Un migrante sin papeles tiene derechos en México?",
-    "fecha": "2026-12-20T15:27:40+00:00",
-    "sha256": "408b44db2934e260b3b73cb9c19dfd7b20fd3167ab8429faba208bb2585064fc",
-    "duracion_s": 67.5,
+    "fecha": "2026-12-21T11:52:05+00:00",
+    "sha256": "16eb852e1781cd9e1a9773997809de2c9aeaf7bcbbe66b140ea2cc6a26718312",
+    "duracion_s": 66.4,
     "estado": "APTO_CON_CRITERIO",
-    "huella_guion": "efd3cea7dfe08e7e7359d4de810382124ac39d0c63e3083a0ac236b9f60e1667",
+    "huella_guion": "2a88a0188e5101f755352b209ef3de4c9c4dc07f6c89b869940cb464e350d71a",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 17.6,
-      "musica": 2.8,
-      "render_video": 42.7,
-      "mezcla_audio": 1.9,
-      "auditoria_tecnica": 6.4
+      "narracion": 25.5,
+      "musica": 3.2,
+      "render_video": 45.9,
+      "mezcla_audio": 2.4,
+      "auditoria_tecnica": 8.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.19,
-      "computo_equivalente_runner_usd": 0.0071,
+      "computo_minutos": 1.42,
+      "computo_equivalente_runner_usd": 0.0085,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 2023,
-    "caracteres_narrados": 1035
+    "frames": 1990,
+    "caracteres_narrados": 1018
   }
 }
