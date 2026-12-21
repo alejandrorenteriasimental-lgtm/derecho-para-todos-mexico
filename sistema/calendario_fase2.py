@@ -51,11 +51,11 @@ REELS = [
  ("¿Te cobraron por darte el trabajo?", "LFT 133 III", FED, "A"),   # sustituye «El casero no te devuelve el depósito» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Hostigamiento y acoso en el trabajo", "LFT 3 Bis y 51", FED, "A"),
  ("Reparto de utilidades: quién y cuándo", "LFT 117 y 122", FED, "C"),
- ("Urgencias médicas: no te pueden negar la atención", "Ley General de Salud", VER, "B"),
+ ("Urgencias médicas: no te pueden negar la atención", "LGS 51 Bis 2, 55, 64 Bis 1 y 469", FED, "B"),
  ("¿La policía puede revisar tu celular?", "CPEUM 16 (comunicaciones privadas)", FED, "B"),
  ("Discriminación: lo que prohíbe la Constitución", "CPEUM 1", FED, "B"),
- ("Vivir juntos: qué derechos da el concubinato", "Código Civil local (CDMX)", LOCAL, "A"),
- ("Te multaron: ¿puedes impugnar?", "Reglamento local", VER, "A"),
+ ("¿Te obligan a comprar en la tienda del patrón?", "LFT 133 II y 103", FED, "A"),   # sustituye «Vivir juntos: qué derechos da el concubinato» (21-12-2026): requiere código civil local; no verificable en fuente federal oficial
+ ("¿La cooperación del 14 de febrero es obligatoria?", "LFT 133 VI y 110", FED, "A"),   # sustituye «Te multaron: ¿puedes impugnar?» (21-12-2026): reglamento local; no verificable en fuente federal oficial
  ("Te presionan para renunciar", "LFT 47 y 48", FED, "A"),
  ("Finiquito y liquidación: no son lo mismo", "LFT 50 y 162", FED, "C"),
  ("Prima de antigüedad", "LFT 162", FED, "C"),

@@ -1,0 +1,31 @@
+{
+ "id": "F2_0210_urgencias", "fecha": "2027-02-10", "estilo": "B · documento animado (plantillas)", "serie": "TUS DERECHOS", "musica": "menor",
+ "base": "Fase 2 · Ley General de Salud, arts. 1o., 34, 51 Bis 2 (p. 25, pilotos/doc_lgs51bis2), 55, 64 Bis 1 y 469 (p. 199, pilotos/doc_lgs469). Texto oficial de la Cámara de Diputados, últimas reformas DOF 15-01-2026. No se afirma que la atención sea gratuita en servicios privados (la ley no lo dice). Reglamento en materia de atención médica no cotejado: no se cita.",
+ "doc_dir": "pilotos/doc_lgs469", "doc2_dir": "pilotos/doc_lgs51bis2", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "pasillo", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«SIN SEGURO, NO»",
+   "personajes": [{"quien": "DONA", "x": 230, "pose": "encoge", "emo": "preocupada", "en": "mamá"},
+                  {"quien": "ANA", "x": 470, "pose": "habla", "pose2": "encoge", "emo": "preocupada", "emo2": "duda", "en": "entrada"},
+                  {"quien": "VENDEDOR", "x": 820, "dir": -1, "pose": "habla", "emo": "firme", "en": "sin seguro"}],
+   "texto": "Ana llevó a su mamá a una clínica privada con un fuerte dolor en el pecho. En la entrada le dijeron: sin seguro, no la atendemos. ¿Pueden negarse?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "No ante una urgencia que pone en peligro la vida", "paleta": "vino",
+   "texto": "No, si es una urgencia que pone en peligro su vida. La Ley General de Salud lo castiga como delito."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "niegue a prestar asistencia a una persona, en caso de notoria urgencia", "encabezado": "TEXTO LITERAL · ART. 469", "fuente": "Ley General de Salud, art. 469",
+   "texto": "El artículo cuatrocientos sesenta y nueve castiga al profesional, técnico o auxiliar de la atención médica que, sin causa justificada, se «niegue a prestar asistencia a una persona, en caso de notoria urgencia», poniendo en peligro su vida."},
+  {"tipo": "p_alerta", "titulo": ["*LA PENA*"], "paleta": "vino", "tarjeta": "De seis meses a cinco años de prisión, multa y suspensión para ejercer la profesión hasta por dos años.",
+   "texto": "La pena es de seis meses a cinco años de prisión, además de una multa y la suspensión para ejercer la profesión hasta por dos años."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "procederá de inmediato para preservar la vida y salud del usuario", "encabezado": "TEXTO LITERAL · ART. 51 BIS 2", "fuente": "Ley General de Salud, art. 51 Bis 2",
+   "texto": "Y si en una urgencia el paciente no puede decidir y no hay un familiar que autorice, la ley dice que el prestador de servicios de salud «procederá de inmediato para preservar la vida y salud del usuario»."},
+  {"tipo": "p_lista", "titulo": ["LA LEY *TAMBIÉN* DICE"], "paleta": "tinta", "items": [
+    {"texto": "Traslado inmediato", "sub": "Al lugar más cercano que pueda atenderte", "icono": "alerta", "en": "trasladen"},
+    {"texto": "Urgencia obstétrica", "sub": "Atención expedita, sin importar afiliación", "icono": "persona", "en": "embarazada"},
+    {"texto": "En todo el país", "sub": "Aplica en toda la República", "icono": "check", "en": "todo el país"}],
+   "texto": "La ley también dice que, si ahí no pueden atenderte, deben cuidar que te trasladen al lugar más cercano donde sí puedan. Que una embarazada con una urgencia obstétrica debe recibir atención expedita en las unidades que puedan atenderla, sin importar su afiliación. Y que esto aplica en todo el país."},
+  {"tipo": "p_pasos", "titulo": ["SI TE LA *NIEGAN*"], "paleta": "azul", "pasos": [
+    {"titulo": "Primero, tu salud", "sub": "Busca otra atención o llama al 911", "en": "salud"},
+    {"titulo": "Anota los datos", "sub": "Nombres, lugar y hora", "en": "anota"},
+    {"titulo": "Denuncia", "sub": "Ante el Ministerio Público", "en": "denuncia"}],
+   "texto": "Si te la niegan: primero tu salud, busca otra atención o llama al nueve uno uno. Anota nombres, lugar y hora. Y presenta tu denuncia ante el Ministerio Público."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. En una emergencia, llama al nueve uno uno."}
+ ]
+}

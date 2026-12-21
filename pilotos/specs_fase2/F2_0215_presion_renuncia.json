@@ -1,0 +1,30 @@
+{
+ "id": "F2_0215_presion_renuncia", "fecha": "2027-02-15", "estilo": "A · caso cotidiano (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "menor",
+ "base": "Fase 2 · LFT arts. 47 (párrafos finales: aviso escrito y presunción; p. 16, pilotos/doc_lft47), 48 (p. 16, pilotos/doc_lft48), 50, 51 fr. II, 52 y 534 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026). No se afirma la nulidad de una renuncia firmada bajo presión (depende de prueba y criterio judicial; no cotejado).",
+ "doc_dir": "pilotos/doc_lft47", "doc2_dir": "pilotos/doc_lft48", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«FIRMA TU RENUNCIA»",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "preocupada", "en": "renuncia", "papel": true},
+                  {"quien": "JEFE", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "jefe"}],
+   "texto": "Luis lleva tres años en su trabajo. Su jefe le da una hoja y le dice: firma tu renuncia o te va a ir peor. ¿Está obligado a firmar?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "Renunciar es tu decisión", "paleta": "vino",
+   "texto": "No. Renunciar es una decisión tuya. Si quieren que te vayas, la ley les marca reglas."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "deberá darle aviso escrito", "encabezado": "TEXTO LITERAL · ART. 47", "fuente": "Ley Federal del Trabajo, art. 47",
+   "texto": "La primera: si el patrón te despide, «deberá darle aviso escrito», con la conducta que motiva el despido y la fecha en que ocurrió."},
+  {"tipo": "p_alerta", "titulo": ["*SIN AVISO*"], "paleta": "vino", "tarjeta": "Si no hay aviso escrito, la ley presume que el despido no fue justificado, salvo prueba en contrario.",
+   "texto": "Si no te dan ese aviso, la ley presume que el despido no fue justificado, salvo que el patrón pruebe lo contrario."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "o que se le indemnice con el importe de tres meses de salario", "encabezado": "TEXTO LITERAL · ART. 48", "fuente": "Ley Federal del Trabajo, art. 48",
+   "texto": "Y ante un despido injustificado puedes pedir que te regresen a tu trabajo «o que se le indemnice con el importe de tres meses de salario»."},
+  {"tipo": "p_lista", "titulo": ["SI TE *AMENAZAN*"], "paleta": "tinta", "items": [
+    {"texto": "Amenazas o malos tratos", "sub": "Son causa para que tú te separes", "icono": "alerta", "en": "amenazan"},
+    {"texto": "Treinta días", "sub": "Para separarte desde que ocurren", "icono": "reloj", "en": "treinta"},
+    {"texto": "Con indemnización", "sub": "En los términos del artículo 50", "icono": "dinero", "en": "indemnización"}],
+   "texto": "Además, si el patrón o sus representantes te amenazan o te maltratan, puedes separarte sin responsabilidad para ti, dentro de los treinta días siguientes, y con derecho a una indemnización."},
+  {"tipo": "p_pasos", "titulo": ["QUÉ *HACER*"], "paleta": "azul", "pasos": [
+    {"titulo": "No firmes con prisa", "sub": "Lee todo antes", "en": "firmes"},
+    {"titulo": "Guarda pruebas", "sub": "Mensajes, testigos y fechas", "en": "pruebas"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Qué hacer: no firmes con prisa y lee todo antes. Guarda mensajes, testigos y fechas. Y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

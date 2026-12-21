@@ -1,0 +1,30 @@
+{
+ "id": "F2_0214_cooperacion", "fecha": "2027-02-14", "estilo": "A · caso cotidiano (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 133 fr. VI (p. 38, pilotos/doc_lft133vi), 110 párrafo inicial y frs. III, V y VI (p. 28-29, pilotos/doc_lft110) y 530 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026). Sustituye «Te multaron: ¿puedes impugnar?» (reglamento local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft133vi", "doc2_dir": "pilotos/doc_lft110", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«$200 POR PERSONA»",
+   "personajes": [{"quien": "ANA", "x": 360, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "doscientos", "papel": true},
+                  {"quien": "JEFE", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "jefe"}],
+   "texto": "Ana recibió un aviso de su jefe: cada quien debe dar doscientos pesos para el festejo del Día del Amor y la Amistad, y al que no pague, se le descuenta. ¿Es legal?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "El patrón no puede hacer colectas", "paleta": "vino",
+   "texto": "No. La ley le prohíbe al patrón hacer o autorizar colectas en el trabajo."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Hacer o autorizar colectas o suscripciones en los establecimientos y lugares de trabajo", "encabezado": "TEXTO LITERAL · ART. 133", "fuente": "Ley Federal del Trabajo, art. 133, fr. VI",
+   "texto": "Entre lo que la Ley Federal del Trabajo le prohíbe al patrón y a sus representantes está: «Hacer o autorizar colectas o suscripciones en los establecimientos y lugares de trabajo»."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "Los descuentos en los salarios de los trabajadores, están prohibidos salvo en los casos", "encabezado": "TEXTO LITERAL · ART. 110", "fuente": "Ley Federal del Trabajo, art. 110",
+   "texto": "Y descontártelo del sueldo, tampoco: «Los descuentos en los salarios de los trabajadores, están prohibidos salvo en los casos» que la ley enumera. Una cooperación para un festejo no es uno de ellos."},
+  {"tipo": "p_lista", "titulo": ["LO QUE *SÍ* SE DESCUENTA"], "paleta": "tinta", "items": [
+    {"texto": "Pensión alimenticia", "sub": "Ordenada por la autoridad", "icono": "persona", "en": "pensión"},
+    {"texto": "Crédito de vivienda", "sub": "Del Infonavit, aceptado por ti", "icono": "casa", "en": "vivienda"},
+    {"texto": "Cuotas sindicales", "sub": "Las previstas en los estatutos", "icono": "check", "en": "sindicales"}],
+   "texto": "Lo que sí se puede descontar está en esa lista. Por ejemplo: una pensión alimenticia ordenada por la autoridad, el crédito de vivienda que aceptaste, o las cuotas sindicales."},
+  {"tipo": "p_alerta", "titulo": ["*REGALAR SÍ*"], "paleta": "vino", "tarjeta": "Si tus compañeros organizan un regalo por su cuenta, participar es tu decisión. Lo prohibido es que lo exija el patrón.",
+   "texto": "Ojo: si tus compañeros organizan un regalo por su cuenta, la decisión de participar es tuya. Lo que la ley prohíbe es que lo haga o lo autorice el patrón."},
+  {"tipo": "p_pasos", "titulo": ["SI TE LO *EXIGEN*"], "paleta": "azul", "pasos": [
+    {"titulo": "Pregunta quién lo pide", "sub": "Y si es obligatorio", "en": "pregunta"},
+    {"titulo": "Revisa tu recibo", "sub": "Que no haya descuentos de más", "en": "recibo"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Si te lo exigen: pregunta quién lo pide y si es obligatorio. Después, revisa tu recibo de nómina. Y si te descuentan, pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

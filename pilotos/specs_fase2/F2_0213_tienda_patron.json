@@ -1,0 +1,30 @@
+{
+ "id": "F2_0213_tienda_patron", "fecha": "2027-02-13", "estilo": "A · caso cotidiano (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 133 fr. II (p. 37, pilotos/doc_lft133ii), 103 frs. I y II (p. 28, pilotos/doc_lft103), 530 y 540 fr. I (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026). Sustituye «Vivir juntos: qué derechos da el concubinato» (código civil local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft133ii", "doc2_dir": "pilotos/doc_lft103", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "tienda", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«SOLO AQUÍ»",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "tienda", "papel": true},
+                  {"quien": "JEFE", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "encargado"}],
+   "texto": "Luis trabaja en una obra. Su encargado le dice que la comida y el agua solo puede comprarlas en la tienda del patrón, y más caras. ¿Puede obligarlo?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "Tú decides dónde compras", "paleta": "vino",
+   "texto": "No. La ley le prohíbe al patrón exigirte que compres en un lugar determinado."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado", "encabezado": "TEXTO LITERAL · ART. 133", "fuente": "Ley Federal del Trabajo, art. 133, fr. II",
+   "texto": "Entre lo que la Ley Federal del Trabajo le prohíbe al patrón está: «Exigir que los trabajadores compren sus artículos de consumo en tienda o lugar determinado»."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "La adquisición de las mercancías será libre", "encabezado": "TEXTO LITERAL · ART. 103", "fuente": "Ley Federal del Trabajo, art. 103, fr. I",
+   "texto": "Una tienda para trabajadores sí puede existir, pero se crea por convenio entre trabajadores y patrones. Y ahí, «La adquisición de las mercancías será libre»: nadie puede presionarte para comprar."},
+  {"tipo": "p_alerta", "titulo": ["LOS *PRECIOS*"], "paleta": "vino", "tarjeta": "Se fijan por convenio y nunca pueden ser superiores a los precios oficiales o, si no los hay, a los del mercado.",
+   "texto": "Además, los precios se fijan por convenio: nunca pueden ser más altos que los oficiales o, si no los hay, que los del mercado."},
+  {"tipo": "p_lista", "titulo": ["EN *RESUMEN*"], "paleta": "tinta", "items": [
+    {"texto": "Compras donde quieras", "sub": "Es tu decisión", "icono": "check", "en": "donde quieras"},
+    {"texto": "Tienda por convenio", "sub": "Acordada con los trabajadores", "icono": "caja", "en": "convenio"},
+    {"texto": "Obligarte, no", "sub": "Está prohibido al patrón", "icono": "x", "en": "prohibido"}],
+   "texto": "En resumen: tú compras donde quieras. Una tienda para trabajadores existe solo por convenio. Y obligarte a comprar ahí está prohibido."},
+  {"tipo": "p_pasos", "titulo": ["SI TE *OBLIGAN*"], "paleta": "azul", "pasos": [
+    {"titulo": "Guarda pruebas", "sub": "Avisos, mensajes o testigos", "en": "pruebas"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"},
+    {"titulo": "Avisa a la Inspección", "sub": "Inspección del Trabajo", "en": "inspección"}],
+   "texto": "Si te obligan: guarda avisos, mensajes o testigos. Pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo. Y puedes avisar a la Inspección del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}
