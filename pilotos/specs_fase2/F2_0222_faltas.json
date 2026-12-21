@@ -1,0 +1,30 @@
+{
+ "id": "F2_0222_faltas", "fecha": "2027-02-22", "estilo": "C · explicación (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT art. 47 fr. X (pilotos/doc_lft47x) y párrafos finales del art. 47 (aviso escrito y presunción; p. 16, pilotos/doc_lft47) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; registro/textos/LFT_47.json). No se afirma qué documentos justifican una falta (lo valora la autoridad).",
+ "doc_dir": "pilotos/doc_lft47x", "doc2_dir": "pilotos/doc_lft47", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«CON TRES, TE VAS»",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "preocupada", "en": "faltó", "papel": true},
+                  {"quien": "JEFE", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "jefe"}],
+   "texto": "Luis faltó tres días este mes, sin permiso. Su jefe le dice que con tres faltas ya lo puede despedir. ¿Es cierto?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "Tres faltas no bastan", "paleta": "vino",
+   "texto": "No. Con tres faltas, esa causa de despido todavía no se cumple."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "más de tres faltas de asistencia en un período de treinta días", "encabezado": "TEXTO LITERAL · ART. 47", "fuente": "Ley Federal del Trabajo, art. 47, fr. X",
+   "texto": "La ley dice que el patrón puede despedir sin responsabilidad cuando el trabajador tiene «más de tres faltas de asistencia en un período de treinta días»."},
+  {"tipo": "p_lista", "titulo": ["TRES *CONDICIONES*"], "paleta": "tinta", "items": [
+    {"texto": "Más de tres faltas", "sub": "Es decir, cuatro o más", "icono": "x", "en": "cuatro"},
+    {"texto": "En treinta días", "sub": "Dentro del mismo periodo", "icono": "reloj", "en": "periodo"},
+    {"texto": "Sin permiso o sin causa", "sub": "Sin permiso del patrón o sin causa justificada", "icono": "alerta", "en": "permiso"}],
+   "texto": "Es decir: cuatro faltas o más, dentro de un periodo de treinta días, y que sean sin permiso del patrón o sin causa justificada."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "deberá darle aviso escrito", "encabezado": "TEXTO LITERAL · ART. 47", "fuente": "Ley Federal del Trabajo, art. 47",
+   "texto": "Y aun así, el patrón que despide «deberá darle aviso escrito», con la conducta que motiva el despido y la fecha en que ocurrió."},
+  {"tipo": "p_alerta", "titulo": ["*SIN AVISO*"], "paleta": "vino", "tarjeta": "Si no hay aviso escrito, la ley presume que el despido no fue justificado, salvo prueba en contrario.",
+   "texto": "Si no hay aviso escrito, la ley presume que el despido no fue justificado, salvo que el patrón pruebe lo contrario."},
+  {"tipo": "p_pasos", "titulo": ["SI VAS A *FALTAR*"], "paleta": "azul", "pasos": [
+    {"titulo": "Pide permiso", "sub": "Mejor si queda por escrito", "en": "permiso"},
+    {"titulo": "Guarda comprobantes", "sub": "De la causa de tu falta", "en": "comprobantes"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Si vas a faltar, pide permiso, mejor si queda por escrito. Guarda los comprobantes de la causa de tu falta. Y si te despiden, pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "F2_0217_prima_antiguedad",
+ "fecha": "2027-02-17",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 162 frs. I (p. 52, pilotos/doc_lft162), III (p. 52, pilotos/doc_lft162b), II, V y VI, y art. 486 (tope: doble del salario mínimo; p. 142, pilotos/doc_lft486) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; registro/textos/LFT_162.json). Ejemplo con $400 diarios (bajo el tope): cifras de ejemplo.",
+ "doc_dir": "pilotos/doc_lft162",
+ "doc2_dir": "pilotos/doc_lft162b",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MI PRIMA?",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 380,
+     "pose": "habla",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "prima"
+    },
+    {
+     "quien": "JEFE",
+     "x": 760,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "quince"
+    }
+   ],
+   "texto": "Ana trabajó diez años de planta en una fábrica y decidió renunciar. Pidió su prima de antigüedad y le dijeron que solo se paga a quien cumple quince años. ¿Tienen razón?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "DEPENDE",
+   "sub": "De cómo termina el trabajo",
+   "paleta": "azul",
+   "texto": "Depende de cómo termina el trabajo. Vamos por partes."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "consistirá en el importe de doce días de salario, por cada año de servicios",
+   "encabezado": "TEXTO LITERAL · ART. 162",
+   "fuente": "Ley Federal del Trabajo, art. 162",
+   "texto": "Para los trabajadores de planta, la ley dice que la prima de antigüedad «consistirá en el importe de doce días de salario, por cada año de servicios»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "siempre que hayan cumplido quince años de servicios, por lo menos",
+   "encabezado": "TEXTO LITERAL · ART. 162",
+   "fuente": "Ley Federal del Trabajo, art. 162",
+   "texto": "Si renuncias por tu voluntad, se paga «siempre que hayan cumplido quince años de servicios, por lo menos». Así que, en el caso de Ana, todavía no le toca."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "SIN ESA *CONDICIÓN*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Si te despiden",
+     "sub": "Con o sin justificación",
+     "icono": "alerta",
+     "en": "despiden"
+    },
+    {
+     "texto": "Si te separas con causa",
+     "sub": "Una causa justificada",
+     "icono": "check",
+     "en": "separas"
+    },
+    {
+     "texto": "Si el trabajador muere",
+     "sub": "La reciben sus beneficiarios",
+     "icono": "persona",
+     "en": "fallece"
+    }
+   ],
+   "texto": "Pero para estos casos la ley no pone los quince años: si te despiden, sea justificado o no; si te separas por una causa justificada; o si el trabajador fallece, cualquiera que sea su antigüedad. Entonces la reciben sus beneficiarios."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "HAGAMOS LA *CUENTA*"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "SI A ANA LA DESPIDIERAN",
+   "filas": [
+    {
+     "etiqueta": "Salario diario",
+     "valor": 400,
+     "en": "cuatrocientos"
+    },
+    {
+     "etiqueta": "Días de prima (12 × 10 años)",
+     "valor": 120,
+     "en": "ciento veinte",
+     "signo": " "
+    }
+   ],
+   "total": {
+    "etiqueta": "Su prima",
+    "valor": 48000,
+    "en": "cuarenta y ocho mil"
+   },
+   "nota": "Cifras de ejemplo · tope: doble del salario mínimo",
+   "extra": 1.2,
+   "texto": "Hagamos la cuenta. Si a Ana la despidieran ganando cuatrocientos pesos diarios: doce días por diez años son ciento veinte días. Su prima sería de cuarenta y ocho mil pesos. Ojo: para calcularla, el salario tiene un tope, el doble del salario mínimo de su zona."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*APARTE*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "La prima de antigüedad se paga independientemente de cualquier otra prestación que te corresponda.",
+   "texto": "Y se paga aparte: independientemente de cualquier otra prestación que te corresponda."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

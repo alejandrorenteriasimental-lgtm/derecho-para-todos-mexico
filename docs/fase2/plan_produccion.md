@@ -131,3 +131,12 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Calendario regenerado (`calendario_fase2.py`; el 10-02 pasa de «fuente por verificar» a fundamento federal). Portadas 47/47 en verde; copys 222, 0 fallas.
 - Lecciones: el ASR escribe «911» cuando se narra «nueve uno uno» (equivalencia de notación al medir WER); separa «ejercerse coacción» y «enfrente», y elide la «a» en «despida a un»: acortar citas a la parte que se oye limpia; «participar es» → «participares». En portadas, `cara` y `escena` con fondo oscuro chocan fácilmente con enero (huella < 12): alternar `documento` claro. El título de `p_alerta` con «*Y LOS PRECIOS*» resalta palabras sueltas: usar una sola palabra marcada.
 - Siguiente: 06-02 (si se publica la resolución), 17-02 (prima de antigüedad, LFT 162), 18-02 (LFPDPPP vigente: cotejo), 20 a 28-02 (27-02 patria potestad es ley local → sustituir).
+
+## Avance 21-12-2026 (ejecución programada, noche)
+- **Reel 17-02** (prima de antigüedad: LFT 162 frs. I y III, p. 52 → `doc_lft162`, `doc_lft162b`; II, V y VI; tope del art. 486, p. 142 → `doc_lft486`): 81.4 s; WER 0.0 % en las 8 escenas.
+- **Reel 22-02** (faltas como causa de despido: LFT 47 fr. X, p. 15 → `doc_lft47x`; aviso escrito y presunción, p. 16 → `doc_lft47`): 66.2 s; WER 0.0 %.
+- **Reel 25-02** (home office: LFT 330-A, más del 40 % del tiempo, p. 95 → `doc_lft330a`; 330-E frs. I, III, VI y VII, p. 96 → `doc_lft330e`): 69.3 s; WER 0.0 %.
+- Portadas 50/50 en verde y copys (234, 0 fallas).
+- **06-02 (salario mínimo 2027) sigue sin producir:** la prensa reporta el aumento (10.5 % general, 5 % frontera norte), pero no se pudo cotejar la resolución en el DOF desde aquí (SIDOF devolvió error). Límite: 28-12; si para entonces no está cotejada, se sustituye por un tema federal verificable.
+- Lecciones: en `p_calculo`, `signo: ""` cae en `$` (cadena vacía es falsa): usar `" "` para filas que no son pesos; la etiqueta del total larga se encima con la cifra (≤ 12 caracteres). Si la narración abre con «Qué hacer: cuenta…», el ASR pierde «cuenta». Las portadas `escena` con fondo oscuro chocan con 0212 (huella 4): usar `claro`.
+- Siguiente: 06-02 (DOF), 18-02 (LFPDPPP vigente), 20-02 (LFPC 32), 21-02 (LGTOC), 23-02 (bandera, `doc_lebhn10`), 24-02 (LSS), 26-02 (trabajadoras del hogar, `doc_lft331ter`), 27-02 (ley local → sustituir) y 28-02.

@@ -1,0 +1,114 @@
+{
+ "id": "F2_0225_home_office",
+ "fecha": "2027-02-25",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 330-A, último párrafo (pilotos/doc_lft330a) y art. 330-E frs. I, III, VI y VII (pilotos/doc_lft330e) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; capítulo adicionado DOF 11-01-2021; registro/textos/LFT_330-A.json y LFT_330-E.json).",
+ "doc_dir": "pilotos/doc_lft330a",
+ "doc2_dir": "pilotos/doc_lft330e",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿QUIÉN PAGA LA LUZ?",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 540,
+     "pose": "lee",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "computadora",
+     "telefono": true
+    }
+   ],
+   "texto": "Ana trabaja desde su casa toda la semana. Usa su propia computadora, su internet y su luz. ¿Su patrón tiene que pagar algo?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "SÍ",
+   "sub": "Si es teletrabajo según la ley",
+   "paleta": "jade",
+   "texto": "Sí, si su trabajo cuenta como teletrabajo según la ley. Primero, cuándo cuenta."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "más del cuarenta por ciento del tiempo",
+   "encabezado": "TEXTO LITERAL · ART. 330-A",
+   "fuente": "Ley Federal del Trabajo, art. 330-A",
+   "texto": "Estas reglas aplican cuando trabajas «más del cuarenta por ciento del tiempo» en tu domicilio o en el lugar que tú elijas. Si es ocasional o esporádico, no cuenta."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Asumir los costos derivados del trabajo a través de la modalidad de teletrabajo",
+   "encabezado": "TEXTO LITERAL · ART. 330-E",
+   "fuente": "Ley Federal del Trabajo, art. 330-E, fr. III",
+   "texto": "Entonces el patrón debe «asumir los costos derivados del trabajo a través de la modalidad de teletrabajo». Eso incluye, en su caso, los servicios de telecomunicación y la parte proporcional de la luz."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "TAMBIÉN *DEBE*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Darte el equipo",
+     "sub": "Como computadora y silla ergonómica",
+     "icono": "caja",
+     "en": "equipo"
+    },
+    {
+     "texto": "Respetar tu desconexión",
+     "sub": "Al terminar tu jornada",
+     "icono": "reloj",
+     "en": "desconectarte"
+    },
+    {
+     "texto": "Inscribirte al Seguro Social",
+     "sub": "Al régimen obligatorio",
+     "icono": "check",
+     "en": "Seguro"
+    }
+   ],
+   "texto": "Además, debe darte y mantener el equipo necesario, como computadora y silla ergonómica; respetar tu derecho a desconectarte al terminar la jornada; e inscribirte al Seguro Social."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "QUÉ *HACER*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Revisa tu tiempo en casa",
+     "sub": "¿Más del 40 %?",
+     "en": "revisa"
+    },
+    {
+     "titulo": "Guarda tus recibos",
+     "sub": "Internet y luz",
+     "en": "recibos"
+    },
+    {
+     "titulo": "Pide asesoría",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Qué hacer: primero, revisa cuánto tiempo trabajas en casa. Guarda tus recibos de internet y de luz. Y si tienes dudas, pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}
