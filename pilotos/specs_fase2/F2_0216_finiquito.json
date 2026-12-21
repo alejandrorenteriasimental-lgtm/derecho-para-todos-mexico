@@ -1,0 +1,33 @@
+{
+ "id": "F2_0216_finiquito", "fecha": "2027-02-16", "estilo": "C · explicación (plantillas)", "serie": "TU TRABAJO Y LA LEY", "musica": "claro",
+ "base": "Fase 2 · LFT arts. 33 (p. 10, pilotos/doc_lft33), 48 (p. 16, pilotos/doc_lft48), 79, 80, 87, 162 frs. I y III, 486 y 530 fr. I (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026). La LFT no usa la palabra «finiquito». Cifras del cálculo: ejemplo hipotético; salario de 400 pesos diarios, por debajo del tope del art. 486.",
+ "doc_dir": "pilotos/doc_lft48", "doc2_dir": "pilotos/doc_lft33", "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "¿FINIQUITO?",
+   "personajes": [{"quien": "LUIS", "x": 540, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "finiquito", "papel": true}],
+   "texto": "Luis llevaba cinco años en una empresa. Lo despidieron sin darle una causa y le ofrecieron su finiquito. ¿Es lo mismo que una liquidación?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "Finiquito y liquidación no son lo mismo", "paleta": "vino",
+   "texto": "No. El finiquito es lo que ya ganaste. La liquidación suma, además, lo que te toca por el despido."},
+  {"tipo": "p_lista", "titulo": ["EL *FINIQUITO*"], "paleta": "tinta", "items": [
+    {"texto": "Días trabajados", "sub": "El sueldo que aún no te pagan", "icono": "dinero", "en": "días"},
+    {"texto": "Vacaciones y su prima", "sub": "En proporción al tiempo trabajado", "icono": "sombrilla", "en": "vacaciones"},
+    {"texto": "Aguinaldo", "sub": "La parte proporcional", "icono": "caja", "en": "aguinaldo"}],
+   "texto": "El finiquito te toca siempre, si renuncias o si te despiden: los días trabajados que no te han pagado, tus vacaciones y su prima en proporción, y la parte proporcional de tu aguinaldo."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "o que se le indemnice con el importe de tres meses de salario", "encabezado": "TEXTO LITERAL · ART. 48", "fuente": "Ley Federal del Trabajo, art. 48",
+   "texto": "Si el despido es injustificado, el artículo cuarenta y ocho permite pedir que te regresen a tu trabajo, «o que se le indemnice con el importe de tres meses de salario»."},
+  {"tipo": "p_alerta", "titulo": ["*ADEMÁS*"], "paleta": "vino", "tarjeta": "Prima de antigüedad: 12 días de salario por año, para trabajadores de planta, con tope de dos salarios mínimos.",
+   "texto": "Además, si eres de planta, te toca la prima de antigüedad: doce días de salario por cada año trabajado, con un tope de dos salarios mínimos."},
+  {"tipo": "p_calculo", "titulo": ["HAGAMOS LA *CUENTA*"], "rotulo": "EJEMPLO", "encabezado": "LUIS: 12,000 AL MES, 5 AÑOS",
+   "filas": [{"etiqueta": "Tres meses de salario", "valor": 36000, "en": "treinta y seis mil"}, {"etiqueta": "Prima de antigüedad (60 días)", "valor": 24000, "en": "veinticuatro mil", "color": "#1E6E46"}],
+   "total": {"etiqueta": "Más su finiquito", "valor": 60000, "en": "sesenta mil"}, "nota": "Cifras de ejemplo",
+   "texto": "Hagamos la cuenta. Si Luis gana doce mil pesos al mes, tres meses son treinta y seis mil. Su prima de antigüedad, sesenta días, son veinticuatro mil. En total, sesenta mil pesos, más su finiquito.", "extra": 1.2},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "Es nula la renuncia que los trabajadores hagan", "encabezado": "TEXTO LITERAL · ART. 33", "fuente": "Ley Federal del Trabajo, art. 33",
+   "texto": "Y aunque te pidan firmar que renuncias a algo, el artículo treinta y tres es claro: «Es nula la renuncia que los trabajadores hagan» de lo que ya ganaron y de sus indemnizaciones."},
+  {"tipo": "p_pasos", "titulo": ["ANTES DE *FIRMAR*"], "paleta": "azul", "pasos": [
+    {"titulo": "Pide el desglose", "sub": "Cada concepto por escrito", "en": "desglose"},
+    {"titulo": "Revisa las cifras", "sub": "Salario, días y años", "en": "cifras"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Antes de firmar: pide el desglose por escrito, revisa las cifras y, si tienes dudas, pide asesoría en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}
