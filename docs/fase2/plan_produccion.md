@@ -111,3 +111,10 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Portadas (42/42 en verde) y copys (186, 0 fallas) de las tres piezas.
 - Lecciones: el personaje `GERENTE` no existe en el motor (cae en el aspecto de MARTA; dos personajes idénticos en escena) → usar `JEFE`. Lo usan 0131 y 0207 (sin MARTA en la misma escena; en 0207 ya se ajustó «la encargada»), así que no hay personajes duplicados ahí. El ASR pierde la primera sílaba si la narración abre con «Al…» o «Detuvieron…»: abrir con un nombre propio. «pregunta si» se transcribe «preguntas si». El layout `escena` de portadas solo dibuja oficina o pasillo (el escenario `calle` se ignora). La primera regla de párrafo del art. 1o. («que atente contra la dignidad humana y tenga por objeto…») puede modificar solo a «cualquier otra»: no presentarla como requisito general.
 - Siguiente: 10-02 (Ley General de Salud, urgencias: cotejo), 13-02 y 14-02 (ley local → sustituir por tema federal), 15 a 18-02, y carruseles de febrero.
+
+## Bitácora de producción (20-12-2026, sesión programada nocturna)
+- Contenedor nuevo: dependencias reinstaladas (requirements, imagehash, fpdf2, num2words, soundfile). PDF oficiales vigentes de diputados.gob.mx: LFT (última reforma DOF 14-05-2026) y Ley sobre el Escudo, la Bandera y el Himno Nacionales (DOF 21-07-2025).
+- **Carrusel 16-02** (finiquito y liquidación: LFT 33, 48, 79, 80, 87, 162 y 486; documento-vivo local → `doc_lft33`). Se aclara que la LFT no usa la palabra «finiquito»; no se presenta la indemnización de 20 días por año (art. 50) como regla general del despido (aplica a los supuestos de los arts. 49 y 52).
+- **Carrusel 23-02** (Día de la Bandera: LEBHN 10, 11, 32, 32 Bis, 33, 56 y 56 Quintus; `doc_lebhn10`). Los honores obligatorios del art. 11 son en inmuebles de las autoridades.
+- **Carrusel 26-02** (trabajadoras del hogar: LFT 331 Ter, 333, 334 Bis, 336 y 337 fr. IV; `doc_lft331ter`).
+- **Carruseles de febrero completos (8/8).** Copys FB/IG en verde (202 copys, 0 fallas). Lección: «tarjeta por tarjeta» y «en seis tarjetas» ya se usaron como cierre: el control rechaza las dos últimas palabras repetidas.
