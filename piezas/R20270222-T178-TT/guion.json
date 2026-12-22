@@ -1,0 +1,298 @@
+{
+  "id": "R20270222-T178-TT",
+  "formato": "reel",
+  "titulo": "¿Te tienen que pagar durante el periodo de prueba?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T178",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "39-A",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe.",
+      "cita": "Ley Federal del Trabajo, artículo 39-A",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-22"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "39-A",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "el cual no podrá exceder de treinta días, con el único fin de verificar que el trabajador cumple con los requisitos",
+      "cita": "Ley Federal del Trabajo, artículo 39-A",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-22"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "39-A",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "podrá extenderse hasta ciento ochenta días, sólo cuando se trate de trabajadores para puestos de dirección, gerenciales y demás personas que ejerzan funciones de dirección o administración",
+      "cita": "Ley Federal del Trabajo, artículo 39-A",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-22"
+    },
+    "F4": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "39-A",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "En las relaciones de trabajo por tiempo indeterminado o cuando excedan de ciento ochenta días, podrá establecerse un periodo a prueba",
+      "cita": "Ley Federal del Trabajo, artículo 39-A",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-22"
+    },
+    "F5": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley Federal del Trabajo",
+      "articulo": "39-A",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "texto_literal": "Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe.",
+      "cita": "Ley Federal del Trabajo, artículo 39-A",
+      "jurisdiccion": "federal (aplica en todo el país)",
+      "consultado": "2026-12-22"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Sabes si te deben pagar durante tu periodo de prueba?",
+      "titulo": [
+        "¿PAGO EN",
+        "PRUEBA?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "En contratos indeterminados o mayores a ciento ochenta días, tienes derecho a recibir tu salario y prestaciones desde el inicio.",
+      "titulo": [
+        "SÍ TE",
+        "PAGAN"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley dice: «Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe».",
+      "etiqueta": "Ley Federal del Trabajo, art. 39-A",
+      "cita": "Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe.",
+      "afirmaciones": [
+        {
+          "id": "A5",
+          "tipo": "hecho_normativo",
+          "texto": "La ley dice: «Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe».",
+          "fuente": "F5",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Esto significa que, aunque estés a prueba, debes contar con tu sueldo, estar inscrito en la seguridad social y recibir las prestaciones de tu puesto.",
+      "items": [
+        "Salario",
+        "Seguridad social",
+        "Prestaciones del puesto"
+      ],
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "El trabajador en periodo de prueba goza de salario y seguridad social.",
+          "fuente": "F1"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Este periodo es de máximo treinta días; pero puede ser de hasta ciento ochenta en puestos de dirección o labores profesionales especializadas.",
+      "encabezado": "Máximo treinta días",
+      "detalle": "Hasta 180: dirección o especializadas",
+      "fuente_corta": "Ley, art. 39-A",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "El periodo de prueba no podrá exceder de treinta días.",
+          "fuente": "F2"
+        },
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Puede extenderse hasta ciento ochenta días solo en puestos de dirección, gerenciales o para labores técnicas o profesionales especializadas.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "Esta prueba aplica únicamente en relaciones por tiempo indeterminado o cuando el contrato sea por más de ciento ochenta días.",
+      "encabezado": "Contratos específicos",
+      "detalle": "Indeterminados o mayores a 180 días",
+      "fuente_corta": "Ley, art. 39-A",
+      "afirmaciones": [
+        {
+          "id": "A4",
+          "tipo": "hecho_normativo",
+          "texto": "El periodo de prueba aplica en relaciones de trabajo por tiempo indeterminado o que excedan de ciento ochenta días.",
+          "fuente": "F4"
+        }
+      ]
+    },
+    {
+      "tipo": "titular",
+      "texto": "En resumen: en la prueba sí te pagan y se deben respetar tus derechos laborales básicos.",
+      "titulo": [
+        "SALARIO Y",
+        "PRESTACIONES"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Te tienen que pagar durante el periodo de prueba?",
+    "concepto_central": "periodo de prueba",
+    "respuesta_corta": "Sí, durante el periodo de prueba tienes derecho a recibir salario, seguridad social y las prestaciones del puesto.",
+    "reglas": [
+      {
+        "conclusion": "Durante el periodo de prueba el trabajador tiene derecho a recibir su salario, seguridad social y prestaciones.",
+        "fuente": "F1",
+        "cita_literal": "Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe.",
+        "condiciones": [
+          "Estar en una relación de trabajo por tiempo indeterminado o cuando excedan de ciento ochenta días"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley Federal del Trabajo",
+          "articulo": "39-A"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "Se debe otorgar el salario, la seguridad social y las prestaciones de la categoría o puesto desempeñado.",
+        "fuente": "F1",
+        "cita_literal": "Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe.",
+        "motivo": ""
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Aplica cuando se establece un periodo a prueba en relaciones de trabajo por tiempo indeterminado o que exceden de ciento ochenta días.",
+        "fuente": "F1",
+        "cita_literal": "En las relaciones de trabajo por tiempo indeterminado o cuando excedan de ciento ochenta días, podrá establecerse un periodo a prueba",
+        "motivo": ""
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "El texto oficial no especifica fechas límite exactas para el pago ni los montos específicos del salario, solo indica que corresponde al de la categoría o puesto desempeñado."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-22T21:09:49+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 2,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 3,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3-flash-preview"
+    }
+  },
+  "pregunta_original": "¿Te tienen que pagar durante el periodo de prueba?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Te tienen que pagar durante el periodo de prueba?\n\nSí, durante el periodo de prueba tienes derecho a recibir salario, seguridad social y las prestaciones del puesto.\n\nFuente: Ley Federal del Trabajo, artículo 39-A.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "narración de 904 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 26: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial",
+          "[condiciones] Generalización: «Desde el inicio de tus labores, te corresponden el salario, la seguridad social y todas la» se presenta sin la condición que impone Ley Federal del Trabajo, art. 39-A («…fo anterior podra extenderse hasta ciento ochenta dias solo cuando se trate de trabajadores para puestos de direccion gerenciales y demas personas que…»).",
+          "[condiciones] Frase absoluta «Desde el inicio de tus labores, te corresponden el salario, la seguridad social » sobre una regla condicionada de F1 («…fo anterior podra extenderse hasta ciento ochenta dias solo cuando se trate de trabajadores para puestos de direccion gerenciales y demas personas que…»).",
+          "[condiciones] Frase absoluta «Desde el inicio de tus labores, te corresponden el salario, la seguridad social » sobre una regla condicionada de F4 («…fo anterior podra extenderse hasta ciento ochenta dias solo cuando se trate de trabajadores para puestos de direccion gerenciales y demas personas que…»)."
+        ],
+        "visible": "  \n ¿Sabes si te deben pagar durante tu periodo de prueba? \n ¿PAGO EN \n PRUEBA? \n La respuesta es un sí rotundo: tienes derecho a tu salario y prestaciones completas desde el primer día de trabajo. \n SÍ TE \n PAGAN \n La ley dice: «Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe». \n Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe. \n Desde el inicio de tus labores, te corresponden el salario, la seguridad social y todas las prestaciones que tenga asignadas tu puesto. \n Salario \n Seguridad social \n Prestaciones del puesto \n Este periodo es de máximo treinta días; aunque puede llegar hasta ciento ochenta en puestos de dirección o labores especializadas. \n Máximo trei"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "Durante el periodo de prueba el trabajador tiene derecho a recibir su salario, seguridad social y prestaciones.",
+              "sostenida": "si",
+              "motivo": "El artículo 39-A establece explícitamente que durante dicho periodo el trabajador disfrutará de salario, seguridad social y prestaciones de su categoría."
+            },
+            {
+              "conclusion": "El periodo de prueba no podrá exceder de treinta días.",
+              "sostenida": "si",
+              "motivo": "La norma establece un límite general de treinta días para el periodo de prueba."
+            },
+            {
+              "conclusion": "El periodo de prueba puede extenderse hasta ciento ochenta días en puestos de dirección, gerenciales o labores técnicas/profesionales especializadas.",
+              "sostenida": "si",
+              "motivo": "El texto legal contempla la excepción de duración para puestos de dirección, administración o labores especializadas."
+            },
+            {
+              "conclusion": "El periodo de prueba aplica en relaciones de trabajo por tiempo indeterminado o que excedan de ciento ochenta días.",
+              "sostenida": "si",
+              "motivo": "El artículo 39-A delimita la procedencia del periodo de prueba a estos dos supuestos de contratación."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  },
+  "version_tiktok": {
+    "de": "R20270222-T178",
+    "huella_guion_base": "dca8b792b59eda70d5ccb4f9cf853264178dafd85272692b41f893c18bbdfcd6",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se añadió la condición de aplicabilidad del periodo de prueba según el tipo de contrato, basada en el artículo 39-A de la Ley Federal del Trabajo."
+    },
+    "version_base": "b38c2fe5186741ab",
+    "fecha_calendario": "2027-02-18"
+  }
+}

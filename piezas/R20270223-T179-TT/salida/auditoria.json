@@ -18,12 +18,12 @@
     {
       "control": "Duración de más de 60 s y hasta 75 s (versión larga solo para TikTok)",
       "resultado": "APROBADO",
-      "detalle": "64.7 s"
+      "detalle": "67.5 s"
     },
     {
       "control": "Duración mayor a 60 s (requisito de TikTok Recompensas)",
       "resultado": "APROBADO",
-      "detalle": "64.7 s"
+      "detalle": "67.5 s"
     },
     {
       "control": "Pista de audio AAC 48 kHz estéreo",
@@ -38,7 +38,7 @@
     {
       "control": "Sonoridad -14 LUFS ±1.5",
       "resultado": "APROBADO",
-      "detalle": "-14.1 LUFS"
+      "detalle": "-14.0 LUFS"
     },
     {
       "control": "Pico verdadero ≤ -1 dBTP",
@@ -58,7 +58,7 @@
     {
       "control": "Subtítulos presentes y dentro de la duración",
       "resultado": "APROBADO",
-      "detalle": "52 bloques"
+      "detalle": "53 bloques"
     },
     {
       "control": "Bloques de subtítulo de 30 caracteres o menos",
@@ -68,12 +68,12 @@
     {
       "control": "No duplica un video ya registrado (SHA-256)",
       "resultado": "APROBADO",
-      "detalle": "5553428df259ea39"
+      "detalle": "cee8775f512eed0d"
     },
     {
       "control": "Sincronía voz-subtítulos ≤ 150 ms por oración",
       "resultado": "APROBADO",
-      "detalle": "desfase máximo 30 ms en 10 oraciones"
+      "detalle": "desfase máximo 30 ms en 9 oraciones"
     },
     {
       "control": "Subtítulos sin tapar citas ni contenido",
@@ -118,27 +118,27 @@
   "registro": {
     "id": "R20270223-T179-TT",
     "titulo": "¿El gobierno puede suspender todos tus derechos en una emergencia?",
-    "fecha": "2026-12-22T17:05:24+00:00",
-    "sha256": "5553428df259ea398a5cdc43c602bd72daac15fc82c94ade690672c3de03b3b2",
-    "duracion_s": 64.7,
+    "fecha": "2026-12-22T21:06:06+00:00",
+    "sha256": "cee8775f512eed0d46e44dae4e14992881ba655282a998228ca02c11b192e8d0",
+    "duracion_s": 67.5,
     "estado": "APTO",
-    "huella_guion": "400afbee0d2e8c5ec464649ca937672726ebb94625362457adb741a964b9320a",
+    "huella_guion": "8d7b0bad00fc0ecf855c55de0c07f39781f62747cdfab8b733c0a25ec8dea1b5",
     "carril": "A",
     "tiempos_s": {
       "auditoria_juridica": 0.0,
-      "narracion": 29.1,
-      "musica": 3.1,
-      "render_video": 55.3,
+      "narracion": 23.6,
+      "musica": 3.9,
+      "render_video": 64.8,
       "mezcla_audio": 2.6,
-      "auditoria_tecnica": 9.7
+      "auditoria_tecnica": 9.3
     },
     "costo": {
       "apis_de_pago_usd": 0.0,
-      "computo_minutos": 1.66,
-      "computo_equivalente_runner_usd": 0.01,
+      "computo_minutos": 1.74,
+      "computo_equivalente_runner_usd": 0.0104,
       "nota": "Producción 100% local con herramientas gratuitas. El cómputo equivale al costo de un runner de GitHub Actions solo si se exceden los 2,000 minutos gratuitos al mes. No incluye el uso de Claude para investigación y guion (cubierto por la suscripción existente)."
     },
-    "frames": 1938,
-    "caracteres_narrados": 973
+    "frames": 2023,
+    "caracteres_narrados": 1022
   }
 }
