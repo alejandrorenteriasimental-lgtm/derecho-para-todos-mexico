@@ -1,0 +1,85 @@
+{
+ "pieza": "R20270222-T178-TT",
+ "fecha": "2026-12-22T17:09:26+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"narración de 1105 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 65: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción\"], \"visible\": \"  \\n ¿Sabes si te deben pagar durante tu periodo de prueba? \\n ¿PAGO EN \\n PRUEBA? \\n Tienes derecho a recibir salar",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "narración de 927 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 3: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ],
+   "visible": "  \n ¿Sabes si te deben pagar durante tu periodo de prueba? \n ¿PAGO EN \n PRUEBA? \n Sí, tienes derecho a tu salario y prestaciones desde el inicio. No es legal trabajar gratis para ver si cumples con el perfil buscado. \n SÍ TE \n PAGAN \n La ley dice: «Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe». \n Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe. \n Desde el inicio: salario, seguridad social y prestaciones. Esto incluye el acceso a salud y el pago íntegro de la remuneración acordada. \n Salario \n Seguridad social \n Prestaciones del puesto \n El plazo es de máximo treinta días; o hasta ciento ochenta en dirección o labores especializadas. Es el tiempo para verifica"
+  },
+  {
+   "etapa": "reparacion_puntual",
+   "intento": 1,
+   "errores": [
+    "narración de 927 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 3: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial"
+   ]
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": []
+    },
+    "conclusiones": [
+     {
+      "conclusion": "Durante el periodo de prueba el trabajador tiene derecho a recibir su salario, seguridad social y prestaciones.",
+      "sostenida": "si",
+      "motivo": "Se extrae directamente del artículo 39-A."
+     },
+     {
+      "conclusion": "El periodo de prueba no podrá exceder de treinta días, salvo en puestos de dirección o labores técnicas especializadas donde puede ser de hasta 180 días.",
+      "sostenida": "si",
+      "motivo": "La norma establece estos límites temporales y sus excepciones para puestos específicos."
+     },
+     {
+      "conclusion": "Si no se acreditan los conocimientos, el patrón puede terminar la relación sin responsabilidad.",
+      "sostenida": "parcial",
+      "motivo": "La conclusión omite que esta facultad se ejerce 'al término del periodo de prueba' y simplifica el nombre de la Comisión Mixta."
+     },
+     {
+      "conclusion": "No es legal trabajar gratis para ver si cumples con el perfil buscado.",
+      "sostenida": "no",
+      "motivo": "El texto oficial establece el derecho al salario, pero no califica la conducta de 'trabajar gratis' como algo 'ilegal'."
+     },
+     {
+      "conclusion": "El derecho incluye el acceso a salud y el pago íntegro de la remuneración acordada.",
+      "sostenida": "parcial",
+      "motivo": "Es una interpretación de los conceptos 'seguridad social' y 'salario', pero el texto no utiliza esos términos específicos."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena 2 (Titular)",
+      "problema": "Uso de lenguaje absoluto y calificativo ('No es legal') que no aparece en el texto oficial.",
+      "correccion": "Sustituir por una afirmación basada en el derecho: 'Tienes derecho a recibir salario y prestaciones desde el inicio del periodo de prueba'."
+     },
+     {
+      "donde": "Escena 4 (Lista)",
+      "problema": "Se agregan conceptos que no están en el texto (acceso a salud, pago íntegro de remuneración acordada) para explicar salario y seguridad social.",
+      "correccion": "Ajustar el texto a la literalidad: 'Incluye el salario, la garantía de la seguridad social y las prestaciones de la categoría o puesto'."
+     },
+     {
+      "donde": "Escena 6 (Excepción 2)",
+      "problema": "Omisión de la condición temporal ('Al término del periodo de prueba') y del nombre completo de la Comisión Mixta.",
+      "correccion": "Redactar: 'Al término del periodo de prueba, si no se acreditan los conocimientos, se puede dar por terminada la relación sin responsabilidad para el patrón, tomando en cuenta la opinión de la Comisión Mixta de Productividad, Capacitación y Adiestramiento'."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "narración de 1105 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); sobran 65: recorta frases repetidas o de relleno, nunca la cita literal, la condición ni la excepción"
+   ],
+   "visible": "  \n ¿Sabes si te deben pagar durante tu periodo de prueba? \n ¿PAGO EN \n PRUEBA? \n Tienes derecho a recibir salario y prestaciones desde el inicio del periodo de prueba. \n SÍ TE \n PAGAN \n La ley establece: «Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe». \n Durante el período de prueba el trabajador disfrutará del salario, la garantía de la seguridad social y de las prestaciones de la categoría o puesto que desempeñe. \n La norma indica que desde el inicio de las labores se incluye el salario, la garantía de la seguridad social y las prestaciones de la categoría o puesto. \n Salario \n Seguridad social \n Prestaciones del puesto \n Este periodo no podrá exceder de treinta días, aunque se extenderá hasta ciento ochenta días si se trata de puestos de dirección, gerenciales o labore"
+  }
+ ]
+}
