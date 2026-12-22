@@ -1,0 +1,31 @@
+{
+ "id": "F2_0228_mito_firma",
+ "fecha": "2027-02-28",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 47, párrafos finales (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; p. 16): aviso escrito con la conducta y la fecha; entrega personal en el momento del despido o comunicación al Tribunal competente dentro de los cinco días hábiles siguientes para notificación personal (pilotos/doc_lft47t); la prescripción no corre sino hasta que el trabajador reciba personalmente el aviso (pilotos/doc_lft47p); la falta de aviso presume la separación no justificada salvo prueba en contrario. No se afirma qué efecto tiene firmar de recibido ni negarse a recibir (criterios judiciales no cotejados).",
+ "doc_dir": "pilotos/doc_lft47t",
+ "doc2_dir": "pilotos/doc_lft47p",
+ "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«SI NO FIRMO, NO ME CORREN»",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "piensa", "papel": true},
+                  {"quien": "JEFE", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "jefe"}],
+   "texto": "Luis recibe de su jefe una hoja: es un aviso de despido. Luis piensa que, si no la firma, no lo pueden correr. ¿Es cierto?", "pausa": 0.5},
+  {"tipo": "p_mito", "mito": "Si no firmo, no me pueden correr", "realidad": "El patrón debe darte un aviso escrito, y la ley le da otra vía para hacértelo llegar", "en_realidad": "aviso escrito",
+   "texto": "Es un mito. El patrón debe darte un aviso escrito, con el motivo y la fecha. Y la ley le da otra vía para hacértelo llegar."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "comunicarlo al Tribunal competente, dentro de los cinco días hábiles siguientes", "encabezado": "TEXTO LITERAL · ART. 47", "fuente": "Ley Federal del Trabajo, art. 47",
+   "texto": "Puede entregártelo en persona en el momento del despido, o bien «comunicarlo al Tribunal competente, dentro de los cinco días hábiles siguientes», para que la autoridad te lo notifique en persona."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "el trabajador reciba personalmente el aviso de rescisión", "encabezado": "TEXTO LITERAL · ART. 47", "fuente": "Ley Federal del Trabajo, art. 47",
+   "texto": "Y un dato clave: el plazo para reclamar el despido no empieza a correr sino hasta que «el trabajador reciba personalmente el aviso de rescisión»."},
+  {"tipo": "p_alerta", "titulo": ["*SIN AVISO*"], "paleta": "vino", "tarjeta": "Si no hay aviso, ni en persona ni por el Tribunal, la ley presume que el despido no fue justificado, salvo prueba en contrario.",
+   "texto": "Si no hay aviso, ni en persona ni por medio del Tribunal, la ley presume que el despido no fue justificado, salvo que el patrón pruebe lo contrario."},
+  {"tipo": "p_pasos", "titulo": ["SI TE *DESPIDEN*"], "paleta": "azul", "pasos": [
+    {"titulo": "Lee el aviso", "sub": "Debe decir el motivo y la fecha", "en": "lee"},
+    {"titulo": "Anota la fecha", "sub": "Del día en que lo recibiste", "en": "anota"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Si te despiden, lee el aviso completo: debe decir el motivo y la fecha. Anota el día en que lo recibiste. Y busca asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

@@ -140,3 +140,13 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - **06-02 (salario mínimo 2027) sigue sin producir:** la prensa reporta el aumento (10.5 % general, 5 % frontera norte), pero no se pudo cotejar la resolución en el DOF desde aquí (SIDOF devolvió error). Límite: 28-12; si para entonces no está cotejada, se sustituye por un tema federal verificable.
 - Lecciones: en `p_calculo`, `signo: ""` cae en `$` (cadena vacía es falsa): usar `" "` para filas que no son pesos; la etiqueta del total larga se encima con la cifra (≤ 12 caracteres). Si la narración abre con «Qué hacer: cuenta…», el ASR pierde «cuenta». Las portadas `escena` con fondo oscuro chocan con 0212 (huella 4): usar `claro`.
 - Siguiente: 06-02 (DOF), 18-02 (LFPDPPP vigente), 20-02 (LFPC 32), 21-02 (LGTOC), 23-02 (bandera, `doc_lebhn10`), 24-02 (LSS), 26-02 (trabajadoras del hogar, `doc_lft331ter`), 27-02 (ley local → sustituir) y 28-02.
+
+## Avance 21-12-2026 (ejecución programada, noche 2)
+- Contenedor nuevo: dependencias y modelos reinstalados (requirements, `descargar_modelos.sh`, Whisper small de sherpa-onnx). PDF oficiales vigentes de diputados.gob.mx: LFT (DOF 14-05-2026), LEBHN (DOF 21-07-2025) y LFPC (DOF 12-12-2025). Documento-vivo local → `doc_lft47t`, `doc_lft47p`, `doc_lft333`, `doc_lebhn32`, `doc_lfpc32`, `doc_lfpc42`.
+- **Reel 20-02** (publicidad engañosa: LFPC 42, 32, 7 Bis, 35 y 99): 72.5 s; WER 0.0 %.
+- **Reel 23-02** (Día de la Bandera: LEBHN 10, 32, 11, 32 Bis, 33, 56, 56 Ter y 56 Quintus): 77.2 s; WER 0.0 % salvo notación («10.000»).
+- **Reel 26-02** (trabajadoras del hogar: LFT 331 Ter, 333, 334 Bis, 336 y 337 fr. IV): 81.5 s; WER 0.0 %.
+- **Reel 28-02** (mito «si no firmo, no me pueden correr»: LFT 47 párrafos finales): 65.4 s; WER 0.0 %. No se afirma el efecto de firmar de recibido ni de negarse a recibir el aviso.
+- Portadas 54/54 en verde; copys 250, 0 fallas; `pytest -m "not vivo"`: 473 en verde.
+- Lecciones: `p_cifra` cuenta desde 0 hasta que se dice la frase de `en`: dispararla al inicio de la escena (si no, muestra «0 h» varios segundos); en `p_lista` la última tarjeta aparece tarde si su frase cierra la narración: poner las fechas al principio; el ASR escribe «a guinaldo», «de preferencia a», «lo paga a quien», «Leí» por «Ley» al inicio de oración y parte «comprobables» si la cita termina ahí; medir WER por escena con margen 0 (con 0.15 s entra la primera palabra de la siguiente). En portadas, `cara` clara choca con 0211 y `documento` oscuro con 0216.
+- Siguiente: 06-02 (salario mínimo: cotejar resolución CONASAMI en el DOF; límite 28-12), 18-02 (LFPDPPP vigente), 21-02 (LGTOC, pagaré), 24-02 (LSS, semanas cotizadas) y 27-02 (patria potestad, ley local → sustituir por tema federal).

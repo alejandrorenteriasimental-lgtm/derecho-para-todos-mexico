@@ -1,0 +1,39 @@
+{
+ "id": "F2_0226_hogar",
+ "fecha": "2027-02-26",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT, capítulo XIII (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026): art. 331 Ter (contrato por escrito con remuneración, horas, vacaciones y descansos; alimentos de la misma calidad y cantidad; uniforme a cargo de la persona empleadora; p. 98-99, pilotos/doc_lft331ter), 333 (descanso nocturno de nueve horas, tres horas entre actividades, jornada diurna de ocho horas; p. 99, pilotos/doc_lft333), 334 Bis (vacaciones, prima vacacional, pago de días de descanso, seguridad social, aguinaldo; p. 100), 336 (día y medio de descanso semanal, preferiblemente sábado y domingo; p. 100) y 337 fr. IV (inscripción al IMSS y pago de cuotas; p. 101).",
+ "doc_dir": "pilotos/doc_lft331ter",
+ "doc2_dir": "pilotos/doc_lft333",
+ "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "sala", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«AQUÍ NO HAY VACACIONES»",
+   "personajes": [{"quien": "ANA", "x": 360, "pose": "escucha", "pose2": "encoge", "emo": "neutral", "emo2": "preocupada", "en": "vacaciones"},
+                  {"quien": "DONA", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "empleadora"}],
+   "texto": "Rosa trabaja en una casa y vive ahí. Su empleadora le dice que, por ser trabajadora del hogar, no tiene vacaciones ni Seguro Social. ¿Es cierto?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "La ley sí le da esos derechos", "paleta": "vino",
+   "texto": "No. La Ley Federal del Trabajo tiene un capítulo especial para las personas trabajadoras del hogar."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "El trabajo del hogar deberá fijarse mediante contrato por escrito", "encabezado": "TEXTO LITERAL · ART. 331 TER", "fuente": "Ley Federal del Trabajo, art. 331 Ter",
+   "texto": "Y empieza así: «El trabajo del hogar deberá fijarse mediante contrato por escrito», con el salario, el horario, las vacaciones y los descansos."},
+  {"tipo": "p_lista", "titulo": ["TIENE *DERECHO*"], "paleta": "tinta", "items": [
+    {"texto": "Vacaciones con prima", "sub": "Y pago de días de descanso", "icono": "sombrilla", "en": "vacaciones"},
+    {"texto": "Aguinaldo", "sub": "Como prestación de ley", "icono": "dinero", "en": "aguinaldo"},
+    {"texto": "Seguro Social", "sub": "Inscripción y pago de cuotas", "icono": "persona", "en": "inscribirla"}],
+   "texto": "Además, tiene derecho a vacaciones con prima vacacional, al pago de sus días de descanso y a un aguinaldo. Y su empleadora debe inscribirla al Seguro Social y pagar las cuotas."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "descanso mínimo diario nocturno de nueve horas consecutivas", "encabezado": "TEXTO LITERAL · ART. 333", "fuente": "Ley Federal del Trabajo, art. 333",
+   "texto": "Si vive donde trabaja, tiene un «descanso mínimo diario nocturno de nueve horas consecutivas», tres horas de descanso entre la mañana y la tarde, y una jornada diurna de hasta ocho horas."},
+  {"tipo": "p_lista", "titulo": ["TAMBIÉN *CUENTA*"], "paleta": "jade", "items": [
+    {"texto": "Día y medio de descanso", "sub": "Cada semana, de preferencia sábado y domingo", "icono": "reloj", "en": "día y medio"},
+    {"texto": "Uniforme pagado", "sub": "Si se lo piden, lo paga quien la emplea", "icono": "caja", "en": "uniforme"},
+    {"texto": "La misma comida", "sub": "En calidad y cantidad", "icono": "casa", "en": "comida"}],
+   "texto": "También tiene derecho a día y medio de descanso a la semana, preferentemente sábado y domingo. Si le piden uniforme, quien la emplea lo paga. Y su comida debe ser de la misma calidad y cantidad que la de quien la emplea."},
+  {"tipo": "p_pasos", "titulo": ["SI TRABAJAS EN *UN HOGAR*"], "paleta": "azul", "pasos": [
+    {"titulo": "Pide tu contrato", "sub": "Por escrito", "en": "contrato"},
+    {"titulo": "Anota tus horarios", "sub": "Y tus días de descanso", "en": "horarios"},
+    {"titulo": "Pide asesoría", "sub": "Procuraduría de la Defensa del Trabajo", "en": "asesoría"}],
+   "texto": "Si trabajas en un hogar, pide tu contrato por escrito. Anota tus horarios y tus días de descanso. Y si no se respetan tus derechos, pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."}
+ ]
+}

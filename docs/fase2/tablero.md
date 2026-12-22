@@ -1,13 +1,13 @@
 # Tablero de producción · fase 2
-Actualizado: 2026-12-21T21:19+00:00 UTC · gasto: $0.00 MXN
+Actualizado: 2026-12-22T03:52+00:00 UTC · gasto: $0.00 MXN
 
 | Etapa | Hechas | de |
 |---|---|---|
-| guion | 67 | 144 |
-| juridico | 67 | 144 |
-| render | 67 | 144 |
-| portada | 67 | 144 |
-| copy | 67 | 144 |
+| guion | 71 | 144 |
+| juridico | 71 | 144 |
+| render | 71 | 144 |
+| portada | 71 | 144 |
+| copy | 71 | 144 |
 | aprobada | 0 | 144 |
 
 | Red | Programadas | Previstas |

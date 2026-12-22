@@ -1,0 +1,36 @@
+{
+ "id": "F2_0220_publicidad",
+ "fecha": "2027-02-20",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · Ley Federal de Protección al Consumidor (texto oficial de la Cámara de Diputados, última reforma DOF 12-12-2025): art. 42 (entregar el bien o servicio conforme a los términos y condiciones ofrecidos o implícitos en la publicidad, salvo convenio en contrario o consentimiento escrito del consumidor; p. 15, pilotos/doc_lfpc42), art. 32 (información y publicidad veraces, comprobables y claras; definición de engañosa o abusiva; pp. 13-14, pilotos/doc_lfpc32), art. 7 Bis (monto total notorio y visible con impuestos, comisiones y cargos; p. 3), art. 35 frs. I y II (Profeco puede ordenar suspender o corregir la publicidad; pp. 14-15) y art. 99 (quejas ante la Procuraduría).",
+ "doc_dir": "pilotos/doc_lfpc32",
+ "doc2_dir": "pilotos/doc_lfpc42",
+ "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "tienda", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«INSTALACIÓN INCLUIDA»",
+   "personajes": [{"quien": "MARTA", "x": 360, "pose": "lee", "pose2": "encoge", "emo": "neutral", "emo2": "duda", "en": "aparte", "telefono": true},
+                  {"quien": "VENDEDOR", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "tienda"}],
+   "texto": "Marta vio el anuncio de una pantalla con instalación incluida. Al pagar, en la tienda le dicen que la instalación se cobra aparte. ¿Debe pagarla?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "Lo que se anuncia se respeta", "paleta": "vino",
+   "texto": "No. Si el anuncio incluía la instalación, la tienda debe respetarlo."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "los términos y condiciones ofrecidos o implícitos en la publicidad", "encabezado": "TEXTO LITERAL · ART. 42", "fuente": "Ley Federal de Protección al Consumidor, art. 42",
+   "texto": "La ley obliga a entregar el producto o el servicio de acuerdo con «los términos y condiciones ofrecidos o implícitos en la publicidad», salvo otro acuerdo o que Marta acepte por escrito otra cosa."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "deberán ser veraces, comprobables, claros y exentos de textos", "encabezado": "TEXTO LITERAL · ART. 32", "fuente": "Ley Federal de Protección al Consumidor, art. 32",
+   "texto": "Además, la información y la publicidad «deberán ser veraces, comprobables, claros y exentos de textos», imágenes o sonidos que puedan inducir a error o confusión."},
+  {"tipo": "p_lista", "titulo": ["ES *ENGAÑOSA*"], "paleta": "tinta", "items": [
+    {"texto": "Si es falsa o inexacta", "sub": "Aunque parte de lo que dice sea cierto", "icono": "x", "en": "inexacta"},
+    {"texto": "Si exagera", "sub": "Promete más de lo que hay", "icono": "alerta", "en": "exagerada"},
+    {"texto": "Si cuenta solo una parte", "sub": "Y eso te confunde", "icono": "lupa", "en": "parcial"}],
+   "texto": "Y es engañosa cuando te induce a error por la forma en que se presenta: inexacta, falsa, exagerada o parcial. Incluso si lo que dice podría ser verdad."},
+  {"tipo": "p_alerta", "titulo": ["EL *TOTAL*"], "paleta": "vino", "tarjeta": "La tienda debe mostrar, de forma notoria y visible, el monto total a pagar: con impuestos, comisiones y cualquier otro cargo.",
+   "texto": "Ojo: la tienda también debe mostrar, de forma notoria y visible, el monto total a pagar, con impuestos, comisiones y cualquier otro cargo."},
+  {"tipo": "p_pasos", "titulo": ["SI TE *PASA*"], "paleta": "azul", "pasos": [
+    {"titulo": "Guarda el anuncio", "sub": "Con una captura o una foto", "en": "anuncio"},
+    {"titulo": "Pide tu ticket", "sub": "Donde conste lo que pagaste", "en": "ticket"},
+    {"titulo": "Queja en Profeco", "sub": "Puede ordenar corregir la publicidad", "en": "queja"}],
+   "texto": "Si te pasa, guarda el anuncio, con una captura o una foto. Pide tu ticket. Y presenta tu queja en Profeco, que puede ordenar que esa publicidad se suspenda o se corrija."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a compras de consumo en México."}
+ ]
+}
