@@ -1,0 +1,68 @@
+{
+ "pieza": "R20270223-T179-TT",
+ "fecha": "2026-12-22T11:58:52+00:00",
+ "motivo": "la versión larga no superó la validación o la auditoría independiente tras dos correcciones: {\"etapa\": \"redaccion\", \"intento\": 2, \"errores_esquema\": [\"escena 4: «numero» de la excepción debe ser un contador de 1 a 9 (es «REVISIÓN»); las fracciones van en «encabezado» o en la narración\", \"narración de 907 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 23: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto ",
+ "historial": [
+  {
+   "etapa": "redaccion",
+   "intento": 0,
+   "errores_esquema": [
+    "escena 4: «numero» de la excepción debe ser un contador de 1 a 9 (es «Art. 29»); las fracciones van en «encabezado» o en la narración"
+   ],
+   "visible": "  \n ¿El gobierno puede suspender todos tus derechos en una emergencia? \n ¿PUEDEN SUSPENDER \n TODOS TUS \n DERECHOS? \n No todos. Aunque existan crisis, la Constitución protege un núcleo de derechos que ninguna autoridad puede tocar, sin importar la magnitud del conflicto. \n NO, \n NO TODOS \n El artículo 29 señala: \"En los decretos que se expidan, no podrá restringirse ni suspenderse el ejercicio de los derechos a la no discriminación, al reconocimiento de la personalidad jurídica, a la vida,\" y más. \n En los decretos que se expidan, no podrá restringirse ni suspenderse el ejercicio de los derechos a la no discriminación, al reconocimiento de la personalidad jurídica, a la vida, \n Los demás solo puede restringirlos el Presidente, con aprobación del Congreso, y por un tiempo limitado. No es una facultad que se use de forma absoluta. \n Solo el Presidente \n Con aprobación del Congreso \n Por un "
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 1,
+   "auditoria_ia": {
+    "veredicto": "con_objeciones",
+    "cobertura": {
+     "responde_nucleo": true,
+     "faltantes": [
+      "La condición de que la restricción solo puede aplicarse a derechos que sean un obstáculo para enfrentar la situación.",
+      "El requisito de que la medida debe estar fundada, motivada y ser proporcional al peligro."
+     ]
+    },
+    "conclusiones": [
+     {
+      "conclusion": "El Presidente puede restringir o suspender derechos que sean un obstáculo para enfrentar la emergencia, pero existen derechos específicos que no pueden suspenderse.",
+      "sostenida": "si",
+      "motivo": "El artículo 29 permite restringir derechos que sean obstáculo para la situación, pero establece una lista de derechos que no pueden restringirse ni suspenderse."
+     },
+     {
+      "conclusion": "La Suprema Corte de Justicia de la Nación debe revisar de oficio la validez de los decretos presidenciales de emergencia.",
+      "sostenida": "si",
+      "motivo": "El texto constitucional ordena que los decretos expedidos por el Ejecutivo sean revisados de oficio e inmediatamente por la SCJN."
+     },
+     {
+      "conclusion": "Al concluir la vigencia, las medidas quedan sin efecto inmediato.",
+      "sostenida": "si",
+      "motivo": "La norma establece que al cumplirse el plazo o por decreto del Congreso, las medidas adoptadas quedan sin efecto de forma inmediata."
+     }
+    ],
+    "objeciones": [
+     {
+      "donde": "Escena tipo 'lista'",
+      "problema": "La información que se entrega al público omite un límite esencial: la restricción solo puede aplicarse a los derechos que sean un obstáculo para enfrentar la situación.",
+      "correccion": "Aclarar que la facultad de restringir derechos no es absoluta sobre todos los derechos no protegidos, sino solo sobre aquellos que fuesen obstáculo para hacer frente, rápida y fácilmente, a la situación."
+     },
+     {
+      "donde": "Escena tipo 'lista'",
+      "problema": "Se omiten los requisitos de validez de la medida (fundamentación, motivación y proporcionalidad).",
+      "correccion": "Mencionar que la restricción o suspensión debe estar fundada y motivada y ser proporcional al peligro al que se hace frente."
+     }
+    ]
+   }
+  },
+  {
+   "etapa": "redaccion",
+   "intento": 2,
+   "errores_esquema": [
+    "escena 4: «numero» de la excepción debe ser un contador de 1 a 9 (es «REVISIÓN»); las fracciones van en «encabezado» o en la narración",
+    "narración de 907 caracteres (rango 930–1040, ≈61–74 s; la versión larga de TikTok debe durar de 60 a 75 s); faltan 23: amplía el ejemplo o la condición adicional, sin agregar nada que no esté en el texto oficial",
+    "[condiciones] Frase absoluta «Y al terminar la emergencia, todas las medidas adoptadas durante su vigencia que» sobre una regla condicionada de F6 («…ad racionalidad proclamacion publicidad y no discriminacion cuando se ponga fin a la restriccion o suspension del ejercicio de los derechos y garantia…»)."
+   ],
+   "visible": "  \n ¿El gobierno puede suspender todos tus derechos en una emergencia? \n ¿PUEDEN SUSPENDER \n TODOS TUS \n DERECHOS? \n No todos. \n NO, \n NO TODOS \n El artículo 29 señala: En los decretos que se expidan, no podrá restringirse ni suspenderse el ejercicio de los derechos a la no discriminación, al reconocimiento de la personalidad jurídica, a la vida, y más. \n En los decretos que se expidan, no podrá restringirse ni suspenderse el ejercicio de los derechos a la no discriminación, al reconocimiento de la personalidad jurídica, a la vida, \n Para los demás, hay reglas. Solo el Presidente puede actuar con aval del Congreso y únicamente sobre derechos que sean un obstáculo ante la crisis. La medida debe ser proporcional al peligro y por un tiempo limitado. \n Solo con aval del Congreso \n Solo si son un obstáculo \n Proporcional al peligro \n Por tiempo limitado \n Además, los decretos del Ejecutivo se"
+  }
+ ]
+}
