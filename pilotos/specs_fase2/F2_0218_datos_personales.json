@@ -1,0 +1,34 @@
+{
+ "id": "F2_0218_datos_personales",
+ "fecha": "2027-02-18",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "claro",
+ "base": "Fase 2 · Ley Federal de Protección de Datos Personales en Posesión de los Particulares (nueva ley DOF 20-03-2025; texto vigente de la Cámara de Diputados, última reforma DOF 14-11-2025): art. 2 frs. VII (derechos ARCO), VIII (días hábiles) y XV (Secretaría Anticorrupción y Buen Gobierno); art. 24 (derecho a solicitar la cancelación; bloqueo y supresión; p. 7, pilotos/doc_lfpdppp24); art. 25 frs. I-III (casos en que no hay obligación de cancelar); art. 28 (requisitos de la solicitud); art. 29 (persona o departamento de datos personales); art. 31 (respuesta en 20 días y efecto en 15; p. 8, pilotos/doc_lfpdppp31); art. 34 (gratuidad, salvo reproducción, copias o envío; p. 9, pilotos/doc_lfpdppp34); art. 40 (solicitud de protección ante la Secretaría dentro de los 15 días siguientes a la respuesta).",
+ "doc_dir": "pilotos/doc_lfpdppp24",
+ "doc2_dir": "pilotos/doc_lfpdppp31",
+ "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "sala", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«PROMOCIÓN ESPECIAL»",
+   "personajes": [{"quien": "ANA", "x": 540, "pose": "telefono", "pose2": "piensa", "emo": "neutral", "emo2": "duda", "en": "años", "telefono": true}],
+   "texto": "Ana compró una vez en una tienda en línea. Años después, la tienda le sigue mandando mensajes con promociones. Ana quiere que borren sus datos. ¿Puede pedirlo?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "SÍ", "sub": "Se llama derecho de cancelación", "paleta": "jade",
+   "texto": "Sí. Se llama derecho de cancelación, y está en la ley de protección de datos personales."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "tendrá en todo momento el derecho a solicitar la cancelación", "encabezado": "TEXTO LITERAL · ART. 24", "fuente": "Ley Federal de Protección de Datos Personales en Posesión de los Particulares, art. 24",
+   "texto": "El artículo veinticuatro dice que la persona titular «tendrá en todo momento el derecho a solicitar la cancelación» de sus datos, para que la empresa ya no los tenga."},
+  {"tipo": "p_alerta", "titulo": ["NO SIEMPRE *ES INMEDIATO*"], "paleta": "vino", "tarjeta": "Primero se bloquean y luego se suprimen. No aplica si se necesitan para cumplir un contrato o si una ley obliga a tratarlos.",
+   "texto": "Ojo: primero hay un periodo de bloqueo y después se suprimen. Y la empresa no está obligada a cancelarlos si son necesarios para cumplir un contrato o si una ley obliga a tratarlos."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "en un plazo máximo de veinte días", "encabezado": "TEXTO LITERAL · ART. 31", "fuente": "Ley Federal de Protección de Datos Personales en Posesión de los Particulares, art. 31",
+   "texto": "La empresa debe responderle «en un plazo máximo de veinte días» hábiles. Si procede, tiene quince días más para hacerlo efectivo."},
+  {"tipo": "p_lista", "titulo": ["*GRATIS*"], "paleta": "tinta", "items": [
+    {"texto": "Pedirlo no cuesta", "sub": "Es gratuito", "icono": "check", "en": "gratuito"},
+    {"texto": "Solo se cobran copias o envío", "sub": "Costos de reproducción", "icono": "dinero", "en": "solo"}],
+   "texto": "Y pedirlo es gratuito. Solo pueden cobrarle costos de reproducción, copias o envío."},
+  {"tipo": "p_pasos", "titulo": ["CÓMO *PEDIRLO*"], "paleta": "azul", "pasos": [
+    {"titulo": "Busca el aviso de privacidad", "sub": "Ahí dice a quién escribir", "en": "aviso"},
+    {"titulo": "Escribe tu solicitud", "sub": "Nombre, identificación y qué datos", "en": "solicitud"},
+    {"titulo": "Si no responden", "sub": "Secretaría Anticorrupción y Buen Gobierno", "en": "responden"}],
+   "texto": "Cómo pedirlo: busca el aviso de privacidad de la empresa. Envía tu solicitud con tu nombre, tu identificación y los datos que quieres borrar. Y si no te responden, acude a la Secretaría Anticorrupción y Buen Gobierno."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a empresas y particulares en México."}
+ ]
+}

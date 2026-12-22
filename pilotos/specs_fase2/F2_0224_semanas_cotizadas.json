@@ -1,0 +1,142 @@
+{
+ "id": "F2_0224_semanas_cotizadas",
+ "fecha": "2027-02-24",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · Ley del Seguro Social (texto vigente de la Cámara de Diputados, última reforma DOF 15-01-2026): art. 162 (vejez: 65 años y mil cotizaciones semanales; retiro en una sola exhibición o seguir cotizando; 750 semanas para prestaciones en especie de enfermedades y maternidad; p. 50, pilotos/doc_lss162); art. 154 (cesantía en edad avanzada desde los 60 años; mil cotizaciones semanales); transitorio Cuarto del decreto DOF 16-12-2020 (750 semanas al entrar en vigor el 1-01-2021, más 25 cada año hasta 2031; p. 154, pilotos/doc_lss_t2020) → 900 en 2027 (cálculo: 750 + 6 × 25); transitorios Primero (vigencia 1-07-1997) y Tercero (opción por el régimen de la ley derogada de 1973) de la ley. No se citan requisitos de la ley de 1973 (no cotejada).",
+ "doc_dir": "pilotos/doc_lss162",
+ "doc2_dir": "pilotos/doc_lss_t2020",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿ME ALCANZA?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 540,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "semanas",
+     "papel": true
+    }
+   ],
+   "texto": "Luis cumple sesenta y cinco años y quiere pensionarse por el Seguro Social. Tiene ochocientas cincuenta semanas cotizadas. ¿Le alcanzan?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "900",
+   "sub": "Semanas que pide la ley en 2027",
+   "paleta": "vino",
+   "texto": "Con la ley actual, no. En dos mil veintisiete se piden novecientas semanas."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "haya cumplido sesenta y cinco años de edad",
+   "encabezado": "TEXTO LITERAL · ART. 162",
+   "fuente": "Ley del Seguro Social, art. 162",
+   "texto": "Para la pensión de vejez, el artículo ciento sesenta y dos pide que el asegurado «haya cumplido sesenta y cinco años de edad» y tenga mil semanas. Para la de cesantía, desde los sesenta años."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "incrementarán anualmente veinticinco semanas hasta alcanzar en el año 2031",
+   "encabezado": "TEXTO LITERAL · REFORMA DOF 16-12-2020",
+   "fuente": "Ley del Seguro Social, transitorio Cuarto del decreto DOF 16-12-2020",
+   "texto": "Pero la reforma de dos mil veinte fijó una transición: setecientas cincuenta semanas al empezar, que se «incrementarán anualmente veinticinco semanas hasta alcanzar en el año 2031» las mil."
+  },
+  {
+   "tipo": "p_linea",
+   "titulo": [
+    "SEMANAS *REQUERIDAS*"
+   ],
+   "paleta": "azul",
+   "puntos": [
+    {
+     "etiqueta": "750",
+     "sub": "2021",
+     "en": "setecientas"
+    },
+    {
+     "etiqueta": "900",
+     "sub": "2027",
+     "en": "novecientas"
+    },
+    {
+     "etiqueta": "1000",
+     "sub": "2031",
+     "en": "y mil en"
+    }
+   ],
+   "texto": "Así: setecientas cincuenta en dos mil veintiuno, novecientas en dos mil veintisiete y mil en dos mil treinta y uno."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "SI TE *FALTAN*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Puedes retirar el saldo de tu cuenta individual en una sola exhibición o seguir cotizando. Con 750 semanas tienes derecho a atención médica.",
+   "texto": "Si te faltan semanas, puedes retirar el saldo de tu cuenta individual en una sola exhibición o seguir cotizando hasta completarlas. Y con setecientas cincuenta semanas tienes derecho a la atención médica del Seguro Social."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "¿COTIZASTE *ANTES*?"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Antes del 1 de julio de 1997",
+     "sub": "Cuando entró en vigor la ley actual",
+     "icono": "reloj",
+     "en": "inscribiste"
+    },
+    {
+     "texto": "Puedes elegir la ley anterior",
+     "sub": "Tiene otras reglas",
+     "icono": "check",
+     "en": "elegir"
+    }
+   ],
+   "texto": "Ojo: si te inscribiste antes del uno de julio de mil novecientos noventa y siete, al pensionarte puedes elegir el régimen de la ley anterior, que tiene otras reglas."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "QUÉ *HACER*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Consulta tus semanas",
+     "sub": "En el Seguro Social",
+     "en": "consulta"
+    },
+    {
+     "titulo": "Revisa tu régimen",
+     "sub": "Ley de 1973 o ley actual",
+     "en": "régimen"
+    },
+    {
+     "titulo": "Calcula cuántas te faltan",
+     "sub": "900 en 2027; mil en 2031",
+     "en": "calcula"
+    }
+   ],
+   "texto": "Qué hacer: consulta tus semanas cotizadas en el Seguro Social, revisa qué régimen te corresponde y calcula cuántas te faltan."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien cotiza al Seguro Social."
+  }
+ ]
+}

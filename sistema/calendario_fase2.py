@@ -59,16 +59,16 @@ REELS = [
  ("Te presionan para renunciar", "LFT 47 y 48", FED, "A"),
  ("Finiquito y liquidación: no son lo mismo", "LFT 50 y 162", FED, "C"),
  ("Prima de antigüedad", "LFT 162", FED, "C"),
- ("Tus datos personales: puedes pedir que los borren", "LFPDPPP (vigente)", VER, "B"),
+ ("Tus datos personales: puedes pedir que los borren", "LFPDPPP 24, 25, 31 y 34 (DOF 20-03-2025)", FED, "B"),   # 22-12-2026: verificada en el texto vigente (última reforma DOF 14-11-2025)
  ("Detenido: el plazo ante el Ministerio Público", "CPEUM 16", FED, "B"),
  ("Publicidad engañosa", "LFPC 32", FED, "A"),
- ("Firmaste un pagaré: qué implica", "LGTOC", FED, "B"),
+ ("Firmaste un pagaré: qué implica", "LGTOC 170, 167 y 174", FED, "B"),
  ("Faltas al trabajo: cuántas son causa de despido", "LFT 47 X", FED, "C"),
  ("24 de febrero: la bandera y la ley", "Ley sobre el Escudo, la Bandera y el Himno Nacionales", FED, "C"),
- ("Semanas cotizadas: cuántas necesitas para pensionarte", "LSS", VER, "C"),
+ ("Semanas cotizadas: cuántas necesitas para pensionarte", "LSS 154 y 162; transitorio Cuarto DOF 16-12-2020", FED, "C"),   # 22-12-2026: verificada en el texto vigente (última reforma DOF 15-01-2026)
  ("Home office: qué te debe pagar tu patrón", "LFT 330-E", FED, "A"),
  ("Trabajadoras del hogar: sus derechos", "LFT 331 y siguientes", FED, "A"),
- ("Patria potestad y custodia: la diferencia", "Código Civil local", LOCAL, "B"),
+ ("Guardería del IMSS: también es para papás", "LSS 201, 205, 206 y 207", FED, "B"),   # sustituye «Patria potestad y custodia: la diferencia» (22-12-2026): código civil local; no verificable en fuente federal oficial
  ("Mitos legales: «si no firmo, no me pueden correr»", "LFT 47", FED, "C"),
 ]
 DOCS = [

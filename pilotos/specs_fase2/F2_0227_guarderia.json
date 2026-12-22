@@ -1,0 +1,33 @@
+{
+ "id": "F2_0227_guarderia",
+ "fecha": "2027-02-27",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · Sustituye «Patria potestad y custodia: la diferencia» (código civil local, no verificable en fuente federal). Ley del Seguro Social (texto vigente de la Cámara de Diputados, última reforma DOF 15-01-2026): art. 201 (cuidados de hijas e hijos en la primera infancia de las personas trabajadoras, párrafo reformado DOF 21-10-2020; extensión a asegurados con patria potestad y custodia por resolución judicial); art. 203 (aseo, alimentación, cuidado de la salud, educación y recreación); art. 205 (las personas trabajadoras aseguradas tienen derecho a guardería durante su jornada; p. 62, pilotos/doc_lss205); art. 206 (de 43 días a 4 años; p. 62, pilotos/doc_lss206); art. 207 (desde el alta; se conserva cuatro semanas después de la baja). No se cita el reglamento ni el trámite (no cotejados).",
+ "doc_dir": "pilotos/doc_lss205",
+ "doc2_dir": "pilotos/doc_lss206",
+ "pausa": 0.5,
+ "escenas": [
+  {"tipo": "p_caso", "escenario": "oficina", "camara": "acercar", "rotulo": "CASO HIPOTÉTICO", "texto_pantalla": "«ES SOLO PARA MAMÁS»",
+   "personajes": [{"quien": "LUIS", "x": 360, "pose": "escucha", "pose2": "piensa", "emo": "neutral", "emo2": "duda", "en": "compañera"},
+                  {"quien": "ANA", "x": 780, "dir": -1, "pose": "habla", "emo": "firme", "en": "guardería"}],
+   "texto": "Luis tiene una hija de seis meses y está asegurado en el Seguro Social. Una compañera le dice que la guardería es solo para mamás. ¿Es cierto?", "pausa": 0.5},
+  {"tipo": "p_respuesta", "palabra": "NO", "sub": "También es para papás", "paleta": "vino",
+   "texto": "No. La ley habla de personas trabajadoras aseguradas: mamás y papás."},
+  {"tipo": "doc_cita", "doc": "doc", "cita": "Las personas trabajadoras aseguradas tendrán derecho a los servicios de guardería", "encabezado": "TEXTO LITERAL · ART. 205", "fuente": "Ley del Seguro Social, art. 205",
+   "texto": "El artículo doscientos cinco dice: «Las personas trabajadoras aseguradas tendrán derecho a los servicios de guardería» para sus hijas e hijos, durante su jornada de trabajo."},
+  {"tipo": "doc_cita", "doc": "doc2", "cita": "desde la edad de cuarenta y tres días hasta que cumplan cuatro años", "encabezado": "TEXTO LITERAL · ART. 206", "fuente": "Ley del Seguro Social, art. 206",
+   "texto": "¿Desde qué edad? Según el artículo doscientos seis, «desde la edad de cuarenta y tres días hasta que cumplan cuatro años»."},
+  {"tipo": "p_lista", "titulo": ["QUÉ *INCLUYE*"], "paleta": "tinta", "items": [
+    {"texto": "Aseo y alimentación", "sub": "Durante tu jornada", "icono": "check", "en": "aseo"},
+    {"texto": "Cuidado de la salud", "sub": "De tu hija o hijo", "icono": "persona", "en": "salud"},
+    {"texto": "Educación y recreación", "sub": "Acorde a su edad", "icono": "casa", "en": "educación"}],
+   "texto": "El servicio incluye el aseo, la alimentación, el cuidado de la salud, la educación y la recreación."},
+  {"tipo": "p_cifra", "valor": 4, "sufijo": "", "etiqueta": "semanas más de derecho tras la baja", "titulo": ["SI TE DAN DE *BAJA*"], "icono": "reloj", "paleta": "azul", "en": "derecho",
+   "texto": "El derecho empieza desde que te dan de alta en el Seguro Social. Y si te dan de baja, lo conservas cuatro semanas más."},
+  {"tipo": "p_alerta", "titulo": ["*CUSTODIA*"], "paleta": "vino", "tarjeta": "También puede extenderse a quien, por resolución judicial, tenga la patria potestad y la custodia de un menor y no pueda cuidarlo.",
+   "texto": "Ojo: este beneficio también puede extenderse a quien, por resolución judicial, tenga la patria potestad y la custodia de un menor, si está al corriente en sus derechos y no puede darle esos cuidados."},
+  {"tipo": "cierre", "texto": "Esto es información general, no asesoría legal. Aplica a personas aseguradas en el Seguro Social."}
+ ]
+}
