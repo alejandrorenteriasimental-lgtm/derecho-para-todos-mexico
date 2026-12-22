@@ -47,7 +47,7 @@ REELS = [
  ("Si te detienen, tienes derecho a un abogado", "CPEUM 20 B VIII", FED, "B"),
  ("¿Te pueden cobrar la herramienta de trabajo?", "LFT 132 III", FED, "A"),   # sustituye «Contrato de renta: qué debe decir» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("5 de febrero: qué celebramos", "CPEUM (1917); LFT 74", FED, "C"),
- ("Salario mínimo 2027", "Resolución CONASAMI (DOF)", VER, "C"),
+ ("Salario mínimo 2027", "Resolución CONASAMI (DOF 21-12-2026) resolutivos 3o.-5o.; LFT 85", FED, "C"),   # 22-12-2026: resolución publicada y cotejada (p. 237 de la edición matutina)
  ("¿Te cobraron por darte el trabajo?", "LFT 133 III", FED, "A"),   # sustituye «El casero no te devuelve el depósito» (19-12-2026): requiere código civil local; no verificable en fuente federal oficial
  ("Hostigamiento y acoso en el trabajo", "LFT 3 Bis y 51", FED, "A"),
  ("Reparto de utilidades: quién y cuándo", "LFT 117 y 122", FED, "C"),

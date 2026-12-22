@@ -1,0 +1,110 @@
+{
+ "id": "F2_0206_salario_minimo",
+ "fecha": "2027-02-06",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · Resolución del H. Consejo de Representantes de la CONASAMI que fija los salarios mínimos que rigen desde el 1-01-2027 (DOF 21-12-2026, edición matutina, p. 237; nota 5808309), resolutivos Tercero, Cuarto y Quinto; LFT art. 85 (texto oficial, última reforma DOF 14-05-2026, p. 25).",
+ "doc_dir": "pilotos/doc_conasami2027",
+ "doc2_dir": "pilotos/doc_lft85",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "FEBRERO 2027",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 540,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "trescientos veinte",
+     "papel": true
+    }
+   ],
+   "texto": "Ana trabaja la jornada completa en una tienda de Puebla. En febrero le siguen pagando trescientos veinte pesos al día, como el año pasado. ¿Se puede?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Desde el 1 de enero de 2027, el mínimo general es de $348.12 por jornada diaria",
+   "paleta": "vino",
+   "texto": "No. Desde el primero de enero de dos mil veintisiete, el mínimo general es de trescientos cuarenta y ocho pesos con doce centavos al día."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "con lo que será de 348.12 pesos por",
+   "encabezado": "TEXTO LITERAL · RESOLUCIÓN CONASAMI, TERCERO",
+   "fuente": "DOF 21-12-2026, Resolución de la CONASAMI",
+   "texto": "Lo fijó la Comisión Nacional de los Salarios Mínimos, en su resolución publicada en el Diario Oficial el veintiuno de diciembre de dos mil veintiséis: un aumento de diez punto cinco por ciento."
+  },
+  {
+   "tipo": "p_respuesta",
+   "texto": "En la Zona Libre de la Frontera Norte, el aumento es de cinco por ciento: cuatrocientos sesenta y dos pesos con noventa y un centavos al día.",
+   "palabra": "$462.91",
+   "sub": "Diarios en la Zona Libre de la Frontera Norte · aumento de 5 %",
+   "paleta": "azul",
+   "tamCifra": 200
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "$10,588.65",
+   "sub": "Al mes en la zona general (diario × 365 ÷ 12) · $14,080.18 en la frontera norte",
+   "paleta": "jade",
+   "tamCifra": 150,
+   "texto": "Al mes, son diez mil quinientos ochenta y ocho pesos con sesenta y cinco centavos en la zona general: el diario por trescientos sesenta y cinco, entre doce."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "El salario mínimo no puede ser fraccionado por hora",
+   "encabezado": "TEXTO LITERAL · RESOLUCIÓN CONASAMI, QUINTO",
+   "fuente": "DOF 21-12-2026, Resolución de la CONASAMI",
+   "texto": "Además, «el salario mínimo no puede ser fraccionado por hora» para pagar jornadas menores a las máximas legales. Si se fija por tiempo, nunca es menor al de una jornada diaria."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "El salario debe ser remunerador y nunca menor al fijado como mínimo",
+   "encabezado": "TEXTO LITERAL · ART. 85",
+   "fuente": "Ley Federal del Trabajo, art. 85",
+   "texto": "Y la Ley Federal del Trabajo lo confirma. El artículo ochenta y cinco dice: «el salario debe ser remunerador y nunca menor al fijado como mínimo»."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE PAGAN *MENOS*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Revisa tu recibo",
+     "sub": "Tu salario diario",
+     "en": "revisa"
+    },
+    {
+     "titulo": "Ubica tu zona",
+     "sub": "General o frontera norte",
+     "en": "ubica"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "pide"
+    }
+   ],
+   "texto": "Si te pagan menos: revisa tu recibo, ubica tu zona y pide asesoría gratuita en la Procuraduría de la Defensa del Trabajo."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ]
+}

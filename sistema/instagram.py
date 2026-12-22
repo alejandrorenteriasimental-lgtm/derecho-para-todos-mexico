@@ -26,6 +26,7 @@ def _ig_id(g, page):
 
 
 CODIGO_IG_INTERMITENTE = "2207076"
+VIDEO = ("reel", "clip")   # 22-12-2026: los clips de documental se publican como Reels
 
 
 def detalle_contenedor(g, cid):
@@ -105,6 +106,16 @@ def crear_contenedor(g, ig, formato, archivo, texto, page=None, libro=None, base
     if formato == "imagen":
         url = url_publica_imagen(g, page, archivo, libro, base)
         return g.post(f"{ig}/media", image_url=url, caption=texto).get("id")
+    if formato == "carrusel":   # 22-12-2026: un contenedor por tarjeta (is_carousel_item) y uno CAROUSEL con sus hijos
+        if not 2 <= len(archivo) <= 10: raise ErrorGraph(0, None, f"un carrusel de Instagram lleva de 2 a 10 tarjetas ({len(archivo)})", transitorio=False)
+        hijos = []
+        for png in archivo:
+            url = url_publica_imagen(g, page, png, libro, base)
+            hijos.append(g.post(f"{ig}/media", image_url=url, is_carousel_item="true").get("id"))
+            if base is not None: registrar({**base, "fase": "TARJETA_CREADA", "hijos": hijos}, libro)
+        cid = g.post(f"{ig}/media", media_type="CAROUSEL", children=",".join(hijos), caption=texto).get("id")
+        if base is not None: registrar({**base, "fase": "CONTENEDOR_CREADO", "contenedor": cid, "hijos": hijos}, libro)
+        return cid
     extra = {}
     if portada and page:
         extra["cover_url"] = url_publica_imagen(g, page, portada, libro, base)
@@ -166,7 +177,7 @@ def publicar_ig(pieza_id, formato, archivo, texto, huella, modo=None, env=os.env
         cid = None
     if not cid:
         registrar({**base, "fase": "CREANDO_CONTENEDOR"}, libro)
-        cid = crear_contenedor(g, ig, formato, archivo, texto, page, libro, base, dormir, portada=portada, video_url=video_url if formato == "reel" else None)
+        cid = crear_contenedor(g, ig, formato, archivo, texto, page, libro, base, dormir, portada=portada, video_url=video_url if formato in VIDEO else None)
         registrar({**base, "fase": "CONTENEDOR_CREADO", "contenedor": cid}, libro)
     est = esperar_contenedor(g, cid, dormir=dormir)
     if est != "FINISHED":
@@ -175,7 +186,7 @@ def publicar_ig(pieza_id, formato, archivo, texto, huella, modo=None, env=os.env
         # 29-11: el 2207076 de Instagram en Reels de ≤ 45 s es intermitente (22-11, 25-11 y 28-11; el reintento publicó).
         # Solo afecta a Instagram: se reintenta en la siguiente ejecución dentro de la ventana, sin pausar Facebook/YouTube.
         raise ErrorGraph(200, None, f"contenedor {cid} en estado {est}: {det}",
-                         transitorio=(est == "IN_PROGRESS" or (formato == "reel" and est == "ERROR" and CODIGO_IG_INTERMITENTE in det)))
+                         transitorio=(est == "IN_PROGRESS" or (formato in VIDEO and est == "ERROR" and CODIGO_IG_INTERMITENTE in det)))
     registrar({**base, "fase": "PUBLICANDO", "contenedor": cid}, libro)
     try:
         r = g.post(f"{ig}/media_publish", timeout=120, creation_id=cid)

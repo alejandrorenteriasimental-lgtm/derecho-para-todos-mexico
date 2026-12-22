@@ -340,3 +340,54 @@ def publicar_imagen(pieza_id, png, texto, huella, programar_unix=None, modo=None
     est = "PROGRAMADO" if programar_unix else "PUBLICADO"
     registrar({**base, "fase": "CONFIRMADA", "post_id": post, "estado_remoto": est, "origen": "photos"}, libro)
     return {"estado": est, "post_id": post, "marca": etiqueta, "origen": "photos"}
+
+
+# ---------------- carrusel (Página de Facebook · varias fotos en una publicación) ----------------
+def publicar_carrusel(pieza_id, pngs, texto, huella, programar_unix=None, modo=None, env=os.environ, http=http_real, libro=None):
+    """22-12-2026 (fase 2): carrusel de tarjetas como UNA publicación de la Página. Cada tarjeta se sube como foto NO
+    publicada (published=false; temporary=true si la publicación se programa, como exige Meta) y después una sola
+    llamada a /{page}/feed con attached_media crea (o programa) la publicación. Las fotos no publicadas no las ve el
+    público; sus id quedan en el libro y se reutilizan si el ciclo se interrumpe antes de /feed. Idempotencia igual que
+    publicar_imagen: libro → búsqueda del texto en programadas/publicadas → nunca un segundo /feed tras una respuesta
+    ambigua sin confirmar."""
+    pngs = [Path(p) for p in pngs]
+    if not 2 <= len(pngs) <= 10: raise ErrorGraph(0, None, f"un carrusel lleva de 2 a 10 tarjetas (recibidas {len(pngs)})", transitorio=False)
+    etiqueta = marca(pieza_id, huella); mensaje = texto
+    if modo is None: modo, motivo = modo_operacion(env)
+    else: motivo = "modo indicado por quien llama"
+    base = {"pieza": pieza_id, "marca": etiqueta, "modo": modo, "formato": "carrusel"}
+    if modo == "simulacion":
+        registrar({**base, "fase": "SIMULADA", "motivo": motivo, "programar_unix": programar_unix, "tarjetas": len(pngs)}, libro)
+        return {"estado": "SIMULADO", "marca": etiqueta, "descripcion": mensaje, "motivo": motivo, "tarjetas": len(pngs)}
+    page, g = env["META_PAGE_ID"], Graph(token_pagina(env, http), http)
+    op = operacion(etiqueta, "real", libro) or {}
+    if op.get("fase") == "CONFIRMADA":
+        return {"estado": op["estado_remoto"], "post_id": op["post_id"], "marca": etiqueta, "origen": "libro"}
+    pid, est = buscar_publicacion(g, page, mensaje)
+    if pid:
+        registrar({**base, "fase": "CONFIRMADA", "post_id": pid, "estado_remoto": est, "origen": "recuperada_por_marca"}, libro)
+        return {"estado": est, "post_id": pid, "marca": etiqueta, "origen": "recuperada_por_marca"}
+    if op.get("fase") == "AMBIGUA" and op.get("intentos_ambiguos", 0) >= 1:
+        raise ErrorGraph(0, None, "respuesta ambigua previa sin confirmación; revisar la página manualmente", transitorio=False)
+    fotos = list(op.get("fotos") or []) if op.get("programar_unix") == programar_unix else []
+    campos_foto = {"published": "false", **({"temporary": "true"} if programar_unix else {})}
+    for p in pngs[len(fotos):]:
+        cuerpo, ctype = _multipart(campos_foto, p.name, p.read_bytes())
+        fid = _json(*g.http("POST", f"{GRAPH}/{page}/photos", g._cab({"Content-Type": ctype}), cuerpo, 180)).get("id")
+        if not fid: raise ErrorGraph(200, None, f"la tarjeta {p.name} no devolvió id", transitorio=True)
+        fotos.append(fid)
+        registrar({**base, "fase": "TARJETA_SUBIDA", "fotos": fotos, "programar_unix": programar_unix}, libro)
+    campos = {"message": mensaje, **{f"attached_media[{i}]": json.dumps({"media_fbid": f}) for i, f in enumerate(fotos)}}
+    if programar_unix:
+        campos.update(published="false", scheduled_publish_time=str(int(programar_unix)))
+    registrar({**base, "fase": "ENVIANDO", "fotos": fotos}, libro)
+    try:
+        r = g.post(f"{page}/feed", timeout=180, **campos)
+    except (SinRed, ErrorGraph) as e:
+        if isinstance(e, ErrorGraph) and not e.transitorio:
+            registrar({**base, "fase": "FALLIDA", "error": str(e)}, libro); raise
+        registrar({**base, "fase": "AMBIGUA", "error": str(e), "intentos_ambiguos": op.get("intentos_ambiguos", 0) + 1}, libro)
+        raise PublicacionAmbigua(f"/feed del carrusel sin respuesta confirmada: {e}")
+    est = "PROGRAMADO" if programar_unix else "PUBLICADO"
+    registrar({**base, "fase": "CONFIRMADA", "post_id": r.get("id"), "estado_remoto": est, "origen": "feed"}, libro)
+    return {"estado": est, "post_id": r.get("id"), "marca": etiqueta, "origen": "feed", "tarjetas": len(fotos)}

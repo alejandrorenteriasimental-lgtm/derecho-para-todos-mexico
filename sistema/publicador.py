@@ -12,6 +12,11 @@ Reglas (instrucción del responsable, 28-10-2026):
     Ante cualquier error no transitorio el propio módulo crea ese archivo (se detiene solo) y deja el motivo.
     Para reanudar se borra el archivo después de revisar la causa.
 
+  · Fase 2 (22-12-2026): además de «imagen» y «reel», un día puede llevar «carrusel» (lista «tarjetas» con archivo,
+    sha256 y asset_id de cada una; la huella aprobada es huella_conjunto de las tarjetas en orden) y «clip» (video de
+    documental: igual que un Reel en Facebook, YouTube e Instagram). El copy puede venir por red («clave_copy» hacia
+    docs/fase2/copys_fase2.json o «copy» como diccionario por red).
+
 Uso: python sistema/publicador.py [AAAA-MM-DDTHH:MM]   (hora UTC opcional para pruebas)
 """
 import hashlib, json, os, sys, urllib.request
@@ -155,6 +160,53 @@ def texto(pieza):
     return g.get("copy") or g["titulo"]
 
 
+COPYS_F2 = RAIZ / "docs" / "fase2" / "copys_fase2.json"
+FORMATOS = ("imagen", "reel", "carrusel", "clip")   # 22-12-2026: fase 2 suma carruseles y clips de documental
+VIDEO = ("reel", "clip")
+
+
+def texto_red(e, red):
+    """Copy de la entrada para una red. Fase 2: «clave_copy» (fecha|formato) apunta a docs/fase2/copys_fase2.json, que
+    tiene un copy distinto por plataforma (youtube usa youtube_descripcion); también se admite «copy» como diccionario
+    por red dentro de la entrada. Si falta el de la red, el de facebook.
+    Sin clave: el copy de piezas/<ID>/guion.json, como en la fase 1."""
+    if e.get("clave_copy") or isinstance(e.get("copy"), dict):
+        pl = e["copy"] if isinstance(e.get("copy"), dict) else json.loads(COPYS_F2.read_text())["piezas"][e["clave_copy"]]
+        t = (pl.get("youtube_descripcion") or pl.get("youtube") if red == "youtube" else pl.get(red)) or pl.get("facebook")
+        if not t: raise NoAprobada(f'{e["pieza"]}: sin copy de {red}')
+        return t
+    return texto(e["pieza"])
+
+
+def titulo_de(e):
+    return e.get("titulo") or titulo(e["pieza"])
+
+
+def huella_conjunto(shas):
+    """Huella de un carrusel: SHA-256 de las huellas de sus tarjetas, en orden (cambiar o reordenar una tarjeta la cambia)."""
+    return hashlib.sha256("\n".join(shas).encode()).hexdigest()
+
+
+def bajar_entrada(e, carpeta, env, bajar):
+    """Carrusel → lista de archivos (una entrada por tarjeta, con su archivo, sha256 y asset_id); otro formato → archivo."""
+    if e.get("tarjetas"): return [bajar({**t, "pieza": e["pieza"]}, carpeta, env) for t in e["tarjetas"]]
+    return bajar(e, carpeta, env)
+
+
+def comprobar_entrada(e, f, ahora=None):
+    """Para un carrusel: aprobación de la versión exacta, cada tarjeta idéntica a la aprobada y huella del conjunto igual
+    a la del calendario (la que se aprobó)."""
+    if not isinstance(f, list): return comprobar(e, f, ahora)
+    comprobar_decision(e, ahora)
+    if len(f) != len(e["tarjetas"]): raise NoAprobada(f'{e["pieza"]}: número de tarjetas distinto del aprobado')
+    for t, a in zip(e["tarjetas"], f):
+        sha = hashlib.sha256(Path(a).read_bytes()).hexdigest()
+        if sha != t["sha256"]: raise NoAprobada(f'{e["pieza"]}: la tarjeta {t["archivo"]} no es la aprobada ({sha[:12]})')
+    if huella_conjunto([t["sha256"] for t in e["tarjetas"]]) != e["sha256"]:
+        raise NoAprobada(f'{e["pieza"]}: la huella del carrusel no coincide con la aprobada')
+    return True
+
+
 def titulo(pieza):
     g = json.loads((RAIZ / "piezas" / pieza / "guion.json").read_text())
     return g.get("titulo") or (g.get("pieza") or {}).get("titular") or pieza
@@ -209,44 +261,46 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
             continue
         if hasta and dia["fecha"] > hasta:
             continue                               # en el calendario, aprobada o no, pero sin autorización de publicación todavía
-        for fmt in ("imagen", "reel"):
+        for fmt in FORMATOS:
             if fmt not in dia: continue            # 3-11: un día puede entrar al calendario con una sola pieza aprobada
             e = dia[fmt]; cuando = hora_utc(dia["fecha"], e["hora"])
             acc = {"fecha": dia["fecha"], "formato": fmt, "pieza": e["pieza"], "version": e["version"], "hora_utc": cuando.isoformat(timespec="minutes")}
             try:
                 # Facebook: programar con anticipación (más de 20 min y dentro de 28 días)
                 if timedelta(minutes=20) < cuando - ahora < timedelta(days=28):
-                    f = bajar(e, carpeta, env); comprobar(e, f, ahora)
+                    f = bajar_entrada(e, carpeta, env, bajar); comprobar_entrada(e, f, ahora)
                     huella = e["version"]
                     if fmt == "imagen":
-                        r = publicar.publicar_imagen(e["pieza"], f, texto(e["pieza"]), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
+                        r = publicar.publicar_imagen(e["pieza"], f, texto_red(e, "facebook"), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
+                    elif fmt == "carrusel":
+                        r = publicar.publicar_carrusel(e["pieza"], f, texto_red(e, "facebook"), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
                     else:
-                        r = publicar.publicar_reel(e["pieza"], f, texto(e["pieza"]), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
+                        r = publicar.publicar_reel(e["pieza"], f, texto_red(e, "facebook"), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
                     acc["facebook"] = r.get("estado")
-                    if fmt == "reel":           # YouTube (Shorts): se programa igual que Facebook; sus errores no detienen nada más
+                    if fmt in VIDEO:            # YouTube (Shorts): se programa igual que Facebook; sus errores no detienen nada más
                         try:
-                            ry = youtube.publicar_yt(e["pieza"], f, titulo(e["pieza"]), texto(e["pieza"]), huella, cuando, env=env, http=http_yt)
+                            ry = youtube.publicar_yt(e["pieza"], f, titulo_de(e), texto_red(e, "youtube"), huella, cuando, env=env, http=http_yt)
                             acc["youtube"] = ry.get("estado")
                         except (youtube.ErrorYouTube, youtube.YouTubeAmbigua, publicar.SinRed, KeyError) as x:
                             acc["youtube"] = f"ERROR: {x}"
                 # Instagram: publicar al llegar la hora (sin programación por API)
-                if fmt == "reel" and env.get("IG_REELS") != "1" and timedelta(0) <= ahora - cuando <= ventana_ig and \
+                if fmt in VIDEO and env.get("IG_REELS") != "1" and timedelta(0) <= ahora - cuando <= ventana_ig and \
                         not reel_ig_permitido(env, e, bajar(e, carpeta, env) if env.get("IG_REELS") == "corto" else None):
                     ig = version_ig(e["pieza"]) if env.get("IG_REELS") == "corto" else None
                     if ig:                                  # versión corta SOLO para Instagram, aprobada por el responsable (3-11)
                         f = bajar(ig, carpeta, env); comprobar(ig, f, ahora)
-                        r = instagram.publicar_ig(ig["pieza"], fmt, f, texto(e["pieza"]), ig["version"], modo=modo, env=env, http=http)
+                        r = instagram.publicar_ig(ig["pieza"], fmt, f, texto_red(e, "instagram"), ig["version"], modo=modo, env=env, http=http)
                         acc["instagram"] = f'{r.get("estado")} (versión corta {ig["pieza"]})'
                     else:
                         acc["instagram"] = "REEL_IG_EN_ESPERA"     # Reel fuera del límite de IG o Reels de IG desactivados; no detiene lo demás
                 elif timedelta(0) <= ahora - cuando <= ventana_ig:
-                    f = bajar(e, carpeta, env); comprobar(e, f, ahora)
-                    r = instagram.publicar_ig(e["pieza"], fmt, f, texto(e["pieza"]), e["version"], modo=modo, env=env, http=http,
-                                              video_url=url_publica(e, env) if fmt == "reel" else None)
+                    f = bajar_entrada(e, carpeta, env, bajar); comprobar_entrada(e, f, ahora)
+                    r = instagram.publicar_ig(e["pieza"], fmt, f, texto_red(e, "instagram"), e["version"], modo=modo, env=env, http=http,
+                                              video_url=url_publica(e, env) if fmt in VIDEO else None)
                     acc["instagram"] = r.get("estado")
-                elif ahora - cuando > ventana_ig and modo == "real" and (fmt == "imagen" or env.get("IG_REELS") in ("1", "corto")):
+                elif ahora - cuando > ventana_ig and modo == "real" and (fmt in ("imagen", "carrusel") or env.get("IG_REELS") in ("1", "corto")):
                     marcas = [publicar.marca(e["pieza"], e["version"]) + "-ig"]
-                    ig = version_ig(e["pieza"]) if fmt == "reel" and env.get("IG_REELS") == "corto" else None
+                    ig = version_ig(e["pieza"]) if fmt in VIDEO and env.get("IG_REELS") == "corto" else None
                     if ig: marcas.append(publicar.marca(ig["pieza"], ig["version"]) + "-ig")   # 25-11: la versión corta -IG cuenta como publicada
                     if not any((publicar.operacion(m, "real") or {}).get("fase") == "CONFIRMADA" for m in marcas):
                         acc["instagram"] = "VENCIDA_SIN_PUBLICAR"
