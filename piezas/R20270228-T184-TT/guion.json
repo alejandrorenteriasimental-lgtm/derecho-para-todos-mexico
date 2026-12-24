@@ -1,0 +1,244 @@
+{
+  "id": "R20270228-T184-TT",
+  "formato": "reel",
+  "titulo": "¿Quién recibe el dinero de una cuenta bancaria al morir?",
+  "version_esquema": "0.3",
+  "riesgo": "bajo",
+  "carril_inicial": "A",
+  "tema_id": "T184",
+  "fuentes": {
+    "F1": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Instituciones de Crédito",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf",
+      "texto_literal": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios",
+      "cita": "Ley de Instituciones de Crédito, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-24"
+    },
+    "F2": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Instituciones de Crédito",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf",
+      "texto_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+      "cita": "Ley de Instituciones de Crédito, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-24"
+    },
+    "F3": {
+      "tipo": "ley",
+      "nivel": "oficial",
+      "documento": "Ley de Instituciones de Crédito",
+      "articulo": "56",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf",
+      "texto_literal": "la institución de crédito entregará el importe a los beneficiarios, en los términos establecidos en la resolución de la Declaración Especial de Ausencia correspondiente.",
+      "cita": "Ley de Instituciones de Crédito, artículo 56",
+      "jurisdiccion": "federal",
+      "consultado": "2026-12-24"
+    }
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+      "titulo": [
+        "¿QUIÉN RECIBE",
+        "TU CUENTA DEL BANCO",
+        "SI MUERES?"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "titular",
+      "texto": "Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.",
+      "titulo": [
+        "DEPENDE DE TUS",
+        "BENEFICIARIOS"
+      ],
+      "afirmaciones": []
+    },
+    {
+      "tipo": "cita",
+      "texto": "La ley señala que la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.",
+      "etiqueta": "Ley de Instituciones de Crédito, art. 56",
+      "cita": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios",
+      "afirmaciones": [
+        {
+          "id": "A1",
+          "tipo": "hecho_normativo",
+          "texto": "La institución entrega el dinero a los beneficiarios designados por escrito.",
+          "fuente": "F1",
+          "comparar_literal": true
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 1,
+      "texto": "Primera regla aplicable: si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+      "encabezado": "SIN BENEFICIARIOS",
+      "detalle": "Legislación común",
+      "fuente_corta": "Ley de Instituciones de Crédito, art. 56",
+      "afirmaciones": [
+        {
+          "id": "A2",
+          "tipo": "hecho_normativo",
+          "texto": "Si no existen beneficiarios se aplica la legislación común.",
+          "fuente": "F2"
+        }
+      ]
+    },
+    {
+      "tipo": "excepcion",
+      "numero": 2,
+      "texto": "Además, si el titular tiene la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, en los términos de la legislación especial en la materia, la institución de crédito entregará el importe a los beneficiarios, en los términos establecidos en la resolución de la Declaración Especial de Ausencia correspondiente.",
+      "encabezado": "DECLARACIÓN DE AUSENCIA",
+      "detalle": "Términos de la resolución",
+      "fuente_corta": "Ley de Instituciones de Crédito, art. 56",
+      "afirmaciones": [
+        {
+          "id": "A3",
+          "tipo": "hecho_normativo",
+          "texto": "Si el titular cuenta con Declaración Especial de Ausencia el dinero se entrega conforme a dicha resolución.",
+          "fuente": "F3"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Esto es información general, no asesoría legal. Síguenos para entender tus derechos.",
+      "aviso": "Información general, no asesoría legal.",
+      "afirmaciones": []
+    }
+  ],
+  "razonamiento": {
+    "suficiente": true,
+    "pregunta": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+    "concepto_central": "beneficiarios",
+    "respuesta_corta": "Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.",
+    "reglas": [
+      {
+        "conclusion": "La institución de crédito entrega el dinero a las personas que el titular haya designado expresamente por escrito como beneficiarios.",
+        "fuente": "F1",
+        "cita_literal": "En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.",
+        "condiciones": [
+          "Que el titular los hubiese designado expresamente y por escrito"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley de Instituciones de Crédito",
+          "articulo": "56"
+        }
+      },
+      {
+        "conclusion": "Si no existen beneficiarios designados, el dinero se entrega según lo previsto en la legislación común.",
+        "fuente": "F1",
+        "cita_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.",
+        "condiciones": [
+          "Que no existieren beneficiarios"
+        ],
+        "excepciones": [],
+        "ref": {
+          "documento": "Ley de Instituciones de Crédito",
+          "articulo": "56"
+        }
+      }
+    ],
+    "elementos": [
+      {
+        "elemento": "contenido",
+        "estado": "cubierto",
+        "respuesta": "La institución entrega el dinero a los beneficiarios designados por escrito o según la legislación común si no los hay.",
+        "fuente": "F1",
+        "cita_literal": "la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios"
+      },
+      {
+        "elemento": "condiciones",
+        "estado": "cubierto",
+        "respuesta": "Aplica si el titular dejó beneficiarios por escrito; si falta este requisito, se aplican los términos de la legislación común.",
+        "fuente": "F1",
+        "cita_literal": "Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común."
+      }
+    ],
+    "interpretaciones": [],
+    "distinciones": [],
+    "limites": "La ley no detalla cuáles son los términos específicos ni los procedimientos de la legislación común cuando no existen beneficiarios."
+  },
+  "generacion": {
+    "afirmaciones_eliminadas_sin_ancla": [],
+    "fecha": "2026-12-24T16:45:57+00:00",
+    "metodo": "ampliacion_tiktok_v1",
+    "metricas": {
+      "llamadas_ia": {
+        "redactor": 3,
+        "auditor": 1
+      },
+      "llamadas_ia_total": 4,
+      "intentos_analisis": 0,
+      "intentos_redaccion": 2,
+      "investigacion_complementaria": false
+    },
+    "modelos": {
+      "redactor": "gemini-3.6-flash"
+    }
+  },
+  "pregunta_original": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?",
+  "variante": "tiktok",
+  "tipo_pregunta": "obligacion",
+  "revision_razonamiento": [],
+  "copy": "¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular?\n\nDepende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios.\n\nFuente: Ley de Instituciones de Crédito, artículo 56.\n\nEsto es información general, no es asesoría legal.",
+  "auditoria_ia": {
+    "veredicto": "sin_objeciones",
+    "modelo_auditor": "gemma-4-26b-a4b-it",
+    "historial": [
+      {
+        "etapa": "redaccion",
+        "intento": 0,
+        "errores_esquema": [
+          "[condiciones] Generalización: «Esto permite que, si tus necesidades cambian, puedas actualizar quiénes recibirán el diner» se presenta sin la condición que impone Ley de Instituciones de Crédito, art. 56 («…y podra en cualquier tiempo sustituirlos asi como modificar en su caso la proporcion correspondiente a cada uno de ellos en caso de fallecimiento del…»).",
+          "[condiciones] Frase absoluta «Esto permite que, si tus necesidades cambian, puedas actualizar quiénes recibirá» sobre una regla condicionada de F1 («…y podra en cualquier tiempo sustituirlos asi como modificar en su caso la proporcion correspondiente a cada uno de ellos en caso de fallecimiento del…»)."
+        ],
+        "visible": "  \n ¿Quién recibe el dinero de una cuenta bancaria cuando muere su titular? \n ¿QUIÉN RECIBE \n TU CUENTA DEL BANCO \n SI MUERES? \n Depende: lo reciben los beneficiarios designados por escrito, o bien se entrega conforme a la legislación común si no existen beneficiarios. \n DEPENDE DE TUS \n BENEFICIARIOS \n La ley señala que la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios. \n la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios \n Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común. \n SIN BENEFICIARIOS \n Legislación común \n Debes saber que el titular puede cambiar de opinión. La ley indica que podrá en cualquier tiempo sustitu"
+      },
+      {
+        "etapa": "redaccion",
+        "intento": 1,
+        "auditoria_ia": {
+          "veredicto": "sin_objeciones",
+          "cobertura": {
+            "responde_nucleo": true,
+            "faltantes": []
+          },
+          "conclusiones": [
+            {
+              "conclusion": "La institución de crédito entrega el dinero a las personas que el titular haya designado expresamente por escrito como beneficiarios.",
+              "sostenida": "si",
+              "motivo": "La conclusión es una síntesis exacta de la primera parte del artículo 56, que condiciona la entrega a la designación expresa y por escrito."
+            },
+            {
+              "conclusion": "Si no existen beneficiarios designados, el dinero se entrega según lo previsto en la legislación común.",
+              "sostenida": "si",
+              "motivo": "La conclusión refleja fielmente el último párrafo del artículo 56, que establece la legislación común como regla supletoria ante la ausencia de beneficiarios."
+            }
+          ],
+          "objeciones": []
+        }
+      }
+    ],
+    "familia_distinta": true
+  },
+  "version_tiktok": {
+    "de": "R20270228-T184",
+    "huella_guion_base": "5242f03470c4f1d7357a36a5a008dcdc28da46a465a8eafe8e48c7db6b7290b1",
+    "ampliacion": {
+      "tipo": "excepcion",
+      "resumen": "Se agregó la condición/excepción prevista para titulares con Declaración Especial de Ausencia conforme al artículo 56 de la Ley de Instituciones de Crédito, utilizando la cita literal 'la institución de crédito entregará el importe a los beneficiarios, en los términos establecidos en la resolución de la Declaración Especial de Ausencia correspondiente.'"
+    },
+    "version_base": "7c304349ec88f01f",
+    "fecha_calendario": "2027-02-20"
+  }
+}
