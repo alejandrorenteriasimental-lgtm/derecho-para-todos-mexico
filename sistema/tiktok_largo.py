@@ -107,6 +107,7 @@ def candidatos(cal, reg, hoy, env=None):
     for dia in cal.get("dias", []):
         e = dia.get("reel")
         if not e or dia["fecha"] < limite: continue
+        if e.get("fase2"): continue                     # 25-12: los Reels de la fase 2 ya duran más de un minuto
         if env.get("PUBLICAR_HASTA") and dia["fecha"] > env["PUBLICAR_HASTA"]: continue
         if (e.get("tiktok") or {}).get("de_version") == e.get("version"): continue      # ya tiene su versión larga aprobada
         if not _aprobacion_vigente(e): continue

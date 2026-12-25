@@ -359,6 +359,8 @@ def texto_tiktok(pieza_id, copy_completo=None):
     """Descripción para TikTok (≤ 600 caracteres): pregunta-gancho, respuesta breve con su fuente, aviso y hashtags
     sin acentos. Solo reordena y recorta el texto ya aprobado (no agrega afirmaciones nuevas)."""
     import unicodedata
+    if publicador.fase2.es_fase2(pieza_id):           # 25-12: la fase 2 ya tiene su copy definitivo de TikTok (copys_fase2.json)
+        return publicador.fase2.copy_de(pieza_id, "tiktok")[:600]
     c = copy_completo if copy_completo is not None else publicador.texto(pieza_id)
     try:
         g = json.loads((publicador.RAIZ / "piezas" / pieza_id / "guion.json").read_text())

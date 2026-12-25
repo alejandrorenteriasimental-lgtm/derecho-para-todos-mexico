@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import publicar, instagram, youtube
+import publicar, instagram, youtube, fase2
 
 RAIZ = Path(__file__).resolve().parent.parent
 CAL = RAIZ / "data" / "calendario_lanzamiento.json"
@@ -156,6 +156,7 @@ def version_ig(pieza):
 
 
 def texto(pieza):
+    if fase2.es_fase2(pieza): return fase2.copy_de(pieza, "facebook")    # 25-12: piezas de la fase 2 (sin guion.json)
     g = json.loads((RAIZ / "piezas" / pieza / "guion.json").read_text())
     return g.get("copy") or g["titulo"]
 
@@ -207,7 +208,20 @@ def comprobar_entrada(e, f, ahora=None):
     return True
 
 
+def portada_de(e, carpeta, env, bajar):
+    """25-12: portada diseñada del Reel de la fase 2 (miniatura de Facebook). Solo si el archivo descargado tiene la huella
+    registrada; si falta o no coincide, el Reel se programa igual, sin miniatura."""
+    p = e.get("portada")
+    if not p: return None
+    try:
+        f = bajar({**p, "pieza": e["pieza"]}, carpeta, env)
+        return f if hashlib.sha256(Path(f).read_bytes()).hexdigest() == p["sha256"] else None
+    except Exception:
+        return None
+
+
 def titulo(pieza):
+    if fase2.es_fase2(pieza): return fase2.titulo_de(pieza)
     g = json.loads((RAIZ / "piezas" / pieza / "guion.json").read_text())
     return g.get("titulo") or (g.get("pieza") or {}).get("titular") or pieza
 
@@ -237,9 +251,10 @@ def desde_efectivo(env, cal):
     adel = env.get("ADELANTO_AUTORIZADO")
     if adel:
         dias = {d["fecha"]: d for d in cal.get("dias", [])}
-        ok = lambda e: bool(e and e.get("version") and e.get("sha256") and e.get("asset_id"))
+        ok = lambda e: bool(e and e.get("version") and e.get("sha256") and (e.get("asset_id") or e.get("tarjetas")))
         f, n = datetime.fromisoformat(adel).date(), 0
-        while all(ok(dias.get((f + timedelta(n)).isoformat(), {}).get(x)) for x in ("imagen", "reel")): n += 1
+        dia = lambda n: dias.get((f + timedelta(n)).isoformat(), {})
+        while ok(dia(n).get("reel")) and (ok(dia(n).get("imagen")) or ok(dia(n).get("carrusel"))): n += 1   # 25-12: el carrusel de la fase 2 ocupa el lugar de la imagen
         if n >= int(env.get("ADELANTO_RESERVA") or 45): return adel
     return env.get("PUBLICAR_DESDE")
 
@@ -275,7 +290,8 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
                     elif fmt == "carrusel":
                         r = publicar.publicar_carrusel(e["pieza"], f, texto_red(e, "facebook"), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
                     else:
-                        r = publicar.publicar_reel(e["pieza"], f, texto_red(e, "facebook"), huella, int(cuando.timestamp()), modo=modo, env=env, http=http)
+                        r = publicar.publicar_reel(e["pieza"], f, texto_red(e, "facebook"), huella, int(cuando.timestamp()), modo=modo, env=env, http=http,
+                                                   portada=portada_de(e, carpeta, env, bajar))
                     acc["facebook"] = r.get("estado")
                     if fmt in VIDEO:            # YouTube (Shorts): se programa igual que Facebook; sus errores no detienen nada más
                         try:

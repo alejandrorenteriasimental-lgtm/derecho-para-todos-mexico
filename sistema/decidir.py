@@ -11,6 +11,7 @@ Piezas derivadas (16-11-2026), con su propia versión y aprobación (nunca la de
   · <ID>-TT  versión larga solo para TikTok (sistema/tiktok_largo.py; registro estado/tiktok_largo.json).
   · Y<AAAAMMDD>-SEM  video largo semanal de YouTube (sistema/youtube_semanal.py; registro estado/youtube_semanal.json).
   · D<AAAAMMDD>-<sufijo>  documental semanal de YouTube (26-11-2026; sistema/documental.py; registro estado/documentales.json).
+  · F2-<AAAAMMDD>-R / -C  Reel y carrusel de la fase 2 (25-12-2026; sistema/fase2.py; registro estado/fase2.json).
   Se aprueban igual: aprobar <pieza> <versión> --por "…" --delegada; el veto de las 72 h es «rechazar … --nota».
 
 El script solo AÑADE una fila a estado/aprobaciones.jsonl (quién, cuándo, versión, huellas) después de comprobar que la
@@ -20,7 +21,7 @@ aplica la decisión al iniciar (revision.aplicar), con la misma doble comprobaci
 import argparse, json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import cola, documental, revision, tiktok_largo, youtube_semanal
+import cola, documental, fase2, revision, tiktok_largo, youtube_semanal
 
 
 class VersionDistinta(Exception):
@@ -38,6 +39,8 @@ def decidir(c, pid, decision, ver, por, nota="", canal="chat"):
         return youtube_semanal.decidir(pid, decision, ver, por, nota, canal)
     if documental.es_documental(pid):
         return documental.decidir(pid, decision, ver, por, nota, canal)
+    if fase2.es_fase2(pid):                       # 25-12-2026: Reels (F2-AAAAMMDD-R) y carruseles (F2-AAAAMMDD-C) de la fase 2
+        return fase2.decidir(pid, decision, ver, por, nota, canal)
     t = c["trabajos"].get(pid)
     if not t or t["estado"] != "REVISION_HUMANA":
         raise VersionDistinta(f"{pid} no está en revisión humana")
@@ -64,7 +67,7 @@ if __name__ == "__main__":
             r = t.get("revision") or {}
             print(json.dumps({"pieza": t["id"], "formato": t.get("formato"), "version": r.get("version"), "preparada": r.get("preparada"),
                               "archivo": revision.principal(t["id"], t.get("formato", "reel"))}, ensure_ascii=False))
-        for x in tiktok_largo.pendientes() + youtube_semanal.pendientes() + documental.pendientes():
+        for x in tiktok_largo.pendientes() + youtube_semanal.pendientes() + documental.pendientes() + fase2.pendientes():
             print(json.dumps(x, ensure_ascii=False))
         sys.exit(0)
     if not (a.pieza and a.version and a.por): ap.error("faltan pieza, versión o --por")

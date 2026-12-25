@@ -288,7 +288,10 @@ def ciclo(dueño, transporte_fuentes=verificador.transporte_resiliente, http_met
 def _en_calendario(pid):
     try: cal = json.loads((RAIZ / "data" / "calendario_lanzamiento.json").read_text())
     except (OSError, ValueError): return False
-    return any(d[f]["pieza"] == pid for d in cal.get("dias", []) for f in ("imagen", "reel"))
+    # 25-12: los días de la fase 2 pueden no tener «imagen»; la pieza sustituida (respaldo_formato_anterior) sigue
+    # contando como del calendario para que el ciclo nunca la publique por su cuenta.
+    return any((d.get(f) or {}).get("pieza") == pid for d in cal.get("dias", []) for f in ("imagen", "reel")) or \
+        any((x or {}).get("pieza") == pid for d in cal.get("dias", []) for x in (d.get("respaldo_formato_anterior") or {}).values())
 
 
 def _publicar(c, t, modo, env, http_meta, resumen, retomar=False):

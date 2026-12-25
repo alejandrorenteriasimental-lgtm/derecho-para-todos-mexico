@@ -1,0 +1,93 @@
+# Fase 2 (25-12-2026; sistema/fase2.py): produce en paralelo los Reels y carruseles indicados, les hace el control final
+# (cuadros, narración con Whisper, copy, portada, cita literal del carrusel), sube el MP4/PNG final y la portada al release
+# «fase2-2027» y deja cada pieza en REVISION_HUMANA con su versión (o en CONTROL_FALLIDO con sus fallas). Hoja de contacto
+# de cada Reel en pilotos/salida2/control_f2/ para la revisión de cuadros. No aprueba ni publica nada: la aprobación
+# delegada se registra después con  python sistema/decidir.py aprobar <ID> <versión> --por "…" --delegada  (72 h de veto)
+# y la entrada al calendario con  python sistema/fase2.py calendario <ID> …
+# Disparo: workflow_dispatch, o push a main que cambie estado/fase2_solicitud.json ({"ids": [...]}). Costo: 0 MXN.
+name: fase2
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "IDs F2-AAAAMMDD-R / -C separados por espacio", required: true }
+      grupos: { description: "trabajos en paralelo", required: false, default: "8" }
+  push:
+    branches: [main]
+    paths: [estado/fase2_solicitud.json]
+concurrency: { group: fase2, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { grupos: "${{ steps.g.outputs.grupos }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: g
+        env: { IDS: "${{ inputs.ids }}", GRUPOS: "${{ inputs.grupos || '8' }}" }
+        run: |
+          [ -n "$IDS" ] || IDS=$(python3 -c "import json;print(' '.join(json.load(open('estado/fase2_solicitud.json'))['ids']))")
+          echo "grupos=$(python3 sistema/fase2.py grupos $IDS)" >> "$GITHUB_OUTPUT"
+  producir:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { ids: "${{ fromJSON(needs.plan.outputs.grupos) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: ffmpeg estático (caché)
+        uses: actions/cache@v4
+        with: { path: ~/ffmpeg-static, key: ffmpeg-btbn-v1 }
+      - name: Dependencias
+        timeout-minutes: 20
+        run: |
+          bash sistema/apt.sh
+          pip install -q -r requirements.txt playwright sherpa-onnx imagehash
+          python -m playwright install --with-deps chromium
+      - name: Modelos de voz (caché)
+        uses: actions/cache@v4
+        with: { path: models, key: modelos-v0.3-kokoro1.0-completo-piper-claude-whisper-small }
+      - name: Descargar modelos si faltan (GitHub Releases, sin costo)
+        run: |
+          bash sistema/descargar_modelos.sh
+          if [ ! -s models/asr/sherpa-onnx-whisper-small/small-encoder.int8.onnx ]; then
+            mkdir -p models/asr && curl -fsSL --retry 3 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2 | tar -xj -C models/asr
+          fi
+      - name: Producir, controlar y respaldar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IDS: ${{ matrix.ids }}
+          FRAGMENTO: fragmento.json
+        run: python sistema/fase2.py producir $IDS
+      - name: Fragmento
+        if: always()
+        run: |
+          mkdir -p frag/control_f2 && cp fragmento.json "frag/$(echo '${{ matrix.ids }}' | cut -d' ' -f1).json" 2>/dev/null || true
+          cp pilotos/salida2/control_f2/*.jpg frag/control_f2/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "frag-${{ strategy.job-index }}", path: frag, retention-days: 7 }
+  guardar:
+    needs: producir
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { pattern: frag-*, path: frag, merge-multiple: true }
+      - name: Unir y guardar
+        run: |
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main || true
+            mkdir -p pilotos/salida2/control_f2 && cp frag/control_f2/*.jpg pilotos/salida2/control_f2/ 2>/dev/null || true
+            python3 sistema/fase2.py fusionar frag/*.json
+            git add estado/fase2.json && git add -f pilotos/salida2/control_f2/*.jpg 2>/dev/null || true
+            git diff --cached --quiet && break
+            git commit -qm "fase2: producción y control (${{ github.run_id }})" && git push -q && break
+            git reset -q --hard origin/main
+          done
