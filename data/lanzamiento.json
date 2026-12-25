@@ -2,7 +2,7 @@
  "descripcion": "Autorización de lanzamiento del responsable. La publicación real requiere PUBLICAR=1 y LANZAMIENTO_AUTORIZADO=SI; se registran aquí (auditable en git) porque las variables del repositorio no se pueden fijar desde la sesión. Paro de emergencia: variable PAUSA_PUBLICACION=1 o estado/pausa_publicacion.json (docs/paro_emergencia.md); para revocar, poner PUBLICAR en 0.",
  "PUBLICAR": "1",
  "LANZAMIENTO_AUTORIZADO": "SI",
- "PUBLICAR_HASTA": "2027-02-20",
+ "PUBLICAR_HASTA": "2027-02-28",
  "IG_REELS": "corto",
  "IG_REEL_MAX_S": "45.5",
  "YOUTUBE": "1",
@@ -101,5 +101,12 @@
   "estado": "preparado, NO activo",
   "regla": "TIKTOK_MODO=\"bandeja\" (flujo actual: borrador en la bandeja). Solo el responsable puede cambiarlo a \"directo\", y únicamente después de que TikTok apruebe la auditoría (App Review + Direct Post) y de reconectar la cuenta con video.publish. Aun en modo directo, solo se publica la versión exacta con su consentimiento registrado (página «Programar publicaciones» → issue → tiktok-consentimiento.yml); lo demás sigue a la bandeja.",
   "documentacion": "docs/tiktok_auditoria.md"
- }
+ },
+ "historial_autorizaciones": [
+  {
+   "fecha": "2026-12-25",
+   "cambio": "PUBLICAR_HASTA 2027-02-20 → 2027-02-28",
+   "base": "Decisión del responsable (13-12-2026): Fase 2 del 01-01 al 28-02-2027 con todo programado; 25-12: «1 APROBADO» y «en todos lados comience la etapa dos al mismo tiempo»."
+  }
+ ]
 }
