@@ -25,11 +25,23 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
         run: python sistema/tiktok_programar.py preparar 7
+      - name: Entrega diaria de TikTok (sitio/tiktok/index.html; 25-12-2026)
+        # La API de borradores no acepta texto ni portada para video: la página reúne copy, video, portada y la etiqueta de IA.
+        env:
+          TIKTOK: ${{ vars.TIKTOK }}
+        run: python sistema/tiktok_entrega.py 7
       - name: Guardar
         run: |
           git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
-          git add estado/tiktok_programacion.json estado/tiktok_token.enc 2>/dev/null || true
+          git add estado/tiktok_programacion.json estado/tiktok_token.enc sitio/tiktok/index.html 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "tiktok-programacion ${{ github.run_id }}" && git pull --rebase -q && git push)
+      - name: Publicar el sitio en gh-pages (como sitio.yml; un push con GITHUB_TOKEN no dispara sitio.yml)
+        run: |
+          rm -rf /tmp/sitio && cp -r sitio /tmp/sitio && cd /tmp/sitio
+          git init -q -b gh-pages
+          git config user.name "dpt-bot" && git config user.email "dpt-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "sitio desde main ${GITHUB_SHA::8} + entrega TikTok (${{ github.run_id }})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
 
   aviso_falla:   # 13-12-2026: si algo falla, abre (una sola vez por día y flujo) un issue asignado al responsable; GitHub le avisa por correo y en la app
     needs: [preparar]
