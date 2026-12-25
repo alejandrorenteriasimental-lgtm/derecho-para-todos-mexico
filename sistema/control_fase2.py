@@ -56,6 +56,19 @@ def texto_narrado(sid):
     return " ".join(e.get("texto", "") for e in s["escenas"]), max((w["fin"] for w in s.get("palabras") or []), default=None)
 
 
+def por_escenas(voz, sid):
+    """Transcribe cada escena por separado (cortes en los límites de escena del spec_resuelto, sin margen)."""
+    import tempfile, soundfile as sf, voces
+    s = json.loads((RAIZ / "pilotos" / "salida2" / sid / "spec_resuelto.json").read_text())
+    a, sr = sf.read(voz, dtype="float32"); textos = []
+    with tempfile.TemporaryDirectory() as t:
+        for i, e in enumerate(s["escenas"]):
+            seg = a[int(e["ini"] * sr): int(e["fin"] * sr)]
+            if len(seg) < sr // 4: continue
+            f = Path(t) / f"{i}.wav"; sf.write(f, seg, sr); textos.append(voces.transcribir(f))
+    return " ".join(textos)
+
+
 def control_copy(clave):
     import copys_fase2
     _, fallas = copys_fase2.revisar()
@@ -78,7 +91,11 @@ def reel(pid):
     if vacios: fallas.append(f"{vacios} cuadros vacíos")
     if congelados > max(2, len(q) // 6): fallas.append(f"{congelados} pares de cuadros congelados")
     hoja(mp4, SAL / f"{pid}.jpg"); c["hoja"] = str((SAL / f"{pid}.jpg").relative_to(RAIZ))
-    hyp = voces.transcribir(RAIZ / "pilotos" / "salida2" / sid / "voz.wav"); w = wer_equivalente(ref, hyp)
+    voz = RAIZ / "pilotos" / "salida2" / sid / "voz.wav"
+    hyp = voces.transcribir(voz); w = wer_equivalente(ref, hyp)
+    if w > WER_MAX:   # Whisper en ventanas fijas de 28 s puede perder una frase en el corte: se mide escena por escena
+        hyp2 = por_escenas(voz, sid); w2 = wer_equivalente(ref, hyp2)
+        if w2 < w: hyp, w = hyp2, w2; c["wer_por_escena"] = True
     c["wer_pct"] = round(100 * w, 1)
     if w > WER_MAX: fallas.append(f"WER {100 * w:.1f} % > {100 * WER_MAX:.0f} %"); c["transcripcion"] = hyp
     if not portada: fallas.append("sin portada")
