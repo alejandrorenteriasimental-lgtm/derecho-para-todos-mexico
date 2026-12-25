@@ -2039,6 +2039,27 @@
      ],
      "sha256": "b5b95e655ad35560605040f27890d8823476fde76144d6d0e4d37244cb9fc97f",
      "motivo": "I20270115-T140 ya está programada en facebook; la sustitución espera la confirmación del responsable para cancelarla"
+    },
+    "reel": {
+     "pieza": "F2-20270108-R",
+     "version": "b45b431cdbaa38be",
+     "hora": "19:00",
+     "clave_copy": "2027-01-08|Reel explicación",
+     "titulo": "Aguinaldo: ¿y si no te lo pagaron?",
+     "fase2": true,
+     "aprobada": "2026-12-25T21:38:08+00:00",
+     "aprobacion": "delegada (72 h de veto)",
+     "release": "fase2-2027",
+     "archivo": "F2_0108_aguinaldo.mp4",
+     "sha256": "a8e03b891051ff23c45a29cd8570ffa1dbc448c59f715d76ed856a6e0061fabe",
+     "asset_id": 942821576,
+     "duracion_s": 69.9,
+     "portada": {
+      "archivo": "F2_0108_aguinaldo.jpg",
+      "sha256": "ae21c140d5681e5f7af20ceec4d3abc2724ad78f7004de7187ff8000ee76ea23",
+      "asset_id": 942822528
+     },
+     "motivo": "R20270114-T139 ya está programada en facebook, youtube; la sustitución espera la confirmación del responsable para cancelarla"
     }
    }
   },
@@ -2652,6 +2673,29 @@
      "aprobacion": "delegada (72 h de veto)",
      "de_version": "b02ec1f6fd011883",
      "duracion_s": 61.5
+    }
+   },
+   "fase2_en_espera": {
+    "reel": {
+     "pieza": "F2-20270117-R",
+     "version": "c325443519ba06cb",
+     "hora": "19:00",
+     "clave_copy": "2027-01-17|Reel documento animado",
+     "titulo": "¿Te pueden detener sin orden?",
+     "fase2": true,
+     "aprobada": "2026-12-25T21:38:08+00:00",
+     "aprobacion": "delegada (72 h de veto)",
+     "release": "fase2-2027",
+     "archivo": "F2_0117_detencion.mp4",
+     "sha256": "0c4e52b8233c463c7b5d3821ce4c2c11765298b0ac6c283c1eb9b82eb9c54396",
+     "asset_id": 942818602,
+     "duracion_s": 86.5,
+     "portada": {
+      "archivo": "F2_0117_detencion.jpg",
+      "sha256": "02f01f1181985cd7a9385e5d4c2bfbf429fbab92b17f96bc4521bd9bbf596107",
+      "asset_id": 942818834
+     },
+     "motivo": "R20270126-T151 ya está programada en facebook, youtube; la sustitución espera la confirmación del responsable para cancelarla"
     }
    }
   },
@@ -4412,28 +4456,52 @@
     "aprobacion": "delegada (72 h de veto)",
     "estado_cola": "REVISION_HUMANA"
    },
-   "reel": {
-    "pieza": "R20270217-T173",
-    "version": "c5772e44f1dfd456",
-    "hora": "19:00",
-    "archivo": "R20270217-T173_final.mp4",
-    "sha256": "6aae6c9292bda9409b9359c5570a93da3504c73fbc4da0cc2da780e5a33fa7da",
-    "asset_id": 795685866,
-    "release": "piezas-2026-11-2",
-    "aprobada": "2026-11-26T12:09:40+00:00",
-    "aprobacion": "delegada (72 h de veto)",
-    "estado_cola": "REVISION_HUMANA",
-    "tiktok": {
-     "pieza": "R20270217-T173-TT",
-     "version": "2c0c2cc74ced68c4",
-     "archivo": "R20270217-T173-TT_final.mp4",
-     "sha256": "16eb852e1781cd9e1a9773997809de2c9aeaf7bcbbe66b140ea2cc6a26718312",
-     "asset_id": 915609447,
-     "release": "piezas-2026-12",
-     "aprobada": "2026-12-21T11:58:39+00:00",
+   "respaldo_formato_anterior": {
+    "reel": {
+     "pieza": "R20270217-T173",
+     "version": "c5772e44f1dfd456",
+     "hora": "19:00",
+     "archivo": "R20270217-T173_final.mp4",
+     "sha256": "6aae6c9292bda9409b9359c5570a93da3504c73fbc4da0cc2da780e5a33fa7da",
+     "asset_id": 795685866,
+     "release": "piezas-2026-11-2",
+     "aprobada": "2026-11-26T12:09:40+00:00",
      "aprobacion": "delegada (72 h de veto)",
-     "de_version": "c5772e44f1dfd456",
-     "duracion_s": 66.4
+     "estado_cola": "REVISION_HUMANA",
+     "tiktok": {
+      "pieza": "R20270217-T173-TT",
+      "version": "2c0c2cc74ced68c4",
+      "archivo": "R20270217-T173-TT_final.mp4",
+      "sha256": "16eb852e1781cd9e1a9773997809de2c9aeaf7bcbbe66b140ea2cc6a26718312",
+      "asset_id": 915609447,
+      "release": "piezas-2026-12",
+      "aprobada": "2026-12-21T11:58:39+00:00",
+      "aprobacion": "delegada (72 h de veto)",
+      "de_version": "c5772e44f1dfd456",
+      "duracion_s": 66.4
+     },
+     "sustituida": "2026-12-25T21:38:08+00:00",
+     "por": "F2-20270210-R"
+    }
+   },
+   "reel": {
+    "pieza": "F2-20270210-R",
+    "version": "4ca97e4ba83a9c4b",
+    "hora": "19:00",
+    "clave_copy": "2027-02-10|Reel documento animado",
+    "titulo": "Urgencias médicas: no te pueden negar la atención",
+    "fase2": true,
+    "aprobada": "2026-12-25T21:38:08+00:00",
+    "aprobacion": "delegada (72 h de veto)",
+    "release": "fase2-2027",
+    "archivo": "F2_0210_urgencias.mp4",
+    "sha256": "08472046de166d311360ca889670715d3f2da019cced212e28bc29d00c83bcc0",
+    "asset_id": 942818825,
+    "duracion_s": 87.7,
+    "portada": {
+     "archivo": "F2_0210_urgencias.jpg",
+     "sha256": "c2dff86d88a48c1dbb4beb774c3b04e0fe973d1de4a6840fdfd823ae42dd8a30",
+     "asset_id": 942819122
     }
    }
   },
