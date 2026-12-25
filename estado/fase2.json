@@ -628,6 +628,16 @@
   "tema": "Guía: Aguinaldo: ¿y si no te lo pagaron?"
  },
  "F2-20270108-R": {
+  "archivos": [
+   {
+    "archivo": "F2_0108_aguinaldo.mp4",
+    "asset": "F2-20270108-R__a8e03b891051__F2_0108_aguinaldo.mp4",
+    "asset_id": 942821576,
+    "bytes": 51242176,
+    "release": "fase2-2027",
+    "sha256": "a8e03b891051ff23c45a29cd8570ffa1dbc448c59f715d76ed856a6e0061fabe"
+   }
+  ],
   "clave": "2027-01-08|Reel explicación",
   "controles": {
    "clave": "2027-01-08|Reel explicación",
@@ -637,17 +647,35 @@
     "vacios": 0
    },
    "duracion_s": 69.9,
-   "fallas": [
-    "WER 13.8 % > 3 %"
-   ],
+   "fallas": [],
    "hoja": "pilotos/salida2/control_f2/F2-20270108-R.jpg",
-   "ok": false,
+   "ok": true,
    "pieza": "F2-20270108-R",
-   "transcripcion": "Ya es enero y el aguinaldo de Ana nunca llegó. Su patrón le dice que ya es muy tarde. Se le pasó la fecha para reclamarlo. Primero lo que dice la ley. El artículo 87 marca que el aguinaldo debe pagarse antes del día 20 de diciembre, equivalente a 15 días de salario, por lo menos. Es decir, 15 días de salario como mínimo. Y si trabajaste menos de un año, te toca la parte proporcional al tiempo trabajado. Por ejemplo, con un salario de 300 pesos diarios, el mínimo sería en 4.500 pesos. Y si ya pasó la fecha, el artículo 516 dice que como regla general, las acciones de trabajo prescriben en un año, contado desde el día siguiente a que la obligación es exigible. Así que, en general, el aguinaldo que no te pagaron en diciembre todavía se puede reclamar, aunque la ley tiene excepciones para otros casos. Aplica a quien trabaja bajo la Ley Federal del Trabajo.",
-   "wer_pct": 13.8
+   "wer_pct": 2.6,
+   "wer_por_escena": true
   },
-  "estado": "CONTROL_FALLIDO",
-  "fecha": "2027-01-08"
+  "estado": "REVISION_HUMANA",
+  "fecha": "2027-01-08",
+  "formato": "Reel explicación",
+  "fundamento": "LFT 87",
+  "hora": "19:00",
+  "huella_archivo": "a8e03b891051ff23c45a29cd8570ffa1dbc448c59f715d76ed856a6e0061fabe",
+  "huella_guion": "05a379310ddfb70dc36b1a7ac488d80285572adaf7a5f076fe0127c8aab814ef",
+  "id_salida": "F2_0108_aguinaldo",
+  "portada": {
+   "archivo": "F2_0108_aguinaldo.jpg",
+   "asset": "F2-20270108-R__ae21c140d568__F2_0108_aguinaldo.jpg",
+   "asset_id": 942822528,
+   "bytes": 203794,
+   "release": "fase2-2027",
+   "sha256": "ae21c140d5681e5f7af20ceec4d3abc2724ad78f7004de7187ff8000ee76ea23"
+  },
+  "revision": {
+   "preparada": "2026-12-25T21:19:55+00:00",
+   "version": "b45b431cdbaa38be"
+  },
+  "spec": "pilotos/specs_fase2/F2_0108_aguinaldo.json",
+  "tema": "Aguinaldo: ¿y si no te lo pagaron?"
  },
  "F2-20270109-R": {
   "archivos": [
@@ -1250,6 +1278,55 @@
   },
   "spec": "pilotos/specs_fase2/F2_0116_defectuoso.json",
   "tema": "El regalo salió defectuoso: garantía y cambio"
+ },
+ "F2-20270117-R": {
+  "archivos": [
+   {
+    "archivo": "F2_0117_detencion.mp4",
+    "asset": "F2-20270117-R__0c4e52b8233c__F2_0117_detencion.mp4",
+    "asset_id": 942818602,
+    "bytes": 60530668,
+    "release": "fase2-2027",
+    "sha256": "0c4e52b8233c463c7b5d3821ce4c2c11765298b0ac6c283c1eb9b82eb9c54396"
+   }
+  ],
+  "clave": "2027-01-17|Reel documento animado",
+  "controles": {
+   "clave": "2027-01-17|Reel documento animado",
+   "cuadros": {
+    "congelados": 1,
+    "muestras": 43,
+    "vacios": 0
+   },
+   "duracion_s": 86.5,
+   "fallas": [],
+   "hoja": "pilotos/salida2/control_f2/F2-20270117-R.jpg",
+   "ok": true,
+   "pieza": "F2-20270117-R",
+   "wer_pct": 2.6
+  },
+  "estado": "REVISION_HUMANA",
+  "fecha": "2027-01-17",
+  "formato": "Reel documento animado",
+  "fundamento": "CPEUM 16 (flagrancia)",
+  "hora": "19:00",
+  "huella_archivo": "0c4e52b8233c463c7b5d3821ce4c2c11765298b0ac6c283c1eb9b82eb9c54396",
+  "huella_guion": "ae0b589e21f37f2fc128a2683e0e91d6d0feb096e94d770e13545ac722f630bf",
+  "id_salida": "F2_0117_detencion",
+  "portada": {
+   "archivo": "F2_0117_detencion.jpg",
+   "asset": "F2-20270117-R__02f01f118198__F2_0117_detencion.jpg",
+   "asset_id": 942818834,
+   "bytes": 166652,
+   "release": "fase2-2027",
+   "sha256": "02f01f1181985cd7a9385e5d4c2bfbf429fbab92b17f96bc4521bd9bbf596107"
+  },
+  "revision": {
+   "preparada": "2026-12-25T21:18:57+00:00",
+   "version": "c325443519ba06cb"
+  },
+  "spec": "pilotos/specs_fase2/F2_0117_detencion.json",
+  "tema": "¿Te pueden detener sin orden?"
  },
  "F2-20270118-R": {
   "archivos": [
@@ -3084,6 +3161,16 @@
   "tema": "Reparto de utilidades: quién y cuándo"
  },
  "F2-20270210-R": {
+  "archivos": [
+   {
+    "archivo": "F2_0210_urgencias.mp4",
+    "asset": "F2-20270210-R__08472046de16__F2_0210_urgencias.mp4",
+    "asset_id": 942818825,
+    "bytes": 55350330,
+    "release": "fase2-2027",
+    "sha256": "08472046de166d311360ca889670715d3f2da019cced212e28bc29d00c83bcc0"
+   }
+  ],
   "clave": "2027-02-10|Reel documento animado",
   "controles": {
    "clave": "2027-02-10|Reel documento animado",
@@ -3093,17 +3180,35 @@
     "vacios": 0
    },
    "duracion_s": 87.7,
-   "fallas": [
-    "WER 3.7 % > 3 %"
-   ],
+   "fallas": [],
    "hoja": "pilotos/salida2/control_f2/F2-20270210-R.jpg",
-   "ok": false,
+   "ok": true,
    "pieza": "F2-20270210-R",
-   "transcripcion": "Ana llevó a su mamá a una clínica privada con un fuerte dolor en el pecho. En la entrada le dijeron, \"Sin seguro no la atendemos. Pueden negarse. No, si es una urgencia que pone en peligro su vida.\" La ley general de salud lo castiga como delito. El artículo 469 castiga al profesional, técnico o auxiliar de la atención médica, que sin causa justificada, se niegue a prestar asistencia a una persona, caso de notoria a urgencia, poniendo en peligro su vida. La pena es de seis meses a cinco años de prisión, además de una multa y la suspensión para ejercer la profesión hasta por dos años. Y si en una urgencia el paciente no puede decidir y no hay un familiar que autorice, la ley dice que el prestador de servicios de salud procederá de inmediato para preservar la vida y salud del usuario. La ley también dice que si ahí no pueden atenderte, deben cuidar que te trasladen al lugar más cercano donde sí puedan. Que una embarazada con una urgencia obstétrica debe recibir atención expedita en las unidades que puedan atenderla, sin importar su afiliación. Y que esto aplica en todo el país. Si te la niegan, primero tu salud busca otra atención o llama al 911. Anota nombres, lugar y hora. Y presenta tu denuncia ante el Ministerio Público. Esto es información general, no asesoría en una emergencia llama al 911.",
-   "wer_pct": 3.7
+   "wer_pct": 2.4,
+   "wer_por_escena": true
   },
-  "estado": "CONTROL_FALLIDO",
-  "fecha": "2027-02-10"
+  "estado": "REVISION_HUMANA",
+  "fecha": "2027-02-10",
+  "formato": "Reel documento animado",
+  "fundamento": "LGS 51 Bis 2, 55, 64 Bis 1 y 469",
+  "hora": "19:00",
+  "huella_archivo": "08472046de166d311360ca889670715d3f2da019cced212e28bc29d00c83bcc0",
+  "huella_guion": "dbd5194d82042f9f092aa3f049f3760ebb1020c3110fbd466abe9282cb8915aa",
+  "id_salida": "F2_0210_urgencias",
+  "portada": {
+   "archivo": "F2_0210_urgencias.jpg",
+   "asset": "F2-20270210-R__c2dff86d88a4__F2_0210_urgencias.jpg",
+   "asset_id": 942819122,
+   "bytes": 215056,
+   "release": "fase2-2027",
+   "sha256": "c2dff86d88a48c1dbb4beb774c3b04e0fe973d1de4a6840fdfd823ae42dd8a30"
+  },
+  "revision": {
+   "preparada": "2026-12-25T21:19:01+00:00",
+   "version": "4ca97e4ba83a9c4b"
+  },
+  "spec": "pilotos/specs_fase2/F2_0210_urgencias.json",
+  "tema": "Urgencias médicas: no te pueden negar la atención"
  },
  "F2-20270211-R": {
   "archivos": [
