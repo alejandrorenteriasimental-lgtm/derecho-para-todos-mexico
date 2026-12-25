@@ -317,6 +317,38 @@ def fusionar(fragmentos):
     guardar(reg); return reg
 
 
+ESTADO_PIEZAS = RAIZ / "docs" / "fase2" / "estado_piezas.json"
+
+
+def actualizar_estado_piezas(cal_path=None, ops=None):
+    """docs/fase2/estado_piezas.json: aprobada, versión, lugar en el calendario y programación por red. «programada»
+    es True solo cuando la red confirmó la programación o publicación (operaciones.jsonl); si no, dice por qué falta."""
+    est = json.loads(ESTADO_PIEZAS.read_text()); reg = cargar()
+    cal = json.loads(Path(cal_path or CAL).read_text()); ops = ops if ops is not None else (OPS.read_text().splitlines() if OPS.exists() else [])
+    lugar = {}
+    for d in cal["dias"]:
+        for k in ("reel", "carrusel"):
+            if (d.get(k) or {}).get("fase2"): lugar[d[k]["pieza"]] = "calendario"
+        for k, e in (d.get("fase2_en_espera") or {}).items(): lugar[e["pieza"]] = "en_espera"
+    for clave, s in est.items():
+        if not clave.split("|")[1].startswith(("Reel", "Carrusel")): continue
+        pid = id_de(clave); v = reg.get(pid) or {}
+        s["pieza"] = pid; s["aprobada"] = v.get("estado") == "APROBADA"
+        if v.get("revision"): s["version"] = v["revision"]["version"]
+        if v.get("estado") == "CONTROL_FALLIDO": s["control"] = v.get("controles", {}).get("fallas")
+        else: s.pop("control", None)
+        s["calendario"] = lugar.get(pid, "fuera")
+        redes = ya_programada(pid, ops)
+        motivo = {"calendario": "en calendario: se programa al terminar el veto de 72 h", "en_espera": "en espera: la pieza anterior ya está programada",
+                  "fuera": "sin aprobar"}[s["calendario"]]
+        aplica = ("facebook", "instagram") if pid.endswith("-C") else ("facebook", "instagram", "tiktok", "youtube")
+        s["programada"] = {r: (True if r in redes else motivo) if r in aplica else "no aplica" for r in ("facebook", "instagram", "tiktok", "youtube")}
+        if pid.endswith("-R") and "instagram" not in redes and (v.get("controles") or {}).get("duracion_s", 0) > 45.5:
+            s["programada"]["instagram"] = "no aplica: más de 45.5 s (tope de Instagram por API)"
+    ESTADO_PIEZAS.write_text(json.dumps(est, ensure_ascii=False, indent=1) + "\n")
+    return est
+
+
 def copy_de(pid, red="facebook"):
     v = cargar().get(pid) or {}
     pl = json.loads(COPYS.read_text())["piezas"].get(v.get("clave") or clave_de(pid)[0]) or {}
@@ -338,6 +370,7 @@ if __name__ == "__main__":
         if os.environ.get("FRAGMENTO"):
             reg = cargar(); Path(os.environ["FRAGMENTO"]).write_text(json.dumps({k: reg[k] for k in args if k in reg}, ensure_ascii=False, indent=1))
     elif acc == "fusionar": fusionar(args)
+    elif acc == "estado": actualizar_estado_piezas()
     elif acc == "grupos":   # IDs → lista JSON de grupos para la matriz de fase2.yml
         n = int(os.environ.get("GRUPOS", "4")); ids = args
         print(json.dumps([" ".join(ids[i::n]) for i in range(min(n, len(ids)))]))
