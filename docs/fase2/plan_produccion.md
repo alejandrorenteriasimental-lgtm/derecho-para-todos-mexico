@@ -190,5 +190,5 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 ### 24-12-2026 (tarde)
 - Re-verificación: estado 76/76 sin cambios (59 Reels, 17 carruseles; 04-01 en 64.0 s), `copys_fase2.py` 270 copys sin fallas y `pytest -m "not vivo"` 480 en verde, 1 omitida (contenedor nuevo: requirements e `imagehash` reinstalados; el repo estaba en HEAD separado y se pasó a `main`). Los commits de operación diaria del 24-12 (T184-TT del formato anterior, documental D20261230-T001) no tocan piezas de la fase 2. Sin piezas nuevas: no quedan pendientes de las prioridades 1 y 2.
 
-### 2026-12-24 (21:13 UTC, ejecución programada)
+### 24-12-2026 (noche)
 - Re-verificación: estado 76/76 sin cambios (59 Reels, 17 carruseles; 04-01 en 64.0 s), `copys_fase2.py` 270 copys sin fallas y `pytest -m "not vivo"` 480 en verde, 1 omitida. Vigilancia de reformas del 24-12: 206 normas revisadas, ninguna retenida nueva. Sin piezas nuevas: no quedan pendientes de las prioridades 1 y 2.
