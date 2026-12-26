@@ -72,10 +72,10 @@ REELS = [
  ("Mitos legales: «si no firmo, no me pueden correr»", "LFT 47", FED, "C"),
 ]
 DOCS = [
- ("Caso Florence Cassez: la detención «en vivo»", "SCJN, ADR 517/2011", "Piloto v3 aprobado por auditoría independiente (ampliar)"),
+ ("¿Puede un juez obligar al Congreso? Publicidad oficial", "SCJN, AR 1359/2015 (Primera Sala, 2017); LGCS", "Verificado contra la sentencia íntegra; auditoría independiente"),   # sustituye «Caso Florence Cassez» (25-12-2026): repetía D20261206-T001; producido como D20270103-T001
  ("¿Por qué 8 horas? Historia de la jornada", "CPEUM 123 (1917); historia", FED),
  ("El amparo: el invento jurídico mexicano", "Historia constitucional; Ley de Amparo", FED),
- ("Divorcio sin causa: cómo cambió la ley", "Código Civil CDMX; criterios SCJN", VER),
+ ("«Menores de 35 años»: la edad en los anuncios de empleo", "SCJN, ADR 992/2014 (Primera Sala)", "Fuente oficial identificada; cotejo con el engrose pendiente"),   # sustituye «Divorcio sin causa» (25-12-2026): se cruzaba con D20261223-T001
  ("El caso Radilla y los derechos humanos", "SCJN expediente Varios 912/2010; CoIDH", VER),
  ("Pensión alimenticia: lo que ha dicho la Corte", "Criterios SCJN", VER),
  ("La reforma de derechos humanos de 2011", "DOF 10-06-2011; CPEUM 1", FED),
