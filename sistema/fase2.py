@@ -2,7 +2,8 @@
 calendario de lanzamiento de los Reels (pilotos/specs_fase2 → MP4 del motor 2) y de los carruseles (pilotos/carruseles_f2
 → PNG 1080×1350).
 
-Identificadores: F2-AAAAMMDD-R (Reel de las 19:00) y F2-AAAAMMDD-C (carrusel de las 09:00). Registro: estado/fase2.json.
+Identificadores: F2-AAAAMMDD-R (Reel de las 19:00), F2-AAAAMMDD-C (carrusel de las 09:00) y F2-AAAAMMDD-K (clip vertical
+de un documental, 14:00; 26-12-2026). Registro: estado/fase2.json.
 Versión = SHA-256 (16 hex) de la especificación + huella del archivo (Reel) o huella del conjunto de tarjetas (carrusel).
 La fila de aprobación (estado/aprobaciones.jsonl) lleva esa versión y huella_archivo = sha256 del MP4 o huella_conjunto
 de las tarjetas, que es lo que comprueba publicador.comprobar_decision.
@@ -34,8 +35,8 @@ CSV_F2 = RAIZ / "docs" / "fase2" / "calendario_fase2.csv"
 COPYS = RAIZ / "docs" / "fase2" / "copys_fase2.json"
 PORTADAS = [RAIZ / "pilotos" / "portadas_f2" / f"{x}.json" for x in ("reels_enero", "reels_febrero")]
 ETIQUETA = "fase2-2027"
-ID_RE = re.compile(r"F2-(\d{8})-([RC])")
-LUGAR = {"R": ("reel", "reel"), "C": ("imagen", "carrusel")}      # (lugar del formato anterior, clave nueva)
+ID_RE = re.compile(r"F2-(\d{8})-([RCK])")
+LUGAR = {"R": ("reel", "reel"), "C": ("imagen", "carrusel"), "K": ("clip", "clip")}   # K: clip del documental (14:00; sin pieza anterior)      # (lugar del formato anterior, clave nueva)
 APROBACION = "delegada (72 h de veto)"
 
 
@@ -77,13 +78,14 @@ def filas_csv():
 
 def id_de(clave):
     fecha, fmt = clave.split("|", 1)
-    return f"F2-{fecha.replace('-', '')}-{'C' if fmt.startswith('Carrusel') else 'R'}"
+    return f"F2-{fecha.replace('-', '')}-{'C' if fmt.startswith('Carrusel') else 'K' if fmt.startswith('Clip') else 'R'}"
 
 
 def clave_de(pid):
     m = ID_RE.fullmatch(pid); f = m.group(1); fecha = f"{f[:4]}-{f[4:6]}-{f[6:]}"
+    pref = {"C": "Carrusel", "K": "Clip", "R": "Reel"}[m.group(2)]
     for r in filas_csv():
-        if r["fecha"] == fecha and ((m.group(2) == "C") == r["formato"].startswith("Carrusel")) and (m.group(2) == "C" or r["formato"].startswith("Reel")):
+        if r["fecha"] == fecha and r["formato"].startswith(pref):
             return f'{r["fecha"]}|{r["formato"]}', r
     raise NoPreparable(f"{pid}: sin fila en calendario_fase2.csv")
 
@@ -106,9 +108,20 @@ def spec_carrusel(clave):
     return xs[0]
 
 
+def spec_clip(fecha):
+    """Especificación del clip vertical de la fase 2 (documentales/<D>/clips_f2/clip<n>.json; sistema/clips_documental.py v2)."""
+    xs = [p for p in sorted((RAIZ / "documentales").glob("*/clips_f2/clip*.json")) if json.loads(p.read_text()).get("fecha") == fecha]
+    if len(xs) != 1: raise NoPreparable(f"{fecha}: {len(xs)} especificaciones de clip")
+    return xs[0]
+
+
 def archivos(pid):
     """(spec, [archivos en orden], portada|None, meta)."""
     clave, fila = clave_de(pid)
+    if pid.endswith("-K"):
+        sp = spec_clip(fila["fecha"]); c = json.loads(sp.read_text()); cid = f'{c["documental"]}_clip{c["n"]}'
+        mp4 = sp.parent / f"{cid}.mp4"; portada = sp.parent / f"{cid}.jpg"
+        return sp, [mp4], portada if portada.exists() else None, {"clave": clave, "fila": fila, "id_salida": cid, "titulo": c["titulo"]}
     if pid.endswith("-C"):
         sp = spec_carrusel(clave); cid = json.loads(sp.read_text())["id"]
         d = RAIZ / "pilotos" / "salida2" / "carruseles_f2" / cid
@@ -138,7 +151,7 @@ def version_local(pid):
     sp, fs, _, _ = archivos(pid)
     if not fs or not all(f.exists() for f in fs): return None, None, None
     hs = sha256(sp); shas = [sha256(f) for f in fs]
-    ha = shas[0] if pid.endswith("-R") else huella_conjunto(shas)
+    ha = shas[0] if not pid.endswith("-C") else huella_conjunto(shas)
     return hashlib.sha256(f"{hs}\n{ha}".encode()).hexdigest()[:16], hs, ha
 
 
@@ -176,7 +189,7 @@ def preparar(pid, controles, env=os.environ, http=None):
     if previo.get("estado") == "APROBADA" and (previo.get("revision") or {}).get("version") == v:
         return previo
     reg[pid] = {"clave": meta["clave"], "fecha": meta["fila"]["fecha"], "hora": meta["fila"]["hora_cdmx"], "formato": meta["fila"]["formato"],
-                "tema": meta["fila"]["tema"], "fundamento": meta["fila"]["fundamento"], "spec": str(sp.relative_to(RAIZ)), "id_salida": meta["id_salida"],
+                "tema": meta.get("titulo") or meta["fila"]["tema"], "fundamento": meta["fila"]["fundamento"], "spec": str(sp.relative_to(RAIZ)), "id_salida": meta["id_salida"],
                 "archivos": sub[:len(fs)], "portada": sub[len(fs)] if portada else None, "huella_guion": hs, "huella_archivo": ha,
                 "estado": "REVISION_HUMANA", "revision": {"version": v, "preparada": ahora()}, "controles": controles}
     guardar(reg); return reg[pid]
@@ -425,6 +438,7 @@ def producir(ids, env=os.environ):
     for pid in ids:
         try:
             sp, fs, _, meta = archivos(pid)
+            if pid.endswith("-K"): producir_clip(sp, env)
             if pid.endswith("-R") and not fs[0].exists():
                 r = subprocess.run([sys.executable, "pilotos/motor2/producir2.py", str(sp)], cwd=RAIZ, capture_output=True, text=True)
                 if r.returncode: raise NoPreparable(f"render: {r.stderr[-400:]}")
@@ -438,6 +452,23 @@ def producir(ids, env=os.environ):
             res[pid] = {"estado": "ERROR", "error": str(x)[:400]}
         print(json.dumps({pid: res[pid]}, ensure_ascii=False), flush=True)
     return res
+
+
+def producir_clip(sp, env=os.environ):
+    """Clip vertical v2 desde el documental aprobado: descarga del release el MP4 y el SRT (huellas del spec), arma el clip
+    (clips_documental.clip_v2) y su portada (cuadro de 1.0 s)."""
+    import subprocess, publicador, clips_documental
+    c = json.loads(Path(sp).read_text()); tmp = Path("/tmp/fase2_clip") / c["documental"]; fx = {}
+    for k in ("video", "srt"):
+        a = c["fuente"][k]; f = publicador.descargar({**a, "pieza": c["documental"]}, tmp, env)
+        if sha256(f) != a["sha256"]: raise NoPreparable(f'{c["documental"]}: {a["archivo"]} no coincide con la huella del documental aprobado')
+        fx[k] = f
+    cid = f'{c["documental"]}_clip{c["n"]}'; mp4 = Path(sp).parent / f"{cid}.mp4"
+    subs = clips_documental.leer_srt(fx["srt"].read_text(encoding="utf-8"))
+    r = clips_documental.clip_v2(fx["video"], c["tramos"], subs, c["titulo"], mp4, tmp / f"_tmp{c['n']}")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(mp4), "-frames:v", "1", "-q:v", "2", str(mp4.with_suffix(".jpg"))], check=True)
+    (tmp / f"{cid}_subtitulos.json").write_text(json.dumps(clips_documental.subtitulos_clip(clips_documental.ajustar_tramos(c["tramos"], subs), subs)[0], ensure_ascii=False))
+    return r
 
 
 def fusionar(fragmentos):
@@ -460,11 +491,11 @@ def actualizar_estado_piezas(cal_path=None, ops=None):
     cal = json.loads(Path(cal_path or CAL).read_text()); ops = ops if ops is not None else (OPS.read_text().splitlines() if OPS.exists() else [])
     lugar = {}
     for d in cal["dias"]:
-        for k in ("reel", "carrusel"):
+        for k in ("reel", "carrusel", "clip"):
             if (d.get(k) or {}).get("fase2"): lugar[d[k]["pieza"]] = "calendario"
         for k, e in (d.get("fase2_en_espera") or {}).items(): lugar[e["pieza"]] = "en_espera"
     for clave, s in est.items():
-        if not clave.split("|")[1].startswith(("Reel", "Carrusel")): continue
+        if not clave.split("|")[1].startswith(("Reel", "Carrusel", "Clip")): continue
         pid = id_de(clave); v = reg.get(pid) or {}
         s["pieza"] = pid; s["aprobada"] = v.get("estado") == "APROBADA"
         if v.get("revision"): s["version"] = v["revision"]["version"]
@@ -476,7 +507,7 @@ def actualizar_estado_piezas(cal_path=None, ops=None):
                   "fuera": "sin aprobar"}[s["calendario"]]
         aplica = ("facebook", "instagram") if pid.endswith("-C") else ("facebook", "instagram", "tiktok", "youtube")
         s["programada"] = {r: (True if r in redes else motivo) if r in aplica else "no aplica" for r in ("facebook", "instagram", "tiktok", "youtube")}
-        if pid.endswith("-R") and "instagram" not in redes and (v.get("controles") or {}).get("duracion_s", 0) > 45.5:
+        if pid[-1] in "RK" and "instagram" not in redes and (v.get("controles") or {}).get("duracion_s", 0) > 45.5:
             s["programada"]["instagram"] = "no aplica: más de 45.5 s (tope de Instagram por API)"
     ESTADO_PIEZAS.write_text(json.dumps(est, ensure_ascii=False, indent=1) + "\n")
     return est

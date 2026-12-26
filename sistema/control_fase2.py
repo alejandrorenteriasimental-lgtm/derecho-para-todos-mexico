@@ -119,8 +119,45 @@ def carrusel(pid):
     return {"pieza": pid, "clave": meta["clave"], "tarjetas": len(pngs), "ok": not fallas, "fallas": fallas}
 
 
+WER_MAX_CLIP = 0.05     # el clip conserva la música de fondo del documental
+
+
+def clip(pid):
+    """Clip vertical de documental (F2-…-K): 1080×1920 con audio, 30–75 s, cuadros sin vacíos ni congelados (hoja de
+    contacto), narración transcrita con Whisper contra el texto de sus subtítulos (los del documental aprobado en esos
+    tramos), portada, copy sin fallas y documental de origen no retenido por reforma."""
+    import tempfile, voces, publicador
+    sp, (mp4,), portada, meta = fase2.archivos(pid); cid = meta["id_salida"]; spec = json.loads(sp.read_text()); fallas = []
+    c = {"pieza": pid, "clave": meta["clave"], "documental": spec["documental"]}
+    if not mp4.exists(): return {**c, "ok": False, "fallas": ["sin MP4"]}
+    s = sondeo(mp4); c["duracion_s"] = round(s["dur"], 1)
+    if (s["w"], s["h"]) != (1080, 1920): fallas.append(f"tamaño {s['w']}×{s['h']}")
+    if not s["audio"]: fallas.append("sin audio")
+    if not 30.0 <= s["dur"] <= 75.0: fallas.append(f"duración {s['dur']:.1f} s fuera de 30–75 s")
+    q = cuadros(mp4); med = q.reshape(len(q), -1).mean(1); dev = q.reshape(len(q), -1).std(1)
+    vacios = int(((med < 6) | (dev < 4)).sum()); dif = np.abs(np.diff(q.astype(np.int16), axis=0)).reshape(len(q) - 1, -1).mean(1)
+    congelados = int((dif < 0.5).sum()); c["cuadros"] = {"muestras": int(len(q)), "vacios": vacios, "congelados": congelados}
+    if vacios: fallas.append(f"{vacios} cuadros vacíos")
+    if congelados > max(2, len(q) // 4): fallas.append(f"{congelados} pares de cuadros congelados")
+    hoja(mp4, SAL / f"{pid}.jpg"); c["hoja"] = str((SAL / f"{pid}.jpg").relative_to(RAIZ))
+    subs = Path("/tmp/fase2_clip") / spec["documental"] / f"{cid}_subtitulos.json"
+    if subs.exists():
+        ref = " ".join(x[2] for x in json.loads(subs.read_text()))
+        with tempfile.TemporaryDirectory() as t:
+            w = Path(t) / "a.wav"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-ac", "1", "-ar", "16000", str(w)], check=True)
+            hyp = voces.transcribir(w)
+        e = wer_equivalente(ref, hyp); c["wer_pct"] = round(100 * e, 1)
+        if e > WER_MAX_CLIP: fallas.append(f"WER {100 * e:.1f} % > {100 * WER_MAX_CLIP:.0f} %"); c["transcripcion"] = hyp
+    else: fallas.append("sin subtítulos del clip para cotejar la narración")
+    if not portada: fallas.append("sin portada")
+    fallas += control_copy(meta["clave"])
+    if publicador.retenida_por_reforma(spec["documental"]): fallas.append("documental retenido por reforma")
+    return {**c, "ok": not fallas, "fallas": fallas}
+
+
 def controlar(pid):
-    return carrusel(pid) if pid.endswith("-C") else reel(pid)
+    return carrusel(pid) if pid.endswith("-C") else clip(pid) if pid.endswith("-K") else reel(pid)
 
 
 if __name__ == "__main__":

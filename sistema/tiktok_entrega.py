@@ -69,6 +69,27 @@ def piezas(dias=7, ahora=None, env=os.environ, cal=None):
                     "tema": publicador.titulo(e["pieza"]), "copy": copy, "video": video, "portada": portada,
                     "segundo_portada": SEGUNDO_PORTADA, "duracion_s": x.get("duracion_s") or e.get("duracion_s"), "estado": estado,
                     "fase2": bool(e.get("fase2"))})
+    out += clips(dias, ahora, env, cal)
+    return sorted(out, key=lambda p: (p["fecha"], p["hora"]))
+
+
+def clips(dias=7, ahora=None, env=os.environ, cal=None):
+    """26-12-2026: clips verticales de documental de la fase 2 (dia["clip"], 14:00). TikTok los recibe por esta página
+    (la bandeja de la API admite una pieza por día y es la del Reel)."""
+    ahora = ahora or datetime.now(timezone.utc); hoy = ahora.astimezone(publicador.MX).date()
+    cal = cal or json.loads(publicador.CAL.read_text()); hasta = env.get("PUBLICAR_HASTA"); out = []
+    for d in sorted(cal["dias"], key=lambda d: d["fecha"]):
+        f = d["fecha"]; e = d.get("clip")
+        if not e or not e.get("fase2") or not (hoy.isoformat() <= f <= (hoy + timedelta(days=dias)).isoformat()): continue
+        if hasta and f > hasta: continue
+        estado = vigente(e, ahora)
+        if not estado: continue
+        video, portada = enlaces(e)
+        try: copy = publicador.texto_red(e, "tiktok")
+        except Exception: copy = ""
+        out.append({"fecha": f, "hora": e["hora"], "pieza": e["pieza"], "version": e["version"], "variante": "clip", "tema": publicador.titulo_de(e),
+                    "copy": copy, "video": video, "portada": portada, "segundo_portada": SEGUNDO_PORTADA, "duracion_s": e.get("duracion_s"),
+                    "estado": estado, "fase2": True})
     return out
 
 
