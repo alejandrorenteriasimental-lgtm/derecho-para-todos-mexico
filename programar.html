@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programar publicaciones · Aquí Dice la Ley</title>
+<meta name="titulo-es" content="Programar publicaciones · Aquí Dice la Ley">
+<meta name="titulo-en" content="Schedule posts · Aquí Dice la Ley">
+<meta name="description" content="Revisa y programa las publicaciones de la semana en TikTok.">
+<link rel="icon" href="img/simbolo.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="idioma.js"></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="logo" href="index.html"><img src="img/logo_oscuro.png" alt="Aquí Dice la Ley" width="176" height="44"></a>
+    <nav aria-label="Principal">
+      <a href="index.html" data-pag="index"><span lang="es">Inicio</span><span lang="en">Home</span></a>
+      <a href="programar.html" data-pag="programar" aria-current="page"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+      <a href="conectar.html" data-pag="conectar"><span lang="es">Conectar TikTok</span><span lang="en">Connect TikTok</span></a>
+      <a href="privacidad.html" data-pag="privacidad"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a>
+      <a href="terminos.html" data-pag="terminos"><span lang="es">Términos</span><span lang="en">Terms</span></a>
+      <span class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-idioma="es">ES</button><button type="button" data-idioma="en">EN</button></span>
+    </nav>
+  </div>
+</header>
+
+<main class="envoltura">
+  <div id="banda-demo" class="aviso demo" hidden>
+    <span lang="es">DEMOSTRACIÓN · datos simulados. Nada de lo que hagas en esta vista se envía a TikTok ni a GitHub.</span>
+    <span lang="en">DEMO · simulated data. Nothing you do in this view is sent to TikTok or GitHub.</span>
+  </div>
+  <h1><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></h1>
+  <p lang="es">Revisa cada video de la próxima semana, elige cómo se publicará en tu cuenta de TikTok y da tu consentimiento. Solo se publican, a su hora, los videos que programes aquí.</p>
+  <p lang="en">Review each video for the coming week, choose how it will be posted to your TikTok account and give your consent. Only the videos you schedule here are posted, at their time.</p>
+
+  <section class="tarjeta" id="cuenta" aria-live="polite">
+    <div class="creador">
+      <img id="creador-avatar" src="img/perfil.png" alt="">
+      <div>
+        <div class="apodo" id="creador-apodo">…</div>
+        <div class="usuario" id="creador-usuario"></div>
+        <div class="nota" id="creador-nota"></div>
+      </div>
+    </div>
+  </section>
+  <div id="avisos"></div>
+  <div class="lista" id="lista" aria-live="polite"></div>
+  <p class="nota" lang="es">¿Prefieres ver cómo funciona sin datos reales? <a href="programar.html?demo=1">Abrir la demostración</a>.</p>
+  <p class="nota" lang="en">Want to see how it works without real data? <a href="programar.html?demo=1&amp;lang=en">Open the demo</a>.</p>
+</main>
+
+<dialog id="dialogo" aria-labelledby="dialogo-titulo">
+  <div class="cuerpo">
+    <h2 id="dialogo-titulo" style="margin-top:0"></h2>
+    <dl id="dialogo-resumen"></dl>
+    <p class="declaracion" id="dialogo-declaracion"></p>
+    <div class="acciones">
+      <button class="boton primario" id="dialogo-confirmar" type="button"></button>
+      <button class="boton claro" id="dialogo-cancelar" type="button"></button>
+    </div>
+  </div>
+</dialog>
+<script src="config.js"></script>
+<script src="programar.js"></script>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="enlaces">
+      <a href="privacidad.html"><span lang="es">Aviso de privacidad</span><span lang="en">Privacy Policy</span></a>
+      <a href="terminos.html"><span lang="es">Términos del servicio</span><span lang="en">Terms of Service</span></a>
+      <a href="programar.html"><span lang="es">Programar publicaciones</span><span lang="en">Schedule posts</span></a>
+    </div>
+    <div>© 2026 Aquí Dice la Ley · <span lang="es">Divulgación jurídica, Ciudad de México</span><span lang="en">Legal literacy outlet, Mexico City</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

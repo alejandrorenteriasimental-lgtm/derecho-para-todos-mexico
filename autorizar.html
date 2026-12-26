@@ -1,0 +1,30 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aquí Dice la Ley · Conexión segura</title><link rel="stylesheet" href="estilo.css"></head>
+<body><main style="max-width:640px;margin:40px auto;padding:0 20px;font-family:system-ui,sans-serif">
+<h1>Conexión segura</h1><p id="m">Procesando la autorización…</p>
+<p style="color:#666;font-size:14px">El código de autorización se cifra en este navegador con la clave pública del proyecto. Solo el proceso automático del repositorio puede descifrarlo, canjearlo una vez y guardar el acceso cifrado. El código nunca se muestra ni se guarda en claro.</p>
+</main>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search), codigo = q.get('code'), estado = q.get('state') || '';
+  history.replaceState(null, '', location.pathname);           // quita el código de la barra de direcciones y del historial
+  const m = document.getElementById('m');
+  if (!codigo) { m.textContent = 'No llegó ningún código de autorización.' + (q.get('error') ? ' Error: ' + q.get('error') : ''); return; }
+  const plataforma = estado.startsWith('yt') ? 'youtube' : 'tiktok';
+  const k = await (await fetch('clave_publica.json', { cache: 'no-store' })).json();
+  const der = Uint8Array.from(atob(k.spki_b64), c => c.charCodeAt(0));
+  const pub = await crypto.subtle.importKey('spki', der, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['encrypt']);
+  const b64 = u => btoa(String.fromCharCode(...new Uint8Array(u)));
+  const aes = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt']);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const cifrado = b64(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, aes, new TextEncoder().encode(codigo)));
+  const llave = b64(await crypto.subtle.encrypt({ name: 'RSA-OAEP' }, pub, await crypto.subtle.exportKey('raw', aes)));
+  const cuerpo = '```\n' + JSON.stringify({ plataforma, cifrado, llave, iv: b64(iv) }) + '\n```';
+  const url = 'https://github.com/alejandrorenteriasimental-lgtm/derecho-para-todos-mexico/issues/new?title=' +
+    encodeURIComponent('[Conexión] ' + plataforma) + '&body=' + encodeURIComponent(cuerpo);
+  m.textContent = 'Código cifrado. Registra la conexión en GitHub:';
+  const pre = document.createElement('pre'); pre.id = 'bloque'; pre.style.cssText = 'white-space:pre-wrap;word-break:break-all;font-size:12px;background:#f4f4f4;padding:12px';
+  pre.textContent = cuerpo; m.after(pre);
+  const a = document.createElement('a'); a.href = url; a.textContent = 'Abrir GitHub con el bloque prellenado'; pre.after(a);
+})().catch(e => { document.getElementById('m').textContent = 'Error: ' + (e.name || '') + ' ' + (e.message || ''); });
+</script></body></html>
