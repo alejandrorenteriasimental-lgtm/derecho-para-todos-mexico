@@ -34,6 +34,8 @@ def entorno(tmp_path, monkeypatch):
                           "archivos": [{"archivo": "F2_0121.mp4", "sha256": "g" * 64, "asset_id": 30}]}}
     r = tmp_path / "fase2.json"; r.write_text(json.dumps(reg))
     monkeypatch.setattr(fase2, "REG", r)
+    lz = tmp_path / "lanz.json"; lz.write_text(json.dumps({"aprobacion": {"fase2": {}}}))
+    monkeypatch.setattr(fase2, "LANZ", lz)
     ops = [json.dumps({"pieza": "R20270125-T150", "modo": "real", "fase": "CONFIRMADA", "video_id": "1"})]
     return cal, ops
 
@@ -135,3 +137,92 @@ def test_version_para_aprobar_y_fusion(tmp_path, monkeypatch):
     fr = tmp_path / "fr.json"; fr.write_text(json.dumps({"F2-20270122-R": {"estado": "REVISION_HUMANA"}, "F2-20270123-R": {"estado": "REVISION_HUMANA"}}))
     r = fase2.fusionar([fr])
     assert r["F2-20270122-R"]["estado"] == "APROBADA" and r["F2-20270123-R"]["estado"] == "REVISION_HUMANA"
+
+
+# ── 25-12-2026: cancelación confirmada por el responsable → sustitución con retiro red por red ──────────────────────
+@pytest.fixture
+def confirmada(entorno, monkeypatch):
+    fase2.LANZ.write_text(json.dumps({"aprobacion": {"fase2": {"cancelacion_confirmada": {"fecha": "2026-12-25"}}}}))
+    return entorno
+
+
+def test_confirmada_sustituye_y_marca_retiro(confirmada):
+    cal, ops = confirmada
+    inf = fase2.al_calendario(["F2-20270121-R"], cal, ops)
+    assert inf[0]["resultado"] == "SUSTITUIDA"
+    d = next(x for x in json.loads(cal.read_text())["dias"] if x["fecha"] == "2027-01-21")
+    assert d["reel"]["pieza"] == "F2-20270121-R"
+    assert d["respaldo_formato_anterior"]["reel"]["retirar"] == {"facebook": "pendiente"}
+    # revisar_choques ya no restituye: agrega la red nueva a la lista de retiro
+    ops2 = ops + [json.dumps({"pieza": "R20270125-T150", "modo": "real", "fase": "CONFIRMADA", "red": "youtube", "video_id": "y"})]
+    h = fase2.revisar_choques(cal, ops2)
+    assert h == [{"fecha": "2027-01-21", "por_retirar": "R20270125-T150", "redes": ["youtube"]}]
+    d = next(x for x in json.loads(cal.read_text())["dias"] if x["fecha"] == "2027-01-21")
+    assert d["reel"]["pieza"] == "F2-20270121-R" and set(d["respaldo_formato_anterior"]["reel"]["retirar"]) == {"facebook", "youtube"}
+
+
+def test_reubicar_en_espera_e_imagen_sin_lugar(entorno, monkeypatch):
+    cal, ops = entorno
+    fase2.al_calendario(["F2-20270121-R"], cal, ops)                       # sin confirmación: queda en espera
+    ops2 = ops + [json.dumps({"pieza": "I20270130-T155", "modo": "real", "fase": "CONFIRMADA", "formato": "imagen", "post_id": "p1"})]
+    fase2.LANZ.write_text(json.dumps({"aprobacion": {"fase2": {"cancelacion_confirmada": {"fecha": "2026-12-25"}}}}))
+    r = fase2.reubicar(cal, ops2)
+    assert [x["resultado"] for x in r["reubicadas"]] == ["SUSTITUIDA"]
+    assert {"fecha": "2027-01-21", "anterior": "I20270130-T155", "redes": ["facebook"]} in r["sin_lugar"]
+    d = next(x for x in json.loads(cal.read_text())["dias"] if x["fecha"] == "2027-01-21")
+    assert "imagen" not in d and "fase2_en_espera" not in d and d["reel"]["pieza"] == "F2-20270121-R"
+    assert d["respaldo_formato_anterior"]["imagen"]["retirar"] == {"facebook": "pendiente"}
+
+
+def _http_falso(llamadas, fb_ok=True):
+    def http(metodo, url, cab=None, datos=None, timeout=60):
+        llamadas.append((metodo, url, datos))
+        if "oauth2" in url: return 200, b'{"access_token": "t"}'
+        if metodo == "DELETE": return (200, b'{"success": true}') if fb_ok else (400, b'{"error": {"code": 100, "message": "no existe"}}')
+        if metodo == "PUT": return 200, json.dumps({"id": "y1", "status": {"privacyStatus": "private"}}).encode()
+        return 200, b"{}"
+    return http
+
+
+def test_retiro_solo_con_la_nueva_confirmada(confirmada, tmp_path):
+    from datetime import datetime, timezone
+    cal, ops = confirmada
+    old = [json.dumps({"pieza": "R20270125-T150", "marca": "#m", "modo": "real", "fase": "CONFIRMADA", "video_id": "fb1"}),
+           json.dumps({"pieza": "R20270125-T150", "marca": "#m-yt", "modo": "real", "fase": "CONFIRMADA", "red": "youtube", "video_id": "y1"})]
+    fase2.al_calendario(["F2-20270121-R"], cal, old)
+    libro = tmp_path / "ops.jsonl"; libro.write_text("\n".join(old) + "\n")
+    env = {"META_PAGE_ID": "pg", "META_PAGE_TOKEN": "tk", "PUBLICAR": "1", "LANZAMIENTO_AUTORIZADO": "SI", "YOUTUBE": "1",
+           "YT_CLIENT_ID": "a", "YT_CLIENT_SECRET": "b", "YT_REFRESH_TOKEN": "c"}
+    ahora = datetime(2026, 12, 29, 18, tzinfo=timezone.utc); ll = []
+    leer = lambda: libro.read_text().splitlines()
+    # 1) la nueva aún no está confirmada en ninguna red: no se toca nada
+    r = fase2.retirar_anteriores(ahora, "real", env, _http_falso(ll), _http_falso(ll), cal, leer(), libro)
+    assert {x["estado"] for x in r} == {"ESPERA_NUEVA_CONFIRMADA"} and not ll
+    # 2) la nueva queda confirmada en Facebook: se cancela solo en Facebook
+    with libro.open("a") as h: h.write(json.dumps({"pieza": "F2-20270121-R", "modo": "real", "fase": "CONFIRMADA", "video_id": "n1"}) + "\n")
+    r = fase2.retirar_anteriores(ahora, "real", env, _http_falso(ll), _http_falso(ll), cal, leer(), libro)
+    est = {x["red"]: x["estado"] for x in r}
+    assert est == {"facebook": "RETIRADA", "youtube": "ESPERA_NUEVA_CONFIRMADA"}
+    assert [c[0] for c in ll] == ["DELETE"] and ll[0][1].endswith("/fb1")
+    assert fase2.ya_programada("R20270125-T150", leer()) == {"youtube"}
+    # 3) confirmada también en YouTube: privado sin publishAt; Facebook no se vuelve a tocar
+    with libro.open("a") as h: h.write(json.dumps({"pieza": "F2-20270121-R", "modo": "real", "fase": "CONFIRMADA", "red": "youtube", "video_id": "n2"}) + "\n")
+    ll.clear(); r = fase2.retirar_anteriores(ahora, "real", env, _http_falso(ll), _http_falso(ll), cal, leer(), libro)
+    assert [x["estado"] for x in r] == ["RETIRADA"] and r[0]["red"] == "youtube"
+    put = [c for c in ll if c[0] == "PUT"][0]; cuerpo = json.loads(put[2])
+    assert cuerpo["id"] == "y1" and "publishAt" not in cuerpo["status"] and cuerpo["status"]["privacyStatus"] == "private"
+    assert fase2.ya_programada("R20270125-T150", leer()) == set()
+    ll.clear(); assert fase2.retirar_anteriores(ahora, "real", env, _http_falso(ll), _http_falso(ll), cal, leer(), libro) == [] and not ll
+
+
+def test_retiro_no_actua_tarde_ni_en_simulacion(confirmada, tmp_path):
+    from datetime import datetime, timezone
+    cal, _ = confirmada
+    old = [json.dumps({"pieza": "R20270125-T150", "marca": "#m", "modo": "real", "fase": "CONFIRMADA", "video_id": "fb1"}),
+           json.dumps({"pieza": "F2-20270121-R", "modo": "real", "fase": "CONFIRMADA", "video_id": "n1"})]
+    fase2.al_calendario(["F2-20270121-R"], cal, old[:1]); ll = []
+    tarde = datetime(2027, 1, 22, 0, 55, tzinfo=timezone.utc)      # 18:55 CDMX del 21-01: faltan 5 min
+    r = fase2.retirar_anteriores(tarde, "real", {}, _http_falso(ll), _http_falso(ll), cal, old, tmp_path / "l.jsonl")
+    assert r[0]["estado"] == "FUERA_DE_TIEMPO" and not ll
+    r = fase2.retirar_anteriores(datetime(2026, 12, 29, tzinfo=timezone.utc), "simulacion", {}, _http_falso(ll), _http_falso(ll), cal, old, tmp_path / "l.jsonl")
+    assert r[0]["estado"] == "SIMULADO" and not ll

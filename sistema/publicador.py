@@ -267,6 +267,7 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
     p = pausado(env)
     if p:
         res["pausa"] = p; return res
+    _retirar(res, ahora, modo, env, http, http_yt)
     cal = json.loads(CAL.read_text())
     hasta = env.get("PUBLICAR_HASTA")            # 3-11: el responsable autoriza la publicación por tramos de fechas
     ventana_ig = timedelta(hours=float(env.get("IG_VENTANA_H") or 0)) or VENTANA_IG   # 23-11: retrasos del cron de GitHub
@@ -333,7 +334,23 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
             except publicar.SinRed as x:
                 acc["error"] = f"sin red: {x}"
             if len(acc) > 5: res["acciones"].append(acc)
+    _retirar(res, ahora, modo, env, http, http_yt)
     return res
+
+
+def _retirar(res, ahora, modo, env, http, http_yt):
+    """25-12-2026: retiro del formato anterior desde el 01-01, red por red, solo con la pieza nueva ya confirmada en esa
+    red. Corre al inicio (lo ya confirmado en corridas anteriores, por si esta se interrumpe) y al final de cada corrida."""
+    try:
+        ret = fase2.retirar_anteriores(ahora, modo, env, http, http_yt, cal_path=CAL)
+    except Exception as x:                          # el retiro nunca detiene la publicación; queda en el informe
+        ret = [{"estado": "ERROR", "error": str(x)[:300]}]
+    previos = [x for x in res.get("retiros", []) if x.get("estado") == "RETIRADA"]
+    hechos = [x for x in ret if x.get("estado") != "ESPERA_NUEVA_CONFIRMADA"]
+    if previos or hechos: res["retiros"] = previos + hechos
+    espera = sum(1 for x in ret if x.get("estado") == "ESPERA_NUEVA_CONFIRMADA")
+    if espera: res["retiros_en_espera"] = espera     # anteriores que esperan la confirmación de la nueva en esa red
+    elif "retiros_en_espera" in res: res.pop("retiros_en_espera")
 
 
 if __name__ == "__main__":

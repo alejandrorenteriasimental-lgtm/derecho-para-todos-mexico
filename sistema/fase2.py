@@ -219,18 +219,53 @@ def entrada(pid, reg=None):
     return e
 
 
-def ya_programada(pieza, ops=None):
-    """Redes donde la pieza ya quedó programada o publicada (operación CONFIRMADA en modo real)."""
-    redes = set()
+def _ops(ops):
     for l in (ops if ops is not None else (OPS.read_text().splitlines() if OPS.exists() else [])):
         try: o = json.loads(l) if isinstance(l, str) else l
         except ValueError: continue
-        if o.get("pieza") == pieza and o.get("modo") == "real" and o.get("fase") == "CONFIRMADA": redes.add(o.get("red") or "facebook")
+        if isinstance(o, dict): yield o
+
+
+def ya_programada(pieza, ops=None):
+    """Redes donde la pieza ya quedó programada o publicada (operación CONFIRMADA en modo real) y no se retiró después
+    (fase RETIRADA, 25-12-2026: retiro del formato anterior al confirmarse la pieza nueva de esa fecha en esa red)."""
+    redes = set()
+    for o in _ops(ops):
+        if o.get("pieza") != pieza or o.get("modo") != "real": continue
+        red = o.get("red") or "facebook"
+        if o.get("fase") == "CONFIRMADA" and o.get("formato") not in ("miniatura",): redes.add(red)
+        elif o.get("fase") == "RETIRADA": redes.discard(red)
     return redes
 
 
-def al_calendario(pids, cal_path=None, ops=None):
+def operacion_confirmada(pieza, red, ops=None):
+    """Última operación CONFIRMADA (real) de la pieza en la red, con su marca e id remoto; None si no hay o se retiró."""
+    ult = None
+    for o in _ops(ops):
+        if o.get("pieza") != pieza or o.get("modo") != "real" or (o.get("red") or "facebook") != red: continue
+        if o.get("formato") == "miniatura": continue
+        if o.get("fase") == "CONFIRMADA": ult = o
+        elif o.get("fase") == "RETIRADA": ult = None
+    return ult
+
+
+LANZ = RAIZ / "data" / "lanzamiento.json"
+INICIO = "2027-01-01"      # regla del responsable (25-12-2026): desde esta fecha todas las redes pasan juntas a la fase 2
+
+
+def cancelacion_confirmada(archivo=None):
+    """data/lanzamiento.json → aprobacion.fase2.cancelacion_confirmada (25-12-2026): el responsable confirmó retirar lo
+    programado del formato anterior del 01-01 al 28-02-2027, solo después de confirmar la nueva pieza en cada red."""
+    try: a = json.loads(Path(archivo or LANZ).read_text())
+    except (OSError, ValueError): return False
+    return bool(((a.get("aprobacion") or {}).get("fase2") or {}).get("cancelacion_confirmada"))
+
+
+def al_calendario(pids, cal_path=None, ops=None, confirmada=None):
+    """Con la cancelación confirmada por el responsable, la pieza anterior ya programada pasa a respaldo con
+    «retirar» = {red: "pendiente"}; el publicador la retira de cada red solo cuando la nueva queda confirmada ahí."""
     cal_path = Path(cal_path or CAL); cal = json.loads(cal_path.read_text()); reg = cargar()
+    confirmada = cancelacion_confirmada() if confirmada is None else confirmada
     ops = ops if ops is not None else (OPS.read_text().splitlines() if OPS.exists() else [])
     dias = {d["fecha"]: d for d in cal["dias"]}; informe = []
     for pid in pids:
@@ -243,11 +278,13 @@ def al_calendario(pids, cal_path=None, ops=None):
         viejo = dia.get(lugar)
         if viejo and not viejo.get("fase2"):
             redes = ya_programada(viejo["pieza"], ops)
-            if redes:
+            if redes and not confirmada:
                 dia.setdefault("fase2_en_espera", {})[nueva] = {**e, "motivo": f'{viejo["pieza"]} ya está programada en {", ".join(sorted(redes))}; '
                                                                 "la sustitución espera la confirmación del responsable para cancelarla"}
                 informe.append({"pieza": pid, "fecha": fecha, "resultado": "EN_ESPERA", "anterior": viejo["pieza"], "redes": sorted(redes)}); continue
-            dia.setdefault("respaldo_formato_anterior", {})[lugar] = {**viejo, "sustituida": ahora(), "por": pid}
+            r = {**viejo, "sustituida": ahora(), "por": pid}
+            if redes: r["retirar"] = {red: "pendiente" for red in sorted(redes)}
+            dia.setdefault("respaldo_formato_anterior", {})[lugar] = r
             del dia[lugar]
         (dia.get("fase2_en_espera") or {}).pop(nueva, None)
         if dia.get("fase2_en_espera") == {}: dia.pop("fase2_en_espera")
@@ -258,18 +295,26 @@ def al_calendario(pids, cal_path=None, ops=None):
     return informe
 
 
-def revisar_choques(cal_path=None, ops=None):
+def revisar_choques(cal_path=None, ops=None, confirmada=None):
     """Si una pieza anterior quedó programada después de sustituirse (carrera con publicacion.yml), se restituye y la
-    nueva vuelve a la espera: nunca dos publicaciones para el mismo lugar."""
+    nueva vuelve a la espera: nunca dos publicaciones para el mismo lugar. Con la cancelación confirmada, en lugar de
+    restituirla se marca para retiro en esa red."""
     cal_path = Path(cal_path or CAL); cal = json.loads(cal_path.read_text())
+    confirmada = cancelacion_confirmada() if confirmada is None else confirmada
     ops = ops if ops is not None else (OPS.read_text().splitlines() if OPS.exists() else [])
     hechos = []
     for dia in cal["dias"]:
         for lugar, viejo in list((dia.get("respaldo_formato_anterior") or {}).items()):
             nueva = "carrusel" if lugar == "imagen" else "reel"
             e = dia.get(nueva)
-            if not e or not e.get("fase2"): continue
+            if not e or not e.get("fase2"): e = None
             redes = ya_programada(viejo["pieza"], ops)
+            if redes and confirmada:     # cancelación confirmada: no se restituye; se agrega la red a la lista de retiro
+                nuevas = {r: "pendiente" for r in redes if r not in (viejo.get("retirar") or {})}
+                if nuevas:
+                    viejo.setdefault("retirar", {}).update(nuevas); hechos.append({"fecha": dia["fecha"], "por_retirar": viejo["pieza"], "redes": sorted(nuevas)})
+                continue
+            if not e: continue
             if redes:
                 dia.setdefault("fase2_en_espera", {})[nueva] = {**e, "motivo": f'{viejo["pieza"]} quedó programada en {", ".join(sorted(redes))} '
                                                                 "antes de la sustitución; espera la confirmación del responsable"}
@@ -280,6 +325,94 @@ def revisar_choques(cal_path=None, ops=None):
                 hechos.append({"fecha": dia["fecha"], "restituida": viejo["pieza"], "en_espera": e["pieza"]})
     if hechos: cal_path.write_text(json.dumps(cal, ensure_ascii=False, indent=1) + "\n")
     return hechos
+
+
+def reubicar(cal_path=None, ops=None, desde=INICIO, hasta="2027-02-28"):
+    """Con la cancelación confirmada: (1) cada pieza de fase2_en_espera entra a su lugar (la anterior a respaldo, con
+    «retirar»); (2) la imagen del formato anterior de un día de la fase 2 sin carrusel también pasa a respaldo (desde el
+    01-01 el formato anterior no se publica en ninguna red; ese día la fase 2 no lleva pieza de las 09:00)."""
+    if not cancelacion_confirmada(): return {"reubicadas": [], "sin_lugar": [], "motivo": "cancelación no confirmada"}
+    cal_path = Path(cal_path or CAL); cal = json.loads(cal_path.read_text())
+    pids = [e["pieza"] for d in cal["dias"] if desde <= d["fecha"] <= hasta for e in (d.get("fase2_en_espera") or {}).values()]
+    inf = al_calendario(pids, cal_path, ops, confirmada=True) if pids else []
+    cal = json.loads(cal_path.read_text()); sin = []
+    for d in cal["dias"]:
+        if not (desde <= d["fecha"] <= hasta): continue
+        for lugar in ("imagen", "reel"):
+            v = d.get(lugar)
+            if not v or v.get("fase2"): continue
+            if lugar == "reel": continue        # todo día de la fase 2 lleva Reel nuevo; un Reel anterior aquí lo resuelve al_calendario
+            if (d.get("carrusel") or {}).get("fase2"): continue
+            redes = ya_programada(v["pieza"], ops)
+            r = {**v, "sustituida": ahora(), "por": (d.get("reel") or {}).get("pieza"), "motivo": "la fase 2 no lleva pieza de las 09:00 este día"}
+            if redes: r["retirar"] = {red: "pendiente" for red in sorted(redes)}
+            d.setdefault("respaldo_formato_anterior", {})[lugar] = r; del d[lugar]
+            sin.append({"fecha": d["fecha"], "anterior": v["pieza"], "redes": sorted(redes)})
+    cal_path.write_text(json.dumps(cal, ensure_ascii=False, indent=1) + "\n")
+    return {"reubicadas": inf, "sin_lugar": sin}
+
+
+def retirar_anteriores(ahora_utc, modo, env, http, http_yt, cal_path=None, ops=None, libro=None, margen_min=15):
+    """Retiro del formato anterior (orden del responsable, 25-12-2026): para cada pieza en respaldo_formato_anterior con
+    «retirar», en cada red pendiente, SOLO si la pieza nueva de esa fecha ya está CONFIRMADA en esa red:
+      · Facebook → se cancela la publicación programada (DELETE del objeto programado; el archivo queda en el release).
+      · YouTube → privado sin publishAt (no se borra).
+    Nunca retira si faltan menos de margen_min minutos para su hora (riesgo de dejar hueco o de chocar con la publicación);
+    deja constancia en el libro de operaciones (fase RETIRADA) y el resultado en el informe del publicador."""
+    import publicar, youtube
+    from datetime import timedelta as _td
+    cal = json.loads(Path(cal_path or CAL).read_text()); res = []
+    if not cancelacion_confirmada(): return res
+    for dia in cal["dias"]:
+        if dia["fecha"] < INICIO: continue
+        for lugar, viejo in (dia.get("respaldo_formato_anterior") or {}).items():
+            pend = [r for r, est in (viejo.get("retirar") or {}).items()]
+            if not pend: continue
+            nueva = dia.get("carrusel" if lugar == "imagen" else "reel")
+            if not (nueva or {}).get("fase2"): nueva = dia.get("reel") if (dia.get("reel") or {}).get("fase2") else None
+            for red in pend:
+                op = operacion_confirmada(viejo["pieza"], red, ops)
+                a = {"fecha": dia["fecha"], "anterior": viejo["pieza"], "red": red, "nueva": (nueva or {}).get("pieza")}
+                if not op: continue                                  # ya retirada (o nunca confirmada)
+                if not nueva: a["estado"] = "SIN_PIEZA_NUEVA"; res.append(a); continue
+                if red not in ya_programada(nueva["pieza"], ops): a["estado"] = "ESPERA_NUEVA_CONFIRMADA"; res.append(a); continue
+                h, m = map(int, viejo["hora"].split(":"))
+                cuando = datetime.fromisoformat(dia["fecha"]).replace(hour=h, minute=m, tzinfo=timezone(_td(hours=-6))).astimezone(timezone.utc)
+                if cuando - ahora_utc < _td(minutes=margen_min): a["estado"] = "FUERA_DE_TIEMPO"; res.append(a); continue
+                modo_red = modo if red == "facebook" else (youtube.modo_youtube(env)[0] if modo == "real" else modo)
+                base = {"pieza": viejo["pieza"], "marca": op.get("marca"), "modo": modo_red, "formato": op.get("formato") or lugar, "red": red,
+                        "sustituida_por": nueva["pieza"]}
+                if modo_red != "real": a["estado"] = "SIMULADO"; res.append(a); continue
+                try:
+                    if red == "facebook":
+                        obj = op.get("post_id") or op.get("video_id")
+                        g = publicar.Graph(publicar.token_pagina(env, http), http)
+                        try:
+                            r = publicar._json(*http("DELETE", f"{publicar.GRAPH}/{obj}", g._cab()))
+                            if r.get("success") is False: raise publicar.ErrorGraph(200, None, "DELETE sin éxito", transitorio=True)
+                            metodo = "cancelada (DELETE del programado)"
+                        except publicar.ErrorGraph as x:
+                            if x.estado == 404 or x.codigo == 100: metodo = "inexistente en la Página (ya cancelada)"
+                            else: raise
+                        publicar.registrar({**base, "fase": "RETIRADA", "objeto": obj, "metodo": metodo}, libro)
+                    elif red == "youtube":
+                        tok = youtube.token_acceso(env, http_yt)
+                        cuerpo = json.dumps({"id": op["video_id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+                                                                              "embeddable": True}}).encode()
+                        d = youtube._json(*http_yt("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status",
+                                                   {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}, cuerpo))
+                        st = d.get("status") or {}
+                        if st.get("publishAt") or st.get("privacyStatus") != "private":
+                            raise youtube.ErrorYouTube(200, f"el video sigue programado: {st}")
+                        metodo = "privado sin publishAt"
+                        publicar.registrar({**base, "fase": "RETIRADA", "objeto": op["video_id"], "metodo": metodo}, libro)
+                    else:
+                        a["estado"] = "RED_SIN_RETIRO_AUTOMATICO"; res.append(a); continue
+                    a["estado"] = "RETIRADA"; a["metodo"] = metodo
+                except (publicar.ErrorGraph, publicar.SinRed, youtube.ErrorYouTube, KeyError) as x:
+                    a["estado"] = "ERROR"; a["error"] = str(x)[:300]
+                res.append(a)
+    return res
 
 
 def producir(ids, env=os.environ):
@@ -364,6 +497,7 @@ if __name__ == "__main__":
     acc, args = sys.argv[1], sys.argv[2:]
     if acc == "calendario": print(json.dumps(al_calendario(args), ensure_ascii=False, indent=1))
     elif acc == "choques": print(json.dumps(revisar_choques(), ensure_ascii=False, indent=1))
+    elif acc == "reubicar": print(json.dumps(reubicar(), ensure_ascii=False, indent=1))
     elif acc == "pendientes": print(json.dumps(pendientes(), ensure_ascii=False, indent=1))
     elif acc == "producir":
         r = producir(args)
