@@ -254,3 +254,11 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 
 ### 27-12-2026 (mediodía, operación diaria)
 - Sin novedades: publicador en modo real sin errores ni pausa (corrida 19:29 UTC); I20270105-T130 publicada hoy en Instagram; Reel R20270107-T132 PROGRAMADO en Facebook y YouTube (hoy 19:00); del 28 al 31-12 todo PROGRAMADO. Fase 2 en espera del fin del veto (28-12 21:09 UTC); 64 retiros en espera. Vigilancia de reformas: 35 revisadas, 0 retenidas. Todos los flujos del día en verde. Esta ejecución no aprobó ni modificó piezas.
+
+## Avance 27-12-2026 (ejecución programada, tarde)
+- Prioridades 1 y 2 sin trabajo nuevo: la programación por red y los retiros del formato anterior empiezan al terminar el veto (28-12 ≈21:09 UTC). Programadas por red (fase 2): 0.
+- **Documental 13-01 (ADR 992/2014) en espera:** el engrose oficial (www2.scjn.gob.mx) no es accesible desde la sesión y el flujo para descargarlo desde Actions fue bloqueado; sin la sentencia íntegra no se produce. Si no se obtiene antes del 07-01, en esa fecha va un clip o pieza aprobada o se cambia el tema (se registrará).
+- **Documental 17-01 producido y aprobado: D20270117-T001** «El caso Radilla: de un retén militar en 1974 al control de convencionalidad». Fuentes íntegras: sentencia CoIDH (23-11-2009), SCJN Varios 912/2010 (14-07-2011; DOF 04-10-2011), CT 293/2011 (03-09-2013), supervisión CoIDH (24-06-2022), CPEUM y Código de Justicia Militar vigentes. Auditoría independiente: 14/14 citas literales, 6 errores y 10 precisiones corregidos. 709.3 s (la 1a. versión de 733.7 s se recortó), 7 capítulos, auditoría técnica sin fallas. Veto hasta 30-12 ≈21:07 UTC.
+- **Clips 18, 19 y 20-01 aprobados (delegada) y en el calendario** (14:00): 57.5, 62.9 y 44.1 s; WER 1.3 / 1.2 / 0.0 %. Copys por red: 318, 0 fallas.
+- Cifras: documentales 4/17 (06, 10 y 17-01 aprobados además del 03-01; 13-01 en espera); clips 12/51 aprobados y en calendario. Piezas de la fase 2 aprobadas: 92 de 144 (59 Reels, 17 carruseles, 12 clips, 4 documentales). `pytest -m "not vivo"`: 500 en verde, 1 omitida.
+- Siguiente: fuente del 13-01; documental del 20-01 («Pensión alimenticia: lo que ha dicho la Corte», fuente por verificar) y sus clips 21–23-01; el 28/29-12, verificar contra la API la programación y los retiros.
