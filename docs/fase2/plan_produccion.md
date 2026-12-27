@@ -227,3 +227,8 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - **Clips 04, 05 y 06-01 aprobados (delegada) y en el calendario** (14:00): 58.6, 54.5 y 54.1 s; WER 1.8 / 1.3 / 1.3 %. Copys por red (282 copys, 0 fallas). TikTok: la página de entrega diaria ya incluye los clips. Instagram: no aplica (>45.5 s).
 - Cifras: documentales 1/17; clips 3/51 aprobados y en calendario. Piezas de la fase 2 aprobadas: 79 (59 Reels, 17 carruseles, 3 clips) + 1 documental. Programadas por red: 0 (veto). `pytest -m "not vivo"`: 500 en verde, 1 omitida (incluye 5 pruebas nuevas de clips).
 - Siguiente: documental del 06-01 («¿Por qué 8 horas?», CPEUM 123; aprobarlo antes del 03-01 12:00 por el veto) y sus clips 07–09-01; el 28/29-12 verificar contra la API la programación y los retiros.
+
+### 26-12-2026 (noche)
+- Revisión de estado sin novedades: publicador en modo real y sin errores (8 corridas del día; R20270104-T129 programado en Facebook y YouTube para hoy 19:00; del 27 al 31-12 todo PROGRAMADO), 64 retiros del formato anterior en espera del fin del veto (28-12 ≈21:10 UTC), TikTok con la versión larga en bandeja hasta el 29-12, documentales del 06, 20, 23 y 27-12 PROGRAMADOS con miniatura PUESTA; 30-12 y 03-01 APROBADOS. Sin pausa de emergencia.
+- `documental.yml` (producir D20270106-T001, «¿Por qué 8 horas?») en curso, lanzado a las 03:30 UTC por la tarea de documentales; su revisión y aprobación quedan a esa tarea (plazo: antes del 03-01 12:00). Esta ejecución no aprobó ni modificó piezas.
+- Pendientes sin acción: R20261228-T122-TT y R20261229-T123-TT (503 transitorio de Gemini; reintento automático); 4 piezas del formato anterior en REVISION_HUMANA desde el 14-12 fuera de los lugares activos (sustituidas por la fase 2), sin aprobar.
