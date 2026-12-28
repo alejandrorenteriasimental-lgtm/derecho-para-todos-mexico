@@ -1,5 +1,5 @@
 # Tablero de producción · fase 2
-Actualizado: 2026-12-28T04:52+00:00 UTC · gasto: $0.00 MXN
+Actualizado: 2026-12-28T08:28+00:00 UTC · gasto: $0.00 MXN
 
 | Etapa | Hechas | de |
 |---|---|---|
@@ -17,7 +17,7 @@ Actualizado: 2026-12-28T04:52+00:00 UTC · gasto: $0.00 MXN
 | tiktok | 0 | 110 |
 | youtube | 0 | 127 |
 
-Ritmo: 6.3 aprobadas/día · necesario: 56.0/día · **por debajo del ritmo necesario**
+Ritmo: 5.9 aprobadas/día · necesario: inf/día · **por debajo del ritmo necesario**
 
 Sin errores registrados.
 
