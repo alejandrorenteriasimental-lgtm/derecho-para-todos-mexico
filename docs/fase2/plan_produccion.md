@@ -285,3 +285,7 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 ### 28-12-2026 (madrugada, operación diaria)
 - Sin novedades: publicador en modo real sin errores ni pausa (corrida 10:15 UTC); del 28 al 31-12 imagen y Reel PROGRAMADOS en Facebook y Reels en YouTube; R20270107-T132 publicado en Instagram el 27-12; sin código 368. Fase 2 (01-01 en adelante) en espera del fin del veto (28-12 21:09 UTC); 64 retiros del formato anterior en espera.
 - Documentales 06, 20, 23, 27 y 30-12 PROGRAMADOS con miniatura PUESTA; 03, 06, 10, 17, 20 y 24-01 APROBADOS. TikTok: EN_BANDEJA hasta el 31-12. Todos los flujos de las últimas 24 h en verde. Sin acción: 4 piezas del formato anterior en REVISION_HUMANA, sustituidas. Esta ejecución no aprobó ni modificó piezas.
+
+### 28-12-2026 (tarde, operación diaria)
+- Sin novedades: publicador en modo real sin errores ni pausa (corrida 17:10 UTC); del 28 al 31-12 imagen y Reel PROGRAMADOS en Facebook y Reels en YouTube; I20270104-T129 publicado en Instagram el 28-12; sin código 368. Fase 2 (01-01 en adelante) en espera del fin del veto (28-12 21:09/21:38 UTC; clips hasta el 31-12); 64 retiros en espera.
+- Documentales 06, 20, 23, 27 y 30-12 PROGRAMADOS con miniatura PUESTA; 03, 06, 10, 17, 20 y 24-01 APROBADOS. TikTok: EN_BANDEJA hasta el 31-12. Flujos de las últimas horas en verde. Commit de auditoría semanal (10:49) de su tarea habitual. Esta ejecución no aprobó ni modificó piezas.
