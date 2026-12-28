@@ -1,5 +1,5 @@
 # Tablero de producción · fase 2
-Actualizado: 2026-12-28T22:09+00:00 UTC · gasto: $0.00 MXN
+Actualizado: 2026-12-28T22:56+00:00 UTC · gasto: $0.00 MXN
 
 | Etapa | Hechas | de |
 |---|---|---|
