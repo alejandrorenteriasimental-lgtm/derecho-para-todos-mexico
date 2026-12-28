@@ -262,3 +262,7 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - **Clips 18, 19 y 20-01 aprobados (delegada) y en el calendario** (14:00): 57.5, 62.9 y 44.1 s; WER 1.3 / 1.2 / 0.0 %. Copys por red: 318, 0 fallas.
 - Cifras: documentales 4/17 (06, 10 y 17-01 aprobados además del 03-01; 13-01 en espera); clips 12/51 aprobados y en calendario. Piezas de la fase 2 aprobadas: 92 de 144 (59 Reels, 17 carruseles, 12 clips, 4 documentales). `pytest -m "not vivo"`: 500 en verde, 1 omitida.
 - Siguiente: fuente del 13-01; documental del 20-01 («Pensión alimenticia: lo que ha dicho la Corte», fuente por verificar) y sus clips 21–23-01; el 28/29-12, verificar contra la API la programación y los retiros.
+
+### 27-12-2026 (noche, operación diaria)
+- Sin novedades: publicador en modo real sin errores ni pausa (corrida 00:12 UTC del 28-12); del 28 al 31-12 imagen y Reel PROGRAMADOS en Facebook y Reels en YouTube; I20270105-T130 publicada en Instagram. Fase 2 (01-01 en adelante) en espera del fin del veto (28-12 21:09 UTC).
+- Documental D20261230-T001 ya PROGRAMADO con miniatura PUESTA; 03, 06, 10 y 17-01 APROBADOS. TikTok: versión larga EN_BANDEJA hasta el 30-12. Todos los flujos de las últimas 24 h en verde (un `documental` en curso). Esta ejecución no aprobó ni modificó piezas.
