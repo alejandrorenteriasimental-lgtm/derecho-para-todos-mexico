@@ -410,14 +410,22 @@ def retirar_anteriores(ahora_utc, modo, env, http, http_yt, cal_path=None, ops=N
                         publicar.registrar({**base, "fase": "RETIRADA", "objeto": obj, "metodo": metodo}, libro)
                     elif red == "youtube":
                         tok = youtube.token_acceso(env, http_yt)
-                        cuerpo = json.dumps({"id": op["video_id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
-                                                                              "embeddable": True}}).encode()
-                        d = youtube._json(*http_yt("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status",
-                                                   {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}, cuerpo))
-                        st = d.get("status") or {}
+                        cab = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
+
+                        def _status(privacidad, **extra):
+                            cuerpo = json.dumps({"id": op["video_id"], "status": {"privacyStatus": privacidad, "selfDeclaredMadeForKids": False,
+                                                                                  "embeddable": True, **extra}}).encode()
+                            return (youtube._json(*http_yt("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status", cab, cuerpo))
+                                    .get("status") or {})
+                        # 28-12-2026: omitir publishAt NO lo borra (corrida 52391131516: 10 videos siguieron programados).
+                        # 1) publishAt: null explícito; 2) si sigue programado, privado→no listado→privado (cambiar la privacidad
+                        # cancela la programación); el video nunca queda público y termina privado sin publishAt.
+                        st = _status("private", publishAt=None); metodo = "privado sin publishAt (publishAt: null)"
+                        if st.get("publishAt") or st.get("privacyStatus") != "private":
+                            _status("unlisted"); st = _status("private")    # siempre vuelve a privado, aunque no se cancele
+                            metodo = "privado sin publishAt (vía no listado)"
                         if st.get("publishAt") or st.get("privacyStatus") != "private":
                             raise youtube.ErrorYouTube(200, f"el video sigue programado: {st}")
-                        metodo = "privado sin publishAt"
                         publicar.registrar({**base, "fase": "RETIRADA", "objeto": op["video_id"], "metodo": metodo}, libro)
                     else:
                         a["estado"] = "RED_SIN_RETIRO_AUTOMATICO"; res.append(a); continue

@@ -210,7 +210,7 @@ def test_retiro_solo_con_la_nueva_confirmada(confirmada, tmp_path):
     ll.clear(); r = fase2.retirar_anteriores(ahora, "real", env, _http_falso(ll), _http_falso(ll), cal, leer(), libro)
     assert [x["estado"] for x in r] == ["RETIRADA"] and r[0]["red"] == "youtube"
     put = [c for c in ll if c[0] == "PUT"][0]; cuerpo = json.loads(put[2])
-    assert cuerpo["id"] == "y1" and "publishAt" not in cuerpo["status"] and cuerpo["status"]["privacyStatus"] == "private"
+    assert cuerpo["id"] == "y1" and cuerpo["status"]["publishAt"] is None and cuerpo["status"]["privacyStatus"] == "private"
     assert fase2.ya_programada("R20270125-T150", leer()) == set()
     ll.clear(); assert fase2.retirar_anteriores(ahora, "real", env, _http_falso(ll), _http_falso(ll), cal, leer(), libro) == [] and not ll
 
@@ -226,3 +226,30 @@ def test_retiro_no_actua_tarde_ni_en_simulacion(confirmada, tmp_path):
     assert r[0]["estado"] == "FUERA_DE_TIEMPO" and not ll
     r = fase2.retirar_anteriores(datetime(2026, 12, 29, tzinfo=timezone.utc), "simulacion", {}, _http_falso(ll), _http_falso(ll), cal, old, tmp_path / "l.jsonl")
     assert r[0]["estado"] == "SIMULADO" and not ll
+
+
+def test_retiro_youtube_si_publishat_persiste(confirmada, tmp_path):
+    """28-12-2026: YouTube conservó publishAt al omitirlo; con null tampoco → no listado y de vuelta a privado."""
+    from datetime import datetime, timezone
+    cal, ops = confirmada
+    old = [json.dumps({"pieza": "R20270125-T150", "marca": "#m-yt", "modo": "real", "fase": "CONFIRMADA", "red": "youtube", "video_id": "y1"}),
+           json.dumps({"pieza": "F2-20270121-R", "modo": "real", "fase": "CONFIRMADA", "red": "youtube", "video_id": "n2"})]
+    fase2.al_calendario(["F2-20270121-R"], cal, old[:1])
+    libro = tmp_path / "ops.jsonl"; libro.write_text("\n".join(old) + "\n")
+    env = {"META_PAGE_ID": "pg", "META_PAGE_TOKEN": "tk", "PUBLICAR": "1", "LANZAMIENTO_AUTORIZADO": "SI", "YOUTUBE": "1",
+           "YT_CLIENT_ID": "a", "YT_CLIENT_SECRET": "b", "YT_REFRESH_TOKEN": "c"}
+    for terco, esperado in ((1, "RETIRADA"), (99, "ERROR")):
+        libro.write_text("\n".join(old) + "\n")
+        ll = []; estado = {"p": "private", "pa": "2027-01-22T01:00:00Z", "n": 0}
+        def http(metodo, url, cab=None, datos=None):
+            ll.append((metodo, url, datos))
+            if "oauth2" in url: return 200, b'{"access_token": "t"}'
+            st = json.loads(datos)["status"]; estado["n"] += 1
+            if estado["n"] > terco: estado["pa"] = None          # el cambio de privacidad cancela la programación
+            estado["p"] = st["privacyStatus"]
+            return 200, json.dumps({"id": "y1", "status": {"privacyStatus": estado["p"], **({"publishAt": estado["pa"]} if estado["pa"] else {})}}).encode()
+        r = fase2.retirar_anteriores(datetime(2026, 12, 29, 18, tzinfo=timezone.utc), "real", env, http, http, cal, libro.read_text().splitlines(), libro)
+        assert [x["estado"] for x in r] == [esperado]
+        privs = [json.loads(c[2])["status"]["privacyStatus"] for c in ll if c[0] == "PUT"]
+        assert privs == ["private", "unlisted", "private"] and estado["p"] == "private"   # nunca público; termina privado
+        if esperado == "RETIRADA": assert "no listado" in r[0]["metodo"]
