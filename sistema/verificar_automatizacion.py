@@ -51,15 +51,17 @@ def meta(env):
     ig = (pag.get("instagram_business_account") or {})
     r["instagram"] = ig
     # programadas en Facebook (nativas: aparecen en el planificador de Meta Business Suite)
-    horas, despues = [], None
+    horas, despues, lista = [], None, []
     for _ in range(10):
         p = g(f"{page}/scheduled_posts", pt, fields="scheduled_publish_time", limit=100, **({"after": despues} if despues else {}))
         horas += [x.get("scheduled_publish_time") for x in p.get("data", [])]
+        lista += [{"id": x.get("id"), "hora": ts(x.get("scheduled_publish_time"))} for x in p.get("data", [])]   # 29-12: detalle por lugar
         despues = ((p.get("paging") or {}).get("cursors") or {}).get("after") if (p.get("paging") or {}).get("next") else None
         if not despues: break
     horas = sorted(h for h in horas if h)
     r["fb_programadas"] = {"total": len(horas), "primera": ts(horas[0]) if horas else None, "ultima": ts(horas[-1]) if horas else None,
                            "error": (p.get("error") or {}).get("message")}
+    r["fb_programadas_detalle"] = sorted(lista, key=lambda x: x["hora"] or "")
     rv = g(f"{page}/video_reels", pt, fields="id,status,created_time", limit=25)
     r["fb_reels_lectura"] = {"n": len(rv.get("data", [])), "error": (rv.get("error") or {}).get("message"),
                              "estados": sorted({json.dumps(x.get("status", {}).get("video_status")) for x in rv.get("data", [])})}
@@ -97,7 +99,7 @@ def youtube(env):
     vids = []
     if up:
         tokpag = ""
-        for _ in range(4):
+        for _ in range(8):
             _, pl = http("GET", f"{API}/playlistItems?part=contentDetails&maxResults=50&playlistId={up}" + (f"&pageToken={tokpag}" if tokpag else ""), cab)
             ids = [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
             if ids:
@@ -117,6 +119,9 @@ def youtube(env):
                    "programados_ultima": prog[-1] if prog else None, "publicos": len(publicos),
                    "programados_vencidos_que_siguen_privados": vencidas_privadas[:10],
                    "bloqueo_por_proyecto_no_verificado": any((v.get("status") or {}).get("rejectionReason") for v in vids)}
+    r["programados_detalle"] = sorted(({"id": v["id"], "publishAt": v["status"]["publishAt"], "privacidad": v["status"].get("privacyStatus"),
+                                        "titulo": (v.get("snippet") or {}).get("title", "")[:60]} for v in vids if (v.get("status") or {}).get("publishAt")),
+                                      key=lambda x: x["publishAt"])
     hoy = AHORA.date(); ini = (hoy - timedelta(days=28)).isoformat()
     _, an = http("GET", f"https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate={ini}&endDate={hoy}&metrics=views,estimatedMinutesWatched,averageViewDuration", cab)
     r["metricas_analytics"] = {"ok": "rows" in an or "columnHeaders" in an, "error": (an.get("error") or {}).get("message")}

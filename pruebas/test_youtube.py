@@ -74,3 +74,25 @@ def test_error_de_youtube_no_detiene_facebook(tmp_path, monkeypatch):
     reels = [a for a in r["acciones"] if a["formato"] == "reel"]
     assert reels and not r.get("pausa")
     assert all(a["facebook"] == "SIMULADO" and a["youtube"].startswith("ERROR") for a in reels)
+
+
+def test_limite_de_subidas_corta_las_cargas_de_la_corrida(libro):
+    """29-12-2026: con el límite de subidas del canal, cada corrida intentaba 15 cargas que fallaban igual."""
+    class Limite(Http):
+        def __call__(self, metodo, url, cab=None, datos=None, timeout=60):
+            self.llamadas.append((metodo, url, cab, datos))
+            if url == youtube.TOKEN_URL: return 200, b'{"access_token": "A"}'
+            return 400, json.dumps({"error": {"message": "The user has exceeded the number of videos they may upload."}}).encode()
+    h = Limite(); lim = {}
+    with pytest.raises(youtube.ErrorYouTube) as e1:
+        youtube.publicar_yt("R1", libro, "T", "c", "v1", CUANDO, env=REAL, http=h, limite=lim)
+    assert "exceeded" in str(e1.value) and lim.get("motivo")
+    n = len(h.llamadas)
+    with pytest.raises(youtube.ErrorYouTube) as e2:
+        youtube.publicar_yt("R2", libro, "T", "c", "v2", CUANDO, env=REAL, http=h, limite=lim)
+    assert "EN_ESPERA" in str(e2.value) and len(h.llamadas) == n          # la segunda no llama a la API
+    # una pieza ya confirmada sigue reportándose como programada aunque haya límite
+    publicar.registrar({"pieza": "R3", "marca": youtube.marca("R3", "v3") + "-yt", "modo": "real", "fase": "CONFIRMADA", "video_id": "V3", "red": "youtube"})
+    assert youtube.publicar_yt("R3", libro, "T", "c", "v3", CUANDO, env=REAL, http=h, limite=lim)["estado"] == "PROGRAMADO"
+    # un 400 distinto no activa el corte
+    assert not youtube.es_limite_subidas("HTTP 400: Invalid title")

@@ -268,6 +268,7 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
     if p:
         res["pausa"] = p; return res
     _retirar(res, ahora, modo, env, http, http_yt)
+    limite_yt = {}                               # 29-12-2026: al primer «límite de subidas» no se intentan más cargas en esta corrida
     cal = json.loads(CAL.read_text())
     hasta = env.get("PUBLICAR_HASTA")            # 3-11: el responsable autoriza la publicación por tramos de fechas
     ventana_ig = timedelta(hours=float(env.get("IG_VENTANA_H") or 0)) or VENTANA_IG   # 23-11: retrasos del cron de GitHub
@@ -296,10 +297,11 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
                     acc["facebook"] = r.get("estado")
                     if fmt in VIDEO:            # YouTube (Shorts): se programa igual que Facebook; sus errores no detienen nada más
                         try:
-                            ry = youtube.publicar_yt(e["pieza"], f, titulo_de(e), texto_red(e, "youtube"), huella, cuando, env=env, http=http_yt)
+                            ry = youtube.publicar_yt(e["pieza"], f, titulo_de(e), texto_red(e, "youtube"), huella, cuando, env=env, http=http_yt,
+                                                    limite=limite_yt)
                             acc["youtube"] = ry.get("estado")
                         except (youtube.ErrorYouTube, youtube.YouTubeAmbigua, publicar.SinRed, KeyError) as x:
-                            acc["youtube"] = f"ERROR: {x}"
+                            acc["youtube"] = str(x).replace("HTTP 0: ", "") if "EN_ESPERA" in str(x) else f"ERROR: {x}"
                 # Instagram: publicar al llegar la hora (sin programación por API)
                 if fmt in VIDEO and env.get("IG_REELS") != "1" and timedelta(0) <= ahora - cuando <= ventana_ig and \
                         not reel_ig_permitido(env, e, bajar(e, carpeta, env) if env.get("IG_REELS") == "corto" else None):

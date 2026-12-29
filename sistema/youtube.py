@@ -101,9 +101,22 @@ def metadatos(titulo, descripcion, publicar_en):
                        "selfDeclaredMadeForKids": False, "embeddable": True}}
 
 
-def publicar_yt(pieza_id, mp4, titulo, descripcion, huella, publicar_en, modo=None, env=os.environ, http=http_real, libro=None, formato="reel"):
+LIMITE_SUBIDAS = ("exceeded the number of videos they may upload", "uploadLimitExceeded", "quota metric 'Video Uploads'")
+
+
+def es_limite_subidas(msg):
+    """28/29-12-2026: «The user has exceeded the number of videos they may upload» (límite del canal, ventana de 24 h) y
+    «Quota exceeded for quota metric 'Video Uploads'» (cuota diaria del proyecto). Ninguno se resuelve reintentando en la
+    misma corrida."""
+    return any(t in str(msg) for t in LIMITE_SUBIDAS)
+
+
+def publicar_yt(pieza_id, mp4, titulo, descripcion, huella, publicar_en, modo=None, env=os.environ, http=http_real, libro=None, formato="reel",
+                limite=None):
     """formato: «reel» (Short vertical del calendario) o «video_largo» (video semanal horizontal, youtube_semanal.py, 16-11-2026);
-    YouTube decide si es Short por el formato del archivo, no por un campo de la API."""
+    YouTube decide si es Short por el formato del archivo, no por un campo de la API.
+    limite: diccionario compartido por una corrida; al primer error de límite de subidas se anota ahí y las cargas siguientes
+    de esa corrida no se intentan (29-12-2026: 15 intentos fallidos por corrida gastaban cuota sin subir nada)."""
     etiqueta = marca(pieza_id, huella) + "-yt"
     if modo is None: modo, motivo = modo_youtube(env)
     else: motivo = "modo indicado por quien llama"
@@ -118,12 +131,19 @@ def publicar_yt(pieza_id, mp4, titulo, descripcion, huella, publicar_en, modo=No
     if op.get("fase") in ("SUBIENDO", "AMBIGUA"):
         if op.get("fase") == "SUBIENDO": registrar({**base, "fase": "AMBIGUA", "motivo": "carga previa sin confirmación"}, libro)
         raise YouTubeAmbigua(f"{pieza_id}: carga previa a YouTube sin confirmación; revisar el canal antes de reintentar")
+    if limite is not None and limite.get("motivo"):
+        raise ErrorYouTube(0, f"EN_ESPERA: {limite['motivo']}", transitorio=True)
     tok = token_acceso(env, http)
     meta = json.dumps(metadatos(titulo, descripcion, publicar_en), ensure_ascii=False).encode()
     datos = Path(mp4).read_bytes()
     est, cuerpo = http("POST", CARGA_URL, {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
                                            "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(datos))}, meta)
-    if est >= 400: _json(est, cuerpo)
+    if est >= 400:
+        try: _json(est, cuerpo)
+        except ErrorYouTube as e:
+            if limite is not None and es_limite_subidas(e):
+                limite["motivo"] = "límite de subidas de YouTube alcanzado en esta corrida; se reintenta en la siguiente"
+            raise
     ubicacion = _ubicacion(cuerpo)
     if not ubicacion: raise ErrorYouTube(est, "la carga reanudable no devolvió la URL de carga", transitorio=True)
     registrar({**base, "fase": "SUBIENDO", "publicar_en": publicar_en.isoformat(timespec="minutes")}, libro)
