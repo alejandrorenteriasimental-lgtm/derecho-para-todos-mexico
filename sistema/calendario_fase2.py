@@ -75,13 +75,13 @@ DOCS = [
  ("¿Puede un juez obligar al Congreso? Publicidad oficial", "SCJN, AR 1359/2015 (Primera Sala, 2017); LGCS", "Verificado contra la sentencia íntegra; auditoría independiente"),   # sustituye «Caso Florence Cassez» (25-12-2026): repetía D20261206-T001; producido como D20270103-T001
  ("¿Por qué 8 horas? Historia de la jornada", "CPEUM 123 (1917); historia", FED),
  ("El amparo: el invento jurídico mexicano", "Historia constitucional; Ley de Amparo", FED),
- ("«Menores de 35 años»: la edad en los anuncios de empleo", "SCJN, ADR 992/2014 (Primera Sala)", "Fuente oficial identificada; cotejo con el engrose pendiente"),   # sustituye «Divorcio sin causa» (25-12-2026): se cruzaba con D20261223-T001
+ ("La reforma laboral de 2019: adiós a las Juntas", "DOF 24-02-2017; DOF 01-05-2019; LFT vigente", "Verificado contra textos oficiales; auditoría independiente"),   # 28-12-2026: intercambiado con el 03-02 (el engrose de ADR 992/2014 no es accesible); producido como D20270113-T001
  ("El caso Radilla y los derechos humanos", "SCJN expediente Varios 912/2010; CoIDH", VER),
  ("Pensión alimenticia: lo que ha dicho la Corte", "Criterios SCJN", VER),
  ("La reforma de derechos humanos de 2011", "DOF 10-06-2011; CPEUM 1", FED),
  ("Constitución de 1917: cómo nació", "Historia constitucional", FED),
  ("Presunción de inocencia: el caso Jacinta", "Resolución judicial (por localizar)", VER),
- ("La reforma laboral de 2019: adiós a las Juntas", "DOF 01-05-2019", FED),
+ ("«Menores de 35 años»: la edad en los anuncios de empleo", "SCJN, ADR 992/2014 (Primera Sala)", "Fuente oficial identificada; cotejo con el engrose pendiente"),   # 28-12-2026: pasa del 13-01 al 03-02 (engrose en www2.scjn.gob.mx, no accesible desde la sesión); sustituyó «Divorcio sin causa» (25-12)
  ("Matrimonio igualitario: el camino en la Corte", "Jurisprudencia SCJN (por verificar registro)", VER),
  ("Campo Algodonero: la sentencia que obligó a México", "CoIDH, sentencia 16-11-2009", VER),
  ("El juicio de Núremberg y por qué importa", "Estatuto del Tribunal Militar Internacional; historia", VER),
