@@ -259,6 +259,9 @@ def desde_efectivo(env, cal):
     return env.get("PUBLICAR_DESDE")
 
 
+CUPO_YT_SHORTS = 8     # 29-12-2026: el canal admite ≈10 cargas en 24 h; 2 quedan para los documentales (documental.yml, 11:07 CDMX)
+
+
 def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descargar, carpeta="/tmp/publicacion", http_yt=None):
     ahora = ahora or datetime.now(timezone.utc)
     http_yt = http_yt or (youtube.http_yt if http is publicar.http_real else http)
@@ -298,7 +301,7 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
                     if fmt in VIDEO:            # YouTube (Shorts): se programa igual que Facebook; sus errores no detienen nada más
                         try:
                             ry = youtube.publicar_yt(e["pieza"], f, titulo_de(e), texto_red(e, "youtube"), huella, cuando, env=env, http=http_yt,
-                                                    limite=limite_yt)
+                                                    limite=limite_yt, cupo=int(env.get("YT_CUPO_SHORTS_24H") or CUPO_YT_SHORTS), ahora=ahora)
                             acc["youtube"] = ry.get("estado")
                         except (youtube.ErrorYouTube, youtube.YouTubeAmbigua, publicar.SinRed, KeyError) as x:
                             acc["youtube"] = str(x).replace("HTTP 0: ", "") if "EN_ESPERA" in str(x) else f"ERROR: {x}"

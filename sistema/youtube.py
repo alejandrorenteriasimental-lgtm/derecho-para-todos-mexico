@@ -111,12 +111,26 @@ def es_limite_subidas(msg):
     return any(t in str(msg) for t in LIMITE_SUBIDAS)
 
 
+def subidas_24h(ahora=None, libro=None):
+    """Cargas a YouTube (fase SUBIENDO, modo real) en las últimas 24 h según el libro de operaciones."""
+    from datetime import timedelta
+    ahora = ahora or datetime.now(timezone.utc); desde = (ahora - timedelta(hours=24)).isoformat(timespec="seconds")
+    libro = Path(libro or publicar.LIBRO); n = 0
+    if not libro.exists(): return 0
+    for l in libro.read_text().splitlines():
+        try: e = json.loads(l)
+        except ValueError: continue
+        if e.get("red") == "youtube" and e.get("modo") == "real" and e.get("fase") == "SUBIENDO" and e.get("ts", "") >= desde: n += 1
+    return n
+
+
 def publicar_yt(pieza_id, mp4, titulo, descripcion, huella, publicar_en, modo=None, env=os.environ, http=http_real, libro=None, formato="reel",
-                limite=None):
+                limite=None, cupo=None, ahora=None):
     """formato: «reel» (Short vertical del calendario) o «video_largo» (video semanal horizontal, youtube_semanal.py, 16-11-2026);
     YouTube decide si es Short por el formato del archivo, no por un campo de la API.
     limite: diccionario compartido por una corrida; al primer error de límite de subidas se anota ahí y las cargas siguientes
-    de esa corrida no se intentan (29-12-2026: 15 intentos fallidos por corrida gastaban cuota sin subir nada)."""
+    de esa corrida no se intentan (29-12-2026: 15 intentos fallidos por corrida gastaban cuota sin subir nada).
+    cupo: máximo de cargas en 24 h para quien llama (el publicador deja libres las del documental; el canal admite ≈10)."""
     etiqueta = marca(pieza_id, huella) + "-yt"
     if modo is None: modo, motivo = modo_youtube(env)
     else: motivo = "modo indicado por quien llama"
@@ -133,6 +147,9 @@ def publicar_yt(pieza_id, mp4, titulo, descripcion, huella, publicar_en, modo=No
         raise YouTubeAmbigua(f"{pieza_id}: carga previa a YouTube sin confirmación; revisar el canal antes de reintentar")
     if limite is not None and limite.get("motivo"):
         raise ErrorYouTube(0, f"EN_ESPERA: {limite['motivo']}", transitorio=True)
+    if cupo is not None and subidas_24h(ahora, libro) >= cupo:
+        raise ErrorYouTube(0, f"EN_ESPERA: cupo de {cupo} cargas en 24 h usado (el resto queda para los documentales); se reintenta después",
+                           transitorio=True)
     tok = token_acceso(env, http)
     meta = json.dumps(metadatos(titulo, descripcion, publicar_en), ensure_ascii=False).encode()
     datos = Path(mp4).read_bytes()

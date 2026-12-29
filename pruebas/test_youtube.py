@@ -96,3 +96,17 @@ def test_limite_de_subidas_corta_las_cargas_de_la_corrida(libro):
     assert youtube.publicar_yt("R3", libro, "T", "c", "v3", CUANDO, env=REAL, http=h, limite=lim)["estado"] == "PROGRAMADO"
     # un 400 distinto no activa el corte
     assert not youtube.es_limite_subidas("HTTP 400: Invalid title")
+
+
+def test_cupo_de_cargas_en_24_horas_deja_lugar_a_los_documentales(libro):
+    from datetime import timedelta
+    ahora = datetime.now(timezone.utc)
+    for i in range(8):
+        publicar.registrar({"pieza": f"S{i}", "marca": f"m{i}", "modo": "real", "red": "youtube", "fase": "SUBIENDO"})
+    assert youtube.subidas_24h(ahora) == 8 and youtube.subidas_24h(ahora + timedelta(hours=25)) == 0
+    h = Http()
+    with pytest.raises(youtube.ErrorYouTube) as e:
+        youtube.publicar_yt("R9", libro, "T", "c", "v9", CUANDO, env=REAL, http=h, cupo=8, ahora=ahora)
+    assert "EN_ESPERA" in str(e.value) and not h.llamadas
+    assert youtube.publicar_yt("R9", libro, "T", "c", "v9", CUANDO, env=REAL, http=h, cupo=8, ahora=ahora + timedelta(hours=25))["estado"] == "PROGRAMADO"
+    assert youtube.publicar_yt("D1", libro, "T", "c", "d1", CUANDO, env=REAL, http=h)["estado"] == "PROGRAMADO"   # sin cupo (documental)
