@@ -80,7 +80,7 @@ DOCS = [
  ("Pensión alimenticia: lo que ha dicho la Corte", "Criterios SCJN", VER),
  ("La reforma de derechos humanos de 2011", "DOF 10-06-2011; CPEUM 1", FED),
  ("Constitución de 1917: cómo nació", "Historia constitucional", FED),
- ("Presunción de inocencia: el caso Jacinta", "Resolución judicial (por localizar)", VER),
+ ("Seis agentes, dos acusadas y una Corte: presunción de inocencia", "SCJN, Primera Sala, apelación penal 2/2010 (acta y crónica oficiales); CPEUM 20; CNPP 13 y 359", "Verificado contra el acta y la crónica oficiales; auditoría independiente"),   # 29-12-2026: «el caso Jacinta» sin fuente oficial accesible sobre Jacinta; se cuenta el caso de sus coacusadas resuelto por la SCJN; producido como D20270131-T001
  ("«Menores de 35 años»: la edad en los anuncios de empleo", "SCJN, ADR 992/2014 (Primera Sala)", "Fuente oficial identificada; cotejo con el engrose pendiente"),   # 28-12-2026: pasa del 13-01 al 03-02 (engrose en www2.scjn.gob.mx, no accesible desde la sesión); sustituyó «Divorcio sin causa» (25-12)
  ("Matrimonio igualitario: el camino en la Corte", "Jurisprudencia SCJN (por verificar registro)", VER),
  ("Campo Algodonero: la sentencia que obligó a México", "CoIDH, sentencia 16-11-2009", VER),
