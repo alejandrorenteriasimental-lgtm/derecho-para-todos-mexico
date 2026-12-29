@@ -325,3 +325,6 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - YouTube: 13 Shorts PROGRAMADOS y 15 (F2 del 11 al 25-01) EN_ESPERA por el cupo de 8 cargas en 24 h que se puso el 28-12; lo esperado, se reintentan solos. Quedan 11 retiros en espera.
 - Documentales del 06 al 30-12 PROGRAMADOS con miniatura PUESTA; del 03 al 31-01, 9 APROBADOS. Fase 2: 103 piezas APROBADAS en `estado/fase2.json`, ninguna en revisión. TikTok: EN_BANDEJA hasta el 01-01 (el 29-12 con la versión larga).
 - Sin flujos fallidos en las últimas 40 corridas. Producción del formato anterior en pausa (lote inactivo); siguen 4 piezas antiguas en REVISION_HUMANA, ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+### 29-12-2026 (13:41 CDMX, operación diaria)
+- Sin cambios desde las 05:41: publicador en modo real sin pausa ni código 368 (corrida 15:22 UTC), 38 PROGRAMADAS en Facebook, imagen del 29-12 (I20270110-T135) PUBLICADA en Instagram; YouTube 13 PROGRAMADOS y 15 EN_ESPERA por cupo; TikTok EN_BANDEJA hasta el 01-01. Flujos de hoy en verde; pruebas vivas 31 en verde. Nada en revisión salvo las 4 piezas antiguas ya sustituidas. Esta ejecución no aprobó ni modificó piezas.
