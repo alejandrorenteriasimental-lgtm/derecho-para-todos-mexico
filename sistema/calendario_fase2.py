@@ -81,13 +81,13 @@ DOCS = [
  ("La reforma de derechos humanos de 2011", "DOF 10-06-2011; CPEUM 1", FED),
  ("Constitución de 1917: cómo nació", "Historia constitucional", FED),
  ("Seis agentes, dos acusadas y una Corte: presunción de inocencia", "SCJN, Primera Sala, apelación penal 2/2010 (acta y crónica oficiales); CPEUM 20; CNPP 13 y 359", "Verificado contra el acta y la crónica oficiales; auditoría independiente"),   # 29-12-2026: «el caso Jacinta» sin fuente oficial accesible sobre Jacinta; se cuenta el caso de sus coacusadas resuelto por la SCJN; producido como D20270131-T001
- ("«Menores de 35 años»: la edad en los anuncios de empleo", "SCJN, ADR 992/2014 (Primera Sala)", "Fuente oficial identificada; cotejo con el engrose pendiente"),   # 28-12-2026: pasa del 13-01 al 03-02 (engrose en www2.scjn.gob.mx, no accesible desde la sesión); sustituyó «Divorcio sin causa» (25-12)
+ ("Trabajo infantil: de los 12 a los 15 años", "CPEUM 123 A III (1917, 1962, 2014 y vigente); LFT 22, 22 Bis, 23, 173-180 y 995 Bis; INEGI, ENTI 2025", "Verificado contra textos oficiales; auditoría independiente"),   # 29-12-2026: intercambiado con el 24-02 (el engrose de ADR 992/2014 sigue sin poder leerse)
  ("Matrimonio igualitario: el camino en la Corte", "Jurisprudencia SCJN (por verificar registro)", VER),
  ("Campo Algodonero: la sentencia que obligó a México", "CoIDH, sentencia 16-11-2009", VER),
  ("El juicio de Núremberg y por qué importa", "Estatuto del Tribunal Militar Internacional; historia", VER),
  ("La Suprema Corte: cómo funciona hoy", "CPEUM 94–107 (vigentes); LOPJF", FED),
  ("La bandera y los símbolos patrios", "Ley sobre el Escudo, la Bandera y el Himno Nacionales", FED),
- ("Trabajo infantil: lo que dice la ley", "CPEUM 123 A III; LFT", FED),
+ ("«Menores de 35 años»: la edad en los anuncios de empleo", "SCJN, ADR 992/2014 (Primera Sala)", "Fuente oficial identificada; cotejo con el engrose pendiente"),   # 28-12-2026: pasa del 13-01 al 03-02 y, el 29-12-2026, del 03-02 al 24-02 (engrose en www2.scjn.gob.mx, no accesible desde la sesión); sustituyó «Divorcio sin causa» (25-12)
  ("Mitos legales: lo que crees que es ley", "Varios (verificación por mito)", VER),
 ]
 ESTILO = {"A": "Reel caso cotidiano", "B": "Reel documento animado", "C": "Reel explicación"}
