@@ -388,3 +388,22 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Publicador en modo real, sin pausa ni código 368 (corrida 14:40 UTC): Facebook con todo lo de la ventana PROGRAMADO (los clips del 11, 12 y 13-01 ya confirmados); YouTube 20 PROGRAMADOS y 17 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera: 6. Clips del 14 al 26-01 esperando su plazo de veto.
 - Documentales: 6 PROGRAMADOS con miniatura PUESTA (hasta el 03-01) y 11 APROBADOS (06-01 al 10-02). Fase 2: ninguna pieza en revisión. TikTok: EN_BANDEJA (versión larga del 30-12 y Reel del 02-01).
 - Últimas 40 corridas de Actions en verde. En revisión solo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+## Avance 30-12-2026 (ejecución programada, tarde UTC)
+- Prioridades 1 y 2 sin trabajo nuevo en esta ejecución: los Reels de YouTube del 16 al 22-01 y los 6 retiros pendientes esperan la reapertura del cupo de subidas (≈21:47 UTC); el publicador los toma en su siguiente corrida (01:03 UTC). Sin re-verificaciones.
+- **14-02: documental D20270214-T001 producido y aprobado** («El juicio de Núremberg y por qué importa»), con el volumen oficial del tribunal (1947: Acuerdo de Londres, Estatuto, acusación, sentencia, penas y voto disidente), la nota de la ONU sobre la resolución 95 (I), la ficha de México del Estatuto de Roma, la CPEUM vigente (arts. 14 y 21), el DOF del 20-06-2005 y el CPF vigente (art. 149 Bis). Citas del tribunal traducidas y rotuladas como tales.
+  - Auditoría independiente: 4 errores y 14 precisiones corregidos. 2a. revisión: 1 error y 6 precisiones corregidos.
+  - Revisión de cuadros: 9 pantallas con saltos de línea feos o comillas dobles y luego 1 palabra huérfana; reproducido dos veces. Final 741.6 s, sin fallas técnicas.
+  - Aprobado (delegada) versión 89156d0ce7511494; veto 72 h; `documental.yml` lo programa en YouTube (publishAt 14-02 12:00).
+- **Clips del 15, 16 y 17-02 aprobados (delegada) y en el calendario** (14:00):
+  - F2-20270215-K «¿Solo obedecía órdenes?» (56.8 s, WER 0.7 %).
+  - F2-20270216-K «Un juicio con reglas, incluso para ellos» (48.2 s, 0.8 %).
+  - F2-20270217-K «¿Castigar con reglas posteriores?» (55.5 s, 2.1 %).
+  - Copys por red: 426, 0 fallas.
+- Cifras reales:
+  - Documentales: 13/17.
+  - Clips: 39/51.
+  - Piezas de la fase 2 aprobadas: 128 (59 Reels, 17 carruseles, 39 clips, 13 documentales).
+  - Programadas por red (tablero, según el libro de operaciones): Facebook 43, YouTube 18, Instagram 0 (publica a la hora), TikTok 2.
+  - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
+- Siguiente: comprobar contra la API los Reels de YouTube del 16 al 22-01 y los 6 retiros después de la corrida de las 01:03 UTC. Después, el documental del 17-02 («La Suprema Corte: cómo funciona hoy», CPEUM 94-107 y LOPJF vigentes) y sus clips del 18 al 20-02.
