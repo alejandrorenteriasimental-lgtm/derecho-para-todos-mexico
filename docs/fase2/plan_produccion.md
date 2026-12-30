@@ -359,3 +359,22 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
   - Programadas por red (tablero, según el libro de operaciones): Facebook 36, YouTube 18, Instagram 0 (publica a la hora), TikTok 1.
   - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
 - Siguiente: el 30-12 después de ≈21:47 UTC, comprobar contra la API los Reels de YouTube del 16 al 22-01 y los 6 retiros pendientes. Después, el documental del 10-02 («Campo Algodonero», sentencia de la CoIDH del 16-11-2009) y sus clips del 11 al 13-02.
+
+## Avance 30-12-2026 (ejecución programada, mañana UTC)
+- Prioridades 1 y 2 sin trabajo nuevo en esta ejecución: los Reels de YouTube del 16 al 22-01 y los 6 retiros pendientes siguen EN_ESPERA del cupo de subidas (≈21:47 UTC); el publicador los toma solo. Sin re-verificaciones.
+- **10-02: documental D20270210-T001 producido y aprobado** («Campo Algodonero: la sentencia que obligó a México»), con la sentencia oficial de la CoIDH (16-11-2009, Serie C No. 205), el Código Penal Federal vigente (art. 325) y la Ley General en Materia de Desaparición vigente (arts. 1, 5, 80 y 81). Sin detalles de la violencia ni imágenes de las víctimas; no se afirma nada sobre el cumplimiento de la sentencia (las resoluciones de supervisión no fueron accesibles).
+  - Auditoría independiente: 2 errores y 11 precisiones corregidos. 2a. revisión: 2 precisiones corregidas. 13/13 citas literales.
+  - Revisión de cuadros: jerarquía visual desigual entre las víctimas (escena 4) y 4 saltos de línea corregidos; reproducido. Final 742.1 s, sin fallas técnicas.
+  - Aprobado (delegada) versión 47e9653fd7bbaf7b; veto 72 h; `documental.yml` lo programa en YouTube (publishAt 10-02 12:00).
+- **Clips del 11, 12 y 13-02 aprobados (delegada) y en el calendario** (14:00):
+  - F2-20270211-K «¿Por qué condenaron a México?» (56.3 s, WER 1.9 %).
+  - F2-20270212-K «¿Hay que esperar 72 horas?» (66.2 s, 1.1 %).
+  - F2-20270213-K «Reparar no es solo pagar» (52.0 s, 4.5 %).
+  - Copys por red: 414, 0 fallas.
+- Cifras reales:
+  - Documentales: 12/17.
+  - Clips: 36/51.
+  - Piezas de la fase 2 aprobadas: 124 (59 Reels, 17 carruseles, 36 clips, 12 documentales).
+  - Programadas por red (tablero, según el libro de operaciones): Facebook 37, YouTube 18, Instagram 0 (publica a la hora), TikTok 1.
+  - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
+- Siguiente: el 30-12 después de ≈21:47 UTC, comprobar contra la API los Reels de YouTube del 16 al 22-01 y los 6 retiros pendientes. Después, el documental del 14-02 y sus clips del 15 al 17-02.
