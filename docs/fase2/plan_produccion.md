@@ -340,3 +340,22 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Publicador en modo real, sin pausa ni código 368 (corrida 01:31 UTC del 30-12): 40 PROGRAMADAS en Facebook; Instagram publicó la imagen (I20270110-T135) y el Reel (R20270106-T131) del 29-12. YouTube: 20 PROGRAMADOS y 11 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera bajaron de 11 a 6.
 - Documental D20270103-T001 PROGRAMADO (03-01 12:00) con miniatura PUESTA; del 06-01 al 03-02, 9 APROBADOS en plazo de veto o en espera. Fase 2: 106 piezas APROBADAS en `estado/fase2.json`, ninguna en revisión. TikTok: EN_BANDEJA hasta el 01-01.
 - Flujos de las últimas 40 corridas en verde. Nada nuevo en revisión salvo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+## Avance 30-12-2026 (ejecución programada, madrugada UTC)
+- Prioridades 1 y 2, sin acción nueva de esta ejecución. El publicador siguió solo con el cupo de YouTube: el 29-12 a las 21:47 UTC subió y confirmó los Reels de YouTube del 11 al 15-01 (privados con publishAt) y retiró 5 anteriores (privados sin publishAt). Quedan 6 retiros y los Reels del 16 al 22-01 EN_ESPERA hasta que se reabra el cupo (≈21:47 UTC del 30-12). Todas las corridas de Actions están en verde.
+- **07-02: documental D20270207-T001 producido y aprobado** («Matrimonio igualitario: el camino en la Corte»). El registro de jurisprudencia no se pudo verificar porque el Semanario no es accesible desde la sesión: no se cita ninguna tesis. Se usaron fuentes oficiales: la crónica de la AI 2/2010, las actas del Pleno del 09-08-2010, del 16-08-2010 y del 26-01-2016 (AI 28/2015, Jalisco), la CPEUM vigente y los decretos del DOF de 2006 y 2011.
+  - Auditoría independiente: 8 errores y 22 precisiones corregidos. 2a. revisión: 2 errores y 5 precisiones corregidos.
+  - Versión final de 712.1 s, sin fallas técnicas, con 36 cuadros revisados.
+  - Aprobado (delegada) en la versión e2bb5bb5108ed715. Veto hasta el 02-01 ≈03:50 UTC.
+- **Clips del 08, 09 y 10-02 aprobados (delegada) y en el calendario** (14:00):
+  - F2-20270208-K «¿Quién decide qué es un matrimonio?» (57.9 s, WER 0.0 %). El primer intento falló el control (WER 7.5 %) y se rehízo con otros tramos.
+  - F2-20270209-K «Me casé en un estado: ¿vale en otro?» (47.1 s, 0.0 %).
+  - F2-20270210-K «¿Adoptar es automático?» (60.6 s, 4.4 %).
+  - Copys por red: 402, 0 fallas.
+- Cifras reales:
+  - Documentales: 11/17.
+  - Clips: 33/51.
+  - Piezas de la fase 2 aprobadas: 120 (59 Reels, 17 carruseles, 33 clips, 11 documentales).
+  - Programadas por red (tablero, según el libro de operaciones): Facebook 36, YouTube 18, Instagram 0 (publica a la hora), TikTok 1.
+  - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
+- Siguiente: el 30-12 después de ≈21:47 UTC, comprobar contra la API los Reels de YouTube del 16 al 22-01 y los 6 retiros pendientes. Después, el documental del 10-02 («Campo Algodonero», sentencia de la CoIDH del 16-11-2009) y sus clips del 11 al 13-02.
