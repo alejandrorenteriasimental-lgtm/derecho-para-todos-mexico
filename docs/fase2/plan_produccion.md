@@ -432,3 +432,22 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
   - Programadas por red (tablero, según el libro de operaciones): Facebook 43, YouTube 25, Instagram 0 (publica a la hora), TikTok 2.
   - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
 - Siguiente: el documental del 21-02 («La bandera y los símbolos patrios», Ley sobre el Escudo, la Bandera y el Himno Nacionales) y sus clips del 22 al 24-02.
+
+## Avance 31-12-2026 (ejecución programada, mañana UTC)
+- Prioridades 1 y 2 sin trabajo nuevo: el publicador (corrida 07:52 UTC, en verde) sigue programando Facebook dentro de su ventana de 28 días; YouTube con 5 retiros en espera (17 al 21-01) que hace solo cuando el cupo de subidas deje entrar la pieza nueva de cada fecha. Sin re-verificaciones.
+- **21-02: documental D20270221-T001 producido y aprobado** («¿Se puede ofender a la bandera? Lo que dice la ley sobre los símbolos patrios»). Fuentes: la LEBHN vigente (DOF 08-02-1984, en vigor el 24-02-1984; última reforma DOF 21-07-2025), la CPEUM vigente (arts. 6o., 7o., 73, 94, 116 y 130), el CPF vigente (arts. 191 y 192) y la crónica oficial de la SCJN del AR 2676/2003 (sesión del 5-10-2005, 3 votos contra 2). No se nombra a las personas involucradas.
+  - Auditoría independiente: 7 errores y 12 precisiones corregidos. 2a. revisión: 1 respaldo faltante y 4 precisiones. 8/8 citas literales.
+  - Revisión de cuadros: el rótulo «ART. 1O.» se leía «artículo 10» y había 4 saltos de línea feos; reproducido. Final 721.5 s (12.0 min), sin fallas técnicas.
+  - Aprobado (delegada) versión 325f2ef6cbe698cf; veto 72 h; `documental.yml` lo programa en YouTube (publishAt 21-02 12:00).
+- **Clips del 22, 23 y 24-02 aprobados (delegada) y en el calendario** (14:00):
+  - F2-20270222-K «¿Quién decide cómo son los símbolos patrios?» (52.0 s, WER 0.7 %; 2a. versión: la 1a., sobre el delito de ultraje, falló el control de WER con 6.3 % porque el control transcribió números de otro modo; la voz era correcta).
+  - F2-20270223-K «Así describe la ley la bandera y el escudo» (59.6 s, 2.3 %).
+  - F2-20270224-K «¿Se puede remezclar el Himno Nacional?» (51.4 s, 0.8 %).
+  - Copys por red: 450, 0 fallas.
+- Cifras reales:
+  - Documentales: 15/17.
+  - Clips: 45/51.
+  - Piezas de la fase 2 aprobadas: 136 (59 Reels, 17 carruseles, 45 clips, 15 documentales).
+  - Programadas por red (tablero, según el libro de operaciones): Facebook 44, YouTube 25, Instagram 0 (publica a la hora), TikTok 2.
+  - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
+- Siguiente: el documental del 24-02 («Menores de 35 años»: la edad en los anuncios de empleo, ADR 992/2014; cotejo con el engrose pendiente) y sus clips del 25 al 27-02.
