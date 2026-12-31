@@ -461,3 +461,23 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Publicador en modo real, sin pausa ni código 368 (corrida 14:51 UTC): Facebook 54 PROGRAMADOS; Instagram publicó el Reel del 30-12; YouTube 26 PROGRAMADOS y 20 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera: 5. TikTok: EN_BANDEJA (Reels del 31-12 y del 03-01).
 - Documentales: 7 PROGRAMADOS y 13 APROBADOS. Fase 2: 121 piezas aprobadas, ninguna en revisión. Corridas recientes de Actions en verde (la falla de `documental` de las 03:26 UTC ya estaba superada).
 - En revisión solo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+## Avance 31-12-2026 (ejecución programada, tarde UTC)
+- Prioridades 1 y 2 sin trabajo nuevo (sin re-verificaciones): el publicador sigue programando dentro de sus ventanas; retiros de YouTube en espera por el cupo de subidas, como en la ejecución anterior.
+- **24-02 (ADR 992/2014) sigue sin engrose:** www2.scjn.gob.mx fuera de la red y bj.scjn.gob.mx con bloqueo Incapsula (probado hoy). Plazo para decidir: 21-02.
+- **28-02: documental D20270228-T001 producido y aprobado** («Mitos legales: lo que crees que es ley (y no lo es)»): cinco mitos verificados con la LFT, la Ley Monetaria, la CPEUM (vigente, texto de 1917 y decreto DOF 09-12-2005), el CPF y la LGMDFP vigentes.
+  - Auditoría independiente: 3 errores y 28 precisiones; 2a. revisión: 0 errores y 9 precisiones, atendidas.
+  - Revisión de cuadros: cierre con 5 líneas encimado → 4 líneas; reproducido. Final 611.4 s (10.2 min), sin fallas técnicas.
+  - Aprobado (delegada) versión 2b499b1ab5314436; veto 72 h; `documental.yml` lo programa en YouTube (publishAt 28-02 12:00).
+- **Clips del 25, 26 y 27-02 aprobados (delegada) y en el calendario** (14:00; avance del documental):
+  - F2-20270225-K «¿Hay que esperar 72 horas para reportar una desaparición?» (59.8 s, WER 0.6 %).
+  - F2-20270226-K «¿Te pueden rechazar mil monedas de un peso?» (66.6 s, 1.0 %).
+  - F2-20270227-K «¿La Constitución aún permite la pena de muerte?» (53.6 s, 1.4 %).
+  - Copys por red: 462, 0 fallas. Nota: el campo interno «fundamento» de estos clips en `estado/fase2.json` hereda «ADR 992/2014» de la fila del calendario; no se publica.
+- Cifras reales:
+  - Documentales: 16/17 (falta el del 24-02).
+  - Clips: 48/51 (faltan los 3 del 24-02, que además chocarían con los del 25 al 27-02: si se produce, irán en otras fechas).
+  - Piezas de la fase 2 aprobadas: 140 (59 Reels, 17 carruseles, 48 clips, 16 documentales).
+  - Programadas por red (tablero, según el libro de operaciones): Facebook 44, YouTube 25, Instagram 0 (publica a la hora), TikTok 3.
+  - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
+- Siguiente: el 24-02 (ADR 992/2014) si aparece una vía al engrose; si no, a más tardar el 21-02 se pone otro tema del banco o una pieza aprobada, y se registra.
