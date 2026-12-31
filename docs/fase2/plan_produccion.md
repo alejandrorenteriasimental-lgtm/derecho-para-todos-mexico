@@ -412,3 +412,23 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Publicador en modo real, sin pausa ni código 368 (corrida 01:16 UTC del 31-12): Facebook con todo lo de la ventana PROGRAMADO (48) y F2-20270127-R en PUBLICANDO (recién entrado en la ventana de 28 días, a confirmar en la siguiente corrida); Instagram publicó la imagen y el Reel del 30-12; YouTube 26 PROGRAMADOS y 14 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera: 5.
 - Documentales: 7 PROGRAMADOS con miniatura PUESTA (hasta el 06-01) y 11 APROBADOS (10-01 al 14-02); D20270217-T001 en producción (corrida en curso de otra sesión). Fase 2: 88 piezas del tablero aprobadas, ninguna en revisión. TikTok: EN_BANDEJA (versión larga del 30-12 y Reels del 01 y 02-01).
 - Últimas 39 corridas de Actions en verde (1 en curso). En revisión solo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+## Avance 31-12-2026 (ejecución programada, madrugada UTC)
+- Prioridades 1 y 2 sin trabajo nuevo: Facebook con toda la ventana PROGRAMADA y sin retiros pendientes; YouTube con lo del 01 al 16-01 PROGRAMADO y 5 retiros en espera (17 al 21-01) que el publicador hace solo cuando el cupo de 8 cargas en 24 h deje subir la pieza nueva de cada fecha (faltan ≥17 días; sin riesgo de choque). Sin re-verificaciones.
+- **17-02: documental D20270217-T001 producido y aprobado** («La Suprema Corte: cómo funciona hoy»), con la CPEUM vigente (arts. 94-107), la LOPJF vigente, los decretos DOF de 1994, 2019, 2021, 15-09-2024, 31-10-2024 y 02-06-2026, y la página oficial de la SCJN. Explica las reglas sin evaluar la reforma.
+  - Auditoría independiente: 11 errores y 18 precisiones corregidos; 2a. revisión: 2 errores y 6 precisiones; revisión de recortes: 1 error y 3 precisiones. 7/7 citas literales.
+  - 1a. producción de 13.7 min → guion recortado; revisión de cuadros: cierre con salto feo → reproducido. Final 757.8 s (12.6 min), sin fallas técnicas.
+  - Aprobado (delegada) versión 034c3fbf9835edad; veto 72 h; `documental.yml` lo programa en YouTube (publishAt 17-02 12:00).
+  - Pendiente antes del 17-02: confirmar que la LOPJF no se haya reformado para regular las secciones de la Corte.
+- **Clips del 18, 19 y 20-02 aprobados (delegada) y en el calendario** (14:00):
+  - F2-20270218-K «¿Quién propone a quién votamos?» (57.0 s, WER 4.5 %).
+  - F2-20270219-K «De 8 a 6 votos para tumbar una ley» (57.1 s, 0.0 %).
+  - F2-20270220-K «¿Un amparo tumba una ley para todos?» (47.4 s, 0.0 %).
+  - Copys por red: 438, 0 fallas.
+- Cifras reales:
+  - Documentales: 14/17.
+  - Clips: 42/51.
+  - Piezas de la fase 2 aprobadas: 132 (59 Reels, 17 carruseles, 42 clips, 14 documentales).
+  - Programadas por red (tablero, según el libro de operaciones): Facebook 43, YouTube 25, Instagram 0 (publica a la hora), TikTok 2.
+  - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
+- Siguiente: el documental del 21-02 («La bandera y los símbolos patrios», Ley sobre el Escudo, la Bandera y el Himno Nacionales) y sus clips del 22 al 24-02.
