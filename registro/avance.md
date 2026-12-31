@@ -17,4 +17,4 @@ Próximos huecos: 2027-01-01 imagen, 2027-01-02 imagen, 2027-01-03 imagen, 2027-
 
 Cola: RETENIDO 9, REVISION_HUMANA 4, SIMULADO 232
 
-_Generado 2026-12-30T21:43:02+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
+_Generado 2026-12-31T17:31:18+00:00 por sistema/avance.py. Terminada = en calendario con versión aprobada, SHA-256 y respaldo._
