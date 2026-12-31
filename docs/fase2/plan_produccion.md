@@ -407,3 +407,8 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
   - Programadas por red (tablero, según el libro de operaciones): Facebook 43, YouTube 18, Instagram 0 (publica a la hora), TikTok 2.
   - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
 - Siguiente: comprobar contra la API los Reels de YouTube del 16 al 22-01 y los 6 retiros después de la corrida de las 01:03 UTC. Después, el documental del 17-02 («La Suprema Corte: cómo funciona hoy», CPEUM 94-107 y LOPJF vigentes) y sus clips del 18 al 20-02.
+
+### 30-12-2026 (21:41 CDMX, operación diaria)
+- Publicador en modo real, sin pausa ni código 368 (corrida 01:16 UTC del 31-12): Facebook con todo lo de la ventana PROGRAMADO (48) y F2-20270127-R en PUBLICANDO (recién entrado en la ventana de 28 días, a confirmar en la siguiente corrida); Instagram publicó la imagen y el Reel del 30-12; YouTube 26 PROGRAMADOS y 14 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera: 5.
+- Documentales: 7 PROGRAMADOS con miniatura PUESTA (hasta el 06-01) y 11 APROBADOS (10-01 al 14-02); D20270217-T001 en producción (corrida en curso de otra sesión). Fase 2: 88 piezas del tablero aprobadas, ninguna en revisión. TikTok: EN_BANDEJA (versión larga del 30-12 y Reels del 01 y 02-01).
+- Últimas 39 corridas de Actions en verde (1 en curso). En revisión solo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
