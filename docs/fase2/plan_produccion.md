@@ -456,3 +456,8 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Publicador en modo real, sin pausa ni código 368 (corrida 09:47 UTC): Facebook 52 PROGRAMADOS y los clips F2-20270125/26/27-K en PUBLICANDO (recién entrados en la ventana de 28 días; F2-20270127-R ya quedó PROGRAMADO, como los clips del 18 al 23-01); Instagram publicó la pieza del día; YouTube 26 PROGRAMADOS y 20 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera: 5. TikTok: EN_BANDEJA (Reels del 31-12 y del 03-01).
 - Documentales: 7 PROGRAMADOS y 13 APROBADOS (hasta el 21-02). Fase 2: 121 piezas aprobadas, ninguna en revisión. La corrida fallida de `documental` de las 03:26 UTC (paso «Guardar estado») quedó superada por la de las 04:09 UTC; el resto de las corridas recientes, en verde.
 - En revisión solo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+### 31-12-2026 (13:41 CDMX, operación diaria)
+- Publicador en modo real, sin pausa ni código 368 (corrida 14:51 UTC): Facebook 54 PROGRAMADOS; Instagram publicó el Reel del 30-12; YouTube 26 PROGRAMADOS y 20 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado); retiros en espera: 5. TikTok: EN_BANDEJA (Reels del 31-12 y del 03-01).
+- Documentales: 7 PROGRAMADOS y 13 APROBADOS. Fase 2: 121 piezas aprobadas, ninguna en revisión. Corridas recientes de Actions en verde (la falla de `documental` de las 03:26 UTC ya estaba superada).
+- En revisión solo las 4 piezas antiguas ya sustituidas. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
