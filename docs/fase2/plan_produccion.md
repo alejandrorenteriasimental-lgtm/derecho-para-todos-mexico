@@ -481,3 +481,8 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
   - Programadas por red (tablero, según el libro de operaciones): Facebook 44, YouTube 25, Instagram 0 (publica a la hora), TikTok 3.
   - `pytest -m "not vivo"`: 503 en verde, 1 omitida.
 - Siguiente: el 24-02 (ADR 992/2014) si aparece una vía al engrose; si no, a más tardar el 21-02 se pone otro tema del banco o una pieza aprobada, y se registra.
+
+### 31-12-2026 (21:13 CDMX, víspera del arranque)
+- Arranque del 01-01 listo en todas las redes, con la misma pieza nueva (corrida del publicador de las 01:35 UTC del 01-01): F2-20270101-R PROGRAMADO en Facebook y YouTube; F2-20270101-C PROGRAMADO en Facebook; Instagram publica a la hora; TikTok con F2-20270101-R en la bandeja (y del 02 al 07-01 también piezas nuevas).
+- Instagram: el Reel del 31-12 (R20270109-T134, formato anterior) falló a las 01:00 UTC con el error intermitente 2207076; el publicador lo reintenta solo mientras la ventana siga abierta (como el 28-12).
+- Corridas recientes de Actions en verde. Sin cambios de código ni de piezas; cifras sin cambio (documentales 16/17, clips 48/51; 140 piezas de la fase 2 aprobadas). Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
