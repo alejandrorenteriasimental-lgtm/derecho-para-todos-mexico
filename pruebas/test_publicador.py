@@ -182,3 +182,17 @@ def test_version_corta_ig_publicada_no_se_reporta_vencida(ent, monkeypatch, tmp_
     assert ig_de(publicador.ejecutar(tarde, env=env, bajar=ent["bajar"])) == ["VENCIDA_SIN_PUBLICAR"]
     publicar.registrar({"pieza": f"{pid}-IG", "marca": publicar.marca(f"{pid}-IG", "b" * 16) + "-ig", "modo": "real", "fase": "CONFIRMADA"})
     assert ig_de(publicador.ejecutar(tarde, env=env, bajar=ent["bajar"])) == []
+
+
+def test_instagram_no_publica_formato_anterior_ya_en_fase2(ent, monkeypatch):
+    """1-01-2027: el Reel del 31-12 (19:00 CDMX) reintentado a la 01:30 CDMX del 01-01 ya no se publica en Instagram."""
+    monkeypatch.setattr(publicador, "comprobar", lambda e, f, ahora=None: True)
+    monkeypatch.setattr(publicador, "comprobar_entrada", lambda e, f, ahora=None: True)
+    antes = publicador.hora_utc("2026-12-31", "19:00") + timedelta(minutes=5)      # aún 31-12 en CDMX: sí se intenta
+    r = publicador.ejecutar(antes, env={"IG_VENTANA_H": "12", "IG_REELS": "1"}, bajar=ent["bajar"])
+    ig = {a["pieza"]: a["instagram"] for a in r["acciones"] if "instagram" in a}
+    assert ig.get("R20270109-T134") == "SIMULADO"
+    tarde = publicador.hora_utc("2027-01-01", "01:30")                             # ya 01-01 en CDMX, dentro de la ventana de 12 h
+    r = publicador.ejecutar(tarde, env={"IG_VENTANA_H": "12", "IG_REELS": "1"}, bajar=ent["bajar"])
+    ig = {a["pieza"]: a["instagram"] for a in r["acciones"] if "instagram" in a}
+    assert ig.get("R20270109-T134") == "OMITIDA_INICIO_FASE2"

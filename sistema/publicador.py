@@ -32,6 +32,7 @@ PAUSA = RAIZ / "estado" / "pausa_publicacion.json"
 APROB = RAIZ / "estado" / "aprobaciones.jsonl"
 MX = timezone(timedelta(hours=-6))
 VENTANA_IG = timedelta(hours=3)   # predeterminada; IG_VENTANA_H en data/lanzamiento.json la amplía (23-11: 12 h)
+INICIO_FASE2 = "2027-01-01"   # 1-01-2027: regla del responsable (25-12): desde esta fecha (CDMX) ninguna red publica el formato anterior
 VETO = timedelta(hours=72)             # aprobación delegada en Claude: el responsable puede vetar durante 72 h (29-10-2026)          # si una ejecución se retrasa, se publica dentro de esta ventana; después, se avisa
 
 
@@ -306,7 +307,9 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
                         except (youtube.ErrorYouTube, youtube.YouTubeAmbigua, publicar.SinRed, KeyError) as x:
                             acc["youtube"] = str(x).replace("HTTP 0: ", "") if "EN_ESPERA" in str(x) else f"ERROR: {x}"
                 # Instagram: publicar al llegar la hora (sin programación por API)
-                if fmt in VIDEO and env.get("IG_REELS") != "1" and timedelta(0) <= ahora - cuando <= ventana_ig and \
+                if dia["fecha"] < INICIO_FASE2 <= ahora.astimezone(MX).date().isoformat() and timedelta(0) <= ahora - cuando <= ventana_ig:
+                    acc["instagram"] = "OMITIDA_INICIO_FASE2"   # reintento tardío del formato anterior ya en el 01-01: no se publica
+                elif fmt in VIDEO and env.get("IG_REELS") != "1" and timedelta(0) <= ahora - cuando <= ventana_ig and \
                         not reel_ig_permitido(env, e, bajar(e, carpeta, env) if env.get("IG_REELS") == "corto" else None):
                     ig = version_ig(e["pieza"]) if env.get("IG_REELS") == "corto" else None
                     if ig:                                  # versión corta SOLO para Instagram, aprobada por el responsable (3-11)

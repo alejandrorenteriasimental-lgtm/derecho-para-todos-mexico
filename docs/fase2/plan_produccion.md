@@ -492,3 +492,9 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Instagram: el Reel del 31-12 (R20270109-T134) sigue con el error intermitente 2207076; dentro de la ventana de 12 h el publicador lo reintenta solo (el 28-12 se resolvió así).
 - Documentales: 7 PROGRAMADOS y 14 APROBADOS. TikTok: EN_BANDEJA (Reels del 31-12, 02 y 03-01). En revisión solo las 4 piezas antiguas ya sustituidas.
 - Últimas 25 corridas de Actions en verde. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
+
+### 01-01-2027 (01:13 CDMX, día de arranque)
+- **Salvaguarda nueva en el publicador (regla del 25-12):** el Reel del 31-12 en Instagram (R20270109-T134, formato anterior) siguió fallando (contenedor en ERROR a las 01:37 UTC) y su ventana de 12 h lo reintentaría ya en el 01-01 (CDMX). Desde ahora, ninguna pieza anterior al 01-01 se publica en Instagram una vez que en CDMX es 01-01 o después (`OMITIDA_INICIO_FASE2`). Así Instagram no mezcla formatos el día del arranque; esa pieza queda solo en respaldo (ya salió en Facebook y YouTube el 31-12).
+- Arranque del 01-01 sin cambios: F2-20270101-C (09:00) y F2-20270101-R (19:00) programados en Facebook y YouTube; Instagram los publica a la hora; TikTok con F2-20270101-R en la bandeja.
+- Corridas recientes de Actions en verde (la última del publicador, 01:35 UTC). Cifras del tablero (libro de operaciones): Facebook 44, YouTube 30, Instagram 0 (publica a la hora), TikTok 3. Documentales 16/17, clips 48/51.
+- `pytest -m "not vivo"`: 504 en verde, 1 omitida (prueba nueva de la salvaguarda). Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
