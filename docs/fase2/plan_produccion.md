@@ -508,3 +508,7 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Publicador en modo real, sin pausa ni código 368 (corrida 15:18 UTC): Facebook 58 PROGRAMADOS; YouTube 33 PROGRAMADOS y 17 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado). F2-20270101-C quedó PUBLICADO en Instagram a las 09:00; F2-20270101-R (19:00) sigue PROGRAMADO.
 - TikTok: EN_BANDEJA (F2-20270101-R, 03 y 04-01). Fase 2: 124 piezas APROBADAS. Documentales: 7 PROGRAMADOS y 14 APROBADOS. En revisión solo las 4 piezas antiguas ya sustituidas. Redacción en pausa (lote piloto inactivo), como se esperaba.
 - Últimas 15 corridas de Actions en verde; 30 min usados en enero. Sin commits ajenos a las sesiones autorizadas. `pytest -m "not vivo"`: 504 en verde, 1 omitida. Tesis 2026355 sigue SIN_ACCESO (403 del SJF), solo citada en investigación, no en piezas. Esta ejecución no aprobó ni modificó piezas. Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
+
+### 01-01-2027 (14:13 CDMX, ejecución programada)
+- Sin trabajo nuevo en las prioridades 1 a 3 (sin re-verificaciones): desde la revisión de las 13:41 CDMX solo corrió `ciclo-produccion` (17:26 UTC, en verde); la próxima corrida del publicador atiende F2-20270101-R (19:00).
+- Cifras sin cambio: documentales 16/17, clips 48/51. `pytest -m "not vivo"`: 504 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas. Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
