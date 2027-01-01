@@ -498,3 +498,8 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Arranque del 01-01 sin cambios: F2-20270101-C (09:00) y F2-20270101-R (19:00) programados en Facebook y YouTube; Instagram los publica a la hora; TikTok con F2-20270101-R en la bandeja.
 - Corridas recientes de Actions en verde (la última del publicador, 01:35 UTC). Cifras del tablero (libro de operaciones): Facebook 44, YouTube 30, Instagram 0 (publica a la hora), TikTok 3. Documentales 16/17, clips 48/51.
 - `pytest -m "not vivo"`: 504 en verde, 1 omitida (prueba nueva de la salvaguarda). Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
+
+### 01-01-2027 (05:41 CDMX, operación diaria)
+- Publicador en modo real, sin pausa ni código 368 (corrida 10:06 UTC): Facebook 58 PROGRAMADOS; YouTube 33 PROGRAMADOS y 17 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado). Arranque del día: F2-20270101-C (09:00) y F2-20270101-R (19:00) PROGRAMADOS en Facebook (y el Reel en YouTube); Instagram los publica a la hora. R20270109-T134 quedó `OMITIDA_INICIO_FASE2` en Instagram, como prevé la salvaguarda.
+- TikTok: EN_BANDEJA (F2-20270101-R, 03 y 04-01). Documentales: 7 PROGRAMADOS y 14 APROBADOS. En revisión solo las 4 piezas antiguas ya sustituidas.
+- Últimas 25 corridas de Actions en verde; sin commits ajenos a las sesiones autorizadas. `pytest -m "not vivo"`: 504 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas. Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
