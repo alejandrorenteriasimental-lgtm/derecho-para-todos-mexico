@@ -486,3 +486,9 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Arranque del 01-01 listo en todas las redes, con la misma pieza nueva (corrida del publicador de las 01:35 UTC del 01-01): F2-20270101-R PROGRAMADO en Facebook y YouTube; F2-20270101-C PROGRAMADO en Facebook; Instagram publica a la hora; TikTok con F2-20270101-R en la bandeja (y del 02 al 07-01 también piezas nuevas).
 - Instagram: el Reel del 31-12 (R20270109-T134, formato anterior) falló a las 01:00 UTC con el error intermitente 2207076; el publicador lo reintenta solo mientras la ventana siga abierta (como el 28-12).
 - Corridas recientes de Actions en verde. Sin cambios de código ni de piezas; cifras sin cambio (documentales 16/17, clips 48/51; 140 piezas de la fase 2 aprobadas). Pendiente: el 24-02 (ADR 992/2014), a decidir a más tardar el 21-02.
+
+### 31-12-2026 (21:41 CDMX, operación diaria)
+- Publicador en modo real, sin pausa ni código 368 (corrida 01:35 UTC del 01-01): Facebook 54 PROGRAMADOS y 1 PUBLICANDO (recién entrado en la ventana); YouTube 33 PROGRAMADOS y 14 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado). Arranque del 01-01 (F2-20270101-C 09:00 y F2-20270101-R 19:00) sigue PROGRAMADO en Facebook y YouTube.
+- Instagram: el Reel del 31-12 (R20270109-T134) sigue con el error intermitente 2207076; dentro de la ventana de 12 h el publicador lo reintenta solo (el 28-12 se resolvió así).
+- Documentales: 7 PROGRAMADOS y 14 APROBADOS. TikTok: EN_BANDEJA (Reels del 31-12, 02 y 03-01). En revisión solo las 4 piezas antiguas ya sustituidas.
+- Últimas 25 corridas de Actions en verde. `pytest -m "not vivo"`: 503 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
