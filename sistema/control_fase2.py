@@ -136,6 +136,7 @@ def clip(pid):
     if (s["w"], s["h"]) != (1080, 1920): fallas.append(f"tamaño {s['w']}×{s['h']}")
     if not s["audio"]: fallas.append("sin audio")
     if not 30.0 <= s["dur"] <= 75.0: fallas.append(f"duración {s['dur']:.1f} s fuera de 30–75 s")
+    if fase2.es_ig(pid) and s["dur"] > fase2.IG_MAX_S: fallas.append(f"versión de Instagram de {s['dur']:.1f} s > {fase2.IG_MAX_S:.0f} s")
     q = cuadros(mp4); med = q.reshape(len(q), -1).mean(1); dev = q.reshape(len(q), -1).std(1)
     vacios = int(((med < 6) | (dev < 4)).sum()); dif = np.abs(np.diff(q.astype(np.int16), axis=0)).reshape(len(q) - 1, -1).mean(1)
     congelados = int((dif < 0.5).sum()); c["cuadros"] = {"muestras": int(len(q)), "vacios": vacios, "congelados": congelados}
@@ -159,7 +160,8 @@ def clip(pid):
 
 
 def controlar(pid):
-    return carrusel(pid) if pid.endswith("-C") else clip(pid) if pid.endswith("-K") else reel(pid)
+    es_clip = pid.endswith("-K") or (fase2.es_ig(pid) and fase2.base_ig(pid).endswith("-K"))
+    return carrusel(pid) if pid.endswith("-C") else clip(pid) if es_clip else reel(pid)
 
 
 if __name__ == "__main__":

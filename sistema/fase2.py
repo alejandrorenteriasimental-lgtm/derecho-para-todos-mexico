@@ -122,7 +122,8 @@ def spec_carrusel(clave):
 
 def spec_clip(fecha):
     """Especificación del clip vertical de la fase 2 (documentales/<D>/clips_f2/clip<n>.json; sistema/clips_documental.py v2)."""
-    xs = [p for p in sorted((RAIZ / "documentales").glob("*/clips_f2/clip*.json")) if json.loads(p.read_text()).get("fecha") == fecha]
+    xs = [p for p in sorted((RAIZ / "documentales").glob("*/clips_f2/clip*.json"))
+          if not p.stem.endswith("_IG") and json.loads(p.read_text()).get("fecha") == fecha]
     if len(xs) != 1: raise NoPreparable(f"{fecha}: {len(xs)} especificaciones de clip")
     return xs[0]
 
@@ -149,9 +150,10 @@ def archivos(pid):
 def archivos_ig(pid):
     """Versión corta de Instagram de un Reel: pilotos/specs_fase2_ig/<sid>_IG.json (mismo tema, mismas fuentes y citas
     literales que el Reel aprobado; solo se quitan escenas o se condensa la narración) → pilotos/salida2/<sid>_IG/. Usa la
-    portada del Reel aprobado. Los clips (-K-IG) aún no tienen versión corta."""
+    portada del Reel aprobado. De un clip (-K-IG, 02-01-2027): documentales/<D>/clips_f2/clip<n>_IG.json, solo con
+    tramos contenidos en los del clip aprobado y del mismo documental (ni narración nueva ni otras escenas)."""
     base = base_ig(pid)
-    if not base.endswith("-R"): raise NoPreparable(f"{pid}: solo hay versión corta de Reels")
+    if base.endswith("-K"): return archivos_ig_clip(pid, base)
     clave, fila = clave_de(base); _, sid, pid_portada = spec_reel(clave)
     sp = SPECS_IG / f"{sid}_IG.json"
     if not sp.exists(): raise NoPreparable(f"{pid}: falta {sp.relative_to(RAIZ)}")
@@ -159,6 +161,28 @@ def archivos_ig(pid):
     mp4 = RAIZ / "pilotos" / "salida2" / sid_ig / f"{sid_ig}.mp4"
     portada = RAIZ / "pilotos" / "salida2" / "portadas_f2" / f"{pid_portada}.jpg"
     return sp, [mp4], portada if portada.exists() else None, {"clave": clave, "fila": fila, "id_salida": sid_ig, "de": base}
+
+
+def comprobar_tramos_ig(corta, clip):
+    """La versión corta de un clip solo puede quitar material: mismo documental y archivos fuente, y cada tramo dentro de
+    un tramo del clip aprobado, en el mismo orden."""
+    if corta.get("documental") != clip["documental"] or corta.get("fuente") != clip["fuente"]:
+        raise NoPreparable("la versión corta no usa el mismo documental aprobado")
+    if not corta.get("tramos"): raise NoPreparable("la versión corta no tiene tramos")
+    previo = -1.0
+    for a, b in corta["tramos"]:
+        if not (a < b and a >= previo and any(x - 1e-6 <= a and b <= y + 1e-6 for x, y in clip["tramos"])):
+            raise NoPreparable(f"tramo {a}–{b} fuera de los tramos del clip aprobado")
+        previo = b
+
+
+def archivos_ig_clip(pid, base):
+    clave, fila = clave_de(base); sp0 = spec_clip(fila["fecha"]); c = json.loads(sp0.read_text())
+    sp = sp0.with_name(f"{sp0.stem}_IG.json")
+    if not sp.exists(): raise NoPreparable(f"{pid}: falta {sp.relative_to(RAIZ)}")
+    ci = json.loads(sp.read_text()); comprobar_tramos_ig(ci, c)
+    cid = ci["id"]; mp4 = sp.parent / f"{cid}.mp4"; portada = sp.parent / f"{cid}.jpg"
+    return sp, [mp4], portada if portada.exists() else None, {"clave": clave, "fila": fila, "id_salida": cid, "de": base, "titulo": ci["titulo"]}
 
 
 def cargar_ig():
@@ -509,13 +533,14 @@ def producir(ids, env=os.environ):
     Deja cada pieza en REVISION_HUMANA (controles en verde) o en CONTROL_FALLIDO con sus fallas. No aprueba ni publica."""
     import subprocess, control_fase2
     res = {}
-    if any(i.endswith("-R") or es_ig(i) for i in ids) and not all(archivos(i)[2] for i in ids if i.endswith("-R") or es_ig(i)):
+    reel = lambda i: i.endswith("-R") or (es_ig(i) and base_ig(i).endswith("-R"))
+    if any(reel(i) for i in ids) and not all(archivos(i)[2] for i in ids if reel(i)):
         subprocess.run([sys.executable, "pilotos/motor2/portadas_f2.py", *[str(p) for p in PORTADAS]], cwd=RAIZ, check=True)
     for pid in ids:
         try:
             sp, fs, _, meta = archivos(pid)
-            if pid.endswith("-K"): producir_clip(sp, env)
-            if (pid.endswith("-R") or es_ig(pid)) and not fs[0].exists():
+            if pid.endswith("-K") or (es_ig(pid) and base_ig(pid).endswith("-K")): producir_clip(sp, env)
+            if reel(pid) and not fs[0].exists():
                 r = subprocess.run([sys.executable, "pilotos/motor2/producir2.py", str(sp)], cwd=RAIZ, capture_output=True, text=True)
                 if r.returncode: raise NoPreparable(f"render: {r.stderr[-400:]}")
             c = control_fase2.controlar(pid)
@@ -544,7 +569,7 @@ def producir_clip(sp, env=os.environ):
         a = c["fuente"][k]; f = publicador.descargar({**a, "pieza": c["documental"]}, tmp, env)
         if sha256(f) != a["sha256"]: raise NoPreparable(f'{c["documental"]}: {a["archivo"]} no coincide con la huella del documental aprobado')
         fx[k] = f
-    cid = f'{c["documental"]}_clip{c["n"]}'; mp4 = Path(sp).parent / f"{cid}.mp4"
+    cid = c.get("id") or f'{c["documental"]}_clip{c["n"]}'; mp4 = Path(sp).parent / f"{cid}.mp4"   # -K-IG: «…_clip<n>_IG»
     subs = clips_documental.leer_srt(fx["srt"].read_text(encoding="utf-8"))
     r = clips_documental.clip_v2(fx["video"], c["tramos"], subs, c["titulo"], mp4, tmp / f"_tmp{c['n']}")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(mp4), "-frames:v", "1", "-q:v", "2", str(mp4.with_suffix(".jpg"))], check=True)

@@ -41,7 +41,7 @@ def ent(tmp_path, monkeypatch):
 def test_archivos_ig_usa_spec_corta_y_portada_del_reel(ent):
     sp, (mp4,), portada, meta = fase2.archivos("F2-20270105-R-IG")
     assert sp == ent["sp"] and mp4 == ent["mp4"] and meta["de"] == "F2-20270105-R" and meta["id_salida"] == "F2_0105_renuncia_IG"
-    with pytest.raises(fase2.NoPreparable): fase2.archivos("F2-20270105-K-IG")
+    with pytest.raises(fase2.NoPreparable): fase2.archivos("F2-20270105-K-IG")      # sin clip de documental en este escenario
 
 
 def test_preparar_y_aprobar_ig(ent):
@@ -118,3 +118,40 @@ def test_numero_de_emergencias_se_coteja_digito_por_digito():
     import control_fase2
     assert "nueve uno uno" in control_fase2._num("llama al 911.")
     assert "cuatrocientos sesenta y nueve" in control_fase2._num("artículo 469")
+
+
+# ── 02-01-2027: versión corta de los clips de documental (F2-AAAAMMDD-K-IG) ──
+
+def _clip(tmp_path, monkeypatch, tramos_ig, **otros):
+    d = tmp_path / "documentales" / "D1" / "clips_f2"; d.mkdir(parents=True)
+    fuente = {"video": {"archivo": "v.mp4", "sha256": "a" * 64}, "srt": {"archivo": "v.srt", "sha256": "b" * 64}}
+    c = {"documental": "D1", "n": 1, "fecha": "2027-01-07", "titulo": "T", "tramos": [[10, 30], [50, 70]], "fuente": fuente}
+    (d / "clip1.json").write_text(json.dumps(c))
+    (d / "clip1_IG.json").write_text(json.dumps({**c, "id": "D1_clip1_IG", "de": "F2-20270107-K", "tramos": tramos_ig, **otros}))
+    monkeypatch.setattr(fase2, "RAIZ", tmp_path)
+    monkeypatch.setattr(fase2, "clave_de", lambda pid: ("2027-01-07|Clip 1/3 del documental", {"fecha": "2027-01-07"}))
+    return d
+
+
+def test_clip_ig_solo_recorta_el_clip_aprobado(tmp_path, monkeypatch):
+    d = _clip(tmp_path, monkeypatch, [[10.5, 20], [55, 69.5]])
+    assert fase2.spec_clip("2027-01-07") == d / "clip1.json"          # la spec corta no duplica la del clip del día
+    sp, (mp4,), _, meta = fase2.archivos("F2-20270107-K-IG")
+    assert sp == d / "clip1_IG.json" and mp4 == d / "D1_clip1_IG.mp4" and meta["de"] == "F2-20270107-K" and meta["id_salida"] == "D1_clip1_IG"
+
+
+@pytest.mark.parametrize("tramos,otros", [([[5, 20]], {}), ([[25, 55]], {}), ([[55, 60], [10, 20]], {}), ([[10, 20]], {"documental": "D2"})])
+def test_clip_ig_rechaza_material_nuevo(tmp_path, monkeypatch, tramos, otros):
+    _clip(tmp_path, monkeypatch, tramos, **otros)
+    with pytest.raises(fase2.NoPreparable): fase2.archivos("F2-20270107-K-IG")
+
+
+def test_specs_ig_reales_de_clips():
+    """Cada clip_<n>_IG.json del repositorio queda dentro de su clip aprobado y estimado en ≤ 45 s."""
+    raiz = Path(__file__).resolve().parent.parent; n = 0
+    for sp in sorted(raiz.glob("documentales/*/clips_f2/clip*_IG.json")):
+        ci = json.loads(sp.read_text()); c = json.loads(sp.with_name(sp.name.replace("_IG", "")).read_text())
+        fase2.comprobar_tramos_ig(ci, c); n += 1
+        assert ci["de"] == "F2-" + c["fecha"].replace("-", "") + "-K" and ci["id"] == f'{c["documental"]}_clip{c["n"]}_IG'
+        assert sum(b - a for a, b in ci["tramos"]) <= fase2.IG_MAX_S
+    assert n >= 40
