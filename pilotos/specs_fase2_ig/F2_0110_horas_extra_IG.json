@@ -1,0 +1,102 @@
+{
+ "id": "F2_0110_horas_extra_IG",
+ "fecha": "2027-01-10",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 66 y 68 (texto oficial, última reforma DOF 14-05-2026) y Decreto DOF 01-05-2026, transitorio Cuarto (límite de 9 horas extra semanales en 2027).",
+ "doc_dir": "pilotos/doc_lft59",
+ "doc2_dir": "pilotos/doc_dof_jornada",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "ESTA SEMANA",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "preocupada",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "dos horas"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "neutral",
+     "en": "Le pidieron"
+    }
+   ],
+   "texto": "Le pidieron a Ana quedarse dos horas más, tres días esta semana. ¿Cómo se pagan?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "un cien por ciento más de lo fijado para las horas ordinarias",
+   "encabezado": "TEXTO LITERAL · ART. 66",
+   "fuente": "Ley Federal del Trabajo, art. 66",
+   "texto": "El artículo sesenta y seis dice que se pagan con «un cien por ciento más de lo fijado para las horas ordinarias»: al doble."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "HAGAMOS LA *CUENTA*"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "HORAS EXTRA DE ANA",
+   "filas": [
+    {
+     "etiqueta": "Hora ordinaria",
+     "valor": 60,
+     "en": "sesenta pesos"
+    },
+    {
+     "etiqueta": "Hora extra (al doble)",
+     "valor": 120,
+     "en": "ciento veinte",
+     "color": "#1E6E46"
+    }
+   ],
+   "total": {
+    "etiqueta": "6 horas extra",
+    "valor": 720,
+    "en": "setecientos veinte"
+   },
+   "nota": "Dentro del límite semanal",
+   "texto": "Si su hora vale sesenta pesos, la extra vale ciento veinte: seis horas, setecientos veinte pesos.",
+   "extra": 1.0
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "La duración de la jornada extraordinaria",
+   "encabezado": "TEXTO LITERAL · DECRETO, TRANSITORIO CUARTO",
+   "fuente": "DOF 01-05-2026, transitorio Cuarto",
+   "texto": "¿Cuántas se permiten? El transitorio cuarto fija «la duración de la jornada extraordinaria»: en dos mil veintisiete, nueve horas a la semana."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "un doscientos por ciento más",
+   "encabezado": "TEXTO LITERAL · ART. 68",
+   "fuente": "Ley Federal del Trabajo, art. 68",
+   "texto": "Si se rebasa ese límite, el artículo sesenta y ocho obliga a pagar «un doscientos por ciento más»: el triple."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a quien trabaja bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270110-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0110_horas_extra.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

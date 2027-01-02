@@ -99,7 +99,8 @@ def retenida_por_reforma(pieza):
     programa ni se publica hasta que la revisión editorial la corrija o la libere (estado/retenidas_reforma.json)."""
     try: r = json.loads(RETENIDAS_REFORMA.read_text())
     except (OSError, ValueError): return None
-    return (r.get("piezas") or {}).get(pieza)
+    ps = r.get("piezas") or {}
+    return ps.get(pieza) or (ps.get(pieza[:-3]) if str(pieza).endswith("-IG") else None)   # la versión corta -IG sigue a su pieza de origen
 
 
 def comprobar_decision(entrada, ahora=None):
@@ -313,6 +314,7 @@ def ejecutar(ahora=None, env=os.environ, http=publicar.http_real, bajar=descarga
                         not reel_ig_permitido(env, e, bajar(e, carpeta, env) if env.get("IG_REELS") == "corto" else None):
                     ig = version_ig(e["pieza"]) if env.get("IG_REELS") == "corto" else None
                     if ig:                                  # versión corta SOLO para Instagram, aprobada por el responsable (3-11)
+                        if fase2.es_fase2(e["pieza"]): comprobar_decision(e, ahora)   # 02-01-2027: la pieza de origen sigue aprobada (sin veto)
                         f = bajar(ig, carpeta, env); comprobar(ig, f, ahora)
                         r = instagram.publicar_ig(ig["pieza"], fmt, f, texto_red(e, "instagram"), ig["version"], modo=modo, env=env, http=http)
                         acc["instagram"] = f'{r.get("estado")} (versión corta {ig["pieza"]})'

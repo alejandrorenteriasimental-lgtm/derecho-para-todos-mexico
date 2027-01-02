@@ -36,6 +36,10 @@ COPYS = RAIZ / "docs" / "fase2" / "copys_fase2.json"
 PORTADAS = [RAIZ / "pilotos" / "portadas_f2" / f"{x}.json" for x in ("reels_enero", "reels_febrero")]
 ETIQUETA = "fase2-2027"
 ID_RE = re.compile(r"F2-(\d{8})-([RCK])")
+ID_IG_RE = re.compile(r"(F2-\d{8}-[RK])-IG")   # 02-01-2027: versión corta SOLO para Instagram de un Reel o clip aprobado (≤ IG_MAX_S)
+SPECS_IG = RAIZ / "pilotos" / "specs_fase2_ig"
+VERSIONES_IG = RAIZ / "estado" / "versiones_ig.json"
+IG_MAX_S = 45.0          # tope de la API de Instagram observado el 2-11-2026 (IG_REEL_MAX_S = 45.5), con margen
 LUGAR = {"R": ("reel", "reel"), "C": ("imagen", "carrusel"), "K": ("clip", "clip")}   # K: clip del documental (14:00; sin pieza anterior)      # (lugar del formato anterior, clave nueva)
 APROBACION = "delegada (72 h de veto)"
 
@@ -49,6 +53,14 @@ def ahora():
 
 def es_fase2(pid):
     return bool(ID_RE.fullmatch(str(pid or "")))
+
+
+def es_ig(pid):
+    return bool(ID_IG_RE.fullmatch(str(pid or "")))
+
+
+def base_ig(pid):
+    return ID_IG_RE.fullmatch(pid).group(1)
 
 
 def sha256(p):
@@ -117,6 +129,7 @@ def spec_clip(fecha):
 
 def archivos(pid):
     """(spec, [archivos en orden], portada|None, meta)."""
+    if es_ig(pid): return archivos_ig(pid)
     clave, fila = clave_de(pid)
     if pid.endswith("-K"):
         sp = spec_clip(fila["fecha"]); c = json.loads(sp.read_text()); cid = f'{c["documental"]}_clip{c["n"]}'
@@ -131,6 +144,61 @@ def archivos(pid):
     mp4 = RAIZ / "pilotos" / "salida2" / sid / f"{sid}.mp4"
     portada = RAIZ / "pilotos" / "salida2" / "portadas_f2" / f"{pid_portada}.jpg"
     return sp, [mp4], portada if portada.exists() else None, {"clave": clave, "fila": fila, "id_salida": sid}
+
+
+def archivos_ig(pid):
+    """Versión corta de Instagram de un Reel: pilotos/specs_fase2_ig/<sid>_IG.json (mismo tema, mismas fuentes y citas
+    literales que el Reel aprobado; solo se quitan escenas o se condensa la narración) → pilotos/salida2/<sid>_IG/. Usa la
+    portada del Reel aprobado. Los clips (-K-IG) aún no tienen versión corta."""
+    base = base_ig(pid)
+    if not base.endswith("-R"): raise NoPreparable(f"{pid}: solo hay versión corta de Reels")
+    clave, fila = clave_de(base); _, sid, pid_portada = spec_reel(clave)
+    sp = SPECS_IG / f"{sid}_IG.json"
+    if not sp.exists(): raise NoPreparable(f"{pid}: falta {sp.relative_to(RAIZ)}")
+    sid_ig = json.loads(sp.read_text())["id"]
+    mp4 = RAIZ / "pilotos" / "salida2" / sid_ig / f"{sid_ig}.mp4"
+    portada = RAIZ / "pilotos" / "salida2" / "portadas_f2" / f"{pid_portada}.jpg"
+    return sp, [mp4], portada if portada.exists() else None, {"clave": clave, "fila": fila, "id_salida": sid_ig, "de": base}
+
+
+def cargar_ig():
+    try: return json.loads(VERSIONES_IG.read_text())
+    except (OSError, ValueError): return {}
+
+
+def preparar_ig(pid, controles, env=os.environ, http=None):
+    """Registra la versión corta en estado/versiones_ig.json como PENDIENTE_APROBACION (forma de sistema/version_ig.py:
+    sha256 y asset_id del MP4 respaldado). El publicador solo la usa en Instagram cuando está APROBADA y fuera de veto."""
+    if not controles.get("ok"): raise NoPreparable(f"{pid}: controles con fallas: {controles.get('fallas')}")
+    sp, (mp4,), _, meta = archivos_ig(pid)
+    if not mp4.exists(): raise NoPreparable(f"{pid}: falta el MP4")
+    (a,) = subir(pid, [mp4], env, http)
+    reg = cargar_ig(); previo = reg.get(pid) or {}
+    if previo.get("estado") == "APROBADA" and previo.get("sha256") == a["sha256"]: return previo
+    reg[pid] = {"de": meta["de"], "fase2": True, "estado": "PENDIENTE_APROBACION", "fecha": ahora(), "spec": str(sp.relative_to(RAIZ)),
+                "huella_guion": sha256(sp), "duracion_s": controles.get("duracion_s"), "sha256": a["sha256"], "asset_id": a["asset_id"],
+                "asset": a["asset"], "release": ETIQUETA, "controles": controles}
+    guardar_ig(reg); return reg[pid]
+
+
+def guardar_ig(reg):
+    VERSIONES_IG.write_text(json.dumps(reg, ensure_ascii=False, indent=1))
+
+
+def aprobar_ig(pid, sha12, por, delegada=True):
+    """Aprobación (delegada, 72 h de veto) de una versión corta de la fase 2: solo si el Reel de origen está APROBADO,
+    la especificación corta no cambió desde que se produjo y la huella coincide. Fila en estado/aprobaciones.jsonl con
+    versión = sha256[:16] del MP4 (lo que comprueba publicador.version_ig)."""
+    reg = cargar_ig(); v = reg.get(pid)
+    if not v or v.get("estado") != "PENDIENTE_APROBACION": raise ValueError(f"{pid}: estado {v and v.get('estado')}; no se puede aprobar")
+    if len(sha12) < 12 or not v["sha256"].startswith(sha12): raise ValueError(f"{pid}: la huella {sha12} no es la del archivo producido")
+    if (cargar().get(v["de"]) or {}).get("estado") != "APROBADA": raise ValueError(f"{pid}: el Reel de origen {v['de']} no está APROBADO")
+    if sha256(RAIZ / v["spec"]) != v["huella_guion"]: raise ValueError(f"{pid}: la especificación cambió después de producirla")
+    fila = {"pieza": pid, "decision": "APROBADA", "version": v["sha256"][:16], "huella_archivo": v["sha256"], "por": {"nombre": por},
+            "fecha": ahora(), "canal": "delegada" if delegada else "chat", "nota": f"fase 2: versión corta solo para Instagram de {v['de']}"}
+    with (RAIZ / "estado" / "aprobaciones.jsonl").open("a") as h: h.write(json.dumps(fila, ensure_ascii=False) + "\n")
+    v.update(estado="APROBADA", aprobada=fila["fecha"], aprobada_por=por, canal=fila["canal"]); guardar_ig(reg)
+    return fila
 
 
 def version(pid, reg=None):
@@ -441,17 +509,22 @@ def producir(ids, env=os.environ):
     Deja cada pieza en REVISION_HUMANA (controles en verde) o en CONTROL_FALLIDO con sus fallas. No aprueba ni publica."""
     import subprocess, control_fase2
     res = {}
-    if any(i.endswith("-R") for i in ids) and not all(archivos(i)[2] for i in ids if i.endswith("-R")):
+    if any(i.endswith("-R") or es_ig(i) for i in ids) and not all(archivos(i)[2] for i in ids if i.endswith("-R") or es_ig(i)):
         subprocess.run([sys.executable, "pilotos/motor2/portadas_f2.py", *[str(p) for p in PORTADAS]], cwd=RAIZ, check=True)
     for pid in ids:
         try:
             sp, fs, _, meta = archivos(pid)
             if pid.endswith("-K"): producir_clip(sp, env)
-            if pid.endswith("-R") and not fs[0].exists():
+            if (pid.endswith("-R") or es_ig(pid)) and not fs[0].exists():
                 r = subprocess.run([sys.executable, "pilotos/motor2/producir2.py", str(sp)], cwd=RAIZ, capture_output=True, text=True)
                 if r.returncode: raise NoPreparable(f"render: {r.stderr[-400:]}")
             c = control_fase2.controlar(pid)
-            if c["ok"]:
+            if c["ok"] and es_ig(pid):
+                x = preparar_ig(pid, c, env); res[pid] = {"estado": x["estado"], "sha256": x["sha256"][:16], "duracion_s": x["duracion_s"]}
+            elif es_ig(pid):
+                reg = cargar_ig(); reg[pid] = {**(reg.get(pid) or {}), "de": meta["de"], "fase2": True, "estado": "CONTROL_FALLIDO", "controles": c, "fecha": ahora()}
+                guardar_ig(reg); res[pid] = {"estado": "CONTROL_FALLIDO", "fallas": c["fallas"]}
+            elif c["ok"]:
                 x = preparar(pid, c, env); res[pid] = {"estado": x["estado"], "version": x["revision"]["version"]}
             else:
                 reg = cargar(); reg[pid] = {**(reg.get(pid) or {}), "estado": "CONTROL_FALLIDO", "controles": c, "clave": meta["clave"], "fecha": meta["fila"]["fecha"]}
@@ -481,12 +554,13 @@ def producir_clip(sp, env=os.environ):
 
 def fusionar(fragmentos):
     """Une al registro las entradas producidas en paralelo. Nunca pisa una pieza ya APROBADA."""
-    reg = cargar()
+    reg = cargar(); rig = cargar_ig()
     for f in fragmentos:
         for pid, v in json.loads(Path(f).read_text()).items():
-            if (reg.get(pid) or {}).get("estado") == "APROBADA": continue
-            reg[pid] = v
-    guardar(reg); return reg
+            destino = rig if es_ig(pid) else reg
+            if (destino.get(pid) or {}).get("estado") == "APROBADA": continue
+            destino[pid] = v
+    guardar(reg); guardar_ig(rig); return reg
 
 
 ESTADO_PIEZAS = RAIZ / "docs" / "fase2" / "estado_piezas.json"
@@ -541,8 +615,10 @@ if __name__ == "__main__":
     elif acc == "producir":
         r = producir(args)
         if os.environ.get("FRAGMENTO"):
-            reg = cargar(); Path(os.environ["FRAGMENTO"]).write_text(json.dumps({k: reg[k] for k in args if k in reg}, ensure_ascii=False, indent=1))
+            reg = {**cargar(), **cargar_ig()}; Path(os.environ["FRAGMENTO"]).write_text(json.dumps({k: reg[k] for k in args if k in reg}, ensure_ascii=False, indent=1))
     elif acc == "fusionar": fusionar(args)
+    elif acc == "aprobar-ig":   # python sistema/fase2.py aprobar-ig <ID>-IG <sha12> "<quién>"
+        print(json.dumps(aprobar_ig(args[0], args[1], " ".join(args[2:]) or "Claude (aprobación delegada)"), ensure_ascii=False))
     elif acc == "estado": actualizar_estado_piezas()
     elif acc == "grupos":   # IDs → lista JSON de grupos para la matriz de fase2.yml
         n = int(os.environ.get("GRUPOS", "4")); ids = args

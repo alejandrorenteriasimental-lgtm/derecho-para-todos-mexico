@@ -86,7 +86,7 @@ jobs:
             git pull --rebase -q origin main || true
             mkdir -p pilotos/salida2/control_f2 && cp frag/control_f2/*.jpg pilotos/salida2/control_f2/ 2>/dev/null || true
             python3 sistema/fase2.py fusionar frag/*.json
-            git add estado/fase2.json && git add -f pilotos/salida2/control_f2/*.jpg 2>/dev/null || true
+            git add estado/fase2.json estado/versiones_ig.json && git add -f pilotos/salida2/control_f2/*.jpg 2>/dev/null || true
             git diff --cached --quiet && break
             git commit -qm "fase2: producción y control (${{ github.run_id }})" && git push -q && break
             git reset -q --hard origin/main

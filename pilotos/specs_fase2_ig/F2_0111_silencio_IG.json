@@ -1,0 +1,104 @@
+{
+ "id": "F2_0111_silencio_IG",
+ "fecha": "2027-01-11",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 20, apartado B, fracción II (texto oficial de la Cámara de Diputados, cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_cpeum20",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "calle",
+   "camara": "acercar",
+   "rotulo": "RECREACIÓN · CASO HIPOTÉTICO",
+   "texto_pantalla": "11:40 P. M.",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "sorpresa",
+     "emo2": "preocupada",
+     "en": "detenido"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 780,
+     "pose": "habla",
+     "emo": "neutral",
+     "en": "le preguntan"
+    }
+   ],
+   "texto": "Luis acaba de ser detenido y le preguntan qué pasó. ¿Tiene que contestar?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Tienes derecho a guardar silencio",
+   "paleta": "noche",
+   "texto": "No. Tiene derecho a guardar silencio."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "A declarar o a guardar silencio",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "El artículo veinte de la Constitución, en su apartado B, lo dice: «A declarar o a guardar silencio»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "el cual no podrá ser utilizado en su perjuicio",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "Sobre ese derecho, la misma fracción dice: «el cual no podrá ser utilizado en su perjuicio». Callar no es admitir nada."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, II",
+   "fuente": "Constitución, art. 20, apartado B, fracción II",
+   "texto": "Y agrega: «La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio»."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *DETIENEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Pide saber el motivo",
+     "sub": "Te lo deben informar",
+     "en": "motivo"
+    },
+    {
+     "titulo": "Puedes guardar silencio",
+     "sub": "No se usa en tu contra",
+     "en": "silencio"
+    },
+    {
+     "titulo": "Pide a tu defensor",
+     "sub": "Antes de declarar",
+     "en": "defensor"
+    }
+   ],
+   "texto": "Pregunta el motivo, recuerda que puedes guardar silencio y, si declaras, hazlo con tu defensor."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a personas imputadas en un proceso penal en México."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270111-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0111_silencio.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

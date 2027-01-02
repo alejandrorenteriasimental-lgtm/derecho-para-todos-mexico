@@ -1,0 +1,100 @@
+"""Fase 2 (02-01-2027): versión corta SOLO para Instagram de los Reels aprobados (F2-AAAAMMDD-R-IG).
+· Instagram rechaza por API los Reels de más de ~45 s (2-11-2026); los Reels de la fase 2 duran 62–89 s.
+· La versión corta vive en pilotos/specs_fase2_ig/<sid>_IG.json y se registra en estado/versiones_ig.json.
+· Solo se aprueba si el Reel de origen está APROBADO, la especificación no cambió y la huella coincide; la fila lleva
+  canal «delegada» (72 h de veto) y versión = sha256[:16], que es lo que comprueba publicador.version_ig.
+· Una pieza de origen retenida por reforma retiene también su versión -IG."""
+import json, sys
+from pathlib import Path
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "sistema"))
+import fase2, publicador
+
+
+def test_ids_ig():
+    assert fase2.es_ig("F2-20270105-R-IG") and fase2.es_ig("F2-20270105-K-IG")
+    assert not fase2.es_ig("F2-20270105-R") and not fase2.es_ig("F2-20270105-C-IG")
+    assert not fase2.es_fase2("F2-20270105-R-IG")          # el calendario y el tablero no la confunden con una pieza del día
+    assert fase2.base_ig("F2-20270105-R-IG") == "F2-20270105-R"
+
+
+@pytest.fixture
+def ent(tmp_path, monkeypatch):
+    raiz = tmp_path
+    (raiz / "estado").mkdir(); (raiz / "pilotos" / "specs_fase2_ig").mkdir(parents=True)
+    sp = raiz / "pilotos" / "specs_fase2_ig" / "F2_0105_renuncia_IG.json"
+    sp.write_text(json.dumps({"id": "F2_0105_renuncia_IG", "escenas": []}))
+    mp4 = raiz / "pilotos" / "salida2" / "F2_0105_renuncia_IG" / "F2_0105_renuncia_IG.mp4"; mp4.parent.mkdir(parents=True); mp4.write_bytes(b"video corto")
+    monkeypatch.setattr(fase2, "RAIZ", raiz); monkeypatch.setattr(fase2, "SPECS_IG", raiz / "pilotos" / "specs_fase2_ig")
+    monkeypatch.setattr(fase2, "VERSIONES_IG", raiz / "estado" / "versiones_ig.json")
+    reg = raiz / "estado" / "fase2.json"; reg.write_text(json.dumps({"F2-20270105-R": {"estado": "APROBADA"}})); monkeypatch.setattr(fase2, "REG", reg)
+    monkeypatch.setattr(fase2, "clave_de", lambda pid: ("2027-01-05|Reel caso cotidiano", {"fecha": "2027-01-05"}))
+    monkeypatch.setattr(fase2, "spec_reel", lambda clave: (None, "F2_0105_renuncia", "F2_0105_renuncia"))
+    subidos = []
+    def subir(pid, rutas, env=None, http=None):
+        subidos.append(pid); return [{"archivo": p.name, "sha256": fase2.sha256(p), "asset_id": 77, "asset": f"{pid}__x__{p.name}", "release": fase2.ETIQUETA} for p in rutas]
+    monkeypatch.setattr(fase2, "subir", subir)
+    return {"raiz": raiz, "sp": sp, "mp4": mp4, "subidos": subidos}
+
+
+def test_archivos_ig_usa_spec_corta_y_portada_del_reel(ent):
+    sp, (mp4,), portada, meta = fase2.archivos("F2-20270105-R-IG")
+    assert sp == ent["sp"] and mp4 == ent["mp4"] and meta["de"] == "F2-20270105-R" and meta["id_salida"] == "F2_0105_renuncia_IG"
+    with pytest.raises(fase2.NoPreparable): fase2.archivos("F2-20270105-K-IG")
+
+
+def test_preparar_y_aprobar_ig(ent):
+    with pytest.raises(fase2.NoPreparable): fase2.preparar_ig("F2-20270105-R-IG", {"ok": False, "fallas": ["x"]})
+    v = fase2.preparar_ig("F2-20270105-R-IG", {"ok": True, "fallas": [], "duracion_s": 43.9})
+    assert v["estado"] == "PENDIENTE_APROBACION" and v["asset_id"] == 77 and v["de"] == "F2-20270105-R"
+    assert publicador.version_ig.__doc__  # el publicador la lee por «<pieza>-IG»
+    with pytest.raises(ValueError): fase2.aprobar_ig("F2-20270105-R-IG", "0" * 12, "Claude")        # huella ajena
+    fila = fase2.aprobar_ig("F2-20270105-R-IG", v["sha256"][:12], "Claude")
+    assert fila["canal"] == "delegada" and fila["version"] == v["sha256"][:16] and fila["huella_archivo"] == v["sha256"]
+    assert json.loads((ent["raiz"] / "estado" / "versiones_ig.json").read_text())["F2-20270105-R-IG"]["estado"] == "APROBADA"
+    linea = json.loads((ent["raiz"] / "estado" / "aprobaciones.jsonl").read_text().splitlines()[-1])
+    assert linea["pieza"] == "F2-20270105-R-IG"
+
+
+def test_no_aprueba_si_cambia_la_spec_o_el_origen_no_esta_aprobado(ent):
+    v = fase2.preparar_ig("F2-20270105-R-IG", {"ok": True, "fallas": [], "duracion_s": 43.9})
+    ent["sp"].write_text(json.dumps({"id": "F2_0105_renuncia_IG", "escenas": [1]}))
+    with pytest.raises(ValueError, match="cambió"): fase2.aprobar_ig("F2-20270105-R-IG", v["sha256"][:12], "Claude")
+    fase2.REG.write_text(json.dumps({"F2-20270105-R": {"estado": "RECHAZADA"}}))
+    with pytest.raises(ValueError, match="origen"): fase2.aprobar_ig("F2-20270105-R-IG", v["sha256"][:12], "Claude")
+
+
+def test_fusionar_envia_ig_a_versiones_ig(ent, tmp_path):
+    f = tmp_path / "frag.json"
+    f.write_text(json.dumps({"F2-20270105-R-IG": {"estado": "PENDIENTE_APROBACION", "sha256": "a" * 64}, "F2-20270106-R": {"estado": "REVISION_HUMANA"}}))
+    fase2.fusionar([f])
+    assert "F2-20270105-R-IG" in json.loads(fase2.VERSIONES_IG.read_text())
+    assert "F2-20270105-R-IG" not in json.loads(fase2.REG.read_text()) and "F2-20270106-R" in json.loads(fase2.REG.read_text())
+
+
+def test_fusionar_no_pisa_ig_aprobada(ent, tmp_path):
+    fase2.VERSIONES_IG.write_text(json.dumps({"F2-20270105-R-IG": {"estado": "APROBADA", "sha256": "b" * 64}}))
+    f = tmp_path / "frag.json"; f.write_text(json.dumps({"F2-20270105-R-IG": {"estado": "CONTROL_FALLIDO"}}))
+    fase2.fusionar([f])
+    assert json.loads(fase2.VERSIONES_IG.read_text())["F2-20270105-R-IG"]["estado"] == "APROBADA"
+
+
+def test_retencion_por_reforma_alcanza_la_version_ig(tmp_path, monkeypatch):
+    r = tmp_path / "ret.json"; r.write_text(json.dumps({"piezas": {"F2-20270105-R": {"motivo": "cambió el art. 79"}}}))
+    monkeypatch.setattr(publicador, "RETENIDAS_REFORMA", r)
+    assert publicador.retenida_por_reforma("F2-20270105-R-IG")
+    assert not publicador.retenida_por_reforma("F2-20270106-R-IG")
+
+
+def test_specs_ig_del_repositorio_mismas_citas_literales_y_mas_cortas():
+    """Cada especificación corta: mismo Reel de origen, citas literales tomadas sin cambios del original, y menos texto."""
+    raiz = Path(__file__).resolve().parent.parent
+    for sp in sorted((raiz / "pilotos" / "specs_fase2_ig").glob("*_IG.json")):
+        c = json.loads(sp.read_text()); o = json.loads((raiz / "pilotos" / "specs_fase2" / f"{c['id'][:-3]}.json").read_text())
+        assert c["id"] == o["id"] + "_IG" and c["fecha"] == o["fecha"] and c.get("doc_dir") == o.get("doc_dir")
+        citas_o = {e["cita"] for e in o["escenas"] if e.get("cita")}
+        assert {e["cita"] for e in c["escenas"] if e.get("cita")} <= citas_o, sp.name
+        assert c["escenas"][-1]["tipo"] == "cierre" and "no asesoría legal" in c["escenas"][-1]["texto"], sp.name
+        largo = lambda s: sum(len(e.get("texto", "")) for e in s["escenas"])
+        assert largo(c) <= 0.75 * largo(o), sp.name

@@ -84,6 +84,7 @@ def reel(pid):
     if not s["audio"]: fallas.append("sin audio")
     if dur_spec and s["dur"] < dur_spec + 0.3: fallas.append(f"el video ({s['dur']:.1f} s) corta la última palabra ({dur_spec:.1f} s)")
     if s["dur"] > 90.0: fallas.append(f"duración {s['dur']:.1f} s > 90 s")
+    if fase2.es_ig(pid) and s["dur"] > fase2.IG_MAX_S: fallas.append(f"versión de Instagram de {s['dur']:.1f} s > {fase2.IG_MAX_S:.0f} s")
     q = cuadros(mp4); med = q.reshape(len(q), -1).mean(1); dev = q.reshape(len(q), -1).std(1)
     vacios = int(((med < 6) | (dev < 4)).sum()); dif = np.abs(np.diff(q.astype(np.int16), axis=0)).reshape(len(q) - 1, -1).mean(1)
     congelados = int((dif < 0.5).sum())

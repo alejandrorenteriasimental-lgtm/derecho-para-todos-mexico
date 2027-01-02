@@ -1,0 +1,108 @@
+{
+ "id": "F2_0106_deudas_IG",
+ "fecha": "2027-01-06",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "documental",
+ "base": "Fase 2 · CPEUM art. 17, primer y último párrafos (texto oficial, última reforma DOF 07-10-2026; cotejo literal pp. 21 y 22). Sin afirmaciones sobre disposiciones de Condusef (no cotejadas en fuente oficial).",
+ "doc_dir": "pilotos/doc_cpeum17",
+ "pausa": 0.55,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«SI NO PAGAS, VAS A LA CÁRCEL»",
+   "personajes": [
+    {
+     "quien": "DONA",
+     "x": 520,
+     "pose": "telefono",
+     "telefono": true,
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "vas a ir"
+    }
+   ],
+   "texto": "Una voz le dice a doña Carmen: «Si no pagas, vas a ir a la cárcel». ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "No por una deuda puramente civil",
+   "color": "#E5645A",
+   "paleta": "noche",
+   "texto": "Por una deuda puramente civil, no."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Nadie puede ser aprisionado por deudas de carácter puramente civil",
+   "encabezado": "TEXTO LITERAL · ART. 17",
+   "fuente": "Constitución, art. 17",
+   "texto": "El artículo diecisiete de la Constitución dice: «Nadie puede ser aprisionado por deudas de carácter puramente civil»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "DEBER DINERO",
+    "puntos": [
+     "No te lleva a prisión por sí mismo"
+    ]
+   },
+   "der": {
+    "titulo": "UN DELITO",
+    "puntos": [
+     "Como un fraude: eso sí puede tener consecuencias penales"
+    ]
+   },
+   "en_der": "Otra cosa",
+   "texto": "Otra cosa es cometer un delito, como un fraude: eso sí puede tener consecuencias penales."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "tarjeta": "La deuda no desaparece: te pueden demandar ante un juez para cobrarla.",
+   "texto": "Pero la deuda no se borra: te pueden demandar ante un juez para cobrarla."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *AMENAZAN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "No te dejes presionar",
+     "sub": "Una deuda civil no es motivo de cárcel",
+     "en": "No te dejes"
+    },
+    {
+     "titulo": "Guarda las pruebas",
+     "sub": "Mensajes, llamadas, cartas",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Si te demandan, no lo ignores",
+     "sub": "Busca asesoría legal",
+     "en": "demanda"
+    }
+   ],
+   "texto": "Si te amenazan: no te dejes presionar, guarda mensajes y llamadas, y si te llega una demanda, no la ignores."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Esto es información general, no asesoría legal."
+  }
+ ],
+ "doc2_dir": "pilotos/doc_cpeum17a",
+ "version_instagram": {
+  "de": "F2-20270106-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0106_deudas.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}
