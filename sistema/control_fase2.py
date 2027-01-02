@@ -42,6 +42,7 @@ def hoja(mp4, destino, cada=4.0):
 def _num(t):
     from num2words import num2words
     t = re.sub(r"(?<=\d)[,.](?=\d{3}\b)", "", t)
+    t = re.sub(r"\b911\b", " nueve uno uno ", t)   # 02-01-2027: el número de emergencias se narra dígito por dígito
     t = re.sub(r"\d+", lambda m: " " + num2words(int(m.group()), lang="es") + " ", t)
     return re.sub(r"ientas\b", "ientos", t.replace("%", " por ciento "))
 

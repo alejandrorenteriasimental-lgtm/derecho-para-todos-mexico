@@ -112,3 +112,9 @@ def test_estado_piezas_muestra_la_version_corta(ent, tmp_path, monkeypatch):
     assert "F2-20270105-R-IG" in e["programada"]["instagram"] and e["version_instagram"]["estado"] == "APROBADA"
     ops = [json.dumps({"pieza": "F2-20270105-R-IG", "modo": "real", "red": "instagram", "fase": "CONFIRMADA"})]
     assert fase2.actualizar_estado_piezas(cal, ops=ops)["2027-01-05|Reel caso cotidiano"]["programada"]["instagram"] is True
+
+
+def test_numero_de_emergencias_se_coteja_digito_por_digito():
+    import control_fase2
+    assert "nueve uno uno" in control_fase2._num("llama al 911.")
+    assert "cuatrocientos sesenta y nueve" in control_fase2._num("artículo 469")
