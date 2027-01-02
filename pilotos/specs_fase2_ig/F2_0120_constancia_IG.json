@@ -1,0 +1,89 @@
+{
+ "id": "F2_0120_constancia_IG",
+ "fecha": "2027-01-20",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 132, fracciones VII y VIII (texto oficial de la Cámara de Diputados; cotejo literal en pagina.json). Sustituye «Cobranza: lo que no pueden hacerte» (fuente Condusef no verificable en el texto oficial de la LPDUSF; 17-12-2026).",
+ "doc_dir": "pilotos/doc_lft132",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MI CONSTANCIA?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "no tiene por qué"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "cruzados",
+     "emo": "firme",
+     "en": "antiguo jefe"
+    }
+   ],
+   "texto": "Luis renunció y su antiguo jefe dice que no tiene por qué darle una constancia. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "dentro del término de tres días, una constancia escrita relativa a sus servicios",
+   "encabezado": "TEXTO LITERAL · ART. 132",
+   "fuente": "Ley Federal del Trabajo, art. 132, fr. VIII",
+   "texto": "El artículo ciento treinta y dos obliga al patrón a expedir, a quien la pida o deje la empresa, «dentro del término de tres días, una constancia escrita relativa a sus servicios»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "una constancia escrita del número de días trabajados y del salario percibido",
+   "encabezado": "TEXTO LITERAL · ART. 132",
+   "fuente": "Ley Federal del Trabajo, art. 132, fr. VII",
+   "texto": "Y mientras trabajas, la fracción séptima te permite pedir cada quince días «una constancia escrita del número de días trabajados y del salario percibido»."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LA *NIEGAN*"
+   ],
+   "paleta": "jade",
+   "pasos": [
+    {
+     "titulo": "Pídela por escrito",
+     "sub": "Con fecha",
+     "en": "por escrito"
+    },
+    {
+     "titulo": "Guarda tu acuse",
+     "sub": "Firma o sello de recibido",
+     "en": "recibido"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te la niegan, pídela por escrito, guarda la copia con sello de recibido y pide asesoría."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270120-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0120_constancia.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

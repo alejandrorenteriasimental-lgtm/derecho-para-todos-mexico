@@ -1,0 +1,96 @@
+{
+ "id": "F2_0118_incapacidad_IG",
+ "fecha": "2027-01-18",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · Ley del Seguro Social, arts. 96, 97 y 98 (texto oficial de la Cámara de Diputados, última reforma DOF 15-01-2026; cotejo literal en pagina.json). Enfermedad general (no profesional).",
+ "doc_dir": "pilotos/doc_lss96",
+ "doc2_dir": "pilotos/doc_lss98",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "5 DÍAS DE INCAPACIDAD",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 540,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "cinco días",
+     "papel": true
+    }
+   ],
+   "texto": "Ana tiene cinco días de incapacidad del Seguro Social por gripe. ¿Le pagan los cinco?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "El subsidio se pagará a partir del cuarto día del inicio de la incapacidad",
+   "encabezado": "TEXTO LITERAL · ART. 96",
+   "fuente": "Ley del Seguro Social, art. 96",
+   "texto": "El artículo noventa y seis de la Ley del Seguro Social dice: «El subsidio se pagará a partir del cuarto día del inicio de la incapacidad»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "será igual al sesenta por ciento del último salario diario de cotización",
+   "encabezado": "TEXTO LITERAL · ART. 98",
+   "fuente": "Ley del Seguro Social, art. 98",
+   "texto": "Y el noventa y ocho: «será igual al sesenta por ciento del último salario diario de cotización»."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "*CUÁNTO* RECIBE"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "SUBSIDIO",
+   "filas": [
+    {
+     "etiqueta": "Salario diario de cotización",
+     "valor": 500,
+     "en": "quinientos"
+    },
+    {
+     "etiqueta": "Subsidio por día (60 %)",
+     "valor": 300,
+     "en": "trescientos",
+     "color": "#1E6E46"
+    }
+   ],
+   "total": {
+    "etiqueta": "Por los días 4 y 5",
+    "valor": 600,
+    "en": "seiscientos"
+   },
+   "texto": "Con quinientos pesos de salario, recibe trescientos diarios: seiscientos por dos días.",
+   "extra": 0.8
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "Se necesitan al menos 4 semanas cotizadas antes de la enfermedad (6 en 4 meses si eres eventual). Si es un accidente o enfermedad de trabajo, las reglas son otras.",
+   "texto": "Ojo: necesitas al menos cuatro semanas cotizadas antes de enfermarte."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a personas aseguradas en el Seguro Social."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270118-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0118_incapacidad.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

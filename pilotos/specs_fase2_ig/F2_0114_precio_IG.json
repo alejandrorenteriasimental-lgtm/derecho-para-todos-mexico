@@ -1,0 +1,117 @@
+{
+ "id": "F2_0114_precio_IG",
+ "fecha": "2027-01-14",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFPC art. 7 (texto oficial de la Cámara de Diputados, cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lfpc7",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "EN LA CAJA",
+   "personajes": [
+    {
+     "quien": "DONA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "sorpresa",
+     "en": "más caro"
+    },
+    {
+     "quien": "VENDEDOR",
+     "x": 780,
+     "pose": "habla",
+     "emo": "neutral",
+     "en": "en la caja"
+    }
+   ],
+   "texto": "La licuadora marcaba cuatrocientos noventa y nueve pesos, pero en la caja le cobran más caro: quinientos ochenta. ¿Paga la diferencia?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "El proveedor debe respetar el precio que ofreció",
+   "paleta": "noche",
+   "texto": "No. La tienda debe respetar el precio que anunció."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "está obligado a informar y a respetar los precios",
+   "encabezado": "TEXTO LITERAL · ART. 7",
+   "fuente": "Ley Federal de Protección al Consumidor, art. 7",
+   "texto": "El artículo siete de la Ley Federal de Protección al Consumidor dice que todo proveedor «está obligado a informar y a respetar los precios»."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "LO QUE *SE PAGA*"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "EN LA CAJA",
+   "filas": [
+    {
+     "etiqueta": "Lo que marcó la caja",
+     "valor": 580,
+     "en": "quinientos ochenta"
+    },
+    {
+     "etiqueta": "Precio exhibido",
+     "valor": 499,
+     "en": "cuatrocientos noventa y nueve",
+     "color": "#1E6E46"
+    }
+   ],
+   "total": {
+    "etiqueta": "Lo que debe pagar",
+    "valor": 499,
+    "en": "pagar cuatrocientos"
+   },
+   "nota": "Los $81 de diferencia no se pagan",
+   "texto": "Aunque la caja marque quinientos ochenta, debe pagar cuatrocientos noventa y nueve.",
+   "extra": 1.0
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE *PASA*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Toma foto del precio",
+     "sub": "Etiqueta, anuncio o anaquel",
+     "en": "foto"
+    },
+    {
+     "titulo": "Pide el precio exhibido",
+     "sub": "Con calma, en la caja",
+     "en": "pide"
+    },
+    {
+     "titulo": "Acude a la Profeco",
+     "sub": "Si no lo respetan",
+     "en": "Profeco"
+    }
+   ],
+   "texto": "Toma foto del precio, pide en la caja que lo respeten y, si no, acude a la Profeco."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a compras de consumo en México."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270114-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0114_precio.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}
