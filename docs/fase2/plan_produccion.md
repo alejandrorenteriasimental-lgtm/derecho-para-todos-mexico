@@ -537,3 +537,8 @@ Periodo: 1-01 al 28-02-2027. Volumen: 144 piezas (59 Reels, 17 carruseles, 17 do
 - Versiones cortas de Instagram: 69 registros APROBADOS en `estado/versiones_ig.json`; el primer veto termina el 05-01 07:38 UTC. Se envió al dueño el aviso del lote (una vez).
 - TikTok: EN_BANDEJA (02 y 05-01). Documentales: 7 PROGRAMADOS y 14 APROBADOS. En revisión solo las 4 piezas antiguas ya sustituidas. Redacción en pausa (lote piloto inactivo), como se esperaba.
 - Últimas 15 corridas de Actions en verde; sin commits ajenos a las sesiones autorizadas. `pytest -m "not vivo"`: 514 en verde, 1 omitida (el contenedor necesitó `fpdf2`, que no está en `requirements.txt`; los flujos lo instalan aparte). Esta ejecución no aprobó ni modificó piezas.
+
+### 02-01-2027 (13:41 CDMX, operación diaria)
+- Publicador en modo real, sin pausa ni código 368 (corrida 13:59 UTC): Facebook 59 PROGRAMADOS; YouTube 40 PROGRAMADOS y 11 EN_ESPERA por el cupo de 8 cargas en 24 h (lo esperado). F2-20270102-R (19:00) y F2-20270103-R PROGRAMADOS en Facebook y YouTube. F2-20270101-R sigue `REEL_IG_EN_ESPERA` (sin versión corta; las -IG empiezan el 05-01).
+- TikTok: EN_BANDEJA (02 y 05-01). Documentales: 7 PROGRAMADOS y 14 APROBADOS. En revisión solo las 4 piezas antiguas ya sustituidas. Vigilancia de reformas (18:40 UTC): 21 revisadas, 0 retenidas nuevas. Redacción en pausa (lote piloto inactivo), como se esperaba.
+- Últimas 15 corridas de Actions en verde; sin commits ajenos a las sesiones autorizadas. `pytest -m "not vivo"`: 514 en verde, 1 omitida. Esta ejecución no aprobó ni modificó piezas.
