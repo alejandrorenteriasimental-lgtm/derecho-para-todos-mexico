@@ -98,3 +98,17 @@ def test_specs_ig_del_repositorio_mismas_citas_literales_y_mas_cortas():
         assert c["escenas"][-1]["tipo"] == "cierre" and "no asesoría legal" in c["escenas"][-1]["texto"], sp.name
         largo = lambda s: sum(len(e.get("texto", "")) for e in s["escenas"])
         assert largo(c) <= 0.75 * largo(o), sp.name
+
+
+def test_estado_piezas_muestra_la_version_corta(ent, tmp_path, monkeypatch):
+    est = tmp_path / "est.json"; est.write_text(json.dumps({"2027-01-05|Reel caso cotidiano": {}}))
+    cal = tmp_path / "cal.json"; cal.write_text(json.dumps({"dias": [{"fecha": "2027-01-05", "reel": {"pieza": "F2-20270105-R", "fase2": True}}]}))
+    monkeypatch.setattr(fase2, "ESTADO_PIEZAS", est)
+    fase2.REG.write_text(json.dumps({"F2-20270105-R": {"estado": "APROBADA", "controles": {"duracion_s": 65.4}}}))
+    e = fase2.actualizar_estado_piezas(cal, ops=[])["2027-01-05|Reel caso cotidiano"]
+    assert "sin versión corta" in e["programada"]["instagram"]
+    fase2.VERSIONES_IG.write_text(json.dumps({"F2-20270105-R-IG": {"estado": "APROBADA", "duracion_s": 39.8}}))
+    e = fase2.actualizar_estado_piezas(cal, ops=[])["2027-01-05|Reel caso cotidiano"]
+    assert "F2-20270105-R-IG" in e["programada"]["instagram"] and e["version_instagram"]["estado"] == "APROBADA"
+    ops = [json.dumps({"pieza": "F2-20270105-R-IG", "modo": "real", "red": "instagram", "fase": "CONFIRMADA"})]
+    assert fase2.actualizar_estado_piezas(cal, ops=ops)["2027-01-05|Reel caso cotidiano"]["programada"]["instagram"] is True

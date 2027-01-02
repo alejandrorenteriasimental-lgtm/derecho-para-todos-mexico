@@ -569,7 +569,7 @@ ESTADO_PIEZAS = RAIZ / "docs" / "fase2" / "estado_piezas.json"
 def actualizar_estado_piezas(cal_path=None, ops=None):
     """docs/fase2/estado_piezas.json: aprobada, versión, lugar en el calendario y programación por red. «programada»
     es True solo cuando la red confirmó la programación o publicación (operaciones.jsonl); si no, dice por qué falta."""
-    est = json.loads(ESTADO_PIEZAS.read_text()); reg = cargar()
+    est = json.loads(ESTADO_PIEZAS.read_text()); reg = cargar(); rig = cargar_ig()
     cal = json.loads(Path(cal_path or CAL).read_text()); ops = ops if ops is not None else (OPS.read_text().splitlines() if OPS.exists() else [])
     lugar = {}
     for d in cal["dias"]:
@@ -590,7 +590,12 @@ def actualizar_estado_piezas(cal_path=None, ops=None):
         aplica = ("facebook", "instagram") if pid.endswith("-C") else ("facebook", "instagram", "tiktok", "youtube")
         s["programada"] = {r: (True if r in redes else motivo) if r in aplica else "no aplica" for r in ("facebook", "instagram", "tiktok", "youtube")}
         if pid[-1] in "RK" and "instagram" not in redes and (v.get("controles") or {}).get("duracion_s", 0) > 45.5:
-            s["programada"]["instagram"] = "no aplica: más de 45.5 s (tope de Instagram por API)"
+            vi = rig.get(f"{pid}-IG") or {}
+            if "instagram" in ya_programada(f"{pid}-IG", ops): s["programada"]["instagram"] = True
+            elif vi.get("estado") == "APROBADA": s["programada"]["instagram"] = f"versión corta {pid}-IG ({vi.get('duracion_s')} s) aprobada: se publica a la hora, al terminar su veto de 72 h"
+            elif vi.get("estado"): s["programada"]["instagram"] = f"versión corta {pid}-IG: {vi['estado']}"
+            else: s["programada"]["instagram"] = "no aplica: más de 45.5 s (tope de Instagram por API); sin versión corta todavía"
+        if f"{pid}-IG" in rig: s["version_instagram"] = {k: rig[f"{pid}-IG"].get(k) for k in ("estado", "duracion_s")}
     ESTADO_PIEZAS.write_text(json.dumps(est, ensure_ascii=False, indent=1) + "\n")
     return est
 
