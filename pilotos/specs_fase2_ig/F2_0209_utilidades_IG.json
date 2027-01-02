@@ -1,0 +1,96 @@
+{
+ "id": "F2_0209_utilidades_IG",
+ "fecha": "2027-02-09",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 122 y 123 (p. 31) y art. 127 frs. I, VI, VII y VIII (pp. 32-33) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json); LISR arts. 9 (tres meses siguientes al cierre del ejercicio) y 150 (abril del año siguiente), última reforma DOF 13-11-2026.",
+ "doc_dir": "pilotos/doc_lft122",
+ "doc2_dir": "pilotos/doc_lft127",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_pregunta",
+   "titulo": [
+    "REPARTO DE",
+    "*UTILIDADES*"
+   ],
+   "sub": "Cuándo y quién",
+   "paleta": "noche",
+   "personaje": {
+    "quien": "ANA",
+    "emo": "duda",
+    "pose": "piensa"
+   },
+   "texto": "¿Cuándo te pagan las utilidades y quién tiene derecho?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "¿Y ESO *CUÁNDO* ES?"
+   ],
+   "paleta": "jade",
+   "items": [
+    {
+     "texto": "Si es empresa",
+     "sub": "Hacia fines de mayo",
+     "icono": "reloj",
+     "en": "empresa"
+    },
+    {
+     "texto": "Si es persona física",
+     "sub": "Hacia fines de junio",
+     "icono": "persona",
+     "en": "persona física"
+    }
+   ],
+   "texto": "El reparto se paga hacia fines de mayo si tu patrón es una empresa, y hacia fines de junio si es persona física."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "¿QUIÉN *NO* RECIBE?"
+   ],
+   "paleta": "vino",
+   "items": [
+    {
+     "texto": "Directores",
+     "sub": "Y gerentes generales",
+     "icono": "x",
+     "en": "directores"
+    },
+    {
+     "texto": "Trabajo del hogar",
+     "sub": "No participa",
+     "icono": "casa",
+     "en": "hogar"
+    },
+    {
+     "texto": "Eventuales",
+     "sub": "Con menos de 60 días",
+     "icono": "reloj",
+     "en": "eventuales"
+    }
+   ],
+   "texto": "No participan directores, administradores y gerentes generales, ni trabajadores del hogar; los eventuales, solo con sesenta días trabajados."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "límite máximo tres meses del salario del trabajador o el promedio de la participación recibida en los últimos tres años",
+   "encabezado": "TEXTO LITERAL · ART. 127, FR. VIII",
+   "fuente": "Ley Federal del Trabajo, art. 127, fr. VIII",
+   "texto": "Y el tope: «límite máximo tres meses del salario del trabajador o el promedio de la participación recibida en los últimos tres años», el que más te favorezca."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270209-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0209_utilidades.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

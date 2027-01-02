@@ -1,0 +1,74 @@
+{
+ "id": "F2_0203_abogado_IG",
+ "fecha": "2027-02-03",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 20, apartado B, fracciones VIII y IX (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json, p. 26).",
+ "doc_dir": "pilotos/doc_cpeum20b8",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "pasillo",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MI ABOGADO?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 380,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "no tiene dinero"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 760,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "acaban de detener"
+    }
+   ],
+   "texto": "A Luis lo acaban de detener y no tiene dinero para un abogado. ¿Tendrá que defenderse solo?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Tendrá derecho a una defensa adecuada por abogado, al cual elegirá libremente incluso desde el momento de su detención",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, VIII",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 20",
+   "texto": "El artículo veinte de la Constitución dice: «Tendrá derecho a una defensa adecuada por abogado, al cual elegirá libremente incluso desde el momento de su detención»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público",
+   "encabezado": "TEXTO LITERAL · ART. 20, B, VIII",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 20",
+   "texto": "¿Y si no puede pagarlo? «Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público»."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*ADEMÁS*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "En ningún caso puede alargarse la prisión o detención por no pagar los honorarios del abogado.",
+   "texto": "Y en ningún caso puede alargarse la detención por no pagar los honorarios del defensor."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a procesos penales en México."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270203-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0203_abogado.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

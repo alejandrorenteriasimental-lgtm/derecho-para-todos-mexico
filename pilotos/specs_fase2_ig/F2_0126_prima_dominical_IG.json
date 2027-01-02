@@ -1,0 +1,108 @@
+{
+ "id": "F2_0126_prima_dominical_IG",
+ "fecha": "2027-01-26",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 71 (párrafo reformado DOF 01-05-2026; texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 23).",
+ "doc_dir": "pilotos/doc_lft71",
+ "doc2_dir": "pilotos/doc_lft71b",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "DOMINGO",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 540,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "domingo",
+     "papel": true
+    }
+   ],
+   "texto": "Ana trabaja de miércoles a domingo, y el domingo se lo pagan como cualquier otro día. ¿Está bien?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "tendrán derecho a una prima adicional de un veinticinco por ciento, por lo menos",
+   "encabezado": "TEXTO LITERAL · ART. 71",
+   "fuente": "Ley Federal del Trabajo, art. 71",
+   "texto": "El artículo setenta y uno de la Ley Federal del Trabajo dice que quienes laboren en domingo «tendrán derecho a una prima adicional de un veinticinco por ciento, por lo menos»."
+  },
+  {
+   "tipo": "p_calculo",
+   "titulo": [
+    "HAGAMOS LA *CUENTA*"
+   ],
+   "rotulo": "EJEMPLO",
+   "encabezado": "SU PAGO DEL DOMINGO",
+   "filas": [
+    {
+     "etiqueta": "Salario de un día ordinario",
+     "valor": 400,
+     "en": "cuatrocientos pesos"
+    },
+    {
+     "etiqueta": "Prima dominical (25 %)",
+     "valor": 100,
+     "en": "cien pesos",
+     "color": "#1E6E46"
+    }
+   ],
+   "total": {
+    "etiqueta": "Total del domingo",
+    "valor": 500,
+    "en": "quinientos"
+   },
+   "nota": "Se calcula sobre el salario de los días ordinarios",
+   "texto": "Si gana cuatrocientos pesos al día, el veinticinco por ciento son cien pesos: ese domingo le tocan quinientos.",
+   "extra": 1.2
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "*CLAVES*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Por trabajar en domingo",
+     "sub": "Aunque no sea su día de descanso",
+     "icono": "reloj",
+     "en": "aunque"
+    },
+    {
+     "texto": "Es un mínimo",
+     "sub": "«Por lo menos» 25 %",
+     "icono": "check",
+     "en": "mínimo"
+    },
+    {
+     "texto": "Sobre el salario ordinario",
+     "sub": "El de los días normales de trabajo",
+     "icono": "dinero",
+     "en": "ordinarios"
+    }
+   ],
+   "texto": "Se paga aunque no sea su día de descanso, es un mínimo y se calcula sobre el salario de los días ordinarios."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270126-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0126_prima_dominical.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

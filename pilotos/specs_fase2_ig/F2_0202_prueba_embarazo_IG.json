@@ -1,0 +1,116 @@
+{
+ "id": "F2_0202_prueba_embarazo_IG",
+ "fecha": "2027-02-02",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 133, fracciones XIV y XV (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; fr. XIV reformada DOF 22-06-2018; cotejo literal en pagina.json, p. 38). Sustituye «Divorcio sin causa» (código civil local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft133",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "ENTREVISTA DE TRABAJO",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "certificado"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme"
+    }
+   ],
+   "texto": "En una entrevista le piden a Ana un certificado médico de que no está embarazada. ¿Se lo pueden pedir?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley lo prohíbe expresamente",
+   "paleta": "vino",
+   "texto": "No. La ley lo prohíbe expresamente."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Exigir la presentación de certificados médicos de no embarazo para el ingreso, permanencia o ascenso en el empleo",
+   "encabezado": "TEXTO LITERAL · ART. 133",
+   "fuente": "Ley Federal del Trabajo, art. 133, fr. XIV",
+   "texto": "La Ley Federal del Trabajo prohíbe a los patrones: «Exigir la presentación de certificados médicos de no embarazo para el ingreso, permanencia o ascenso en el empleo»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "NO TE LO PUEDEN *PEDIR*"
+   ],
+   "paleta": "vino",
+   "items": [
+    {
+     "texto": "Para contratarte",
+     "sub": "Ingreso",
+     "icono": "x",
+     "en": "contratarte"
+    },
+    {
+     "texto": "Para que sigas en tu puesto",
+     "sub": "Permanencia",
+     "icono": "x",
+     "en": "conserves"
+    },
+    {
+     "texto": "Para darte un ascenso",
+     "sub": "Ascenso",
+     "icono": "x",
+     "en": "darte"
+    }
+   ],
+   "texto": "Ni para contratarte, ni para que conserves tu trabajo, ni para darte un ascenso."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LO *PIDEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Guarda la prueba",
+     "sub": "Correo, mensaje o formato",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Anota fecha y nombres",
+     "sub": "Quién te lo pidió y cuándo",
+     "en": "anota"
+    },
+    {
+     "titulo": "Busca asesoría legal",
+     "sub": "Con tus pruebas a la mano",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Si te lo piden, guarda el mensaje o el formato, anota la fecha y busca asesoría legal."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270202-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0202_prueba_embarazo.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

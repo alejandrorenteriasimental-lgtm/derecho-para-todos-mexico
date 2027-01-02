@@ -1,0 +1,83 @@
+{
+ "id": "F2_0129_pago_vales_IG",
+ "fecha": "2027-01-29",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 88, 99, 100, 101 y 102 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, pp. 25 y 27). SUSTITUYE «Si no hay testamento, ¿quién hereda?» (requiere código civil local; fuera del alcance federal verificable).",
+ "doc_dir": "pilotos/doc_lft101",
+ "doc2_dir": "pilotos/doc_lft88",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "MITAD EN VALES",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "vales"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "quincena"
+    }
+   ],
+   "texto": "El patrón de Ana quiere pagarle la mitad de la quincena en vales para la misma tienda. ¿Se puede?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "El salario en efectivo se paga en moneda de curso legal",
+   "paleta": "noche",
+   "texto": "No. El salario en efectivo se paga en dinero."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "no siendo permitido hacerlo en mercancías, vales, fichas o cualquier otro signo representativo",
+   "encabezado": "TEXTO LITERAL · ART. 101",
+   "fuente": "Ley Federal del Trabajo, art. 101",
+   "texto": "El artículo ciento uno de la Ley Federal del Trabajo dice que se paga en moneda de curso legal, «no siendo permitido hacerlo en mercancías, vales, fichas o cualquier otro signo representativo»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "EFECTIVO",
+    "icono": "dinero",
+    "puntos": [
+     "Moneda de curso legal"
+    ]
+   },
+   "der": {
+    "titulo": "MEDIO ELECTRÓNICO",
+    "icono": "check",
+    "puntos": [
+     "Solo si tú aceptas"
+    ]
+   },
+   "en_der": "depósito",
+   "texto": "Puede ser en efectivo o, con tu consentimiento, por depósito, tarjeta de débito o transferencia, y esos costos los cubre el patrón."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270129-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0129_pago_vales.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

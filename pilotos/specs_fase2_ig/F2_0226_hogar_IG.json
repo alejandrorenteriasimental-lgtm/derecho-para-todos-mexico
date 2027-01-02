@@ -1,0 +1,122 @@
+{
+ "id": "F2_0226_hogar_IG",
+ "fecha": "2027-02-26",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT, capítulo XIII (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026): art. 331 Ter (contrato por escrito con remuneración, horas, vacaciones y descansos; alimentos de la misma calidad y cantidad; uniforme a cargo de la persona empleadora; p. 98-99, pilotos/doc_lft331ter), 333 (descanso nocturno de nueve horas, tres horas entre actividades, jornada diurna de ocho horas; p. 99, pilotos/doc_lft333), 334 Bis (vacaciones, prima vacacional, pago de días de descanso, seguridad social, aguinaldo; p. 100), 336 (día y medio de descanso semanal, preferiblemente sábado y domingo; p. 100) y 337 fr. IV (inscripción al IMSS y pago de cuotas; p. 101).",
+ "doc_dir": "pilotos/doc_lft331ter",
+ "doc2_dir": "pilotos/doc_lft333",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "sala",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«AQUÍ NO HAY VACACIONES»",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "escucha",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "vacaciones"
+    },
+    {
+     "quien": "DONA",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "empleadora"
+    }
+   ],
+   "texto": "Rosa vive y trabaja en una casa. Su empleadora dice que no tiene vacaciones ni Seguro Social. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "El trabajo del hogar deberá fijarse mediante contrato por escrito",
+   "encabezado": "TEXTO LITERAL · ART. 331 TER",
+   "fuente": "Ley Federal del Trabajo, art. 331 Ter",
+   "texto": "La ley empieza así: «El trabajo del hogar deberá fijarse mediante contrato por escrito»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "TIENE *DERECHO*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Vacaciones con prima",
+     "sub": "Y pago de días de descanso",
+     "icono": "sombrilla",
+     "en": "vacaciones"
+    },
+    {
+     "texto": "Aguinaldo",
+     "sub": "Como prestación de ley",
+     "icono": "dinero",
+     "en": "aguinaldo"
+    },
+    {
+     "texto": "Seguro Social",
+     "sub": "Inscripción y pago de cuotas",
+     "icono": "persona",
+     "en": "inscribirla"
+    }
+   ],
+   "texto": "Tiene vacaciones con prima, aguinaldo, y la empleadora debe inscribirla al Seguro Social."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "descanso mínimo diario nocturno de nueve horas consecutivas",
+   "encabezado": "TEXTO LITERAL · ART. 333",
+   "fuente": "Ley Federal del Trabajo, art. 333",
+   "texto": "Si vive ahí, tiene un «descanso mínimo diario nocturno de nueve horas consecutivas»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "TAMBIÉN *CUENTA*"
+   ],
+   "paleta": "jade",
+   "items": [
+    {
+     "texto": "Día y medio de descanso",
+     "sub": "Cada semana, de preferencia sábado y domingo",
+     "icono": "reloj",
+     "en": "día y medio"
+    },
+    {
+     "texto": "Uniforme pagado",
+     "sub": "Si se lo piden, lo paga quien la emplea",
+     "icono": "caja",
+     "en": "uniforme"
+    },
+    {
+     "texto": "La misma comida",
+     "sub": "En calidad y cantidad",
+     "icono": "casa",
+     "en": "comida"
+    }
+   ],
+   "texto": "Y día y medio libre a la semana; el uniforme lo paga quien la emplea, y su comida es de la misma calidad."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270226-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0226_hogar.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

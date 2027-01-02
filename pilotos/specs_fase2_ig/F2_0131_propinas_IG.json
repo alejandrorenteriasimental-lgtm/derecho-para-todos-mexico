@@ -1,0 +1,101 @@
+{
+ "id": "F2_0131_propinas_IG",
+ "fecha": "2027-01-31",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT arts. 344, 346, 347 y 350 fr. II (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 104). SUSTITUYE «Pensión alimenticia: quién debe darla» (requiere código civil local; fuera del alcance federal verificable).",
+ "doc_dir": "pilotos/doc_lft346",
+ "doc2_dir": "pilotos/doc_lft350",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿Y MIS PROPINAS?",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "parte"
+    },
+    {
+     "quien": "GERENTE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "junta"
+    }
+   ],
+   "texto": "En la cafetería de Luis, el gerente junta las propinas y se queda con una parte para el negocio. ¿Se puede?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Las propinas son de los trabajadores",
+   "paleta": "noche",
+   "texto": "No. Las propinas son de los trabajadores."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Los patrones no podrán reservarse ni tener participación alguna en ellas",
+   "encabezado": "TEXTO LITERAL · ART. 346",
+   "fuente": "Ley Federal del Trabajo, art. 346",
+   "texto": "La Ley Federal del Trabajo dice que las propinas son parte del salario, y agrega: «Los patrones no podrán reservarse ni tener participación alguna en ellas»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "*¿A QUIÉN APLICA?*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Cafés y restaurantes",
+     "sub": "También fondas",
+     "icono": "persona",
+     "en": "cafés"
+    },
+    {
+     "texto": "Hoteles y bares",
+     "sub": "Y casas de asistencia",
+     "icono": "casa",
+     "en": "hoteles"
+    },
+    {
+     "texto": "Lugares parecidos",
+     "sub": "Establecimientos análogos",
+     "icono": "check",
+     "en": "parecidos"
+    }
+   ],
+   "texto": "Aplica en cafés, restaurantes, fondas, hoteles, bares y lugares parecidos."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*OJO*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "La ley habla de lo que hace el patrón con las propinas. Cómo se reparten entre el personal no está detallado ahí.",
+   "texto": "Ojo: cómo se reparten entre el personal no está detallado en esos artículos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270131-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0131_propinas.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "F2_0122_maternidad_IG",
+ "fecha": "2027-01-22",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 170, fracciones II, II Bis, IV, V y VI (texto oficial de la Cámara de Diputados; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_lft170",
+ "doc2_dir": "pilotos/doc_lft170v",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿SOLO UN MES?",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "preocupada",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "un mes"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "Su jefe"
+    }
+   ],
+   "texto": "Ana está embarazada. Su jefe le dice que solo puede descansar un mes después del parto. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley le da doce semanas de descanso",
+   "paleta": "noche",
+   "texto": "No. La ley le da doce semanas de descanso."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Disfrutarán de un descanso de seis semanas anteriores y seis posteriores al parto",
+   "encabezado": "TEXTO LITERAL · ART. 170, II",
+   "fuente": "Ley Federal del Trabajo, art. 170",
+   "texto": "El artículo ciento setenta dice que las madres trabajadoras «Disfrutarán de un descanso de seis semanas anteriores y seis posteriores al parto»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "ANTES DEL PARTO",
+    "icono": "reloj",
+    "puntos": [
+     "6 semanas"
+    ]
+   },
+   "der": {
+    "titulo": "DESPUÉS DEL PARTO",
+    "icono": "check",
+    "puntos": [
+     "6 semanas",
+     "Puede sumar hasta 4 de las previas"
+    ]
+   },
+   "en_der": "seis después",
+   "texto": "Seis antes y seis después; con autorización escrita del médico, puede pasar hasta cuatro de las previas para después del parto."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "percibirán su salario íntegro",
+   "encabezado": "TEXTO LITERAL · ART. 170, V",
+   "fuente": "Ley Federal del Trabajo, art. 170",
+   "texto": "¿Y le pagan? La fracción quinta dice: «percibirán su salario íntegro»."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a trabajadoras bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270122-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0122_maternidad.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

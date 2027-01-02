@@ -1,0 +1,118 @@
+{
+ "id": "F2_0207_cobro_contratacion_IG",
+ "fecha": "2027-02-07",
+ "estilo": "A · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 133, párrafo inicial y frs. II y III (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, p. 37). Sustituye «El casero no te devuelve el depósito» (código civil local, no verificable en fuente federal oficial).",
+ "doc_dir": "pilotos/doc_lft133iii",
+ "pausa": 0.45,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«SON $1,500 POR EL PUESTO»",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "contraten",
+     "papel": true
+    },
+    {
+     "quien": "GERENTE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "le dice"
+    }
+   ],
+   "texto": "Antes de firmar, la encargada le dice a Ana que pague mil quinientos pesos para que la contraten. ¿Es legal?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "No te pueden cobrar por darte el trabajo",
+   "paleta": "vino",
+   "texto": "No. No te pueden cobrar por darte el empleo."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Exigir o aceptar dinero de los trabajadores como gratificación porque se les admita en el trabajo",
+   "encabezado": "TEXTO LITERAL · ART. 133, FR. III",
+   "fuente": "Ley Federal del Trabajo, art. 133, fr. III",
+   "texto": "La Ley Federal del Trabajo prohíbe: «Exigir o aceptar dinero de los trabajadores como gratificación porque se les admita en el trabajo»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "FÍJATE *BIEN*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Exigirlo",
+     "sub": "Pedirte dinero para entrar",
+     "icono": "x",
+     "en": "exigirlo"
+    },
+    {
+     "texto": "Aceptarlo",
+     "sub": "Aunque tú lo ofrezcas",
+     "icono": "x",
+     "en": "aceptarlo"
+    },
+    {
+     "texto": "Por otro motivo",
+     "sub": "Ligado a las condiciones",
+     "icono": "alerta",
+     "en": "otro motivo"
+    }
+   ],
+   "texto": "No solo exigirlo: también aceptarlo, aunque tú lo ofrezcas, o por cualquier otro motivo de las condiciones de trabajo."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI TE LO *PIDEN*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Mensajes, audios, testigos",
+     "en": "guarda"
+    },
+    {
+     "titulo": "Conserva comprobantes",
+     "sub": "Si ya pagaste",
+     "en": "comprobante"
+    },
+    {
+     "titulo": "Busca asesoría legal",
+     "sub": "Con tus pruebas a la mano",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Guarda mensajes, conserva el comprobante si ya pagaste y busca asesoría legal."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270207-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0207_cobro_contratacion.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

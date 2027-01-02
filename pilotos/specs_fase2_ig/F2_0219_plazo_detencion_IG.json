@@ -1,0 +1,100 @@
+{
+ "id": "F2_0219_plazo_detencion_IG",
+ "fecha": "2027-02-19",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TUS DERECHOS",
+ "musica": "tenso",
+ "base": "Fase 2 · CPEUM art. 16 (retención por el Ministerio Público, p. 20) y art. 19 (plazo de 72 horas y prórroga, pp. 23-24) (texto oficial de la Cámara de Diputados, última reforma DOF 07-10-2026; cotejo literal en pagina.json).",
+ "doc_dir": "pilotos/doc_cpeum16c",
+ "doc2_dir": "pilotos/doc_cpeum19",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "pasillo",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "¿CUÁNTO TIEMPO?",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 380,
+     "pose": "parado",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "cuánto tiempo"
+    },
+    {
+     "quien": "POLICIA",
+     "x": 760,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "detenido"
+    }
+   ],
+   "texto": "El hermano de Ana está detenido ante el Ministerio Público. ¿Cuánto tiempo pueden tenerlo ahí?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Ningún indiciado podrá ser retenido por el Ministerio Público por más de cuarenta y ocho horas",
+   "encabezado": "TEXTO LITERAL · ART. 16",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 16",
+   "texto": "El artículo dieciséis dice: «Ningún indiciado podrá ser retenido por el Ministerio Público por más de cuarenta y ocho horas»."
+  },
+  {
+   "tipo": "p_alerta",
+   "titulo": [
+    "*EXCEPCIÓN*"
+   ],
+   "paleta": "vino",
+   "tarjeta": "En los casos que la ley prevea como delincuencia organizada, el plazo puede duplicarse.",
+   "texto": "En delincuencia organizada, ese plazo puede duplicarse."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "Ninguna detención ante autoridad judicial podrá exceder del plazo de setenta y dos horas",
+   "encabezado": "TEXTO LITERAL · ART. 19",
+   "fuente": "Constitución Política de los Estados Unidos Mexicanos, art. 19",
+   "texto": "Y ante el juez: «Ninguna detención ante autoridad judicial podrá exceder del plazo de setenta y dos horas», salvo un auto de vinculación a proceso."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "QUÉ *HACER*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Anota la hora",
+     "sub": "De la detención",
+     "en": "hora"
+    },
+    {
+     "titulo": "Pregunta dónde está",
+     "sub": "Y ante qué autoridad",
+     "en": "dónde"
+    },
+    {
+     "titulo": "Busca un abogado",
+     "sub": "O pide defensor público",
+     "en": "abogado"
+    }
+   ],
+   "texto": "Anota la hora, pregunta dónde está y busca a un abogado."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica en procesos penales en México."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270219-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0219_plazo_detencion.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

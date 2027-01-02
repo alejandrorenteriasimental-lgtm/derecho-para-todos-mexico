@@ -1,0 +1,108 @@
+{
+ "id": "F2_0124_despido_embarazo_IG",
+ "fecha": "2027-01-24",
+ "estilo": "B · caso cotidiano (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 133, fracción XV; art. 48, primer y segundo párrafos; art. 518 (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; cotejo literal en pagina.json, pp. 38 y 16).",
+ "doc_dir": "pilotos/doc_lft133",
+ "doc2_dir": "pilotos/doc_lft48",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«YA NO TE NECESITAMOS»",
+   "personajes": [
+    {
+     "quien": "ANA",
+     "x": 360,
+     "pose": "parado",
+     "pose2": "preocupada",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "embarazada"
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "su jefe"
+    }
+   ],
+   "texto": "Ana avisó que está embarazada y una semana después su jefe la despidió. ¿Pueden hacerlo?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "La ley lo prohíbe expresamente",
+   "paleta": "vino",
+   "texto": "No. La ley lo prohíbe expresamente."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "Despedir a una trabajadora o coaccionarla directa o indirectamente para que renuncie por estar embarazada",
+   "encabezado": "TEXTO LITERAL · ART. 133, XV",
+   "fuente": "Ley Federal del Trabajo, art. 133",
+   "texto": "La Ley Federal del Trabajo prohíbe: «Despedir a una trabajadora o coaccionarla directa o indirectamente para que renuncie por estar embarazada»."
+  },
+  {
+   "tipo": "p_comparacion",
+   "izq": {
+    "titulo": "REINSTALACIÓN",
+    "icono": "check",
+    "puntos": [
+     "Volver a su puesto"
+    ]
+   },
+   "der": {
+    "titulo": "INDEMNIZACIÓN",
+    "icono": "dinero",
+    "puntos": [
+     "3 meses de salario"
+    ]
+   },
+   "en_der": "indemnicen",
+   "texto": "Puede pedir que la reinstalen o que la indemnicen con tres meses de salario."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "*DOS MESES*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Plazo de dos meses",
+     "sub": "Desde el día siguiente al despido",
+     "en": "dos meses"
+    },
+    {
+     "titulo": "Guarda pruebas",
+     "sub": "Mensajes, avisos, constancias",
+     "en": "pruebas"
+    },
+    {
+     "titulo": "Pide asesoría gratuita",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Pero tiene solo dos meses para reclamar, desde el día siguiente al despido. Guarda pruebas y pide asesoría gratuita."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a trabajadoras bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270124-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0124_despido_embarazo.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

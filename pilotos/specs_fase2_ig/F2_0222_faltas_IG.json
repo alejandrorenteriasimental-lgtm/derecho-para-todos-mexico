@@ -1,0 +1,127 @@
+{
+ "id": "F2_0222_faltas_IG",
+ "fecha": "2027-02-22",
+ "estilo": "C · explicación (plantillas)",
+ "serie": "TU TRABAJO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · LFT art. 47 fr. X (pilotos/doc_lft47x) y párrafos finales del art. 47 (aviso escrito y presunción; p. 16, pilotos/doc_lft47) (texto oficial de la Cámara de Diputados, última reforma DOF 14-05-2026; registro/textos/LFT_47.json). No se afirma qué documentos justifican una falta (lo valora la autoridad).",
+ "doc_dir": "pilotos/doc_lft47x",
+ "doc2_dir": "pilotos/doc_lft47",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "oficina",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«CON TRES, TE VAS»",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "lee",
+     "pose2": "encoge",
+     "emo": "neutral",
+     "emo2": "preocupada",
+     "en": "faltó",
+     "papel": true
+    },
+    {
+     "quien": "JEFE",
+     "x": 780,
+     "dir": -1,
+     "pose": "habla",
+     "emo": "firme",
+     "en": "jefe"
+    }
+   ],
+   "texto": "Luis faltó tres días este mes sin permiso, y su jefe dice que ya lo puede despedir. ¿Es cierto?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "NO",
+   "sub": "Tres faltas no bastan",
+   "paleta": "vino",
+   "texto": "No. Tres faltas no bastan."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "más de tres faltas de asistencia en un período de treinta días",
+   "encabezado": "TEXTO LITERAL · ART. 47",
+   "fuente": "Ley Federal del Trabajo, art. 47, fr. X",
+   "texto": "La ley permite despedir cuando hay «más de tres faltas de asistencia en un período de treinta días»."
+  },
+  {
+   "tipo": "p_lista",
+   "titulo": [
+    "TRES *CONDICIONES*"
+   ],
+   "paleta": "tinta",
+   "items": [
+    {
+     "texto": "Más de tres faltas",
+     "sub": "Es decir, cuatro o más",
+     "icono": "x",
+     "en": "cuatro"
+    },
+    {
+     "texto": "En treinta días",
+     "sub": "Dentro del mismo periodo",
+     "icono": "reloj",
+     "en": "periodo"
+    },
+    {
+     "texto": "Sin permiso o sin causa",
+     "sub": "Sin permiso del patrón o sin causa justificada",
+     "icono": "alerta",
+     "en": "permiso"
+    }
+   ],
+   "texto": "Es decir, cuatro o más en un periodo de treinta días, sin permiso ni causa justificada."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "deberá darle aviso escrito",
+   "encabezado": "TEXTO LITERAL · ART. 47",
+   "fuente": "Ley Federal del Trabajo, art. 47",
+   "texto": "Y aun así, el patrón «deberá darle aviso escrito» del despido."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "SI VAS A *FALTAR*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Pide permiso",
+     "sub": "Mejor si queda por escrito",
+     "en": "permiso"
+    },
+    {
+     "titulo": "Guarda comprobantes",
+     "sub": "De la causa de tu falta",
+     "en": "comprobantes"
+    },
+    {
+     "titulo": "Pide asesoría",
+     "sub": "Procuraduría de la Defensa del Trabajo",
+     "en": "asesoría"
+    }
+   ],
+   "texto": "Pide permiso por escrito, guarda comprobantes y, si te despiden, pide asesoría."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica bajo la Ley Federal del Trabajo."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270222-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0222_faltas.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "F2_0221_pagare_IG",
+ "fecha": "2027-02-21",
+ "estilo": "B · documento animado (plantillas)",
+ "serie": "TU DINERO Y LA LEY",
+ "musica": "claro",
+ "base": "Fase 2 · Ley General de Títulos y Operaciones de Crédito (texto vigente de la Cámara de Diputados, última reforma DOF 26-03-2024): art. 170 (requisitos del pagaré; p. 27, pilotos/doc_lgtoc170); art. 174 (remisión al pagaré de los arts. 150 frs. II y III, 151 a 162 y 164 a 169; intereses moratorios al tipo estipulado, al rédito del documento o al tipo legal); art. 167 (acción ejecutiva sin reconocimiento previo de firma; solo las excepciones del art. 8; p. 27, pilotos/doc_lgtoc167); art. 165 fr. I (prescripción en tres años desde el vencimiento); art. 16 (diferencia entre palabras y cifras: vale la suma en palabras); art. 15 (menciones que pueden llenarse antes de la presentación); art. 17 (al pagarse, el tenedor debe restituir el título; pago parcial anotado en él). No se cita el tipo legal de interés ni el procedimiento del Código de Comercio (no cotejados).",
+ "doc_dir": "pilotos/doc_lgtoc170",
+ "doc2_dir": "pilotos/doc_lgtoc167",
+ "pausa": 0.5,
+ "escenas": [
+  {
+   "tipo": "p_caso",
+   "escenario": "tienda",
+   "camara": "acercar",
+   "rotulo": "CASO HIPOTÉTICO",
+   "texto_pantalla": "«FIRME AQUÍ»",
+   "personajes": [
+    {
+     "quien": "LUIS",
+     "x": 360,
+     "pose": "lee",
+     "pose2": "piensa",
+     "emo": "neutral",
+     "emo2": "duda",
+     "en": "pagaré",
+     "papel": true
+    },
+    {
+     "quien": "VENDEDOR",
+     "x": 780,
+     "dir": -1,
+     "pose": "entrega",
+     "emo": "neutral",
+     "en": "crédito"
+    }
+   ],
+   "texto": "La tienda le pide a Luis firmar un pagaré para llevarse un refrigerador a crédito. ¿Qué está firmando?",
+   "pausa": 0.5
+  },
+  {
+   "tipo": "p_respuesta",
+   "palabra": "PROMESA",
+   "sub": "De pagar una cantidad",
+   "paleta": "vino",
+   "texto": "Una promesa por escrito de pagar una cantidad, con mucha fuerza legal."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc",
+   "cita": "La promesa incondicional de pagar una suma determinada de dinero",
+   "encabezado": "TEXTO LITERAL · ART. 170",
+   "fuente": "Ley General de Títulos y Operaciones de Crédito, art. 170",
+   "texto": "El pagaré debe contener «la promesa incondicional de pagar una suma determinada de dinero»."
+  },
+  {
+   "tipo": "doc_cita",
+   "doc": "doc2",
+   "cita": "no pueden oponerse sino las excepciones y defensas enumeradas",
+   "encabezado": "TEXTO LITERAL · ART. 167",
+   "fuente": "Ley General de Títulos y Operaciones de Crédito, arts. 167 y 174",
+   "texto": "Si no paga, el cobro es por la vía ejecutiva, y para defenderse «no pueden oponerse sino las excepciones y defensas enumeradas» en la ley."
+  },
+  {
+   "tipo": "p_pasos",
+   "titulo": [
+    "ANTES DE *FIRMAR*"
+   ],
+   "paleta": "azul",
+   "pasos": [
+    {
+     "titulo": "Revisa la cantidad",
+     "sub": "Si no coinciden, vale la escrita en letra",
+     "en": "cantidad"
+    },
+    {
+     "titulo": "Que no quede nada en blanco",
+     "sub": "Fecha, lugar y monto completos",
+     "en": "blanco"
+    },
+    {
+     "titulo": "Al pagar, que te lo devuelvan",
+     "sub": "Si pagas una parte, que la anoten",
+     "en": "cuando pagues"
+    }
+   ],
+   "texto": "Revisa la cantidad, que no quede nada en blanco y, cuando pagues, pide que te lo devuelvan."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Información general, no asesoría legal. Aplica a pagarés firmados en México."
+  }
+ ],
+ "version_instagram": {
+  "de": "F2-20270221-R",
+  "spec_origen": "pilotos/specs_fase2/F2_0221_pagare.json",
+  "nota": "Versión corta SOLO para Instagram (la API rechaza Reels de más de ~45 s). Mismas fuentes y citas literales del Reel aprobado; solo se quitan escenas y se condensa la narración."
+ }
+}
